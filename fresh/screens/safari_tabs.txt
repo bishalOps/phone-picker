@@ -1,0 +1,6 @@
+Cell "The New Library Hours" @(201,130) 370x44
+Cell "Bread Recipe for Beginners" @(201,174) 370x44
+Button "Close All" @(28,820) 40x40
+Button "Tab Groups" @(201,820) 40x40
+Button "New Tab" @(120,820) 40x40
+Button "Done" @(372,820) 40x40

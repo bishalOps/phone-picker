@@ -1,0 +1,9 @@
+SearchField "Search Maps" @(201,130) 370x44
+Button "Account" @(372,560) 40x40
+StaticText "Places" @(201,174) 370x44
+Button "Home, 14 min" @(201,218) 370x44
+Button "Work, 26 min" @(201,262) 370x44
+Button "Add" @(201,306) 370x44
+StaticText "Recents" @(201,350) 370x44
+Cell "Coffee Corner, 210 Main St" @(201,394) 370x44
+Cell "City Library" @(201,438) 370x44

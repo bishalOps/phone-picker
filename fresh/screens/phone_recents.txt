@@ -1,0 +1,12 @@
+Button "Edit" @(201,130) 370x44
+Button "All" value="Selected" @(201,174) 370x44
+Button "Missed" @(201,218) 370x44
+NavigationBar "Recents" @(201,262) 370x44
+Cell "Dentist, Missed, 2:14 PM" @(201,306) 370x44
+Cell "Priya, Outgoing, 11:02 AM" @(201,350) 370x44
+Cell "Unknown, Spam Risk, Yesterday" @(201,394) 370x44
+Button "Favorites" @(40,820) 40x40
+Button "Recents" @(120,820) 40x40
+Button "Contacts" @(200,820) 40x40
+Button "Keypad" @(280,820) 40x40
+Button "Voicemail" @(360,820) 40x40

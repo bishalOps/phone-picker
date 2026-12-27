@@ -1,0 +1,9 @@
+Button "Flash" @(28,80) 40x40
+Button "Options" @(372,80) 40x40
+StaticText "00:00:00" @(201,130) 370x44
+Button "Slo-Mo" @(120,720) 40x40
+Button "Video" value="Selected" @(201,720) 40x40
+Button "Photo" @(290,720) 40x40
+Button "Last photo" @(40,800) 40x40
+Button "Record" @(201,800) 40x40
+Button "Switch Camera" @(362,800) 40x40

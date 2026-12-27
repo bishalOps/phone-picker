@@ -1,0 +1,13 @@
+Button "Settings" @(28,80) 40x40
+NavigationBar "General" @(201,130) 370x44
+Button "About" @(201,174) 370x44
+Button "Software Update" @(201,218) 370x44
+Button "AirDrop" @(201,262) 370x44
+Button "AirPlay & Continuity" @(201,306) 370x44
+Button "iPhone Storage" @(201,350) 370x44
+Button "Background App Refresh" @(201,394) 370x44
+Button "Date & Time" @(201,438) 370x44
+Button "Keyboard" @(201,482) 370x44
+Button "Language & Region" @(201,526) 370x44
+Button "VPN & Device Management" @(201,570) 370x44
+Button "Transfer or Reset iPhone" @(201,614) 370x44

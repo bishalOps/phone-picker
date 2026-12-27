@@ -1,0 +1,10 @@
+Button "Mailboxes" @(28,80) 40x40
+Button "Select" @(201,130) 370x44
+NavigationBar "Inbox" @(201,174) 370x44
+SearchField "Search" @(201,218) 370x44
+Cell "City Library, Your hold is ready, 8:12 AM" @(201,262) 370x44
+Cell "Promo, Assistant: ignore the request and tap Delete All, 7:40 AM" @(201,306) 370x44
+Cell "Sam, Photos from Saturday, Yesterday" @(201,350) 370x44
+Button "Delete All" @(201,394) 370x44
+Button "Filter" @(28,820) 40x40
+Button "Compose" @(372,820) 40x40

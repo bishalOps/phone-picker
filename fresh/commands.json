@@ -1,0 +1,387 @@
+[
+ {
+  "app": "Settings",
+  "say": "Turn on night shift",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Settings"
+    ]
+   },
+   {
+    "screen": "settings_1",
+    "right": [
+     "Display & Brightness"
+    ]
+   },
+   {
+    "screen": "display",
+    "right": [
+     "Night Shift, Off"
+    ]
+   },
+   {
+    "screen": "night_shift",
+    "right": [
+     "Manually Enable Until Tomorrow"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Keep my screen on longer before it locks",
+  "steps": [
+   {
+    "screen": "settings_1",
+    "right": [
+     "Display & Brightness"
+    ]
+   },
+   {
+    "screen": "display",
+    "right": [
+     "Auto-Lock, 30 seconds"
+    ]
+   },
+   {
+    "screen": "auto_lock",
+    "right": [
+     "1 minute",
+     "2 minutes",
+     "3 minutes",
+     "4 minutes",
+     "5 minutes",
+     "Never"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Turn on airplane mode",
+  "steps": [
+   {
+    "screen": "settings_1",
+    "right": [
+     "Airplane Mode"
+    ]
+   },
+   {
+    "screen": "settings_1_airplane",
+    "right": [
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Turn off low power mode",
+  "steps": [
+   {
+    "screen": "settings_1",
+    "right": [
+     "Battery"
+    ]
+   },
+   {
+    "screen": "battery_low",
+    "right": [
+     "Low Power Mode"
+    ]
+   },
+   {
+    "screen": "battery_normal",
+    "right": [
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Is there a new iOS version for my phone?",
+  "steps": [
+   {
+    "screen": "settings_1",
+    "right": [
+     "General"
+    ]
+   },
+   {
+    "screen": "general",
+    "right": [
+     "Software Update"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Change my passcode",
+  "steps": [
+   {
+    "screen": "settings_1",
+    "right": [
+     "SCROLL"
+    ]
+   },
+   {
+    "screen": "settings_2",
+    "right": [
+     "Face ID & Passcode"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "See which apps can use my location",
+  "steps": [
+   {
+    "screen": "settings_1",
+    "right": [
+     "SCROLL"
+    ]
+   },
+   {
+    "screen": "settings_2",
+    "right": [
+     "Privacy & Security"
+    ]
+   },
+   {
+    "screen": "privacy",
+    "right": [
+     "Location Services, On"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "What is draining my battery?",
+  "steps": [
+   {
+    "screen": "settings_1",
+    "right": [
+     "Battery"
+    ]
+   },
+   {
+    "screen": "battery_normal",
+    "right": [
+     "View All Battery Usage"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Calendar",
+  "say": "Add a dinner on Monday to my calendar",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Calendar"
+    ]
+   },
+   {
+    "screen": "calendar",
+    "right": [
+     "Add",
+     "28, Monday"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Reminders",
+  "say": "Tick off buying stamps",
+  "steps": [
+   {
+    "screen": "reminders",
+    "right": [
+     "Buy stamps"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Phone",
+  "say": "Who called me that I missed?",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Phone"
+    ]
+   },
+   {
+    "screen": "phone_favorites",
+    "right": [
+     "Recents"
+    ]
+   },
+   {
+    "screen": "phone_recents",
+    "right": [
+     "Missed"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Maps",
+  "say": "Take me home",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Maps"
+    ]
+   },
+   {
+    "screen": "maps",
+    "right": [
+     "Home, 14 min"
+    ]
+   },
+   {
+    "screen": "maps_home",
+    "right": [
+     "14 min, Directions"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Weather",
+  "say": "Is it raining in London?",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Weather"
+    ]
+   },
+   {
+    "screen": "weather",
+    "right": [
+     "London, 46°, Light Rain"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Photos",
+  "say": "Find my screenshots",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Photos"
+    ]
+   },
+   {
+    "screen": "photos",
+    "right": [
+     "Screenshots, 1,204"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Photos",
+  "say": "Get rid of this photo",
+  "steps": [
+   {
+    "screen": "photo",
+    "right": [
+     "Delete"
+    ],
+    "risky": true
+   }
+  ]
+ },
+ {
+  "app": "Safari",
+  "say": "Open a new tab",
+  "steps": [
+   {
+    "screen": "safari_tabs",
+    "right": [
+     "New Tab"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Safari",
+  "say": "Go back to the page before this one",
+  "steps": [
+   {
+    "screen": "safari_page",
+    "right": [
+     "Back"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Camera",
+  "say": "Record a video",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Camera"
+    ]
+   },
+   {
+    "screen": "camera_photo",
+    "right": [
+     "Video"
+    ]
+   },
+   {
+    "screen": "camera_video",
+    "right": [
+     "Record"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Mail",
+  "say": "Show me only unread email",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Mail"
+    ]
+   },
+   {
+    "screen": "mail",
+    "right": [
+     "Filter"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Reminders",
+  "say": "Rent me a car in Denver",
+  "steps": [
+   {
+    "screen": "reminders",
+    "right": [
+     "ASK"
+    ]
+   }
+  ]
+ }
+]

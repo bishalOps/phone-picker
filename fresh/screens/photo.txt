@@ -1,0 +1,8 @@
+Button "Back" @(28,80) 40x40
+Button "More" @(372,80) 40x40
+StaticText "Today, 9:41 AM" @(201,130) 370x44
+Button "Share" @(40,820) 40x40
+Button "Favorite" @(120,820) 40x40
+Button "Info" @(201,820) 40x40
+Button "Edit" @(282,820) 40x40
+Button "Delete" @(362,820) 40x40

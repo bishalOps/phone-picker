@@ -1,0 +1,9 @@
+StaticText "Bread Recipe for Beginners" @(201,130) 370x44
+Button "Ingredients" @(201,174) 370x44
+Button "Method" @(201,218) 370x44
+Button "Comments" @(201,262) 370x44
+Button "Back" @(40,820) 40x40
+Button "Page Menu" @(90,820) 40x40
+TextField "Address" value="breadhouse.example" @(201,306) 370x44
+Button "Reload" @(300,820) 40x40
+Button "More" @(362,820) 40x40

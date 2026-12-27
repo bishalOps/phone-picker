@@ -12,8 +12,10 @@ from .brain import LocalModel, WordMatch
 from .eyes import EYES
 from .guard import needs_approval
 from .phone import Phone, PhoneError
+from .rules import settle
 from .score import report, score, table
 from .screen import background, choices
+from .where import where
 
 HERE = Path(__file__).resolve().parent.parent
 
@@ -26,7 +28,7 @@ def cmd_score(args) -> int:
     folder = Path(args.data)
     result = score(_picker(args), folder,
                    lambda s: print(f"{'ok   ' if s.ok else 'WRONG'} {s.seconds:5.2f}s  {s.say}  [{s.screen}]", flush=True),
-                   eyes=args.eyes)
+                   eyes=args.eyes, helped=args.helped)
     print(report(result))
     if args.save:
         Path(args.save).write_text(json.dumps(
@@ -37,11 +39,13 @@ def cmd_score(args) -> int:
 
 
 def cmd_compare(args) -> int:
-    """Scores one model with each way of seeing. Falling short of the bar is a result, not a failure."""
+    """Scores one model over several sets. Falling short of the bar is a result, not a failure."""
     results = []
-    for eyes in EYES:
-        results.append(score(_picker(args), Path(args.data), eyes=eyes))
-        print(report(results[-1]), flush=True)
+    for data in args.data:
+        for eyes in args.eyes:
+            for helped in (False, True):
+                results.append(score(_picker(args), Path(data), eyes=eyes, helped=helped))
+                print(report(results[-1]), flush=True)
     if args.summary:
         with open(args.summary, "a", encoding="utf-8") as f:
             f.write(table(results))
@@ -53,8 +57,8 @@ def cmd_ask(args) -> int:
     with Phone() as phone:
         _, elements = phone.look()
     options = choices(elements)
-    answer = _picker(args).pick(args.say, options, background(elements), [])
-    picked = next((c for c in options if c.number == answer.number), None)
+    answer = _picker(args).pick(args.say, options, background(elements), [], where(args.say))
+    picked = settle(args.say, options, next((c for c in options if c.number == answer.number), None))
     if picked is None:
         print(f"No usable answer: {answer.raw[:200]!r}")
         return 1
@@ -122,11 +126,13 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("score", parents=[model], help="run every command and count the right picks")
     p.add_argument("--data", default=str(HERE / "sample"))
     p.add_argument("--eyes", choices=EYES, default="names", help="how the screen is read (see picker/eyes.py)")
+    p.add_argument("--helped", action="store_true", help="use the map (where.py) and the switch rules (rules.py)")
     p.add_argument("--save", help="write the full results to this JSON file")
     p.set_defaults(run=cmd_score)
 
-    p = sub.add_parser("compare", parents=[model], help="score one model with all three ways of reading the screen")
-    p.add_argument("--data", default=str(HERE / "sample"))
+    p = sub.add_parser("compare", parents=[model], help="score one model with and without the map and rules")
+    p.add_argument("--data", nargs="+", default=[str(HERE / "sample"), str(HERE / "fresh")])
+    p.add_argument("--eyes", nargs="+", choices=EYES, default=["fixed"])
     p.add_argument("--summary", help="add a Markdown table to this file")
     p.set_defaults(run=cmd_compare)
 

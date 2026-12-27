@@ -24,7 +24,12 @@ The first version asked for a line number instead. Small models did badly at tha
 2. Open the **Actions** tab, choose **Picking test**, and tap **Run workflow**.
 3. Open the finished run. The table shows how each model did.
 
-Each model sees the screens three ways: `names` (exact names from iOS), `app` (what the Manina app reads today) and `fixed` (that app plus the additions in PLAN.md). `fixed` is the one that decides.
+Each model runs four times: on two sets of 20 commands, with and without help from code.
+
+- `sample` is the set the prompt was tuned on. `fresh` was written afterwards, on new screens, and is the fair one.
+- **Map and rules** is that help. The map (`where.py`) tells the model that storage lives under General. The rules (`rules.py`) leave a switch alone when it's already right.
+
+All of it uses the `fixed` view: what the Manina app reads today, plus icon names and switch states, which we still have to build. `--eyes` shows the other views.
 
 ## Or run it on a computer
 
@@ -36,7 +41,7 @@ python3 -m picker compare
 python3 -m picker compare --model qwen3:0.6b
 ```
 
-The first `compare` uses no AI, only word matching. It gets 43% to 50% with names on, and 40% with what the app sees today. A model has to beat that clearly to be worth using.
+The first `compare` uses no AI, only word matching. It gets 42% to 43% alone and 50% to 58% with the map and rules. A model has to beat that clearly to be worth using.
 
 LM Studio, llama.cpp and other OpenAI-compatible servers work too. Add `--url`, for example `--url http://localhost:1234/v1`.
 
@@ -84,7 +89,9 @@ python3 -m picker score --data my-screens --model qwen3:0.6b
 | --- | --- |
 | `picker/screen.py` | Turns a screen into the numbered list |
 | `picker/eyes.py` | The three ways of seeing a screen |
-| `picker/brain.py` | Asks the model, and accepts only a number on the list |
+| `picker/where.py` | The map: which app or menu a request belongs to |
+| `picker/rules.py` | Two sure things about switches |
+| `picker/brain.py` | Asks the model, and accepts only an item on the list |
 | `picker/guard.py` | Decides which taps need your yes. Plain code, English labels only for now |
 | `picker/phone.py` | Reads the screen through iphone-control |
 | `picker/score.py` | Runs the commands and counts |

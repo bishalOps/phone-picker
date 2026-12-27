@@ -1,0 +1,15 @@
+NavigationBar "Settings" @(201,130) 370x44
+SearchField "Search" @(201,174) 370x44
+Button "Alex Doe, Apple Account, iCloud, and more" @(201,218) 370x44
+Switch "Airplane Mode" value="0" @(201,262) 370x44
+Button "Wi-Fi, Home-5G" @(201,306) 370x44
+Button "Bluetooth, On" @(201,350) 370x44
+Button "Cellular" @(201,394) 370x44
+Button "Personal Hotspot, Off" @(201,438) 370x44
+Button "Battery" @(201,482) 370x44
+Button "General" @(201,526) 370x44
+Button "Accessibility" @(201,570) 370x44
+Button "Action Button" @(201,614) 370x44
+Button "Camera" @(201,658) 370x44
+Button "Control Center" @(201,702) 370x44
+Button "Display & Brightness" @(201,746) 370x44

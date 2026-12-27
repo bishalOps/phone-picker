@@ -1,0 +1,9 @@
+Button "Display & Brightness" @(28,80) 40x40
+NavigationBar "Auto-Lock" @(201,130) 370x44
+Button "30 seconds" value="Selected" @(201,174) 370x44
+Button "1 minute" @(201,218) 370x44
+Button "2 minutes" @(201,262) 370x44
+Button "3 minutes" @(201,306) 370x44
+Button "4 minutes" @(201,350) 370x44
+Button "5 minutes" @(201,394) 370x44
+Button "Never" @(201,438) 370x44

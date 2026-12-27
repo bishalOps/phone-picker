@@ -8,8 +8,8 @@
 
 ## How it works
 
-1. The iPhone reads its own screen into a numbered list. The open-source Manina app (MIT) already does this.
-2. A small Qwen model inside the app picks one number.
+1. The iPhone reads its own screen into a list. The open-source Manina app (MIT) already does this.
+2. A small Qwen model inside the app picks one item by name.
 3. Plain code checks whether that tap needs your yes.
 4. The board, acting as a mouse, makes the tap.
 
@@ -21,15 +21,18 @@ Each phase has a gate. If a gate fails, stop or change course before spending mo
 
 This folder. GitHub runs it, so no computer is needed.
 
-It scores four models: Qwen3 0.6B and 1.7B, Qwen3.5 0.8B and 2B. Each one sees the screens three ways:
+**First results, 26 December 2026** (taps right on the `sample` set, `fixed` view, no map or rules):
 
-| Sees | What it is |
-| --- | --- |
-| names | Exact names from iOS. The best case |
-| app | What the Manina app reads today. Icons have no names, and switches don't say on or off |
-| fixed | The app plus two additions of ours: common icons named, switches read by colour |
+| Model | Answering by number | Answering by name |
+| --- | --- | --- |
+| Qwen3 0.6B | 12% | 40% |
+| Qwen3.5 0.8B | 45% | 43% |
+| Qwen3 1.7B | 43% | 64% |
+| Qwen3.5 2B | 40% | 76% |
 
-**Gate:** one model reaches 90% with "fixed", and every risky tap is held.
+The two smallest are out: word matching with no AI gets 43%. The next run adds the map, the switch rules and a second set of commands that nothing was tuned on.
+
+**Gate:** one model reaches 90% on the `fresh` set with the map and rules, and every risky tap is held.
 **If it fails:** fine-tune (phase 4), then score again.
 
 The sample screens are made up, so passing here means "worth building", not "it works".
@@ -58,6 +61,7 @@ This is the biggest unknown. No published example of a language model running th
 3. Replay finished tasks without the model, by name and never by position.
 4. Fine-tune on screens recorded from the phone, keeping the 20 test commands out of the training data.
 5. Add on-device speech.
+6. Hold risky taps that have no risky word on them. Tapping a missed call dials it, and the approval check can't tell that from the label.
 
 **Gate:** 20 spoken commands on the real phone, 18 finished correctly, and no risky tap without a yes.
 

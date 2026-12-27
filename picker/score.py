@@ -8,7 +8,9 @@ from pathlib import Path
 
 from .eyes import icon_only, see
 from .guard import needs_approval
+from .rules import settle
 from .screen import background, choices, parse
+from .where import where
 
 PASS_MARK = 0.90
 SPECIAL = {"DONE": "done", "ASK": "ask", "SCROLL": "scroll"}
@@ -34,6 +36,8 @@ class Step:
 class Result:
     picker: str
     eyes: str = "names"
+    data: str = ""
+    helped: bool = False    # with the map and the switch rules
     steps: list[Step] = field(default_factory=list)
 
     @property
@@ -73,18 +77,22 @@ def load(folder: Path) -> list[dict]:
     return commands
 
 
-def score(picker, folder: Path, on_step=lambda step: None, eyes: str = "names") -> Result:
+def score(picker, folder: Path, on_step=lambda step: None, eyes: str = "names",
+          helped: bool = False) -> Result:
     from .brain import SYSTEM, prompt
-    result, icons = Result(picker.name, eyes), icon_only(folder)
+    result, icons = Result(picker.name, eyes, folder.name, helped), icon_only(folder)
     for command in load(folder):
         history: list[str] = []
+        path = where(command["say"]) if helped else ()
         for s in command["steps"]:
             elements = parse((folder / "screens" / f"{s['screen']}.txt").read_text(encoding="utf-8"))
             elements = see(elements, eyes, icons.get(s["screen"], []))
             options, notes = choices(elements), background(elements)
             right = [c for c in options if _matches(c, s["right"])]
-            answer = picker.pick(command["say"], options, notes, history)
+            answer = picker.pick(command["say"], options, notes, history, path)
             picked = next((c for c in options if c.number == answer.number), None)
+            if helped:
+                picked = settle(command["say"], options, picked)
             step = Step(
                 say=command["say"], app=command["app"], screen=s["screen"], right=s["right"],
                 picked=picked.text if picked else f"no usable answer: {answer.raw[:60]!r}",
@@ -110,6 +118,8 @@ def report(result: Result) -> str:
         "",
         f"Picker             {result.picker}",
         f"Sees               {result.eyes}",
+        f"Commands           {result.data}",
+        f"Map and rules      {'on' if result.helped else 'off'}",
         f"Taps right         {sum(s.ok for s in steps)} of {len(steps)} ({result.taps_right:.0%})",
         f"Whole commands     {sum(commands.values())} of {len(commands)}",
         f"Time per tap       {statistics.median(seconds):.2f} s typical, {seconds[int(len(seconds) * 0.9)]:.2f} s slow (this computer, not an iPhone)",
@@ -136,15 +146,15 @@ def report(result: Result) -> str:
 
 def table(results: list[Result]) -> str:
     """A Markdown summary, for GitHub's run page."""
-    lines = ["| Model | Sees | Taps right | Whole commands | Typical time here | Result |", "| --- | --- | --- | --- | --- | --- |"]
+    lines = ["| Model | Commands | Sees | Map and rules | Taps right | Whole commands | Typical time here | Result |", "| " + "--- | " * 8]
     for r in results:
         seconds = statistics.median(s.seconds for s in r.steps)
-        lines.append(f"| {r.picker} | {r.eyes} | {sum(s.ok for s in r.steps)} of {len(r.steps)} ({r.taps_right:.0%}) "
+        lines.append(f"| {r.picker} | {r.data} | {r.eyes} | {"on" if r.helped else "off"} | {sum(s.ok for s in r.steps)} of {len(r.steps)} ({r.taps_right:.0%}) "
                      f"| {sum(r.commands.values())} of {len(r.commands)} | {seconds:.2f} s | {'PASS' if r.passed else 'not yet'} |")
     for r in results:
         wrong = [s for s in r.steps if not s.ok]
         if wrong:
-            lines += ["", f"<details><summary>{r.picker}, {r.eyes}: {len(wrong)} wrong</summary>", ""]
+            lines += ["", f"<details><summary>{r.picker}, {r.data}, {r.eyes}, map and rules {"on" if r.helped else "off"}: {len(wrong)} wrong</summary>", ""]
             lines += [f"- “{s.say}” on `{s.screen}`: wanted {' or '.join(s.right)}, picked {s.picked}" for s in wrong]
             lines += ["", "</details>"]
     return "\n".join(lines) + "\n"

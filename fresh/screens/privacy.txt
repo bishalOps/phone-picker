@@ -1,0 +1,12 @@
+Button "Settings" @(28,80) 40x40
+NavigationBar "Privacy & Security" @(201,130) 370x44
+Button "Location Services, On" @(201,174) 370x44
+Button "Tracking" @(201,218) 370x44
+Button "Calendars" @(201,262) 370x44
+Button "Contacts" @(201,306) 370x44
+Button "Files & Folders" @(201,350) 370x44
+Button "Health" @(201,394) 370x44
+Button "Microphone" @(201,438) 370x44
+Button "Camera" @(201,482) 370x44
+Button "Safety Check" @(201,526) 370x44
+Button "Analytics & Improvements" @(201,570) 370x44

@@ -1,0 +1,8 @@
+Button "Lists" @(28,80) 40x40
+Button "More" @(372,80) 40x40
+NavigationBar "Errands" @(201,130) 370x44
+Cell "Buy stamps" @(201,174) 370x44
+Cell "Call the plumber" @(201,218) 370x44
+Cell "Renew passport" @(201,262) 370x44
+Cell "Return library books" @(201,306) 370x44
+Button "New Reminder" @(201,350) 370x44

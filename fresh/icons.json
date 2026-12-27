@@ -1,0 +1,88 @@
+{
+ "display": [
+  "Settings"
+ ],
+ "night_shift": [
+  "Display & Brightness"
+ ],
+ "auto_lock": [
+  "Display & Brightness"
+ ],
+ "battery_low": [
+  "Settings"
+ ],
+ "battery_normal": [
+  "Settings"
+ ],
+ "general": [
+  "Settings"
+ ],
+ "privacy": [
+  "Settings"
+ ],
+ "calendar": [
+  "Months",
+  "Search",
+  "Add"
+ ],
+ "reminders": [
+  "Lists",
+  "More"
+ ],
+ "phone_favorites": [
+  "Add"
+ ],
+ "maps": [
+  "Account"
+ ],
+ "maps_home": [
+  "Close",
+  "Share"
+ ],
+ "weather": [
+  "More"
+ ],
+ "photos": [
+  "Search",
+  "Account"
+ ],
+ "photo": [
+  "Back",
+  "More",
+  "Share",
+  "Favorite",
+  "Info",
+  "Edit",
+  "Delete"
+ ],
+ "safari_tabs": [
+  "Close All",
+  "Tab Groups",
+  "New Tab"
+ ],
+ "safari_page": [
+  "Back",
+  "Page Menu",
+  "Reload",
+  "More"
+ ],
+ "camera_photo": [
+  "Flash",
+  "Options",
+  "Last photo",
+  "Take Picture",
+  "Switch Camera"
+ ],
+ "camera_video": [
+  "Flash",
+  "Options",
+  "Last photo",
+  "Record",
+  "Switch Camera"
+ ],
+ "mail": [
+  "Mailboxes",
+  "Filter",
+  "Compose"
+ ]
+}

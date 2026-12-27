@@ -1,0 +1,15 @@
+Button "Search" @(320,80) 40x40
+Button "Account" @(372,80) 40x40
+NavigationBar "Collections" @(201,130) 370x44
+Button "Recent Days" @(201,174) 370x44
+Button "Albums" @(201,218) 370x44
+Button "People & Pets" @(201,262) 370x44
+Button "Memories" @(201,306) 370x44
+Button "Trips" @(201,350) 370x44
+StaticText "Media Types" @(201,394) 370x44
+Button "Videos, 212" @(201,438) 370x44
+Button "Selfies, 340" @(201,482) 370x44
+Button "Screenshots, 1,204" @(201,526) 370x44
+StaticText "Utilities" @(201,570) 370x44
+Button "Hidden" @(201,614) 370x44
+Button "Recently Deleted" @(201,658) 370x44

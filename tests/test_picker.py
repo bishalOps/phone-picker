@@ -17,10 +17,12 @@ from picker import cli, phone  # noqa: E402
 from picker.brain import EXAMPLES, WordMatch, names, read_name, read_number  # noqa: E402
 from picker.eyes import EYES, icon_only, see  # noqa: E402
 from picker.guard import needs_approval  # noqa: E402
+from picker.rules import settle, wanted  # noqa: E402
 from picker.score import load, score  # noqa: E402
 from picker.screen import Element, background, choices, parse  # noqa: E402
+from picker.where import where  # noqa: E402
 
-SAMPLE = ROOT / "sample"
+SAMPLE, FRESH = ROOT / "sample", ROOT / "fresh"
 FAKE = [sys.executable, str(ROOT / "tests" / "fake_phone.py")]
 
 
@@ -99,11 +101,55 @@ class Names(unittest.TestCase):
             self.assertTrue(answer in items or answer in ("DONE", "ASK", "SCROLL"))
 
 
+class Where(unittest.TestCase):
+    def test_paths(self):
+        for goal, path in [("How much storage do I have left?", "Settings > General > iPhone Storage"), ("Wake me at 6", "Clock > Alarms"),
+                           ("Take a photo", "Camera"), ("Show my photos", "Photos"), ("Record a video", "Camera"),
+                           ("Turn on low power mode", "Settings > Battery"), ("Order me a pizza", "")]:
+            self.assertEqual(" > ".join(where(goal)), path, goal)
+
+
+class Rules(unittest.TestCase):
+    options = choices([Element("Switch", "Bluetooth", value="1"), Element("Switch", "Low Power Mode", value="0"), Element("Button", "Back")])
+
+    def pick(self, goal, text):
+        picked = next(c for c in self.options if c.text.startswith(text))
+        return settle(goal, self.options, picked).text.split(":")[0]
+
+    def test_what_the_owner_wants(self):
+        for goal, want in [("Turn on Bluetooth", "1"), ("Turn the alarm off", "0"), ("Make sure Wi-Fi is on", "1"), ("Disable VPN", "0"),
+                           ("Keep my screen on longer", None), ("Turn off Wi-Fi and turn on Bluetooth", None), ("Open Settings", None)]:
+            self.assertEqual(wanted(goal), want, goal)
+
+    def test_a_switch_that_is_already_right_is_left_alone(self):
+        self.assertEqual(self.pick("Turn on Bluetooth", "Bluetooth"), "DONE")
+        self.assertEqual(self.pick("Turn off Bluetooth", "Bluetooth"), "Bluetooth (switch, on)")
+
+    def test_done_is_not_believed_when_the_switch_says_otherwise(self):
+        self.assertEqual(self.pick("Turn on low power mode", "DONE"), "Low Power Mode (switch, off)")
+        self.assertEqual(self.pick("Turn on Bluetooth", "DONE"), "DONE")
+        self.assertEqual(self.pick("Turn on the porch light", "DONE"), "DONE")
+
+    def test_other_picks_are_not_touched(self):
+        self.assertEqual(self.pick("Turn on Bluetooth", "Back"), "Back (button)")
+        self.assertIsNone(settle("Turn on Bluetooth", self.options, None))
+
+
 class Sample(unittest.TestCase):
     def test_every_right_answer_is_on_its_list(self):
-        result = score(WordMatch(), SAMPLE)
-        self.assertEqual([s for s in result.steps if not s.listed], [])
-        self.assertEqual(len(load(SAMPLE)), 20)
+        for folder in (SAMPLE, FRESH):
+            for eyes in EYES:
+                self.assertEqual([s for s in score(WordMatch(), folder, eyes=eyes).steps if not s.listed], [], (folder.name, eyes))
+            self.assertEqual(len(load(folder)), 20)
+
+    def test_icons_and_risky_steps_are_real(self):
+        for folder in (SAMPLE, FRESH):
+            for screen, labels in icon_only(folder).items():
+                have = [e.label for e in parse((folder / "screens" / f"{screen}.txt").read_text())]
+                self.assertTrue(set(labels) <= set(have), (folder.name, screen))
+
+    def test_the_two_sets_share_no_request(self):
+        self.assertFalse({c["say"].lower() for c in load(SAMPLE)} & {c["say"].lower() for c in load(FRESH)})
 
 
 class Eyes(unittest.TestCase):
@@ -132,7 +178,7 @@ class Eyes(unittest.TestCase):
         class Title:
             name = "taps the title"
 
-            def pick(self, goal, options, notes, history):
+            def pick(self, goal, options, notes, history, path=()):
                 hit = next((c for c in options if c.text == "Bluetooth (text)"), options[1])
                 return type("A", (), {"number": hit.number, "seconds": 0, "raw": ""})()
         steps = score(Title(), SAMPLE, eyes="app").steps
@@ -216,8 +262,11 @@ class WithServer(unittest.TestCase):
             code, out = self.run_cli("compare", "--model", "m", "--url", self.url, "--summary", f"{d}/s.md")
             summary = Path(d, "s.md").read_text()
         self.assertEqual(code, 0, out)
-        for eyes in EYES:
-            self.assertIn(f"| m | {eyes} | 1 of 42 (2%) |", summary)
+        for row in ("sample | fixed | off | 1 of 42 (2%)", "sample | fixed | on | 1 of 42 (2%)", "fresh | fixed | on | 1 of 43 (2%)"):
+            self.assertIn(f"| m | {row} |", summary)
+        first, later = Server.seen[0]["messages"][-1]["content"], Server.seen[42]["messages"][-1]["content"]
+        self.assertNotIn("Where it lives", first)
+        self.assertIn("Where it lives: Settings > Bluetooth", later)
 
     def test_a_server_without_strict_answers_still_works(self):
         Server.strict_ok = False

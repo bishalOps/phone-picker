@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [picker/**, sample/**, .github/workflows/picking-test.yml]
+    paths: [picker/**, sample/**, fresh/**, .github/workflows/picking-test.yml]
 
 permissions:
   contents: read
@@ -22,11 +22,11 @@ jobs:
   model:
     needs: check
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:
-        model: ["qwen3:0.6b", "qwen3:1.7b", "qwen3.5:0.8b", "qwen3.5:2b", "qwen3.5:4b"]
+        model: ["qwen3:1.7b", "qwen3.5:2b", "qwen3.5:4b"]
     name: ${{ matrix.model }}
     env:
       MODEL: ${{ matrix.model }}

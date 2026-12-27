@@ -1,0 +1,8 @@
+Button "Settings" @(28,80) 40x40
+NavigationBar "Battery" @(201,130) 370x44
+StaticText "Battery Level 61%" @(201,174) 370x44
+Switch "Low Power Mode" value="1" @(201,218) 370x44
+Button "Battery Health" @(201,262) 370x44
+Button "Charging" @(201,306) 370x44
+Button "View All Battery Usage" @(201,350) 370x44
+Switch "Battery Percentage" value="0" @(201,394) 370x44
