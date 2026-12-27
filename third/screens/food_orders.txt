@@ -1,0 +1,10 @@
+NavigationBar "Orders" @(201,130) 370x44
+Cell "Green Bowl, Dec 19, 2 items, $27.40" @(201,174) 370x44
+Button "Reorder" @(201,218) 370x44
+Button "Get help" @(201,262) 370x44
+Cell "Pizza Stop, Nov 30, 1 item, $18.10" @(201,306) 370x44
+Button "View receipt" @(201,350) 370x44
+Button "Home" @(40,820) 40x40
+Button "Browse" @(120,820) 40x40
+Button "Orders" @(200,820) 40x40
+Button "Account" @(280,820) 40x40

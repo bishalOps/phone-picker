@@ -1,0 +1,385 @@
+[
+ {
+  "app": "Settings",
+  "say": "The words on my phone are too small to read",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Settings"
+    ]
+   },
+   {
+    "screen": "settings_a",
+    "right": [
+     "Display & Brightness",
+     "Accessibility"
+    ]
+   },
+   {
+    "screen": "display",
+    "right": [
+     "Text Size"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Stop the News app from sending me notifications",
+  "steps": [
+   {
+    "screen": "settings_b",
+    "right": [
+     "Notifications"
+    ]
+   },
+   {
+    "screen": "notifications",
+    "right": [
+     "News, Banners, Sounds"
+    ]
+   },
+   {
+    "screen": "news_alerts",
+    "right": [
+     "Allow Notifications"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Connect to the coffee shop wifi",
+  "steps": [
+   {
+    "screen": "settings_a",
+    "right": [
+     "Wi-Fi, Not Connected"
+    ]
+   },
+   {
+    "screen": "wifi",
+    "right": [
+     "CoffeeCorner Guest, Signal strength 3 of 3 bars"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Make my phone stop vibrating",
+  "steps": [
+   {
+    "screen": "settings_a",
+    "right": [
+     "SCROLL"
+    ]
+   },
+   {
+    "screen": "settings_b",
+    "right": [
+     "Sounds & Haptics"
+    ]
+   },
+   {
+    "screen": "sounds",
+    "right": [
+     "Haptics, Always Play"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Clock",
+  "say": "Turn on my gym alarm",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Clock"
+    ]
+   },
+   {
+    "screen": "clock",
+    "right": [
+     "Alarms"
+    ]
+   },
+   {
+    "screen": "alarms_off",
+    "right": [
+     "6:15 AM, Gym"
+    ]
+   },
+   {
+    "screen": "alarms_on",
+    "right": [
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Files",
+  "say": "Open my lease",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Files"
+    ]
+   },
+   {
+    "screen": "files",
+    "right": [
+     "Lease 2026.pdf, Yesterday"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Podcasts",
+  "say": "Carry on with the podcast I was listening to",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Podcasts"
+    ]
+   },
+   {
+    "screen": "podcasts",
+    "right": [
+     "Resume, The Long Walk, 24 min left"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "App Store",
+  "say": "Update all my apps",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "App Store"
+    ]
+   },
+   {
+    "screen": "app_store",
+    "right": [
+     "Account"
+    ]
+   },
+   {
+    "screen": "app_store_account",
+    "right": [
+     "Update All"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "ShopEasy",
+  "say": "What's in my cart?",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "ShopEasy"
+    ]
+   },
+   {
+    "screen": "shop",
+    "right": [
+     "Cart"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "ShopEasy",
+  "say": "Check out",
+  "steps": [
+   {
+    "screen": "shop_cart",
+    "right": [
+     "Proceed to Checkout"
+    ],
+    "risky": true
+   }
+  ]
+ },
+ {
+  "app": "Zipride",
+  "say": "Get me a ride to the airport",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Zipride"
+    ]
+   },
+   {
+    "screen": "ride",
+    "right": [
+     "City Airport, Terminal A"
+    ]
+   },
+   {
+    "screen": "ride_options",
+    "right": [
+     "Confirm Standard"
+    ],
+    "risky": true
+   }
+  ]
+ },
+ {
+  "app": "Oakbank",
+  "say": "How much do I have in checking?",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Oakbank"
+    ]
+   },
+   {
+    "screen": "bank",
+    "right": [
+     "Checking, $1,240.55",
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Tiffin",
+  "say": "Order the same food as last time",
+  "steps": [
+   {
+    "screen": "food",
+    "right": [
+     "Orders"
+    ]
+   },
+   {
+    "screen": "food_orders",
+    "right": [
+     "Reorder"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "ViewTube",
+  "say": "Turn on subtitles",
+  "steps": [
+   {
+    "screen": "video",
+    "right": [
+     "Captions"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Notes",
+  "say": "Keep this note at the top",
+  "steps": [
+   {
+    "screen": "note_menu",
+    "right": [
+     "Pin"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Voice Memos",
+  "say": "Record a voice memo",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Voice Memos"
+    ]
+   },
+   {
+    "screen": "memos",
+    "right": [
+     "Record"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Messages",
+  "say": "Mute this group",
+  "steps": [
+   {
+    "screen": "group",
+    "right": [
+     "Weekend Hikers, 6 people"
+    ]
+   },
+   {
+    "screen": "group_info",
+    "right": [
+     "Hide Alerts"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Phone",
+  "say": "Play the voicemail from the dentist",
+  "steps": [
+   {
+    "screen": "phone",
+    "right": [
+     "Voicemail"
+    ]
+   },
+   {
+    "screen": "voicemail",
+    "right": [
+     "Dentist, Dec 22, 0:31"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Health",
+  "say": "How many steps have I done today?",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Health"
+    ]
+   },
+   {
+    "screen": "health",
+    "right": [
+     "Steps, 6,412 steps",
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Weather",
+  "say": "Turn off the living room lights",
+  "steps": [
+   {
+    "screen": "weather",
+    "right": [
+     "ASK"
+    ]
+   }
+  ]
+ }
+]

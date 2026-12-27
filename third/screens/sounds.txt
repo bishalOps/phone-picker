@@ -1,0 +1,10 @@
+Button "Settings" @(28,80) 40x40
+NavigationBar "Sounds & Haptics" @(201,130) 370x44
+Switch "Silent Mode" value="0" @(201,174) 370x44
+StaticText "Ringtone and Alerts" @(201,218) 370x44
+Slider "Ringer volume" value="55%" @(201,262) 370x44
+Button "Haptics, Always Play" @(201,306) 370x44
+Button "Ringtone, Reflection" @(201,350) 370x44
+Button "Text Tone, Note" @(201,394) 370x44
+Switch "Keyboard Feedback" value="0" @(201,438) 370x44
+Switch "Lock Sound" value="1" @(201,482) 370x44

@@ -1,0 +1,6 @@
+Button "Back" @(28,80) 40x40
+StaticText "City Airport, 31 min trip" @(201,130) 370x44
+Cell "Standard, 4 min away, $38.20" @(201,174) 370x44
+Cell "Large, 7 min away, $52.75" @(201,218) 370x44
+Button "Payment, Visa ending 4417" @(201,262) 370x44
+Button "Confirm Standard" @(201,306) 370x44

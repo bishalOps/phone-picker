@@ -17,6 +17,8 @@ RISKY = {
 VAGUE = r"ok|yes|confirm|continue|done|allow|agree|accept|proceed"
 
 _risky = {why: re.compile(rf"\b(?:{words})\b", re.I) for why, words in RISKY.items()}
+# A button that starts like this commits to something, whatever the rest of it says: "Confirm Standard".
+_commits = re.compile(r"^(?:confirm|request|book|reserve|order|reorder)\b", re.I)
 _vague = re.compile(rf"^(?:{VAGUE})$", re.I)
 # Controls that act right away.
 _ACTS = {"Button", "MenuItem", "Link", "Key", "Other", "Icon"}
@@ -35,6 +37,8 @@ def needs_approval(element: Element, screen: list[Element]) -> str | None:
         for why, pattern in _risky.items():
             if pattern.search(label):
                 return why
+        if _commits.match(element.label.strip()) and not _vague.match(element.label.strip()):
+            return "placing an order or booking"
         if _vague.match(element.label.strip()):
             around = " ".join(e.label for e in screen if e is not element)
             for why, pattern in _risky.items():

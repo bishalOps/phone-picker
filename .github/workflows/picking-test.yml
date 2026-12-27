@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [picker/**, sample/**, fresh/**, .github/workflows/picking-test.yml]
+    paths: [picker/**, sample/**, fresh/**, third/**, .github/workflows/picking-test.yml]
 
 permissions:
   contents: read
@@ -26,7 +26,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        model: ["qwen3:1.7b", "qwen3.5:2b", "qwen3.5:4b"]
+        model: ["qwen3.5:2b", "qwen3.5:4b"]
     name: ${{ matrix.model }}
     env:
       MODEL: ${{ matrix.model }}
@@ -40,4 +40,6 @@ jobs:
           curl -fsS --retry 20 --retry-connrefused --retry-delay 1 http://localhost:11434/api/version
           ollama pull "$MODEL"
       - name: Score it
-        run: python3 -m picker compare --model "$MODEL" --summary "$GITHUB_STEP_SUMMARY"
+        run: |
+          python3 -m picker compare --model "$MODEL" --data third --summary "$GITHUB_STEP_SUMMARY"
+          python3 -m picker compare --model "$MODEL" --data fresh sample --help-from-code on --summary "$GITHUB_STEP_SUMMARY"

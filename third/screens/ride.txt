@@ -1,0 +1,9 @@
+Button "Menu" @(28,80) 40x40
+SearchField "Where to?" @(201,130) 370x44
+Cell "City Airport, Terminal A" @(201,174) 370x44
+Cell "Home, 12 Oak Lane" @(201,218) 370x44
+Cell "Work, 400 Center St" @(201,262) 370x44
+Button "Schedule a ride" @(201,306) 370x44
+Button "Ride" @(40,820) 40x40
+Button "Activity" @(120,820) 40x40
+Button "Account" @(200,820) 40x40

@@ -1,0 +1,10 @@
+Button "More" @(372,80) 40x40
+NavigationBar "Recents" @(201,130) 370x44
+SearchField "Search" @(201,174) 370x44
+Cell "Budget.xlsx, Today" @(201,218) 370x44
+Cell "Lease 2026.pdf, Yesterday" @(201,262) 370x44
+Cell "Trip photos, 14 items" @(201,306) 370x44
+Cell "Resume draft.docx, Dec 12" @(201,350) 370x44
+Button "Recents" @(40,820) 40x40
+Button "Shared" @(120,820) 40x40
+Button "Browse" @(200,820) 40x40

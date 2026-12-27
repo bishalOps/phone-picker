@@ -1,0 +1,9 @@
+Button "Account" @(372,80) 40x40
+NavigationBar "Today" @(201,130) 370x44
+Cell "App of the Day, Sketch Garden" @(201,174) 370x44
+Cell "Our Favorite Puzzle Games" @(201,218) 370x44
+Button "Today" @(40,820) 40x40
+Button "Games" @(120,820) 40x40
+Button "Apps" @(200,820) 40x40
+Button "Arcade" @(280,820) 40x40
+Button "Search" @(360,820) 40x40

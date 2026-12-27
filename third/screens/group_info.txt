@@ -1,0 +1,9 @@
+Button "Done" @(201,130) 370x44
+NavigationBar "Weekend Hikers" @(201,174) 370x44
+Cell "6 People" @(201,218) 370x44
+Button "Change Name and Photo" @(201,262) 370x44
+Button "Info" @(201,306) 370x44
+Button "Photos" @(201,350) 370x44
+Switch "Hide Alerts" value="0" @(201,394) 370x44
+Switch "Send Read Receipts" value="1" @(201,438) 370x44
+Button "Leave this Conversation" @(201,482) 370x44

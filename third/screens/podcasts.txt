@@ -1,0 +1,12 @@
+Button "Account" @(372,80) 40x40
+NavigationBar "Home" @(201,130) 370x44
+StaticText "Up Next" @(201,174) 370x44
+Button "Resume, The Long Walk, 24 min left" @(201,218) 370x44
+Button "Play, Kitchen Science, 41 min" @(201,262) 370x44
+Button "Play, History Bits, 18 min" @(201,306) 370x44
+StaticText "You Might Like" @(201,350) 370x44
+Cell "Small Town Radio" @(201,394) 370x44
+Button "Home" @(40,820) 40x40
+Button "New" @(120,820) 40x40
+Button "Library" @(200,820) 40x40
+Button "Search" @(280,820) 40x40

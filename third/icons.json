@@ -1,0 +1,81 @@
+{
+ "display": [
+  "Settings"
+ ],
+ "notifications": [
+  "Settings"
+ ],
+ "news_alerts": [
+  "Notifications"
+ ],
+ "wifi": [
+  "Settings"
+ ],
+ "sounds": [
+  "Settings"
+ ],
+ "clock": [
+  "Add"
+ ],
+ "alarms_off": [
+  "Add"
+ ],
+ "alarms_on": [
+  "Add"
+ ],
+ "files": [
+  "More"
+ ],
+ "podcasts": [
+  "Account"
+ ],
+ "app_store": [
+  "Account"
+ ],
+ "shop": [
+  "Cart"
+ ],
+ "shop_cart": [
+  "Home"
+ ],
+ "ride": [
+  "Menu"
+ ],
+ "ride_options": [
+  "Back"
+ ],
+ "bank": [
+  "Menu",
+  "Messages"
+ ],
+ "video": [
+  "Minimize",
+  "Captions",
+  "Settings",
+  "Previous",
+  "Pause",
+  "Next"
+ ],
+ "note_menu": [
+  "Close"
+ ],
+ "memos": [
+  "Folders",
+  "Record"
+ ],
+ "group": [
+  "Messages",
+  "FaceTime",
+  "Add attachment",
+  "Record audio"
+ ],
+ "phone": [
+  "Add"
+ ],
+ "health": [
+  "Account"
+ ],
+ "weather": [
+  "More"
+ ]
+}

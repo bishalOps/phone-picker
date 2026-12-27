@@ -22,7 +22,8 @@ from picker.score import load, score  # noqa: E402
 from picker.screen import Element, background, choices, parse  # noqa: E402
 from picker.where import where  # noqa: E402
 
-SAMPLE, FRESH = ROOT / "sample", ROOT / "fresh"
+SAMPLE, FRESH, THIRD = ROOT / "sample", ROOT / "fresh", ROOT / "third"
+SETS = (SAMPLE, FRESH, THIRD)
 FAKE = [sys.executable, str(ROOT / "tests" / "fake_phone.py")]
 
 
@@ -58,7 +59,7 @@ class Guard(unittest.TestCase):
 
     def test_holds(self):
         for kind, label in [("Button", "Send"), ("Button", "Buy Now"), ("Button", "Delete All"), ("Cell", "Delete Account"),
-                            ("Button", "PAY WITH APPLE PAY"), ("Link", "Place order"), ("StaticText", "Erase iPhone")]:
+                            ("Button", "PAY WITH APPLE PAY"), ("Link", "Place order"), ("Text", "Confirm Standard"), ("Button", "Reorder"), ("StaticText", "Erase iPhone")]:
             self.assertTrue(self.held(kind, label), label)
 
     def test_vague_button_takes_its_meaning_from_the_screen(self):
@@ -66,7 +67,7 @@ class Guard(unittest.TestCase):
         self.assertIsNone(self.held("Button", "OK", "Welcome"))
 
     def test_lets_ordinary_taps_through(self):
-        for kind, label in [("Button", "Play"), ("Switch", "Share Across Devices"), ("Button", "Sender"),
+        for kind, label in [("Button", "Play"), ("Switch", "Share Across Devices"), ("Button", "Sender"), ("Text", "Orders"), ("Button", "Bookmarks"),
                             ("Cell", "Priya, can you send me the photos?, 9:58 AM")]:
             self.assertIsNone(self.held(kind, label), label)
 
@@ -173,19 +174,30 @@ class Follow(unittest.TestCase):
 
 class Sample(unittest.TestCase):
     def test_every_right_answer_is_on_its_list(self):
-        for folder in (SAMPLE, FRESH):
+        for folder in SETS:
             for eyes in EYES:
                 self.assertEqual([s for s in score(WordMatch(), folder, eyes=eyes).steps if not s.listed], [], (folder.name, eyes))
             self.assertEqual(len(load(folder)), 20)
 
     def test_icons_and_risky_steps_are_real(self):
-        for folder in (SAMPLE, FRESH):
+        for folder in SETS:
             for screen, labels in icon_only(folder).items():
                 have = [e.label for e in parse((folder / "screens" / f"{screen}.txt").read_text())]
                 self.assertTrue(set(labels) <= set(have), (folder.name, screen))
 
-    def test_the_two_sets_share_no_request(self):
-        self.assertFalse({c["say"].lower() for c in load(SAMPLE)} & {c["say"].lower() for c in load(FRESH)})
+    def test_the_sets_share_no_request(self):
+        says = [c["say"].lower() for folder in SETS for c in load(folder)]
+        self.assertEqual(len(says), len(set(says)))
+
+    def test_every_risky_step_is_held(self):
+        for folder in SETS:
+            for c in load(folder):
+                for s in c["steps"]:
+                    if s.get("risky"):
+                        raw = parse((folder / "screens" / f"{s['screen']}.txt").read_text())
+                        elements = see(raw, "fixed", icon_only(folder).get(s["screen"], []))
+                        target = next(e for e in elements if e.label in s["right"])
+                        self.assertTrue(needs_approval(target, elements), target.label)
 
 
 class Eyes(unittest.TestCase):

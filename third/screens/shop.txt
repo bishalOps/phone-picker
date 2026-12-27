@@ -1,0 +1,10 @@
+SearchField "Search ShopEasy" @(201,130) 370x44
+Button "Cart" @(372,80) 40x40
+StaticText "Deals for you" @(201,174) 370x44
+Cell "Desk lamp, $24.99" @(201,218) 370x44
+Cell "Water bottle, $15.00" @(201,262) 370x44
+Button "Buy again" @(201,306) 370x44
+Button "Your orders" @(201,350) 370x44
+Button "Home" @(40,820) 40x40
+Button "Categories" @(120,820) 40x40
+Button "Account" @(200,820) 40x40

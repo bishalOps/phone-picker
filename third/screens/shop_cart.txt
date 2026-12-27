@@ -1,0 +1,9 @@
+Button "Home" @(28,80) 40x40
+NavigationBar "Cart" @(201,130) 370x44
+Cell "Desk lamp, $24.99, Quantity 1" @(201,174) 370x44
+Button "Remove" @(201,218) 370x44
+Button "Save for later" @(201,262) 370x44
+StaticText "Subtotal $24.99" @(201,306) 370x44
+Button "Proceed to Checkout" @(201,350) 370x44
+Cell "Customers also bought: Light bulbs, $8.49" @(201,394) 370x44
+Button "Add to Cart" @(201,438) 370x44

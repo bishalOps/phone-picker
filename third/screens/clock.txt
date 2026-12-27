@@ -1,0 +1,9 @@
+Button "Edit" @(201,130) 370x44
+Button "Add" @(372,80) 40x40
+NavigationBar "World Clock" @(201,174) 370x44
+Cell "Tokyo, Today, +15HRS, 2:19 AM" @(201,218) 370x44
+Cell "London, Today, +6HRS, 5:19 PM" @(201,262) 370x44
+Button "World Clock" @(40,820) 40x40
+Button "Alarms" @(120,820) 40x40
+Button "Stopwatch" @(200,820) 40x40
+Button "Timers" @(280,820) 40x40

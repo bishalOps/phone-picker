@@ -1,0 +1,12 @@
+Button "Settings" @(28,80) 40x40
+NavigationBar "Notifications" @(201,130) 370x44
+Button "Display As, Stack" @(201,174) 370x44
+Button "Scheduled Summary, Off" @(201,218) 370x44
+Button "Show Previews, Always" @(201,262) 370x44
+StaticText "Notification Style" @(201,306) 370x44
+Button "Calendar, Banners, Sounds" @(201,350) 370x44
+Button "Mail, Banners, Badges" @(201,394) 370x44
+Button "Messages, Banners, Sounds, Badges" @(201,438) 370x44
+Button "News, Banners, Sounds" @(201,482) 370x44
+Button "ShopEasy, Deliver Quietly" @(201,526) 370x44
+Button "Weather, Off" @(201,570) 370x44

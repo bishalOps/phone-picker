@@ -1,0 +1,9 @@
+Button "Settings" @(28,80) 40x40
+NavigationBar "Wi-Fi" @(201,130) 370x44
+Switch "Wi-Fi" value="1" @(201,174) 370x44
+StaticText "Networks" @(201,218) 370x44
+Button "CoffeeCorner Guest, Signal strength 3 of 3 bars" @(201,262) 370x44
+Button "Home-5G-Upstairs, Secure network" @(201,306) 370x44
+Button "Printer-Setup-22" @(201,350) 370x44
+Button "Other…" @(201,394) 370x44
+Button "Ask to Join Networks, Notify" @(201,438) 370x44

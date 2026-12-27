@@ -30,9 +30,20 @@ This folder. GitHub runs it, so no computer is needed.
 | Qwen3 1.7B | 43% | 64% |
 | Qwen3.5 2B | 40% | 76% |
 
-The two smallest are out: word matching with no AI gets 43%. The next run adds the map, the switch rules and a second set of commands that nothing was tuned on.
+The two smallest are out: word matching with no AI gets 43%.
 
-**Gate:** one model reaches 90% on the `fresh` set with the map and rules, and every risky tap is held.
+**Second run, 27 December 2026** (the `fresh` set, first version of the map and rules):
+
+| Model | Alone | With map and rules | Whole commands |
+| --- | --- | --- | --- |
+| Word matching | 42% | 58% | 7 of 20 |
+| Qwen3 1.7B | 63% | 74% | 10 of 20 |
+| Qwen3.5 2B | 67% | 74% | 12 of 20 |
+| Qwen3.5 4B | 81% | 81% | 15 of 20 |
+
+The next run lets code follow the map by itself, stops offering screen titles, and scores the 2B and 4B on a third set.
+
+**Gate:** one model reaches 90% on the `third` set with the map and rules, and every risky tap is held.
 **If it fails:** fine-tune (phase 4), then score again.
 
 The sample screens are made up, so passing here means "worth building", not "it works".

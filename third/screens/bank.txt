@@ -1,0 +1,9 @@
+Button "Menu" @(28,80) 40x40
+Button "Messages" @(372,80) 40x40
+NavigationBar "Accounts" @(201,130) 370x44
+Cell "Checking, $1,240.55" @(201,174) 370x44
+Cell "Savings, $8,015.10" @(201,218) 370x44
+Cell "Credit Card, $312.08 due Jan 14" @(201,262) 370x44
+Button "Transfer" @(201,306) 370x44
+Button "Pay Bills" @(201,350) 370x44
+Button "Deposit a Check" @(201,394) 370x44

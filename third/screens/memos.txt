@@ -1,0 +1,7 @@
+Button "Folders" @(28,80) 40x40
+Button "Edit" @(201,130) 370x44
+NavigationBar "All Recordings" @(201,174) 370x44
+SearchField "Titles, Transcripts" @(201,218) 370x44
+Cell "Lecture notes, Dec 14, 48:10" @(201,262) 370x44
+Cell "Song idea, Dec 2, 0:37" @(201,306) 370x44
+Button "Record" @(201,800) 40x40

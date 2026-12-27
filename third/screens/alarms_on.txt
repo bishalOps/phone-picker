@@ -1,0 +1,12 @@
+Button "Edit" @(201,130) 370x44
+Button "Add" @(372,80) 40x40
+NavigationBar "Alarms" @(201,174) 370x44
+StaticText "Sleep | Wake Up" @(201,218) 370x44
+Button "Change" @(201,262) 370x44
+Switch "6:15 AM, Gym" value="1" @(201,306) 370x44
+Switch "7:30 AM, Work" value="1" @(201,350) 370x44
+Switch "9:00 AM, Weekend" value="0" @(201,394) 370x44
+Button "World Clock" @(40,820) 40x40
+Button "Alarms" @(120,820) 40x40
+Button "Stopwatch" @(200,820) 40x40
+Button "Timers" @(280,820) 40x40

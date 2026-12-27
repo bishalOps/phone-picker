@@ -1,0 +1,10 @@
+Button "Notifications" @(28,80) 40x40
+NavigationBar "News" @(201,130) 370x44
+Switch "Allow Notifications" value="1" @(201,174) 370x44
+Switch "Time Sensitive Notifications" value="1" @(201,218) 370x44
+StaticText "Alerts" @(201,262) 370x44
+Button "Lock Screen" @(201,306) 370x44
+Button "Notification Center" @(201,350) 370x44
+Button "Banners" @(201,394) 370x44
+Switch "Sounds" value="1" @(201,438) 370x44
+Switch "Badges" value="0" @(201,482) 370x44

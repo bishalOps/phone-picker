@@ -1,0 +1,12 @@
+Button "Done" @(201,130) 370x44
+NavigationBar "Account" @(201,174) 370x44
+Cell "Alex Doe" @(201,218) 370x44
+Button "Purchased" @(201,262) 370x44
+Button "Subscriptions" @(201,306) 370x44
+Button "Redeem Gift Card or Code" @(201,350) 370x44
+StaticText "Available Updates" @(201,394) 370x44
+Button "Update All" @(201,438) 370x44
+Cell "ViewTube, 212 MB" @(201,482) 370x44
+Button "Update" @(201,526) 370x44
+Cell "Zipride, 148 MB" @(201,570) 370x44
+Button "Update" @(201,614) 370x44

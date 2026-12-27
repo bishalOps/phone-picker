@@ -1,0 +1,6 @@
+Button "More" @(372,80) 40x40
+NavigationBar "Weather" @(201,130) 370x44
+SearchField "Search for a city or airport" @(201,174) 370x44
+Cell "My Location, 58°, Cloudy" @(201,218) 370x44
+Cell "London, 46°, Light Rain" @(201,262) 370x44
+Cell "Tokyo, 41°, Clear" @(201,306) 370x44

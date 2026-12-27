@@ -135,7 +135,7 @@ def main(argv: list[str] | None = None) -> int:
     p.set_defaults(run=cmd_score)
 
     p = sub.add_parser("compare", parents=[model], help="score one model with and without the map and rules")
-    p.add_argument("--data", nargs="+", default=[str(HERE / "sample"), str(HERE / "fresh")])
+    p.add_argument("--data", nargs="+", default=[str(HERE / "sample"), str(HERE / "fresh"), str(HERE / "third")])
     p.add_argument("--eyes", nargs="+", choices=EYES, default=["fixed"])
     p.add_argument("--help-from-code", choices=("off", "on", "both"), default="both", help="the map and rules")
     p.add_argument("--summary", help="add a Markdown table to this file")

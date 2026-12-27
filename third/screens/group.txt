@@ -1,0 +1,8 @@
+Button "Messages" @(28,80) 40x40
+Button "FaceTime" @(372,80) 40x40
+Button "Weekend Hikers, 6 people" @(201,130) 370x44
+Cell "Sam: Trail opens at 7" @(201,174) 370x44
+Cell "Priya: Bring water!" @(201,218) 370x44
+TextField "Message" @(201,262) 370x44
+Button "Add attachment" @(28,790) 40x40
+Button "Record audio" @(372,790) 40x40

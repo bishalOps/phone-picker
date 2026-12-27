@@ -24,12 +24,15 @@ The first version asked for a line number instead. Small models did badly at tha
 2. Open the **Actions** tab, choose **Picking test**, and tap **Run workflow**.
 3. Open the finished run. The table shows how each model did.
 
-Each model runs four times: on two sets of 20 commands, with and without help from code.
+There are three sets of 20 commands, each written after the code before it was finished:
 
-- `sample` is the set the prompt was tuned on. `fresh` was written afterwards, on new screens, and is the fair one.
-- **Map and rules** is that help. The map (`where.py`) tells the model that storage lives under General. The rules (`rules.py`) leave a switch alone when it's already right.
+- `sample`: the prompt was tuned on this one.
+- `fresh`: the first version of the map and rules was tested on this one, and the current rules came from its mistakes.
+- `third`: nothing has been tuned on it, so it's the fair one. Half of it is in apps the map knows nothing about.
 
-All of it uses the `fixed` view: what the Manina app reads today, plus icon names and switch states, which we still have to build. `--eyes` shows the other views.
+**Map and rules** is help from code. The map (`where.py`) knows that storage lives under General, and when the next stop is on the screen, code taps it without asking the model. The rules (`rules.py`) leave a switch alone when it's already right, and scroll instead of giving up while a stop is missing.
+
+All of it uses the `fixed` view: what the Manina app reads today, plus icon names, switch states and spotting titles, which we still have to build. `--eyes` shows the other views.
 
 ## Or run it on a computer
 
@@ -41,7 +44,7 @@ python3 -m picker compare
 python3 -m picker compare --model qwen3:0.6b
 ```
 
-The first `compare` uses no AI, only word matching. It gets 42% to 43% alone and 50% to 58% with the map and rules. A model has to beat that clearly to be worth using.
+The first `compare` uses no AI, only word matching. On `third` it gets 30% alone and 35% with the map and rules.
 
 LM Studio, llama.cpp and other OpenAI-compatible servers work too. Add `--url`, for example `--url http://localhost:1234/v1`.
 
@@ -90,7 +93,7 @@ python3 -m picker score --data my-screens --model qwen3:0.6b
 | `picker/screen.py` | Turns a screen into the numbered list |
 | `picker/eyes.py` | The three ways of seeing a screen |
 | `picker/where.py` | The map: which app or menu a request belongs to |
-| `picker/rules.py` | Two sure things about switches |
+| `picker/rules.py` | What code can settle by itself |
 | `picker/brain.py` | Asks the model, and accepts only an item on the list |
 | `picker/guard.py` | Decides which taps need your yes. Plain code, English labels only for now |
 | `picker/phone.py` | Reads the screen through iphone-control |
