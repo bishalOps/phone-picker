@@ -6,6 +6,7 @@ name: Training
 #   [kaggle-look]   a one-minute job that reports what machine Kaggle gives us
 #   [kaggle-trial]  the whole job on Kaggle with six minutes of training
 #   [train]         the real thing: the 2B and the 4B side by side, a few hours
+#   [collect]       wait for the last training job and bring back its results, starting nothing
 on:
   push:
     branches: [main]
@@ -43,9 +44,9 @@ jobs:
         run: python3 train/launch.py --name phone-picker-look --commit "$GITHUB_SHA" --hours 0.5 --limit 0.3 look
 
   train:
-    if: contains(github.event.head_commit.message, '[train]') || contains(github.event.head_commit.message, '[kaggle-trial]')
+    if: contains(github.event.head_commit.message, '[train]') || contains(github.event.head_commit.message, '[kaggle-trial]') || contains(github.event.head_commit.message, '[collect]')
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 355
     concurrency: kaggle
     steps:
       - uses: actions/checkout@v5
@@ -53,8 +54,9 @@ jobs:
       - name: Train and score on Kaggle
         env:
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          COLLECT: ${{ contains(github.event.head_commit.message, '[collect]') && '--collect' || '' }}
           HOURS: ${{ contains(github.event.head_commit.message, '[train]') && '3' || '0.1' }}
-        run: python3 train/launch.py --name phone-picker-train --commit "$GITHUB_SHA" --hours 5.5 --limit 5.3 -- train 2b 4b --hours "$HOURS" --base
+        run: python3 train/launch.py --name phone-picker-train --commit "$GITHUB_SHA" --hours 5.6 --limit 6 $COLLECT -- train 2b 4b --hours "$HOURS" --base
       - if: always()
         run: cat out/*.md >> "$GITHUB_STEP_SUMMARY" || true
       - if: always()

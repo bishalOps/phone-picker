@@ -62,11 +62,10 @@ def answer_loss(model, batch: dict) -> torch.Tensor:
     return torch.nn.functional.cross_entropy(logits[:, :-1].float().flatten(0, 1), labels[:, -keep + 1:].flatten(), ignore_index=-100)
 
 
-def learn_from(model, items: list, group: float, pad: int, device: str, dtype, scaler) -> float | None:
+def learn_from(model, items: list, group: float, pad: int, device: str, scaler) -> float | None:
     """One batch forward and back. Too big for the card: do it in two halves. None when the loss is no number."""
     try:
-        with torch.autocast(device, dtype=dtype, enabled=device == "cuda"):
-            loss = answer_loss(model, collate(items, pad, device))
+        loss = answer_loss(model, collate(items, pad, device))
         if not torch.isfinite(loss):
             return None
         scaler.scale(loss / group).backward()
@@ -76,12 +75,12 @@ def learn_from(model, items: list, group: float, pad: int, device: str, dtype, s
             raise
     torch.cuda.empty_cache()
     middle = len(items) // 2
-    parts = [learn_from(model, half, group * 2, pad, device, dtype, scaler) for half in (items[:middle], items[middle:])]
+    parts = [learn_from(model, half, group * 2, pad, device, scaler) for half in (items[:middle], items[middle:])]
     return None if None in parts else sum(parts) / 2
 
 
 @torch.no_grad()
-def right_share(model, items: list, size: int, pad: int, device: str, dtype) -> float:
+def right_share(model, items: list, size: int, pad: int, device: str) -> float:
     """How often every word of the answer is the model's own first choice."""
     model.eval()
     good = 0
@@ -90,8 +89,7 @@ def right_share(model, items: list, size: int, pad: int, device: str, dtype) -> 
         labels = batch["labels"]
         first = int((labels != -100).float().argmax(1).min())
         keep = labels.shape[1] - first + 1
-        with torch.autocast(device, dtype=dtype, enabled=device == "cuda"):
-            logits = model(input_ids=batch["input_ids"], attention_mask=batch["attention_mask"], logits_to_keep=keep, use_cache=False).logits
+        logits = model(input_ids=batch["input_ids"], attention_mask=batch["attention_mask"], logits_to_keep=keep, use_cache=False).logits
         want = labels[:, -keep + 1:]
         good += int(((logits[:, :-1].argmax(-1) == want) | (want == -100)).all(1).sum())
     model.train()
@@ -110,14 +108,17 @@ def main() -> None:
     p.add_argument("--lr", type=float, default=1e-4)
     p.add_argument("--rank", type=int, default=16)
     p.add_argument("--steps", type=int, default=0, help="stop after this many steps, for a trial")
+    p.add_argument("--half", action="store_true", help="16-bit floats even on a CPU, to try what a T4 does")
     p.add_argument("--seed", type=int, default=7)
     o = p.parse_args()
 
     torch.manual_seed(o.seed)
     rng = random.Random(o.seed)
     device = "cuda" if torch.cuda.is_available() else "cpu"
-    half = torch.float16 if device == "cuda" and not torch.cuda.is_bf16_supported(including_emulation=False) else torch.bfloat16
-    base = half if device == "cuda" else torch.float32
+    # A T4 only does 16-bit floats the old way. The model runs in those, while the add-on learns in 32.
+    base = torch.float32 if device == "cpu" else torch.bfloat16 if torch.cuda.is_bf16_supported(including_emulation=False) else torch.float16
+    if o.half:
+        base = torch.float16
 
     tok = AutoTokenizer.from_pretrained(o.model)
     pad = tok.pad_token_id if tok.pad_token_id is not None else tok.eos_token_id
@@ -142,11 +143,11 @@ def main() -> None:
     model.train()
 
     optim = torch.optim.AdamW(learn, lr=o.lr, weight_decay=0.01)
-    scaler = torch.amp.GradScaler(device, enabled=device == "cuda" and half == torch.float16, init_scale=1024)
+    scaler = torch.amp.GradScaler(device, enabled=base == torch.float16, init_scale=1024)
     size, group = o.batch, o.group
     per_epoch = math.ceil(len(train) / size / group)
     planned = o.steps or int(per_epoch * o.epochs)
-    say(f"Before: {right_share(model, held, size, pad, device, half):.0%} right on apps kept out of training")
+    say(f"Before: {right_share(model, held, size, pad, device):.0%} right on apps kept out of training")
 
     start, step, total, recent, bad = time.time(), 0, planned, [], 0
     queue: list = []
@@ -157,7 +158,7 @@ def main() -> None:
         for _ in range(group):
             if not queue:
                 queue = batches(train, size, rng)
-            loss = learn_from(model, queue.pop(), group, pad, device, half, scaler)
+            loss = learn_from(model, queue.pop(), group, pad, device, scaler)
             if loss is None:
                 bad += 1
                 if bad > 20:
@@ -179,8 +180,8 @@ def main() -> None:
             memory = f", {torch.cuda.max_memory_allocated() / 2**30:.1f} GB" if device == "cuda" else ""
             say(f"step {step}/{total}  loss {sum(recent[-50:]) / max(1, len(recent[-50:])):.4f}  {took / step:.1f} s a step{memory}" + (f"  {bad} skipped" if bad else ""))
         if step in (total // 3, 2 * total // 3) and step > 5:
-            say(f"  {right_share(model, held, size, pad, device, half):.0%} right on apps kept out of training")
-    after = right_share(model, held, size, pad, device, half)
+            say(f"  {right_share(model, held, size, pad, device):.0%} right on apps kept out of training")
+    after = right_share(model, held, size, pad, device)
     say(f"After: {after:.0%} right on apps kept out of training")
 
     model = model.merge_and_unload()
