@@ -1,0 +1,43 @@
+name: Picking test
+
+# Runs small models over the sample screens. Start it from the Actions tab, on a phone too.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [picker/**, sample/**, .github/workflows/picking-test.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 -m unittest discover tests
+      - name: Word matching, no AI
+        run: python3 -m picker compare --summary "$GITHUB_STEP_SUMMARY"
+
+  model:
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        model: ["qwen3:0.6b", "qwen3:1.7b", "qwen3.5:0.8b", "qwen3.5:2b"]
+    name: ${{ matrix.model }}
+    env:
+      MODEL: ${{ matrix.model }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install Ollama
+        run: curl -fsSL https://ollama.com/install.sh | sh
+      - name: Start it and get the model
+        run: |
+          curl -fsS --retry 20 --retry-connrefused --retry-delay 1 http://localhost:11434/api/version || (ollama serve > ollama.log 2>&1 &)
+          curl -fsS --retry 20 --retry-connrefused --retry-delay 1 http://localhost:11434/api/version
+          ollama pull "$MODEL"
+      - name: Score it
+        run: python3 -m picker compare --model "$MODEL" --summary "$GITHUB_STEP_SUMMARY"

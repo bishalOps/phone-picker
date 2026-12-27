@@ -1,0 +1,75 @@
+{
+ "bluetooth_off": [
+  "Settings"
+ ],
+ "bluetooth_on": [
+  "Settings"
+ ],
+ "wifi": [
+  "Settings",
+  "More Info, Home-5G"
+ ],
+ "display": [
+  "Settings",
+  "Brightness"
+ ],
+ "battery": [
+  "Settings"
+ ],
+ "focus": [
+  "Settings"
+ ],
+ "dnd": [
+  "Focus"
+ ],
+ "general": [
+  "Settings"
+ ],
+ "music_playlists": [
+  "Back"
+ ],
+ "music_playlist": [
+  "Back",
+  "Download",
+  "More"
+ ],
+ "message_thread": [
+  "Messages",
+  "FaceTime",
+  "Add attachment",
+  "Send"
+ ],
+ "notes": [
+  "Folders",
+  "More",
+  "New Note"
+ ],
+ "clock_world": [
+  "Add"
+ ],
+ "clock_alarms": [
+  "Add"
+ ],
+ "clock_timers": [
+  "Add"
+ ],
+ "music_player": [
+  "Dismiss",
+  "Favorite",
+  "More",
+  "Track position",
+  "Previous Track",
+  "Pause",
+  "Next Track",
+  "Volume",
+  "Lyrics",
+  "AirPlay",
+  "Playing Next"
+ ],
+ "messages": [
+  "Compose"
+ ],
+ "note_menu": [
+  "Close"
+ ]
+}

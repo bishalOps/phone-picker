@@ -1,0 +1,8 @@
+NavigationBar "Stopwatch" @(201,80) 370x44
+StaticText "00:00.00" @(201,124) 370x44
+Button "Lap" @(201,168) 370x44
+Button "Start" @(201,212) 370x44
+Button "World Clock" @(201,256) 370x44
+Button "Alarms" @(201,300) 370x44
+Button "Stopwatch" @(201,344) 370x44
+Button "Timers" @(201,388) 370x44

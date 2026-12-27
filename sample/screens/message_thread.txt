@@ -1,0 +1,8 @@
+Button "Messages" @(28,80) 40x40
+Button "Mom" @(201,124) 370x44
+Button "FaceTime" @(372,80) 40x40
+Cell "See you Sunday!" @(201,212) 370x44
+Cell "Can you bring dessert?" @(201,256) 370x44
+TextField "Message" value="Sure, I’ll bring a pie" @(201,300) 370x44
+Button "Add attachment" @(28,790) 40x40
+Button "Send" @(372,790) 40x40

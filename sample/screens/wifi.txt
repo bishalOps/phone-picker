@@ -1,0 +1,10 @@
+Button "Settings" @(28,80) 40x40
+NavigationBar "Wi-Fi" @(201,124) 370x44
+Switch "Wi-Fi" value="1" @(201,168) 370x44
+Button "Home-5G, Secure network, Signal strength 3 of 3 bars" value="Selected" @(201,212) 370x44
+Button "More Info, Home-5G" @(372,232) 40x40
+StaticText "Networks" @(201,300) 370x44
+Button "Neighbor-2G, Secure network" @(201,344) 370x44
+Button "Other…" @(201,388) 370x44
+Button "Ask to Join Networks, Notify" @(201,432) 370x44
+Button "Auto-Join Hotspot, Ask to Join" @(201,476) 370x44

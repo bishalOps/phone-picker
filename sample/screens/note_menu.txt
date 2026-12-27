@@ -1,0 +1,9 @@
+NavigationBar "Gift ideas" @(201,80) 370x44
+Button "Scan" @(201,124) 370x44
+Button "Pin" @(201,168) 370x44
+Button "Lock" @(201,212) 370x44
+Button "Find in Note" @(201,256) 370x44
+Button "Move Note" @(201,300) 370x44
+Button "Lines & Grids" @(201,344) 370x44
+Button "Delete" @(201,388) 370x44
+Button "Close" @(372,90) 40x40

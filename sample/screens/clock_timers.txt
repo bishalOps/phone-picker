@@ -1,0 +1,13 @@
+NavigationBar "Timers" @(201,80) 370x44
+StaticText "Recents" @(201,124) 370x44
+Cell "5 min" @(201,168) 370x44
+Button "Start 5 min timer" @(201,212) 370x44
+Cell "12 min, Pasta" @(201,256) 370x44
+Button "Start 12 min timer" @(201,300) 370x44
+Cell "45 min" @(201,344) 370x44
+Button "Start 45 min timer" @(201,388) 370x44
+Button "Add" @(372,80) 40x40
+Button "World Clock" @(201,476) 370x44
+Button "Alarms" @(201,520) 370x44
+Button "Stopwatch" @(201,564) 370x44
+Button "Timers" @(201,608) 370x44

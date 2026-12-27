@@ -1,0 +1,9 @@
+Button "Folders" @(28,80) 40x40
+NavigationBar "Notes" @(201,124) 370x44
+Button "More" @(372,80) 40x40
+SearchField "Search" @(201,212) 370x44
+Cell "Groceries, Milk, bread, rice, Today" @(201,256) 370x44
+Cell "Gift ideas, Scarf, headphones, Yesterday" @(201,300) 370x44
+Cell "Apartment questions, Monday" @(201,344) 370x44
+Cell "Wi-Fi password, Sunday" @(201,388) 370x44
+Button "New Note" @(372,800) 40x40

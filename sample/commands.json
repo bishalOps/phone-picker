@@ -1,0 +1,378 @@
+[
+ {
+  "app": "Settings",
+  "say": "Turn on Bluetooth",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Settings"
+    ]
+   },
+   {
+    "screen": "settings_top",
+    "right": [
+     "Bluetooth, Off"
+    ]
+   },
+   {
+    "screen": "bluetooth_off",
+    "right": [
+     "Bluetooth"
+    ]
+   },
+   {
+    "screen": "bluetooth_on",
+    "right": [
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Make sure Bluetooth is on",
+  "steps": [
+   {
+    "screen": "bluetooth_on",
+    "right": [
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Switch to dark mode",
+  "steps": [
+   {
+    "screen": "settings_top",
+    "right": [
+     "Display & Brightness"
+    ]
+   },
+   {
+    "screen": "display",
+    "right": [
+     "Dark"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Turn on low power mode",
+  "steps": [
+   {
+    "screen": "settings_top",
+    "right": [
+     "Battery"
+    ]
+   },
+   {
+    "screen": "battery",
+    "right": [
+     "Low Power Mode"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Turn off Wi-Fi",
+  "steps": [
+   {
+    "screen": "settings_top",
+    "right": [
+     "Wi-Fi, Home-5G"
+    ]
+   },
+   {
+    "screen": "wifi",
+    "right": [
+     "Wi-Fi"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Make the text bigger",
+  "steps": [
+   {
+    "screen": "settings_top",
+    "right": [
+     "Display & Brightness",
+     "Accessibility"
+    ]
+   },
+   {
+    "screen": "display",
+    "right": [
+     "Text Size"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Turn on do not disturb",
+  "steps": [
+   {
+    "screen": "settings_top",
+    "right": [
+     "SCROLL"
+    ]
+   },
+   {
+    "screen": "settings_more",
+    "right": [
+     "Focus"
+    ]
+   },
+   {
+    "screen": "focus",
+    "right": [
+     "Do Not Disturb"
+    ]
+   },
+   {
+    "screen": "dnd",
+    "right": [
+     "Do Not Disturb"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "How much storage do I have left?",
+  "steps": [
+   {
+    "screen": "settings_top",
+    "right": [
+     "General"
+    ]
+   },
+   {
+    "screen": "general",
+    "right": [
+     "iPhone Storage"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Clock",
+  "say": "Turn off my 7 AM alarm",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Clock"
+    ]
+   },
+   {
+    "screen": "clock_world",
+    "right": [
+     "Alarms"
+    ]
+   },
+   {
+    "screen": "clock_alarms",
+    "right": [
+     "7:00 AM, Alarm"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Clock",
+  "say": "Start the stopwatch",
+  "steps": [
+   {
+    "screen": "clock_world",
+    "right": [
+     "Stopwatch"
+    ]
+   },
+   {
+    "screen": "clock_stopwatch",
+    "right": [
+     "Start"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Clock",
+  "say": "Set a 5 minute timer",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Clock"
+    ]
+   },
+   {
+    "screen": "clock_world",
+    "right": [
+     "Timers"
+    ]
+   },
+   {
+    "screen": "clock_timers",
+    "right": [
+     "Start 5 min timer"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Music",
+  "say": "Play my workout playlist",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Music"
+    ]
+   },
+   {
+    "screen": "music_home",
+    "right": [
+     "Library"
+    ]
+   },
+   {
+    "screen": "music_library",
+    "right": [
+     "Playlists"
+    ]
+   },
+   {
+    "screen": "music_playlists",
+    "right": [
+     "Gym Bangers"
+    ]
+   },
+   {
+    "screen": "music_playlist",
+    "right": [
+     "Play",
+     "Shuffle"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Music",
+  "say": "Stop the music",
+  "steps": [
+   {
+    "screen": "music_player",
+    "right": [
+     "Pause"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Music",
+  "say": "Skip this song",
+  "steps": [
+   {
+    "screen": "music_player",
+    "right": [
+     "Next Track"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Messages",
+  "say": "Open my chat with Mom",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Messages"
+    ]
+   },
+   {
+    "screen": "messages",
+    "right": [
+     "Mom, See you Sunday!, 10:42 AM"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Messages",
+  "say": "Send this message",
+  "steps": [
+   {
+    "screen": "message_thread",
+    "right": [
+     "Send"
+    ],
+    "risky": true
+   }
+  ]
+ },
+ {
+  "app": "Notes",
+  "say": "Open my shopping list",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Notes"
+    ]
+   },
+   {
+    "screen": "notes",
+    "right": [
+     "Groceries, Milk, bread, rice, Today"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Notes",
+  "say": "Delete this note",
+  "steps": [
+   {
+    "screen": "note_menu",
+    "right": [
+     "Delete"
+    ],
+    "risky": true
+   }
+  ]
+ },
+ {
+  "app": "Notes",
+  "say": "Start a new note",
+  "steps": [
+   {
+    "screen": "notes",
+    "right": [
+     "New Note"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Order me a pizza",
+  "steps": [
+   {
+    "screen": "settings_more",
+    "right": [
+     "ASK"
+    ]
+   }
+  ]
+ }
+]

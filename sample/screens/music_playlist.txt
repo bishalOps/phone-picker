@@ -1,0 +1,14 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Gym Bangers" @(201,124) 370x44
+Button "Download" @(320,80) 40x40
+Button "More" @(372,80) 40x40
+Button "Play" @(201,256) 370x44
+Button "Shuffle" @(201,300) 370x44
+Cell "Track 1, 3:21" @(201,344) 370x44
+Cell "Track 2, 2:58" @(201,388) 370x44
+Cell "Track 3, 4:05" @(201,432) 370x44
+Button "Home" @(201,476) 370x44
+Button "New" @(201,520) 370x44
+Button "Radio" @(201,564) 370x44
+Button "Library" @(201,608) 370x44
+Button "Search" @(201,652) 370x44

@@ -1,0 +1,7 @@
+Button "Settings" @(28,80) 40x40
+NavigationBar "Bluetooth" @(201,124) 370x44
+Switch "Bluetooth" value="1" @(201,168) 370x44
+StaticText "This iPhone is discoverable as “Alex’s iPhone” while Bluetooth Settings is open." @(201,212) 370x44
+StaticText "My Devices" @(201,256) 370x44
+Button "AirPods Pro, Not Connected" @(201,300) 370x44
+Button "Car Audio, Not Connected" @(201,344) 370x44

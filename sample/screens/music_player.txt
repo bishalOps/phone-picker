@@ -1,0 +1,12 @@
+Button "Dismiss" @(201,60) 40x40
+StaticText "Track 2" @(201,124) 370x44
+Button "Favorite" @(320,540) 40x40
+Button "More" @(372,540) 40x40
+Slider "Track position" value="1:12 of 2:58" @(201,590) 40x40
+Button "Previous Track" @(100,660) 40x40
+Button "Pause" @(201,660) 40x40
+Button "Next Track" @(302,660) 40x40
+Slider "Volume" value="40%" @(201,730) 40x40
+Button "Lyrics" @(80,800) 40x40
+Button "AirPlay" @(201,800) 40x40
+Button "Playing Next" @(322,800) 40x40

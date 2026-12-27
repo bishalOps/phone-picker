@@ -1,0 +1,4 @@
+__pycache__/
+# Recorded screens can hold names, messages and other private text.
+my-screens/
+results*.json

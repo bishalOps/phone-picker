@@ -1,0 +1,13 @@
+NavigationBar "Library" @(201,80) 370x44
+Button "Playlists" @(201,124) 370x44
+Button "Artists" @(201,168) 370x44
+Button "Albums" @(201,212) 370x44
+Button "Songs" @(201,256) 370x44
+Button "Downloaded" @(201,300) 370x44
+StaticText "Recently Added" @(201,344) 370x44
+Button "Live in Lisbon, Album" @(201,388) 370x44
+Button "Home" @(201,432) 370x44
+Button "New" @(201,476) 370x44
+Button "Radio" @(201,520) 370x44
+Button "Library" @(201,564) 370x44
+Button "Search" @(201,608) 370x44

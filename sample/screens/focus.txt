@@ -1,0 +1,9 @@
+Button "Settings" @(28,80) 40x40
+NavigationBar "Focus" @(201,124) 370x44
+Button "Do Not Disturb" @(201,168) 370x44
+Button "Driving, Set Up" @(201,212) 370x44
+Button "Personal, Set Up" @(201,256) 370x44
+Button "Sleep" @(201,300) 370x44
+Button "Work, Set Up" @(201,344) 370x44
+Switch "Share Across Devices" value="1" @(201,388) 370x44
+Button "Focus Status, On" @(201,432) 370x44

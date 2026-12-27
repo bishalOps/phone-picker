@@ -1,0 +1,4 @@
+Button "Settings" @(28,80) 40x40
+NavigationBar "Bluetooth" @(201,124) 370x44
+Switch "Bluetooth" value="0" @(201,168) 370x44
+StaticText "This iPhone is discoverable as “Alex’s iPhone” while Bluetooth Settings is open." @(201,212) 370x44

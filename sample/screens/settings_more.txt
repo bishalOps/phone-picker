@@ -1,0 +1,16 @@
+NavigationBar "Settings" @(201,80) 370x44
+Button "Home Screen & App Library" @(201,124) 370x44
+Button "Search" @(201,168) 370x44
+Button "Siri" @(201,212) 370x44
+Button "StandBy" @(201,256) 370x44
+Button "Wallpaper" @(201,300) 370x44
+Button "Notifications" @(201,344) 370x44
+Button "Sounds & Haptics" @(201,388) 370x44
+Button "Focus" @(201,432) 370x44
+Button "Screen Time" @(201,476) 370x44
+Button "Face ID & Passcode" @(201,520) 370x44
+Button "Emergency SOS" @(201,564) 370x44
+Button "Privacy & Security" @(201,608) 370x44
+Button "Game Center" @(201,652) 370x44
+Button "iCloud" @(201,696) 370x44
+Button "Wallet & Apple Pay" @(201,740) 370x44

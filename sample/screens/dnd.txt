@@ -1,0 +1,8 @@
+Button "Focus" @(28,80) 40x40
+NavigationBar "Do Not Disturb" @(201,124) 370x44
+Switch "Do Not Disturb" value="0" @(201,168) 370x44
+StaticText "Allow Notifications" @(201,212) 370x44
+Button "People, None Allowed" @(201,256) 370x44
+Button "Apps, None Allowed" @(201,300) 370x44
+Button "Options" @(201,344) 370x44
+Button "Add Schedule" @(201,388) 370x44

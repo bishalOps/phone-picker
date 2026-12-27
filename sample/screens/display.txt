@@ -1,0 +1,12 @@
+Button "Settings" @(28,80) 40x40
+NavigationBar "Display & Brightness" @(201,124) 370x44
+StaticText "Appearance" @(201,168) 370x44
+Button "Light" value="Selected" @(201,212) 370x44
+Button "Dark" @(201,256) 370x44
+Switch "Automatic" value="0" @(201,300) 370x44
+Button "Text Size" @(201,344) 370x44
+Switch "Bold Text" value="0" @(201,388) 370x44
+Slider "Brightness" value="62%" @(201,500) 40x40
+Switch "True Tone" value="1" @(201,476) 370x44
+Button "Night Shift, Off" @(201,520) 370x44
+Button "Auto-Lock, 1 minute" @(201,564) 370x44
