@@ -61,6 +61,9 @@ jobs:
         run: python3 train/launch.py --name phone-picker-train --commit "$GITHUB_SHA" --hours 5.6 --limit 6 $COLLECT -- train 2b 4b --hours "$HOURS" --base
       - if: always()
         run: cat out/*.md >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Every score and wrong pick
+        if: always()
+        run: python3 train/report.py out
       - if: always()
         uses: actions/upload-artifact@v5
         with:
