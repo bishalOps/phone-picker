@@ -1,0 +1,26 @@
+name: Training
+
+# Trains on Kaggle's free GPUs. Runs only for the owner's pushes that ask for it:
+#   [kaggle-look]  a one-minute job that reports what machine we get
+on:
+  push:
+    branches: [main]
+    paths: [train/**, .github/workflows/train.yml]
+
+permissions:
+  contents: read
+
+concurrency: kaggle
+
+jobs:
+  look:
+    if: contains(github.event.head_commit.message, '[kaggle-look]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install -q kaggle==2.2.6
+      - name: Ask Kaggle for a GPU
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: python3 train/launch.py --name phone-picker-look --commit "$GITHUB_SHA" --hours 0.5 --limit 0.3 look
