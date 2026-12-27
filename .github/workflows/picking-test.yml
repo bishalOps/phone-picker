@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [picker/**, sample/**, fresh/**, third/**, fourth/**, tests/**, train/**, .github/workflows/picking-test.yml]
+    paths: [picker/**, sample/**, fresh/**, third/**, fourth/**, fifth/**, tests/**, train/**, .github/workflows/picking-test.yml]
 
 permissions:
   contents: read
@@ -45,4 +45,4 @@ jobs:
           ollama pull "$MODEL"
       - name: Score it
         run: |
-          python3 -m picker compare --model "$MODEL" --data fourth --help-from-code on --summary "$GITHUB_STEP_SUMMARY"
+          python3 -m picker compare --model "$MODEL" --data fifth --help-from-code on --summary "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,11 @@
+NavigationBar "What needs fixing?" @(201,130) 370x44
+SearchField "Describe the job" @(201,174) 370x44
+Button "Plumbing" @(201,218) 370x44
+Button "Electrical" @(201,262) 370x44
+Button "Painting" @(201,306) 370x44
+Button "Furniture Assembly" @(201,350) 370x44
+Button "Moving Help" @(201,394) 370x44
+Button "Cleaning" @(201,438) 370x44
+Button "Home" @(40,820) 40x40
+Button "Jobs" @(120,820) 40x40
+Button "Chat" @(200,820) 40x40

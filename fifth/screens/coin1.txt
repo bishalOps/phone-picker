@@ -1,0 +1,7 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Vacation" @(201,130) 370x44
+StaticText "$340 of $1,200" @(201,174) 370x44
+Button "Add Money" @(201,218) 370x44
+Button "Withdraw" @(201,262) 370x44
+Button "Edit Goal" @(201,306) 370x44
+Button "Invite Someone" @(201,350) 370x44

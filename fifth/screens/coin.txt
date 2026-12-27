@@ -1,0 +1,8 @@
+NavigationBar "My Jars" @(201,130) 370x44
+Cell "Vacation, $340 of $1,200" @(201,174) 370x44
+Cell "New Bike, $80 of $600" @(201,218) 370x44
+Cell "Rainy Day, $950" @(201,262) 370x44
+Button "New Jar" @(201,306) 370x44
+Button "Jars" @(40,820) 40x40
+Button "Activity" @(120,820) 40x40
+Button "Rules" @(200,820) 40x40

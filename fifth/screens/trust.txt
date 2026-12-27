@@ -1,0 +1,4 @@
+NavigationBar "Trust This Computer?" @(201,130) 370x44
+StaticText "Your settings and data will be accessible from this computer when connected." @(201,174) 370x44
+Button "Trust" @(201,218) 370x44
+Button "Don't Trust" @(201,262) 370x44

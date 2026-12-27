@@ -1,0 +1,14 @@
+NavigationBar "Accessibility" @(201,130) 370x44
+Button "Back" @(28,80) 40x40
+Button "Side Button" @(201,174) 370x44
+Button "Keyboards & Typing" @(201,218) 370x44
+StaticText "Hearing" @(201,262) 370x44
+Button "Hearing Devices" @(201,306) 370x44
+Button "Sound & Name Recognition" @(201,350) 370x44
+Button "Audio & Visual" @(201,394) 370x44
+Button "Subtitles & Captioning" @(201,438) 370x44
+Button "Live Captions" @(201,482) 370x44
+StaticText "General" @(201,526) 370x44
+Button "Guided Access, Off" @(201,570) 370x44
+Button "Assistive Access" @(201,614) 370x44
+Button "Accessibility Shortcut, Off" @(201,658) 370x44

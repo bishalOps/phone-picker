@@ -22,8 +22,8 @@ from picker.score import load, score  # noqa: E402
 from picker.screen import Element, background, choices, parse  # noqa: E402
 from picker.where import where  # noqa: E402
 
-SAMPLE, FRESH, THIRD, FOURTH = (ROOT / s for s in ("sample", "fresh", "third", "fourth"))
-SETS = (SAMPLE, FRESH, THIRD, FOURTH)
+SAMPLE, FRESH, THIRD, FOURTH, FIFTH = (ROOT / s for s in ("sample", "fresh", "third", "fourth", "fifth"))
+SETS = (SAMPLE, FRESH, THIRD, FOURTH, FIFTH)
 FAKE = [sys.executable, str(ROOT / "tests" / "fake_phone.py")]
 
 

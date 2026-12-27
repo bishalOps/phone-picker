@@ -1,0 +1,8 @@
+NavigationBar "Today" @(201,130) 370x44
+Cell "Morning, 8:00 AM, 2 pills, Not taken" @(201,174) 370x44
+Cell "Evening, 9:00 PM, 1 pill, Upcoming" @(201,218) 370x44
+Button "Add Medication" @(201,262) 370x44
+Button "Refills" @(201,306) 370x44
+Button "Today" @(40,820) 40x40
+Button "Log" @(120,820) 40x40
+Button "Family" @(200,820) 40x40

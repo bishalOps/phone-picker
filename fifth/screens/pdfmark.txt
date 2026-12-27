@@ -1,0 +1,9 @@
+Button "Done" @(201,130) 370x44
+Button "Undo" @(60,80) 40x40
+NavigationBar "Rental form.pdf" @(201,174) 370x44
+Button "Pen" @(40,820) 40x40
+Button "Highlighter" @(100,820) 40x40
+Button "Pencil" @(160,820) 40x40
+Button "Eraser" @(220,820) 40x40
+Button "Ruler" @(280,820) 40x40
+Button "Add" @(350,820) 40x40

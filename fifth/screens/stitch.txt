@@ -1,0 +1,10 @@
+NavigationBar "Blue Scarf" @(201,130) 370x44
+StaticText "Row 48 of 180" @(201,174) 370x44
+Button "Add Row" @(201,218) 370x44
+Button "Undo Row" @(201,262) 370x44
+Button "Pattern" @(201,306) 370x44
+Button "Notes" @(201,350) 370x44
+Button "Reset Counter" @(201,394) 370x44
+Button "Counter" @(40,820) 40x40
+Button "Projects" @(120,820) 40x40
+Button "Yarn" @(200,820) 40x40

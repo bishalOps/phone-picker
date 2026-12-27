@@ -1,0 +1,5 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Subtitles & Captioning" @(201,130) 370x44
+Switch "Closed Captions + SDH" value="1" @(201,174) 370x44
+Button "Style, Transparent Background" @(201,218) 370x44
+Switch "Show Audio Transcriptions" value="0" @(201,262) 370x44

@@ -1,0 +1,8 @@
+NavigationBar "Priya" @(201,130) 370x44
+Button "Edit" @(201,174) 370x44
+Button "Undo Send" @(201,218) 370x44
+Button "Reply" @(201,262) 370x44
+Button "Add Sticker" @(201,306) 370x44
+Button "Copy" @(201,350) 370x44
+Button "Translate" @(201,394) 370x44
+Button "More…" @(201,438) 370x44

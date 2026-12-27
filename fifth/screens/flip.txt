@@ -1,0 +1,8 @@
+NavigationBar "My Decks" @(201,130) 370x44
+Cell "Biology, 42 cards" @(201,174) 370x44
+Cell "Nepali, 120 cards" @(201,218) 370x44
+Cell "State Capitals, 50 cards" @(201,262) 370x44
+Button "New Deck" @(201,306) 370x44
+Button "Decks" @(40,820) 40x40
+Button "Stats" @(120,820) 40x40
+Button "Shared" @(200,820) 40x40

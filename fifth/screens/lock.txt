@@ -1,0 +1,7 @@
+NavigationBar "Your Parcels" @(201,130) 370x44
+Cell "Locker 12, Elm St, Ready to collect" @(201,174) 370x44
+Cell "Locker 4, Main St, Arriving Monday" @(201,218) 370x44
+Button "Send a Parcel" @(201,262) 370x44
+Button "Parcels" @(40,820) 40x40
+Button "Map" @(120,820) 40x40
+Button "Help" @(200,820) 40x40

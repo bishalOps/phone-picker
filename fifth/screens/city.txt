@@ -1,0 +1,10 @@
+NavigationBar "CityDesk" @(201,130) 370x44
+Button "Report an Issue" @(201,174) 370x44
+Button "Pay a Bill" @(201,218) 370x44
+Button "Trash Pickup Days" @(201,262) 370x44
+Button "Find a Park" @(201,306) 370x44
+Cell "Your reports, 1 open" @(201,350) 370x44
+Button "Home" @(40,820) 40x40
+Button "Map" @(120,820) 40x40
+Button "News" @(200,820) 40x40
+Button "Me" @(280,820) 40x40

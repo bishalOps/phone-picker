@@ -3,6 +3,7 @@
     look                         report what the machine has
     train 2b 4b                  train these models side by side, one per GPU, then score each
     score 2b 4b --base           score the models as they come, for comparison
+    check a.gguf --sets fifth    score a file that's already trained, no GPU needed
     --trial                      a few steps with a small model on a CPU, to test this file
 
 Everything worth keeping ends up in /kaggle/working (or --out).
@@ -109,7 +110,7 @@ def shrink(model: Path, out: Path) -> Path:
     return out
 
 
-def score(gguf: Path, name: str, out: Path, port: int, extra: list[str], sets: list[str]) -> None:
+def score(gguf: Path, name: str, out: Path, port: int, extra: list[str], sets: list[str], code: str = "on") -> None:
     """Serves the file and runs the picker's own test over it."""
     folder, _ = llama()
     log = open(out / f"server-{name}.log", "w")
@@ -127,7 +128,7 @@ def score(gguf: Path, name: str, out: Path, port: int, extra: list[str], sets: l
                 raise SystemExit(f"The server stopped. See server-{name}.log.")
         check_prompt(port)
         run([sys.executable, "-m", "picker", "compare", "--model", name, "--url", f"http://127.0.0.1:{port}/v1",
-             "--data", *sets, "--help-from-code", "on", "--summary", out / f"{name}.md", "--save", out / f"{name}.json", *extra], cwd=REPO, check=False)
+             "--data", *sets, "--help-from-code", code, "--summary", out / f"{name}.md", "--save", out / f"{name}.json", *extra], cwd=REPO, check=False)
     finally:
         server.terminate()
         server.wait(30)
@@ -155,9 +156,10 @@ def download(repo: str) -> Path:
 
 def main() -> int:
     p = argparse.ArgumentParser()
-    p.add_argument("what", choices=("look", "train", "score"))
+    p.add_argument("what", choices=("look", "train", "score", "check"))
     p.add_argument("models", nargs="*")
     p.add_argument("--out", default="/kaggle/working")
+    p.add_argument("--sets", nargs="*", default=[], help="for check: which test sets")
     p.add_argument("--rounds", type=int, default=3)
     p.add_argument("--epochs", type=float, default=2)
     p.add_argument("--hours", type=float, default=3)
@@ -171,6 +173,10 @@ def main() -> int:
     out = Path(o.out)
     out.mkdir(parents=True, exist_ok=True)
     WORK.mkdir(parents=True, exist_ok=True)
+    if o.what == "check":
+        for file in o.models:
+            score(Path(file).resolve(), Path(file).stem, out, PORT, ["--no-examples"], [str(REPO / s) for s in o.sets] or sets()[:1], "both")
+        return 0
     run([sys.executable, "-m", "pip", "install", "-q", "transformers==5.27.1", "peft==0.22.0", "huggingface_hub", "sentencepiece", "safetensors"])
 
     if o.what == "score":

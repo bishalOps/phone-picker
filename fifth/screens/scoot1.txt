@@ -1,0 +1,5 @@
+StaticText "Riding, 11 min, $3.40" @(201,130) 370x44
+Button "Pause Ride" @(201,174) 370x44
+Button "End Ride" @(201,218) 370x44
+Button "Lock" @(201,262) 370x44
+Button "Get Help" @(201,306) 370x44

@@ -1,0 +1,4 @@
+NavigationBar "Select a Wireless Network" @(201,130) 370x44
+Button "Cafe Lumen" @(201,174) 370x44
+Button "Gate 14 Free" @(201,218) 370x44
+Button "Cancel" @(201,262) 370x44

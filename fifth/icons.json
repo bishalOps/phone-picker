@@ -1,0 +1,158 @@
+{
+ "battery": [
+  "Back"
+ ],
+ "sounds1": [
+  "Back"
+ ],
+ "sounds2": [
+  "Back"
+ ],
+ "keys": [
+  "Back"
+ ],
+ "keys_off": [
+  "Back"
+ ],
+ "face": [
+  "Back"
+ ],
+ "face_on": [
+  "Back"
+ ],
+ "access2": [
+  "Back"
+ ],
+ "subs": [
+  "Back"
+ ],
+ "subs_on": [
+  "Back"
+ ],
+ "icloud": [
+  "Back"
+ ],
+ "iphotos": [
+  "Back"
+ ],
+ "iphotos_off": [
+  "Back"
+ ],
+ "general": [
+  "Back"
+ ],
+ "about": [
+  "Back"
+ ],
+ "apps1": [
+  "Back"
+ ],
+ "apps2": [
+  "Back"
+ ],
+ "mailset": [
+  "Back"
+ ],
+ "dates": [
+  "Back"
+ ],
+ "dates24": [
+  "Back"
+ ],
+ "plusmenu": [
+  "Close"
+ ],
+ "camctl": [
+  "Take Picture",
+  "Switch Camera"
+ ],
+ "camtimer": [
+  "Take Picture",
+  "Switch Camera"
+ ],
+ "photos": [
+  "Account"
+ ],
+ "dups": [
+  "Back"
+ ],
+ "pdf": [
+  "Back",
+  "Share",
+  "Markup",
+  "Search",
+  "Info"
+ ],
+ "pdfmark": [
+  "Undo",
+  "Pen",
+  "Highlighter",
+  "Pencil",
+  "Eraser",
+  "Ruler",
+  "Add"
+ ],
+ "health": [
+  "Account"
+ ],
+ "mplace": [
+  "Close"
+ ],
+ "notebar": [
+  "Back",
+  "Share",
+  "More",
+  "Format",
+  "Checklist",
+  "Table",
+  "Attachment",
+  "Markup"
+ ],
+ "ff": [
+  "New Board",
+  "Search"
+ ],
+ "pill1": [
+  "Close"
+ ],
+ "quill1": [
+  "Close"
+ ],
+ "quill2": [
+  "Close"
+ ],
+ "chore1": [
+  "Back"
+ ],
+ "snip1": [
+  "Back"
+ ],
+ "snip2": [
+  "Back"
+ ],
+ "tune": [
+  "Settings"
+ ],
+ "city1": [
+  "Back"
+ ],
+ "petal": [
+  "Bag"
+ ],
+ "scoot": [
+  "Menu",
+  "Locate Me"
+ ],
+ "coin1": [
+  "Back"
+ ],
+ "coin2": [
+  "Close"
+ ],
+ "lock1": [
+  "Back"
+ ],
+ "flip1": [
+  "Back"
+ ]
+}

@@ -1,0 +1,9 @@
+NavigationBar "Inbox" @(201,130) 370x44
+Cell "Lease Agreement, Oak Realty, Waiting for you" @(201,174) 370x44
+Cell "NDA, Completed Dec 3" @(201,218) 370x44
+Cell "Gym waiver, Completed Nov 20" @(201,262) 370x44
+Button "Upload" @(201,306) 370x44
+Button "Inbox" @(40,820) 40x40
+Button "Sent" @(120,820) 40x40
+Button "Templates" @(200,820) 40x40
+Button "Me" @(280,820) 40x40

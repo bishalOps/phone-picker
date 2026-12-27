@@ -1,0 +1,8 @@
+NavigationBar "Cedar Court" @(201,130) 370x44
+Button "Open Gate" @(201,174) 370x44
+Button "Visitor Passes" @(201,218) 370x44
+Button "Garage Door" @(201,262) 370x44
+Cell "Last entry, Ravi, 2:14 PM" @(201,306) 370x44
+Button "Access" @(40,820) 40x40
+Button "People" @(120,820) 40x40
+Button "Log" @(200,820) 40x40

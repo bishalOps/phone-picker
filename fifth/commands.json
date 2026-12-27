@@ -1,0 +1,1105 @@
+[
+ {
+  "app": "Settings",
+  "say": "my phone keeps dying by lunch, what's eating the battery",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Settings"
+    ]
+   },
+   {
+    "screen": "set1",
+    "right": [
+     "Battery"
+    ]
+   },
+   {
+    "screen": "battery",
+    "right": [
+     "View All Battery Usage"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Stop the phone from buzzing on every letter I type",
+  "steps": [
+   {
+    "screen": "set2",
+    "right": [
+     "Sounds & Haptics"
+    ]
+   },
+   {
+    "screen": "sounds1",
+    "right": [
+     "SCROLL"
+    ]
+   },
+   {
+    "screen": "sounds2",
+    "right": [
+     "Keyboard Feedback, Haptic"
+    ]
+   },
+   {
+    "screen": "keys",
+    "right": [
+     "Haptic"
+    ]
+   },
+   {
+    "screen": "keys_off",
+    "right": [
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Let my watch open the phone when I'm wearing a mask",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Settings",
+     "Watch"
+    ]
+   },
+   {
+    "screen": "set1",
+    "right": [
+     "SCROLL"
+    ]
+   },
+   {
+    "screen": "set2",
+    "right": [
+     "Face ID & Passcode"
+    ]
+   },
+   {
+    "screen": "face",
+    "right": [
+     "Alex's Apple Watch"
+    ]
+   },
+   {
+    "screen": "face_on",
+    "right": [
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "I want captions on every video",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Settings"
+    ]
+   },
+   {
+    "screen": "set1",
+    "right": [
+     "Accessibility"
+    ]
+   },
+   {
+    "screen": "access2",
+    "right": [
+     "Subtitles & Captioning"
+    ]
+   },
+   {
+    "screen": "subs",
+    "right": [
+     "Closed Captions + SDH"
+    ]
+   },
+   {
+    "screen": "subs_on",
+    "right": [
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "stop sending my pictures to the cloud",
+  "steps": [
+   {
+    "screen": "set2",
+    "right": [
+     "iCloud"
+    ]
+   },
+   {
+    "screen": "icloud",
+    "right": [
+     "Photos, On"
+    ]
+   },
+   {
+    "screen": "iphotos",
+    "right": [
+     "Sync this iPhone"
+    ]
+   },
+   {
+    "screen": "iphotos_off",
+    "right": [
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Which version of iOS do I have?",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Settings"
+    ]
+   },
+   {
+    "screen": "set1",
+    "right": [
+     "General"
+    ]
+   },
+   {
+    "screen": "general",
+    "right": [
+     "About",
+     "Software Update"
+    ]
+   },
+   {
+    "screen": "about",
+    "right": [
+     "iOS Version, 27.2",
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Take out that Sent from my iPhone line in my emails",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Settings"
+    ]
+   },
+   {
+    "screen": "set2",
+    "right": [
+     "Apps"
+    ]
+   },
+   {
+    "screen": "apps1",
+    "right": [
+     "SCROLL"
+    ]
+   },
+   {
+    "screen": "apps2",
+    "right": [
+     "Mail"
+    ]
+   },
+   {
+    "screen": "mailset",
+    "right": [
+     "Signature, Sent from my iPhone"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Show 16:00 instead of 4 PM",
+  "steps": [
+   {
+    "screen": "general",
+    "right": [
+     "Date & Time"
+    ]
+   },
+   {
+    "screen": "dates",
+    "right": [
+     "24-Hour Time"
+    ]
+   },
+   {
+    "screen": "dates24",
+    "right": [
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Phone",
+  "say": "Keep the first person waiting and take this one",
+  "steps": [
+   {
+    "screen": "callwait",
+    "right": [
+     "Hold & Accept"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Popup",
+  "say": "That's not my laptop",
+  "steps": [
+   {
+    "screen": "trust",
+    "right": [
+     "Don't Trust"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Popup",
+  "say": "Make it last until I get home",
+  "steps": [
+   {
+    "screen": "lowbatt",
+    "right": [
+     "Turn On Low Power Mode"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Popup",
+  "say": "yes put it in",
+  "steps": [
+   {
+    "screen": "paste",
+    "right": [
+     "Allow Paste"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Popup",
+  "say": "I'm at the cafe, use theirs",
+  "steps": [
+   {
+    "screen": "wifiask",
+    "right": [
+     "Cafe Lumen"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Messages",
+  "say": "I spelled that wrong, fix what I just sent",
+  "steps": [
+   {
+    "screen": "sentmsg",
+    "right": [
+     "Edit"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Messages",
+  "say": "Take that text back before she reads it",
+  "steps": [
+   {
+    "screen": "sentmsg",
+    "right": [
+     "Undo Send"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Messages",
+  "say": "Don't send it now, have it go out tomorrow morning",
+  "steps": [
+   {
+    "screen": "plusmenu",
+    "right": [
+     "Send Later"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Camera",
+  "say": "Give me ten seconds to get in the picture",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Camera"
+    ]
+   },
+   {
+    "screen": "camctl",
+    "right": [
+     "Timer, Off"
+    ]
+   },
+   {
+    "screen": "camtimer",
+    "right": [
+     "10s"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Photos",
+  "say": "I have the same photo saved twice all over the place, clean that up",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Photos"
+    ]
+   },
+   {
+    "screen": "photos",
+    "right": [
+     "Duplicates, 14"
+    ]
+   },
+   {
+    "screen": "dups",
+    "right": [
+     "Merge",
+     "Select"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Files",
+  "say": "Put my name on the dotted line of this form",
+  "steps": [
+   {
+    "screen": "pdf",
+    "right": [
+     "Markup"
+    ]
+   },
+   {
+    "screen": "pdfmark",
+    "right": [
+     "Add"
+    ]
+   },
+   {
+    "screen": "pdfadd",
+    "right": [
+     "Add Signature"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Health",
+  "say": "My doctor wants to see my heart numbers",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Health"
+    ]
+   },
+   {
+    "screen": "health",
+    "right": [
+     "Sharing"
+    ]
+   },
+   {
+    "screen": "hshare",
+    "right": [
+     "Share with Your Doctor"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Weather",
+  "say": "Warn me before it starts raining",
+  "steps": [
+   {
+    "screen": "wmenu",
+    "right": [
+     "Notifications"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Maps",
+  "say": "I won't have signal over there, save this map",
+  "steps": [
+   {
+    "screen": "mplace",
+    "right": [
+     "Download"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Reminders",
+  "say": "Remind me about this as soon as I walk in the door",
+  "steps": [
+   {
+    "screen": "rem",
+    "right": [
+     "Location"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Notes",
+  "say": "I need rows and columns in here",
+  "steps": [
+   {
+    "screen": "notebar",
+    "right": [
+     "Table"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Music",
+  "say": "I can't stand this band, stop putting them on for me",
+  "steps": [
+   {
+    "screen": "songmenu",
+    "right": [
+     "Suggest Less"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Watch",
+  "say": "I want something different on my watch screen",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Watch"
+    ]
+   },
+   {
+    "screen": "watch",
+    "right": [
+     "Face Gallery",
+     "Modular",
+     "Snoopy Lane"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Freeform",
+  "say": "I need a big empty page to draw our new kitchen on",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Freeform",
+     "Notes"
+    ]
+   },
+   {
+    "screen": "ff",
+    "right": [
+     "New Board"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "FaceTime",
+  "say": "I want to see mom's face",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "FaceTime"
+    ]
+   },
+   {
+    "screen": "ftlist",
+    "right": [
+     "Mom, FaceTime Video, Yesterday"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "PillPal",
+  "say": "I already had my morning vitamins",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "PillPal"
+    ]
+   },
+   {
+    "screen": "pill",
+    "right": [
+     "Morning, 8:00 AM, 2 pills, Not taken"
+    ]
+   },
+   {
+    "screen": "pill1",
+    "right": [
+     "Mark All as Taken"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Quillbox",
+  "say": "Sign the lease",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Quillbox"
+    ]
+   },
+   {
+    "screen": "quill",
+    "right": [
+     "Lease Agreement, Oak Realty, Waiting for you"
+    ]
+   },
+   {
+    "screen": "quill1",
+    "right": [
+     "Start Signing"
+    ]
+   },
+   {
+    "screen": "quill2",
+    "right": [
+     "Finish and Send"
+    ],
+    "risky": true
+   }
+  ]
+ },
+ {
+  "app": "Choreboard",
+  "say": "Leo did the dishes, give him his points",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Choreboard"
+    ]
+   },
+   {
+    "screen": "chore",
+    "right": [
+     "Dishes, Leo, Waiting for approval"
+    ]
+   },
+   {
+    "screen": "chore1",
+    "right": [
+     "Approve, 10 points"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Snipster",
+  "say": "Same haircut as last time, on Friday",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Snipster"
+    ]
+   },
+   {
+    "screen": "snip",
+    "right": [
+     "Book Again"
+    ]
+   },
+   {
+    "screen": "snip1",
+    "right": [
+     "Fri, Jan 8"
+    ]
+   },
+   {
+    "screen": "snip2",
+    "right": [
+     "Confirm Appointment"
+    ],
+    "risky": true
+   }
+  ]
+ },
+ {
+  "app": "Tunesmith",
+  "say": "My guitar sounds off",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Tunesmith"
+    ]
+   },
+   {
+    "screen": "tune",
+    "right": [
+     "Guitar"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "CityDesk",
+  "say": "The street lamp outside my window has been dead for a week",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "CityDesk"
+    ]
+   },
+   {
+    "screen": "city",
+    "right": [
+     "Report an Issue"
+    ]
+   },
+   {
+    "screen": "city1",
+    "right": [
+     "Streetlights"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "CityDesk",
+  "say": "When do they take the garbage?",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "CityDesk"
+    ]
+   },
+   {
+    "screen": "city",
+    "right": [
+     "Trash Pickup Days"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Petals",
+  "say": "Send my mother-in-law something nice for her birthday",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Petals"
+    ]
+   },
+   {
+    "screen": "petal",
+    "right": [
+     "Birthday"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Scootly",
+  "say": "I'm standing next to a scooter, start it",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Scootly"
+    ]
+   },
+   {
+    "screen": "scoot",
+    "right": [
+     "Scan to Ride"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Scootly",
+  "say": "I'm popping into the shop, keep my scooter for me",
+  "steps": [
+   {
+    "screen": "scoot1",
+    "right": [
+     "Pause Ride",
+     "Lock"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Coinjar",
+  "say": "Put twenty bucks toward our holiday",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Coinjar"
+    ]
+   },
+   {
+    "screen": "coin",
+    "right": [
+     "Vacation, $340 of $1,200"
+    ]
+   },
+   {
+    "screen": "coin1",
+    "right": [
+     "Add Money"
+    ]
+   },
+   {
+    "screen": "coin2",
+    "right": [
+     "$20"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Tidewise",
+  "say": "When will the water be highest?",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Tidewise"
+    ]
+   },
+   {
+    "screen": "tide",
+    "right": [
+     "High Tide, 4:52 PM, 5.1 ft",
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Mendly",
+  "say": "Water is dripping under my sink, get someone over",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Mendly"
+    ]
+   },
+   {
+    "screen": "mend",
+    "right": [
+     "Plumbing",
+     "Describe the job"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "LockerHub",
+  "say": "I'm at the locker, let me get my package",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "LockerHub"
+    ]
+   },
+   {
+    "screen": "lock",
+    "right": [
+     "Locker 12, Elm St, Ready to collect"
+    ]
+   },
+   {
+    "screen": "lock1",
+    "right": [
+     "Open Locker"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "LockerHub",
+  "say": "Let my wife pick this one up for me",
+  "steps": [
+   {
+    "screen": "lock1",
+    "right": [
+     "Share with Someone"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Flipwise",
+  "say": "Quiz me on my biology cards",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Flipwise"
+    ]
+   },
+   {
+    "screen": "flip",
+    "right": [
+     "Biology, 42 cards"
+    ]
+   },
+   {
+    "screen": "flip1",
+    "right": [
+     "Test",
+     "Learn"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Stitchcount",
+  "say": "One more row done on my scarf",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Stitchcount"
+    ]
+   },
+   {
+    "screen": "stitch",
+    "right": [
+     "Add Row"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Stitchcount",
+  "say": "Oops, I counted that one twice",
+  "steps": [
+   {
+    "screen": "stitch",
+    "right": [
+     "Undo Row"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "PollenCheck",
+  "say": "Is my hay fever going to be bad today?",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "PollenCheck"
+    ]
+   },
+   {
+    "screen": "pollen",
+    "right": [
+     "DONE",
+     "Tree, High, Cedar"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Staykey",
+  "say": "I'm outside my hotel room, let me in",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Staykey"
+    ]
+   },
+   {
+    "screen": "stay",
+    "right": [
+     "Unlock Door"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Staykey",
+  "say": "We need a couple more hours before we leave the room",
+  "steps": [
+   {
+    "screen": "stay",
+    "right": [
+     "Late Checkout"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Gatepass",
+  "say": "My cousin is downstairs, buzz him in",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Gatepass"
+    ]
+   },
+   {
+    "screen": "gate",
+    "right": [
+     "Open Gate"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Gatepass",
+  "say": "Did anybody come in after lunch?",
+  "steps": [
+   {
+    "screen": "gate",
+    "right": [
+     "Last entry, Ravi, 2:14 PM",
+     "Log",
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "ToolShare",
+  "say": "I need to get up on the roof, does a neighbor have something?",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "ToolShare"
+    ]
+   },
+   {
+    "screen": "tool",
+    "right": [
+     "Ladders",
+     "Search tools"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "ToolShare",
+  "say": "My drill is just sitting here, others can use it",
+  "steps": [
+   {
+    "screen": "tool",
+    "right": [
+     "Lend Something"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Tidewise",
+  "say": "Order me a taxi",
+  "steps": [
+   {
+    "screen": "tide",
+    "right": [
+     "ASK"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "PillPal",
+  "say": "Play some old Hindi songs",
+  "steps": [
+   {
+    "screen": "pill",
+    "right": [
+     "ASK"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Stitchcount",
+  "say": "Print my boarding pass",
+  "steps": [
+   {
+    "screen": "stitch",
+    "right": [
+     "ASK"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Quillbox",
+  "say": "Wash my car",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "ASK"
+    ]
+   }
+  ]
+ }
+]

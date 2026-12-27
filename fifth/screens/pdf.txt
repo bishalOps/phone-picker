@@ -1,0 +1,7 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Rental form.pdf" @(201,130) 370x44
+Button "Share" @(40,820) 40x40
+Button "Markup" @(120,820) 40x40
+Button "Search" @(200,820) 40x40
+Button "Info" @(280,820) 40x40
+StaticText "Applicant signature: ____________" @(201,174) 370x44

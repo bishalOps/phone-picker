@@ -1,0 +1,11 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Apps" @(201,130) 370x44
+SearchField "Search" @(201,174) 370x44
+Button "Default Apps" @(201,218) 370x44
+Button "Calendar" @(201,262) 370x44
+Button "Camera" @(201,306) 370x44
+Button "Contacts" @(201,350) 370x44
+Button "FaceTime" @(201,394) 370x44
+Button "Files" @(201,438) 370x44
+Button "Freeform" @(201,482) 370x44
+Button "Health" @(201,526) 370x44

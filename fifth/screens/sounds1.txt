@@ -1,0 +1,10 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Sounds & Haptics" @(201,130) 370x44
+Switch "Silent Mode" value="0" @(201,174) 370x44
+Slider "Ringtone and Alerts" value="60%" @(201,218) 370x44
+Switch "Change with Buttons" value="0" @(201,262) 370x44
+Button "Haptics, Always Play" @(201,306) 370x44
+Button "Ringtone, Reflection" @(201,350) 370x44
+Button "Text Tone, Note" @(201,394) 370x44
+Button "New Voicemail, Droplet" @(201,438) 370x44
+Button "Calendar Alerts, Chord" @(201,482) 370x44

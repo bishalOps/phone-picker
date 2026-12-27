@@ -1,0 +1,5 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Date & Time" @(201,130) 370x44
+Switch "24-Hour Time" value="0" @(201,174) 370x44
+Switch "Set Automatically" value="1" @(201,218) 370x44
+Button "Time Zone, Dallas" @(201,262) 370x44

@@ -1,0 +1,9 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Sounds & Haptics" @(201,130) 370x44
+Button "Reminder Alerts, Rebound" @(201,174) 370x44
+Button "Default Alerts, Rebound" @(201,218) 370x44
+Button "AirDrop, Pulse" @(201,262) 370x44
+Button "Headphone Safety" @(201,306) 370x44
+Button "Keyboard Feedback, Haptic" @(201,350) 370x44
+Switch "Lock Sound" value="1" @(201,394) 370x44
+Switch "System Haptics" value="1" @(201,438) 370x44

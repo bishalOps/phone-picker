@@ -1,0 +1,9 @@
+NavigationBar "Snipster" @(201,130) 370x44
+Cell "Sharp & Co, 0.8 mi, 4.9" @(201,174) 370x44
+Cell "Last visit, Nov 14 with Omar" @(201,218) 370x44
+Button "Book Again" @(201,262) 370x44
+Button "Find a Barber" @(201,306) 370x44
+Button "Gift Cards" @(201,350) 370x44
+Button "Home" @(40,820) 40x40
+Button "Visits" @(120,820) 40x40
+Button "Rewards" @(200,820) 40x40

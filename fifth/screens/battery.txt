@@ -1,0 +1,10 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Battery" @(201,130) 370x44
+StaticText "71%" @(201,174) 370x44
+StaticText "Last charged to 100%, 7:12 AM" @(201,218) 370x44
+StaticText "Usage is higher than usual today" @(201,262) 370x44
+Button "View All Battery Usage" @(201,306) 370x44
+Button "Battery Health, Normal" @(201,350) 370x44
+Button "Charging, Limit 90%" @(201,394) 370x44
+Button "Power Mode" @(201,438) 370x44
+Switch "Battery Percentage" value="1" @(201,482) 370x44

@@ -1,0 +1,6 @@
+Button "Timer, Off" @(201,130) 370x44
+Button "3s" @(201,174) 370x44
+Button "5s" @(201,218) 370x44
+Button "10s" @(201,262) 370x44
+Button "Take Picture" @(201,760) 40x40
+Button "Switch Camera" @(372,760) 40x40

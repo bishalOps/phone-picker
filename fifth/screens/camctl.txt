@@ -1,0 +1,8 @@
+Button "Flash, Auto" @(201,130) 370x44
+Button "Live, On" @(201,174) 370x44
+Button "Timer, Off" @(201,218) 370x44
+Button "Exposure, 0.0" @(201,262) 370x44
+Button "Styles" @(201,306) 370x44
+Button "Aspect Ratio, 4:3" @(201,350) 370x44
+Button "Take Picture" @(201,760) 40x40
+Button "Switch Camera" @(372,760) 40x40

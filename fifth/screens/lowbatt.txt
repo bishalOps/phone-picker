@@ -1,0 +1,4 @@
+NavigationBar "Low Battery" @(201,130) 370x44
+StaticText "20% battery remaining" @(201,174) 370x44
+Button "Turn On Low Power Mode" @(201,218) 370x44
+Button "Close" @(201,262) 370x44

@@ -1,0 +1,12 @@
+NavigationBar "My Watch" @(201,130) 370x44
+Cell "Alex's Apple Watch, Series 11" @(201,174) 370x44
+StaticText "My Faces" @(201,218) 370x44
+Cell "Modular" @(201,262) 370x44
+Cell "Snoopy Lane" @(201,306) 370x44
+Button "Notifications" @(201,350) 370x44
+Button "App View" @(201,394) 370x44
+Button "Dock" @(201,438) 370x44
+Button "General" @(201,482) 370x44
+Button "My Watch" @(40,820) 40x40
+Button "Face Gallery" @(120,820) 40x40
+Button "Discover" @(200,820) 40x40

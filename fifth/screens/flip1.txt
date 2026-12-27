@@ -1,0 +1,8 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Biology" @(201,130) 370x44
+Button "Learn" @(201,174) 370x44
+Button "Test" @(201,218) 370x44
+Button "Match" @(201,262) 370x44
+Button "Edit Cards" @(201,306) 370x44
+Button "Share Deck" @(201,350) 370x44
+Cell "Mastered, 17 of 42" @(201,394) 370x44

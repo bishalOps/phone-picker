@@ -1,0 +1,9 @@
+NavigationBar "Summary" @(201,130) 370x44
+Button "Account" @(372,80) 40x40
+Cell "Steps, 4,981" @(201,174) 370x44
+Cell "Sleep, 6 hr 40 min" @(201,218) 370x44
+Cell "Heart Rate, 72 BPM" @(201,262) 370x44
+Button "Show All Health Data" @(201,306) 370x44
+Button "Summary" @(40,820) 40x40
+Button "Sharing" @(120,820) 40x40
+Button "Browse" @(200,820) 40x40

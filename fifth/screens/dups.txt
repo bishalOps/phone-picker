@@ -1,0 +1,7 @@
+Button "Back" @(28,80) 40x40
+Button "Select" @(201,130) 370x44
+NavigationBar "Duplicates" @(201,174) 370x44
+StaticText "November 8, 2 copies, 6.1 MB" @(201,218) 370x44
+Button "Merge" @(201,262) 370x44
+Cell "Beach photo, 3.2 MB" @(201,306) 370x44
+Cell "Beach photo, 2.9 MB" @(201,350) 370x44

@@ -1,0 +1,9 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Pick a Time" @(201,130) 370x44
+Button "Thu, Jan 7" @(201,174) 370x44
+Button "Fri, Jan 8" @(201,218) 370x44
+Button "Sat, Jan 9" @(201,262) 370x44
+Cell "10:00 AM" @(201,306) 370x44
+Cell "2:30 PM" @(201,350) 370x44
+Cell "5:15 PM" @(201,394) 370x44
+Button "Any Barber" @(201,438) 370x44

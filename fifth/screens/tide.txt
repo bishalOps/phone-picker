@@ -1,0 +1,10 @@
+NavigationBar "Pier 9" @(201,130) 370x44
+Cell "High Tide, 4:52 PM, 5.1 ft" @(201,174) 370x44
+Cell "Low Tide, 10:58 PM, 0.4 ft" @(201,218) 370x44
+Cell "Swell, 3 ft" @(201,262) 370x44
+Cell "Water, 61°" @(201,306) 370x44
+Button "Change Spot" @(201,350) 370x44
+Button "Go Pro" @(201,394) 370x44
+Button "Today" @(40,820) 40x40
+Button "Week" @(120,820) 40x40
+Button "Alerts" @(200,820) 40x40

@@ -1,0 +1,4 @@
+NavigationBar "Notes would like to paste from Safari" @(201,130) 370x44
+StaticText "Do you want to allow this?" @(201,174) 370x44
+Button "Don't Allow Paste" @(201,218) 370x44
+Button "Allow Paste" @(201,262) 370x44

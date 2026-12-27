@@ -1,0 +1,8 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "About" @(201,130) 370x44
+Button "Name, Alex's iPhone" @(201,174) 370x44
+Button "iOS Version, 27.2" @(201,218) 370x44
+Cell "Model Name, iPhone 18 Pro Max" @(201,262) 370x44
+Cell "Serial Number, F2LX0PQ1" @(201,306) 370x44
+Cell "Capacity, 256 GB" @(201,350) 370x44
+Cell "Available, 88 GB" @(201,394) 370x44

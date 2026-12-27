@@ -1,0 +1,11 @@
+Button "Cancel" @(201,130) 370x44
+Button "Done" @(201,174) 370x44
+TextField "Take out the trash" @(201,218) 370x44
+TextField "Notes" @(201,262) 370x44
+Switch "Date" value="0" @(201,306) 370x44
+Switch "Time" value="0" @(201,350) 370x44
+Switch "Location" value="0" @(201,394) 370x44
+Switch "When Messaging" value="0" @(201,438) 370x44
+Switch "Flag" value="0" @(201,482) 370x44
+Button "Priority, None" @(201,526) 370x44
+Button "List, House" @(201,570) 370x44

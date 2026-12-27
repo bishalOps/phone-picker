@@ -1,0 +1,9 @@
+Button "Back" @(28,80) 40x40
+Button "Share" @(330,80) 40x40
+Button "More" @(372,80) 40x40
+StaticText "Expenses in December" @(201,130) 370x44
+Button "Format" @(40,790) 40x40
+Button "Checklist" @(110,790) 40x40
+Button "Table" @(180,790) 40x40
+Button "Attachment" @(250,790) 40x40
+Button "Markup" @(320,790) 40x40

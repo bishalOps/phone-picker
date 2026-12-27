@@ -1,0 +1,10 @@
+NavigationBar "Loud Noises, The Brass Knees" @(201,130) 370x44
+Button "Add to Library" @(201,174) 370x44
+Button "Add to a Playlist" @(201,218) 370x44
+Button "Play Next" @(201,262) 370x44
+Button "Share Song" @(201,306) 370x44
+Button "Go to Album" @(201,350) 370x44
+Button "Create Station" @(201,394) 370x44
+Button "Favorite" @(201,438) 370x44
+Button "Suggest Less" @(201,482) 370x44
+Button "Delete from Library" @(201,526) 370x44

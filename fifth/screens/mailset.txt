@@ -1,0 +1,12 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Mail" @(201,130) 370x44
+Button "Mail Accounts, 2" @(201,174) 370x44
+Button "Preview, 2 Lines" @(201,218) 370x44
+Button "Swipe Options" @(201,262) 370x44
+Switch "Ask Before Deleting" value="0" @(201,306) 370x44
+Switch "Privacy Protection" value="1" @(201,350) 370x44
+Button "Blocked Sender Options, Mark as Blocked" @(201,394) 370x44
+Button "Undo Send Delay, 10 seconds" @(201,438) 370x44
+Switch "Always Bcc Myself" value="0" @(201,482) 370x44
+Button "Signature, Sent from my iPhone" @(201,526) 370x44
+Button "Default Account, iCloud" @(201,570) 370x44

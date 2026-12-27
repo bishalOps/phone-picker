@@ -1,0 +1,7 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Locker 12" @(201,130) 370x44
+StaticText "Collect by Tuesday 8 PM" @(201,174) 370x44
+Button "Open Locker" @(201,218) 370x44
+Button "Show Code" @(201,262) 370x44
+Button "Share with Someone" @(201,306) 370x44
+Button "Directions" @(201,350) 370x44

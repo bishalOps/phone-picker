@@ -1,0 +1,7 @@
+Button "Menu" @(28,80) 40x40
+StaticText "6 scooters near you" @(201,130) 370x44
+Button "Scan to Ride" @(201,174) 370x44
+Button "Reserve" @(201,218) 370x44
+Cell "Scooter 5521, 78%, 2 min walk" @(201,262) 370x44
+Button "Parking Zones" @(201,306) 370x44
+Button "Locate Me" @(372,700) 40x40

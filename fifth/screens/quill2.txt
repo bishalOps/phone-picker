@@ -1,0 +1,6 @@
+Button "Close" @(28,80) 40x40
+NavigationBar "Lease Agreement" @(201,130) 370x44
+StaticText "All 3 fields complete" @(201,174) 370x44
+Button "Finish and Send" @(201,218) 370x44
+Button "Review Again" @(201,262) 370x44
+Button "Save as Draft" @(201,306) 370x44

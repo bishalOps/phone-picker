@@ -1,0 +1,8 @@
+NavigationBar "All Boards" @(201,130) 370x44
+Button "New Board" @(372,80) 40x40
+Button "Search" @(330,80) 40x40
+Cell "Kitchen remodel, Yesterday" @(201,174) 370x44
+Cell "Brainstorm, Dec 9" @(201,218) 370x44
+Button "Shared" @(201,262) 370x44
+Button "Favorites" @(201,306) 370x44
+Button "Recently Deleted" @(201,350) 370x44

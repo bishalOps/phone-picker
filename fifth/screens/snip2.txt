@@ -1,0 +1,7 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Review" @(201,130) 370x44
+Cell "Haircut with Omar" @(201,174) 370x44
+Cell "Fri, Jan 8, 2:30 PM" @(201,218) 370x44
+Cell "$35, pay at the shop" @(201,262) 370x44
+Button "Confirm Appointment" @(201,306) 370x44
+Button "Change" @(201,350) 370x44

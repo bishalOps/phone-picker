@@ -1,0 +1,11 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Face ID & Passcode" @(201,130) 370x44
+Switch "iPhone Unlock" value="1" @(201,174) 370x44
+Switch "iTunes & App Store" value="1" @(201,218) 370x44
+Switch "Wallet & Apple Pay" value="1" @(201,262) 370x44
+Button "Set Up an Alternate Appearance" @(201,306) 370x44
+Button "Reset Face ID" @(201,350) 370x44
+StaticText "Unlock with Apple Watch" @(201,394) 370x44
+Switch "Alex's Apple Watch" value="1" @(201,438) 370x44
+Button "Turn Passcode Off" @(201,482) 370x44
+Button "Change Passcode" @(201,526) 370x44

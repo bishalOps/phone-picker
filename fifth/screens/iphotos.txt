@@ -1,0 +1,7 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Photos" @(201,130) 370x44
+StaticText "9,310 photos, 214 videos" @(201,174) 370x44
+Switch "Sync this iPhone" value="1" @(201,218) 370x44
+Button "Optimize iPhone Storage" value="Selected" @(201,262) 370x44
+Button "Download and Keep Originals" @(201,306) 370x44
+Switch "Shared Albums" value="1" @(201,350) 370x44

@@ -1,0 +1,10 @@
+NavigationBar "The Birch Hotel" @(201,130) 370x44
+Cell "Room 512, checkout Tue 11 AM" @(201,174) 370x44
+Button "Unlock Door" @(201,218) 370x44
+Button "Do Not Disturb" @(201,262) 370x44
+Button "Request Towels" @(201,306) 370x44
+Button "Late Checkout" @(201,350) 370x44
+Button "Message Front Desk" @(201,394) 370x44
+Button "Stay" @(40,820) 40x40
+Button "Dining" @(120,820) 40x40
+Button "Me" @(200,820) 40x40
