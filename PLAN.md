@@ -59,6 +59,21 @@ The 4B gets 100% on `sample` and 86% on `fresh`, which the rules were tuned on. 
 | Qwen3.5 2B | 61% | 20 of 43 |
 | Qwen3.5 4B | 71% | 24 of 43 |
 
+**After training, 27 December 2026** (first round, Kaggle, two T4s, thinking off, no worked examples in the prompt). "Untrained" is the better of two runs, on GitHub and on Kaggle.
+
+| `fourth`, 87 taps | Untrained | Trained |
+| --- | --- | --- |
+| Qwen3.5 2B, taps right | 61% | 77% |
+| Qwen3.5 2B, whole commands | 20 of 43 | 26 of 43 |
+| Qwen3.5 4B, taps right | 74% | 89% (77 of 87) |
+| Qwen3.5 4B, whole commands | 26 of 43 | 33 of 43 |
+
+- The bar is 90%, so the 4B misses it by two taps. The 2B is clearly behind.
+- On the older sets, which were partly tuned on, the trained 4B gets 95% (`third`), 95% (`fresh`) and 98% (`sample`).
+- The 4B only got through 0.7 of the examples before the three-hour cap (402 steps at 22.5 s). On apps kept out of training it was still improving at the end: 87%, 88%, 90%.
+- What still goes wrong: saying DONE one tap early, taking the tab with the same name as the screen, and apps whose name says little (LittleLog, Fetchly). One miss is the map's: it reads "call off the order" as a phone call.
+- The next round trains only the 4B, all the way through. A fifth set, written before that round is scored, has to confirm the result.
+
 **What we do about it**
 
 1. **Teach once** (built, `runner.py` and `routes.py`). The owner approves each step the first time, and the same request replays without the model after that.
