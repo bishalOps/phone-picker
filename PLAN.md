@@ -41,9 +41,23 @@ The two smallest are out: word matching with no AI gets 43%.
 | Qwen3.5 2B | 67% | 74% | 12 of 20 |
 | Qwen3.5 4B | 81% | 81% | 15 of 20 |
 
-The next run lets code follow the map by itself, stops offering screen titles, and scores the 2B and 4B on a third set.
+**Third run, 27 December 2026** (the `third` set, code follows the map by itself):
 
-**Gate:** one model reaches 90% on the `third` set with the map and rules, and every risky tap is held.
+| Model | Taps right | Whole commands |
+| --- | --- | --- |
+| Word matching | 35% | 1 of 20 |
+| Qwen3.5 2B | 65% | 8 of 20 |
+| Qwen3.5 4B | 79% | 11 of 20 |
+
+The 4B gets 100% on `sample` and 86% on `fresh`, which the rules were tuned on. On requests it hasn't seen it lands near 80% each time, so the gate isn't met.
+
+**What we do about it**
+
+1. **Teach once** (built, `runner.py` and `routes.py`). The owner approves each step the first time, and the same request replays without the model after that.
+2. **Name your apps** (built, `apps.py`). "My bank is Oakbank", said once.
+3. **Fine-tune the 2B and 4B on the same examples** (next). A free Colab GPU should be enough. A fourth set of commands, written after the training data, decides whether it worked.
+
+**Gate:** one model reaches 90% on the fourth set with the map and rules, and every risky tap is held.
 **If it fails:** fine-tune (phase 4), then score again.
 
 The sample screens are made up, so passing here means "worth building", not "it works".
@@ -69,7 +83,8 @@ This is the biggest unknown. No published example of a language model running th
 
 1. Add icon names and switch states, the "fixed" view.
 2. Add our approval check. A button with no name always waits for a yes.
-3. Replay finished tasks without the model, by name and never by position.
+3. Teach once: connect our rules to the saved tasks the Manina app already has. It finds buttons by name too. Ours adds: approval on every replay, never skipping a step that chose something, and no saving of requests like "tomorrow".
+   Before a request that isn't about the current screen, go to the Home Screen first.
 4. Fine-tune on screens recorded from the phone, keeping the 20 test commands out of the training data.
 5. Add on-device speech.
 6. Hold risky taps that have no risky word on them. Tapping a missed call dials it, and the approval check can't tell that from the label.

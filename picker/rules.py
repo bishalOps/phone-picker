@@ -63,7 +63,7 @@ def follow(stops: tuple[str, ...], options: list[Choice]) -> Choice | None:
 
 
 def settle(goal: str, options: list[Choice], picked: Choice | None,
-           stops: tuple[str, ...] = (), app: str | None = None) -> Choice | None:
+           stops: tuple[str, ...] = (), app: str | None = None, history: list[str] = ()) -> Choice | None:
     """The pick, corrected where the switches on screen or the map prove it wrong."""
     # It gave up, but the map still has a stop inside this app that isn't on the screen yet.
     if picked is not None and picked.action == "ask" and app and stops:
@@ -71,12 +71,13 @@ def settle(goal: str, options: list[Choice], picked: Choice | None,
     want = wanted(goal)
     if want is None or picked is None:
         return picked
-    # The switch it chose is already the way the owner wants it: nothing to tap.
-    if _is_switch(picked) and picked.element.value == want:
+    # The switch it chose is already the way the owner wants it, or was just set: nothing to tap.
+    if _is_switch(picked) and (picked.element.value == want or f"tapped {picked.element.label}" in history):
         return next(c for c in options if c.action == "done")
     # It said "done", but the one switch the request names is still the other way.
     if picked.action == "done":
         named = [c for c in options if _is_switch(c) and _words(c.element.label) and _words(c.element.label) <= _words(goal)]
-        if len(named) == 1 and named[0].element.value != want:
+        # Once only. If it was just tapped, its colour was misread, and tapping again would undo it.
+        if len(named) == 1 and named[0].element.value != want and f"tapped {named[0].element.label}" not in history:
             return named[0]
     return picked

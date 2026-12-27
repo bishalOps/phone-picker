@@ -1,6 +1,7 @@
 name: Picking test
 
-# Runs small models over the sample screens. Start it from the Actions tab, on a phone too.
+# The checks run on every push. The models take half an hour, so they only run when started from the
+# Actions tab, or when the commit message has [models] in it.
 on:
   workflow_dispatch:
   push:
@@ -18,9 +19,12 @@ jobs:
       - run: python3 -m unittest discover tests
       - name: Word matching, no AI
         run: python3 -m picker compare --summary "$GITHUB_STEP_SUMMARY"
+      - name: Teach once, replay another day
+        run: python3 -m picker teach-test
 
   model:
     needs: check
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[models]')
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:

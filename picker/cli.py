@@ -12,6 +12,8 @@ from .brain import Answer, LocalModel, WordMatch
 from .eyes import EYES
 from .guard import needs_approval
 from .phone import Phone, PhoneError
+from .pretend import lessons
+from .pretend import report as lesson_report
 from .rules import follow, settle, stops_left
 from .score import report, score, table
 from .screen import background, choices
@@ -50,6 +52,17 @@ def cmd_compare(args) -> int:
         with open(args.summary, "a", encoding="utf-8") as f:
             f.write(table(results))
     return 0
+
+
+def cmd_teach(args) -> int:
+    """Teaches every command once on a pretend phone, then replays it as if on another day."""
+    apps = dict(a.split("=", 1) for a in args.my_app)
+    wrong = 0
+    for data in args.data:
+        got = lessons(Path(data), _picker(args), apps)
+        wrong += sum(bool(x.wrong) for x in got)
+        print(lesson_report(Path(data).name, _picker(args), got) + "\n", flush=True)
+    return 1 if wrong else 0
 
 
 def cmd_ask(args) -> int:
@@ -140,6 +153,11 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--help-from-code", choices=("off", "on", "both"), default="both", help="the map and rules")
     p.add_argument("--summary", help="add a Markdown table to this file")
     p.set_defaults(run=cmd_compare)
+
+    p = sub.add_parser("teach-test", parents=[model], help="teach each command once on a pretend phone, then replay it on another day")
+    p.add_argument("--data", nargs="+", default=[str(HERE / "sample"), str(HERE / "fresh"), str(HERE / "third")])
+    p.add_argument("--my-app", nargs="*", default=[], metavar="KIND=APP", help="such as bank=Oakbank")
+    p.set_defaults(run=cmd_teach)
 
     p = sub.add_parser("ask", parents=[model], help="show what it would tap on your iPhone now, without tapping")
     p.add_argument("say")

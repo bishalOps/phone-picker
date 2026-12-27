@@ -21,7 +21,7 @@ The first version asked for a line number instead. Small models did badly at tha
 ## 1. Run it on GitHub, no computer needed
 
 1. Put this folder in a public GitHub repository. Public repositories don't pay for standard runners.
-2. Open the **Actions** tab, choose **Picking test**, and tap **Run workflow**.
+2. Open the **Actions** tab, choose **Picking test**, and tap **Run workflow**. A push only runs the quick checks, unless its message has `[models]` in it.
 3. Open the finished run. The table shows how each model did.
 
 There are three sets of 20 commands, each written after the code before it was finished:
@@ -45,6 +45,15 @@ python3 -m picker compare --model qwen3:0.6b
 ```
 
 The first `compare` uses no AI, only word matching. On `third` it gets 30% alone and 35% with the map and rules.
+
+### Teach once
+
+```
+python3 -m picker teach-test
+python3 -m picker teach-test --data third --my-app bank=Oakbank shopping=ShopEasy
+```
+
+This teaches each command once on a pretend phone, with someone correcting every step, then replays it as if on another day: previews have changed, rows have moved, and there's a new row on top. It needs no model. The pretend phone only changes in ways we thought of, so it tests the logic, not real life.
 
 LM Studio, llama.cpp and other OpenAI-compatible servers work too. Add `--url`, for example `--url http://localhost:1234/v1`.
 
@@ -94,6 +103,10 @@ python3 -m picker score --data my-screens --model qwen3:0.6b
 | `picker/eyes.py` | The three ways of seeing a screen |
 | `picker/where.py` | The map: which app or menu a request belongs to |
 | `picker/rules.py` | What code can settle by itself |
+| `picker/apps.py` | Which app is "my bank", from what the owner said once |
+| `picker/routes.py` | Saved tasks, and finding their buttons again by name |
+| `picker/runner.py` | Runs a request from start to finish. Risky taps ask every time |
+| `picker/pretend.py` | The pretend phone |
 | `picker/brain.py` | Asks the model, and accepts only an item on the list |
 | `picker/guard.py` | Decides which taps need your yes. Plain code, English labels only for now |
 | `picker/phone.py` | Reads the screen through iphone-control |

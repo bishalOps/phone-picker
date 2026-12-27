@@ -102,7 +102,7 @@ def score(picker, folder: Path, on_step=lambda step: None, eyes: str = "names",
                 answer = picker.pick(command["say"], options, notes, history, hint)
                 picked = next((c for c in options if c.number == answer.number), None)
             if helped:
-                picked = settle(command["say"], options, picked, stops, app)
+                picked = settle(command["say"], options, picked, stops, app, history)
             step = Step(
                 say=command["say"], app=command["app"], screen=s["screen"], right=s["right"],
                 picked=picked.text if picked else f"no usable answer: {answer.raw[:60]!r}",
