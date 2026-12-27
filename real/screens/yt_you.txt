@@ -1,0 +1,18 @@
+Button "Cast" @(250,80) 40x40
+Button "Notifications" @(290,80) 40x40
+Button "Search" @(330,80) 40x40
+Button "Settings" @(372,80) 40x40
+Cell "Alex Doe" @(201,130) 370x44
+Button "Switch account" @(201,174) 370x44
+Button "Turn on Incognito" @(201,218) 370x44
+Cell "History" @(201,262) 370x44
+Cell "Playlists" @(201,306) 370x44
+Cell "Watch later" @(201,350) 370x44
+Cell "Your videos" @(201,394) 370x44
+Cell "Downloads" @(201,438) 370x44
+Cell "Time watched" @(201,482) 370x44
+Button "Home" @(40,820) 40x40
+Button "Shorts" @(120,820) 40x40
+Button "Create" @(200,820) 40x40
+Button "Subscriptions" @(280,820) 40x40
+Button "You" @(360,820) 40x40

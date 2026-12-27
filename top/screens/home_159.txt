@@ -1,0 +1,30 @@
+Icon "T-Life" @(201,130) 370x44
+Icon "Files" @(201,174) 370x44
+Icon "Music" @(201,218) 370x44
+Icon "Cash App" @(201,262) 370x44
+Icon "Maps" @(201,306) 370x44
+Icon "Podcasts" @(201,350) 370x44
+Icon "Contacts" @(201,394) 370x44
+Icon "Citi" @(201,438) 370x44
+Icon "Translate" @(201,482) 370x44
+Icon "Facetune" @(201,526) 370x44
+Icon "TV" @(201,570) 370x44
+Icon "eBay" @(201,614) 370x44
+Icon "My Disney" @(201,658) 370x44
+Icon "Tubi" @(201,702) 370x44
+Icon "Khan Academy" @(201,746) 370x44
+Icon "eufy" @(201,790) 370x44
+Icon "Headspace" @(201,834) 370x44
+Icon "Flightradar24" @(201,878) 370x44
+Icon "Govee" @(201,922) 370x44
+Icon "App Store" @(201,966) 370x44
+Icon "FaceTime" @(201,1010) 370x44
+Icon "Lyft" @(201,1054) 370x44
+Icon "Shazam" @(201,1098) 370x44
+Icon "Wells Fargo" @(201,1142) 370x44
+Icon "Photos" @(201,1186) 370x44
+Icon "Wallet" @(201,1230) 370x44
+Icon "Clock" @(201,1274) 370x44
+Icon "Sound Connect" @(201,1318) 370x44
+Icon "Aetna Health" @(201,1362) 370x44
+Icon "Fitness" @(201,1406) 370x44

@@ -1,0 +1,11 @@
+Button "Doe Family" @(201,130) 370x44
+Button "Settings" @(28,80) 40x40
+Button "Chat" @(372,80) 40x40
+Cell "Mia, At School since 7:52 AM, 81%" @(201,174) 370x44
+Cell "Nora, Driving, 34 mph, 60%" @(201,218) 370x44
+Button "Check in" @(201,262) 370x44
+Button "SOS" @(201,306) 370x44
+Button "Location" @(40,820) 40x40
+Button "Driving" @(120,820) 40x40
+Button "Safety" @(200,820) 40x40
+Button "Membership" @(280,820) 40x40

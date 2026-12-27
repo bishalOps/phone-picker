@@ -1,0 +1,17 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Settings and activity" @(201,130) 370x44
+SearchField "Search" @(201,174) 370x44
+Button "Accounts Center" @(201,218) 370x44
+Button "Saved" @(201,262) 370x44
+Button "Archive" @(201,306) 370x44
+Button "Your activity" @(201,350) 370x44
+Button "Notifications" @(201,394) 370x44
+Button "Time management" @(201,438) 370x44
+Button "Account privacy, Public" @(201,482) 370x44
+Button "Close Friends, 12" @(201,526) 370x44
+Button "Blocked, 4" @(201,570) 370x44
+Button "Story and live" @(201,614) 370x44
+Button "Messages and story replies" @(201,658) 370x44
+Button "Tags and mentions" @(201,702) 370x44
+Button "Comments" @(201,746) 370x44
+Button "Muted accounts, 2" @(201,790) 370x44

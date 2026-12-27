@@ -1,0 +1,8 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Thai Orchid" @(201,130) 370x44
+StaticText "Fri, Dec 18, 3 items, $31.40" @(201,174) 370x44
+Button "Reorder" @(201,218) 370x44
+Button "View receipt" @(201,262) 370x44
+Button "Rate" @(201,306) 370x44
+Button "View store" @(201,350) 370x44
+Button "Help" @(201,394) 370x44

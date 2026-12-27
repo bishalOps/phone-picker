@@ -1,0 +1,11 @@
+Button "Edit" @(201,130) 370x44
+Button "Add" @(372,80) 40x40
+NavigationBar "Favorites" @(201,174) 370x44
+Cell "Mom, mobile" @(201,218) 370x44
+Cell "Nora, mobile" @(201,262) 370x44
+Cell "Rob, work" @(201,306) 370x44
+Button "Favorites" @(40,820) 40x40
+Button "Recents" @(120,820) 40x40
+Button "Contacts" @(200,820) 40x40
+Button "Keypad" @(280,820) 40x40
+Button "Voicemail" @(360,820) 40x40

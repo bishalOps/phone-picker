@@ -1,0 +1,30 @@
+Icon "Kindle" @(201,130) 370x44
+Icon "PayPal" @(201,174) 370x44
+Icon "GoodRx" @(201,218) 370x44
+Icon "Wallet" @(201,262) 370x44
+Icon "Blink" @(201,306) 370x44
+Icon "News" @(201,350) 370x44
+Icon "App Store" @(201,394) 370x44
+Icon "TurboTax" @(201,438) 370x44
+Icon "Notes" @(201,482) 370x44
+Icon "Settings" @(201,526) 370x44
+Icon "TV" @(201,570) 370x44
+Icon "Find My" @(201,614) 370x44
+Icon "Maps" @(201,658) 370x44
+Icon "Books" @(201,702) 370x44
+Icon "Tubi" @(201,746) 370x44
+Icon "ADP" @(201,790) 370x44
+Icon "Zillow" @(201,834) 370x44
+Icon "Contacts" @(201,878) 370x44
+Icon "ClassDojo" @(201,922) 370x44
+Icon "Google Translate" @(201,966) 370x44
+Icon "DoorDash" @(201,1010) 370x44
+Icon "Life360" @(201,1054) 370x44
+Icon "Translate" @(201,1098) 370x44
+Icon "Etsy" @(201,1142) 370x44
+Icon "Priority Pass" @(201,1186) 370x44
+Icon "Photos" @(201,1230) 370x44
+Icon "MyFitnessPal" @(201,1274) 370x44
+Icon "Claude" @(201,1318) 370x44
+Icon "FaceTime" @(201,1362) 370x44
+Icon "Fetch" @(201,1406) 370x44

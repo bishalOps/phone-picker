@@ -73,10 +73,13 @@ def names(options: list[Choice]) -> dict[str, int]:
     return out
 
 
-def prompt_names(goal: str, items: list[str], notes: list[str], history: list[str], path: tuple[str, ...] = ()) -> str:
+def prompt_names(goal: str, items: list[str], notes: list[str], history: list[str], path: tuple[str, ...] = (),
+                 about: dict[str, str] | None = None) -> str:
     parts = [f"Request: {goal}", "Steps already taken: " + ("; ".join(history) if history else "none")]
     if path:
         parts.append("Where it lives: " + " > ".join(path))
+    if about:
+        parts.append("What these apps are for: " + "; ".join(f"{a} = {n}" for a, n in about.items()))
     if notes:
         parts.append("Text on screen: " + " | ".join(notes))
     parts.append("Items:\n" + "\n".join(f"- {i}" for i in items if i not in ("DONE", "ASK", "SCROLL")))
@@ -112,7 +115,7 @@ class LocalModel:
         self._plain = False         # set when the server refuses the extra settings
 
     def pick(self, goal: str, options: list[Choice], notes: list[str], history: list[str],
-             path: tuple[str, ...] = ()) -> Answer:
+             path: tuple[str, ...] = (), about: dict[str, str] | None = None) -> Answer:
         if self.by_number:
             allowed = [c.number for c in options]
             messages = [{"role": "system", "content": SYSTEM}]
@@ -124,7 +127,7 @@ class LocalModel:
             for g, h, items, answer in EXAMPLES if self.examples else []:
                 messages += [{"role": "user", "content": prompt_names(g, items, [], h, where(g) if path else ())},
                              {"role": "assistant", "content": json.dumps({"choice": answer}, ensure_ascii=False)}]
-            user, kind = prompt_names(goal, allowed, notes, history, path), "string"
+            user, kind = prompt_names(goal, allowed, notes, history, path, about), "string"
         if re.search(r"qwen-?3(?![.\d])", self.name.lower()):   # Qwen3 only; 3.5 and later ignore it
             user += "\n\n/no_think"
         body = {
@@ -178,13 +181,13 @@ class WordMatch:
         return {w.rstrip("s") for w in re.findall(r"[a-z0-9]+", text.lower())} - self._skip
 
     def pick(self, goal: str, options: list[Choice], notes: list[str], history: list[str],
-             path: tuple[str, ...] = ()) -> Answer:
+             path: tuple[str, ...] = (), about: dict[str, str] | None = None) -> Answer:
         start = time.perf_counter()
         want = self._words(" ".join((goal, *path)))
         best, score = next(c for c in options if c.action == "ask"), 0.0
         for c in options:
             if c.action == "tap":
-                have = self._words(c.element.label)
+                have = self._words(c.element.label + " " + (about or {}).get(c.element.label, ""))
                 s = len(want & have) / (len(have) ** 0.5 or 1) if have else 0
                 if s > score:
                     best, score = c, s

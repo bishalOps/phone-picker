@@ -1,0 +1,9 @@
+NavigationBar "Home" @(201,130) 370x44
+Cell "Action Required, 1" @(201,174) 370x44
+Cell "Waiting for Others, 0" @(201,218) 370x44
+Cell "Completed, 6" @(201,262) 370x44
+Cell "Apartment Lease 2027, Oak Apartments, Needs to sign" @(201,306) 370x44
+Button "Home" @(40,820) 40x40
+Button "Agreements" @(120,820) 40x40
+Button "Create" @(200,820) 40x40
+Button "Profile" @(280,820) 40x40

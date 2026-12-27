@@ -1,0 +1,30 @@
+Icon "Translate" @(201,130) 370x44
+Icon "Lyft" @(201,174) 370x44
+Icon "Clock" @(201,218) 370x44
+Icon "SiriusXM" @(201,262) 370x44
+Icon "Spotify" @(201,306) 370x44
+Icon "Health" @(201,350) 370x44
+Icon "Weather" @(201,394) 370x44
+Icon "Contacts" @(201,438) 370x44
+Icon "PayPal" @(201,482) 370x44
+Icon "Dutch Bros" @(201,526) 370x44
+Icon "Calendar" @(201,570) 370x44
+Icon "Find My" @(201,614) 370x44
+Icon "Partiful" @(201,658) 370x44
+Icon "Indeed" @(201,702) 370x44
+Icon "Photomath" @(201,746) 370x44
+Icon "Stocks" @(201,790) 370x44
+Icon "Uber" @(201,834) 370x44
+Icon "Cal AI" @(201,878) 370x44
+Icon "Books" @(201,922) 370x44
+Icon "VSCO" @(201,966) 370x44
+Icon "Wallet" @(201,1010) 370x44
+Icon "Home" @(201,1054) 370x44
+Icon "TextNow" @(201,1098) 370x44
+Icon "Oura" @(201,1142) 370x44
+Icon "SHEIN" @(201,1186) 370x44
+Icon "Photos" @(201,1230) 370x44
+Icon "Lightroom" @(201,1274) 370x44
+Icon "Shop" @(201,1318) 370x44
+Icon "Settings" @(201,1362) 370x44
+Icon "Docusign" @(201,1406) 370x44

@@ -1,0 +1,10 @@
+Cell "Dallas, within 5 mi" @(201,130) 370x44
+Button "Meals" @(201,174) 370x44
+Button "Bread & pastries" @(201,218) 370x44
+Button "Groceries" @(201,262) 370x44
+Cell "La Madeleine, Surprise Bag, $5.99, Pick up 8 to 9 PM" @(201,306) 370x44
+Button "Discover" @(40,820) 40x40
+Button "Browse" @(120,820) 40x40
+Button "Delivery" @(200,820) 40x40
+Button "Favorites" @(280,820) 40x40
+Button "Profile" @(360,820) 40x40

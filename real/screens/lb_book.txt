@@ -1,0 +1,9 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "The Women" @(201,130) 370x44
+StaticText "Kristin Hannah" @(201,174) 370x44
+StaticText "About 6 weeks wait" @(201,218) 370x44
+Button "Place Hold" @(201,262) 370x44
+Button "Read Sample" @(201,306) 370x44
+Button "Tag" @(201,350) 370x44
+Cell "Subjects" @(201,394) 370x44
+Cell "Series and more" @(201,438) 370x44

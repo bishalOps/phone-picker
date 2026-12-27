@@ -1,0 +1,8 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Siri" @(201,130) 370x44
+Button "Language, English (United States)" @(201,174) 370x44
+Button "Voice, American (Voice 4)" @(201,218) 370x44
+Button "Talk to Siri, Siri or Hey Siri" @(201,262) 370x44
+Button "Announce Notifications, On" @(201,306) 370x44
+Button "Siri & Dictation History" @(201,350) 370x44
+Button "Messaging with Siri" @(201,394) 370x44

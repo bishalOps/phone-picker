@@ -1,0 +1,12 @@
+SearchField "Search Amazon" @(201,130) 370x44
+Button "Scan" @(330,80) 40x40
+Cell "Delivering to Dallas 75201" @(201,174) 370x44
+Button "Buy Again" @(201,218) 370x44
+Button "Deals" @(201,262) 370x44
+Button "Same-Day" @(201,306) 370x44
+Cell "Arriving today, 1 package" @(201,350) 370x44
+Cell "Keep shopping for blenders" @(201,394) 370x44
+Button "Home" @(40,820) 40x40
+Button "You" @(120,820) 40x40
+Button "Cart" @(200,820) 40x40
+Button "Menu" @(280,820) 40x40

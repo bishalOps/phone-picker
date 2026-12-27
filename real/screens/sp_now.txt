@@ -1,0 +1,16 @@
+Button "Close" @(28,80) 40x40
+StaticText "Bollywood Butter" @(201,130) 370x44
+Button "More options" @(372,80) 40x40
+StaticText "Kesariya" @(201,174) 370x44
+StaticText "Arijit Singh" @(201,218) 370x44
+Button "Add to Liked Songs" @(340,560) 40x40
+Slider "Track position" value="1:12" @(201,262) 370x44
+Button "Shuffle" @(40,640) 40x40
+Button "Previous" @(120,640) 40x40
+Button "Pause" @(201,640) 40x40
+Button "Next" @(280,640) 40x40
+Button "Repeat" @(360,640) 40x40
+Button "Connect to a device" @(40,720) 40x40
+Button "Share" @(300,720) 40x40
+Button "Queue" @(350,720) 40x40
+Cell "Lyrics" @(201,306) 370x44

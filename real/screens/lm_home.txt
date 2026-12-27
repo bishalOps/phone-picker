@@ -1,0 +1,6 @@
+Button "Menu" @(28,80) 40x40
+Button "Scan to unlock" @(201,130) 370x44
+Cell "Scooter, 82%, 1 min walk, $1 to unlock" @(201,174) 370x44
+Button "Reserve" @(201,218) 370x44
+Button "Ride pass" @(201,262) 370x44
+Button "Locate me" @(372,640) 40x40

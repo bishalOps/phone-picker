@@ -1,0 +1,13 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Settings" @(201,130) 370x44
+Button "General" @(201,174) 370x44
+Button "Switch account" @(201,218) 370x44
+Button "Family Center" @(201,262) 370x44
+Button "Notifications" @(201,306) 370x44
+Button "Purchases and memberships" @(201,350) 370x44
+Button "Manage all history" @(201,394) 370x44
+Button "Privacy" @(201,438) 370x44
+Button "Playback" @(201,482) 370x44
+Button "Video quality preferences" @(201,526) 370x44
+Button "Downloads" @(201,570) 370x44
+Button "Accessibility" @(201,614) 370x44

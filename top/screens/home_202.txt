@@ -1,0 +1,30 @@
+Icon "ClassDojo" @(201,130) 370x44
+Icon "MyFitnessPal" @(201,174) 370x44
+Icon "Taco Bell" @(201,218) 370x44
+Icon "Workday" @(201,262) 370x44
+Icon "News" @(201,306) 370x44
+Icon "Messenger" @(201,350) 370x44
+Icon "FaceTime" @(201,394) 370x44
+Icon "Slack" @(201,438) 370x44
+Icon "Wallet" @(201,482) 370x44
+Icon "Stocks" @(201,526) 370x44
+Icon "Google Translate" @(201,570) 370x44
+Icon "Strava" @(201,614) 370x44
+Icon "Fitness" @(201,658) 370x44
+Icon "GasBuddy" @(201,702) 370x44
+Icon "Podcasts" @(201,746) 370x44
+Icon "SkyView" @(201,790) 370x44
+Icon "Clock" @(201,834) 370x44
+Icon "Little Caesars" @(201,878) 370x44
+Icon "Roku" @(201,922) 370x44
+Icon "Discord" @(201,966) 370x44
+Icon "Home" @(201,1010) 370x44
+Icon "Find My" @(201,1054) 370x44
+Icon "Uber Driver" @(201,1098) 370x44
+Icon "Translate" @(201,1142) 370x44
+Icon "DoorDash" @(201,1186) 370x44
+Icon "MyChart" @(201,1230) 370x44
+Icon "Passwords" @(201,1274) 370x44
+Icon "Canva" @(201,1318) 370x44
+Icon "TV" @(201,1362) 370x44
+Icon "Books" @(201,1406) 370x44

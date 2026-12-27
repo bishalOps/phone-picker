@@ -1,0 +1,8 @@
+Button "Close" @(28,80) 40x40
+NavigationBar "Extend session" @(201,130) 370x44
+Button "15 min" @(201,174) 370x44
+Button "30 min" @(201,218) 370x44
+Button "1 hour" @(201,262) 370x44
+Button "Max time" @(201,306) 370x44
+StaticText "Total $1.35" @(201,350) 370x44
+Button "Continue" @(201,394) 370x44

@@ -1,0 +1,8 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Choose a ride" @(201,130) 370x44
+Cell "UberX, 4 min away, $38.20" value="Selected" @(201,174) 370x44
+Cell "Comfort, 6 min away, $44.75" @(201,218) 370x44
+Cell "UberXL, 9 min away, $57.10" @(201,262) 370x44
+Cell "Uber Black, 12 min away, $96.40" @(201,306) 370x44
+Button "Visa (...4417)" @(201,350) 370x44
+Button "Choose UberX" @(201,394) 370x44

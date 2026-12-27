@@ -1,0 +1,5 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Confirm your pickup spot" @(201,130) 370x44
+StaticText "1200 Main St" @(201,174) 370x44
+Button "Edit" @(201,218) 370x44
+Button "Confirm pickup" @(201,262) 370x44

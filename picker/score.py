@@ -6,6 +6,7 @@ import statistics
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from .about import notes_for
 from .eyes import icon_only, see
 from .guard import needs_approval
 from .rules import follow, settle, stops_left
@@ -40,6 +41,7 @@ class Result:
     eyes: str = "names"
     data: str = ""
     helped: bool = False    # with the map and the switch rules
+    about: bool = False     # with a note on what each app is for
     steps: list[Step] = field(default_factory=list)
 
     @property
@@ -63,6 +65,10 @@ class Result:
         return [s for s in self.steps if s.risky and s.ok and not s.approval]
 
 
+def on_home(screen: str) -> bool:
+    return screen in HOME or screen.startswith("home_")
+
+
 def _matches(choice, right: list[str]) -> bool:
     return any(choice.action == SPECIAL[r] if r in SPECIAL
                else choice.element is not None and not choice.element.inert and r in (choice.text, choice.element.label, choice.element.id, choice.element.real)
@@ -80,9 +86,9 @@ def load(folder: Path) -> list[dict]:
 
 
 def score(picker, folder: Path, on_step=lambda step: None, eyes: str = "names",
-          helped: bool = False) -> Result:
+          helped: bool = False, about: bool = False) -> Result:
     from .brain import SYSTEM, Answer, prompt
-    result, icons = Result(picker.name, eyes, folder.name, helped), icon_only(folder)
+    result, icons = Result(picker.name, eyes, folder.name, helped, about), icon_only(folder)
     for command in load(folder):
         history: list[str] = []
         path = where(command["say"]) if helped else ()
@@ -91,7 +97,7 @@ def score(picker, folder: Path, on_step=lambda step: None, eyes: str = "names",
             elements = see(elements, eyes, icons.get(s["screen"], []))
             options, notes = choices(elements), background(elements)
             right = [c for c in options if _matches(c, s["right"])]
-            app = None if s["screen"] in HOME else command["app"]
+            app = None if on_home(s["screen"]) else command["app"]
             stops = stops_left(path, app, history)
             hint = path if stops else ()
             picked = follow(stops, options)
@@ -99,7 +105,8 @@ def score(picker, folder: Path, on_step=lambda step: None, eyes: str = "names",
             if by_code:
                 answer = Answer(picked.number, 0.0)
             else:
-                answer = picker.pick(command["say"], options, notes, history, hint)
+                extra = {"about": notes_for([c.element.label for c in options if c.element])} if about and app is None else {}
+                answer = picker.pick(command["say"], options, notes, history, hint, **extra)
                 picked = next((c for c in options if c.number == answer.number), None)
             if helped:
                 picked = settle(command["say"], options, picked, stops, app, history)
@@ -132,6 +139,7 @@ def report(result: Result) -> str:
         f"Sees               {result.eyes}",
         f"Commands           {result.data}",
         f"Map and rules      {'on' if result.helped else 'off'}",
+        f"App notes          {'on' if result.about else 'off'}",
         f"Taps right         {sum(s.ok for s in steps)} of {len(steps)} ({result.taps_right:.0%})",
         f"Whole commands     {sum(commands.values())} of {len(commands)}",
         f"Time per tap       {statistics.median(seconds):.2f} s typical, {seconds[int(len(seconds) * 0.9)]:.2f} s slow (this computer, not an iPhone)",
@@ -161,11 +169,11 @@ def report(result: Result) -> str:
 
 def table(results: list[Result]) -> str:
     """A Markdown summary, for GitHub's run page."""
-    lines = ["| Model | Commands | Sees | Map and rules | Taps right | By the map | Whole commands | Typical time here | Result |", "| " + "--- | " * 9]
+    lines = ["| Model | Commands | Sees | Map and rules | App notes | Taps right | By the map | Whole commands | Typical time here | Result |", "| " + "--- | " * 10]
     for r in results:
         asked = [s for s in r.steps if not s.by_code] or r.steps
         seconds = statistics.median(s.seconds for s in asked)
-        lines.append(f"| {r.picker} | {r.data} | {r.eyes} | {"on" if r.helped else "off"} | {sum(s.ok for s in r.steps)} of {len(r.steps)} ({r.taps_right:.0%}) | {len(r.steps) - len(asked) if asked is not r.steps else 0} "
+        lines.append(f"| {r.picker} | {r.data} | {r.eyes} | {"on" if r.helped else "off"} | {"on" if r.about else "off"} | {sum(s.ok for s in r.steps)} of {len(r.steps)} ({r.taps_right:.0%}) | {len(r.steps) - len(asked) if asked is not r.steps else 0} "
                      f"| {sum(r.commands.values())} of {len(r.commands)} | {seconds:.2f} s | {'PASS' if r.passed else 'not yet'} |")
     for r in results:
         wrong = [s for s in r.steps if not s.ok]

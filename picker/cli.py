@@ -46,14 +46,15 @@ def cmd_compare(args) -> int:
     for data in args.data:
         for eyes in args.eyes:
             for helped in {"off": (False,), "on": (True,), "both": (False, True)}[args.help_from_code]:
-                results.append(score(_picker(args), Path(data), eyes=eyes, helped=helped))
-                print(report(results[-1]), flush=True)
+                for about in {"off": (False,), "on": (True,), "both": (False, True)}[args.app_notes]:
+                    results.append(score(_picker(args), Path(data), eyes=eyes, helped=helped, about=about))
+                    print(report(results[-1]), flush=True)
     if args.summary:
         with open(args.summary, "a", encoding="utf-8") as f:
             f.write(table(results))
     if args.save:
         Path(args.save).write_text(json.dumps(
-            [{"picker": r.picker, "data": r.data, "eyes": r.eyes, "helped": r.helped, "taps_right": r.taps_right,
+            [{"picker": r.picker, "data": r.data, "eyes": r.eyes, "helped": r.helped, "about": r.about, "taps_right": r.taps_right,
               "steps": [asdict(s) for s in r.steps]} for r in results], indent=1, ensure_ascii=False), encoding="utf-8")
     return 0
 
@@ -156,6 +157,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--data", nargs="+", default=[str(HERE / "sample"), str(HERE / "fresh"), str(HERE / "third"), str(HERE / "fourth")])
     p.add_argument("--eyes", nargs="+", choices=EYES, default=["fixed"])
     p.add_argument("--help-from-code", choices=("off", "on", "both"), default="both", help="the map and rules")
+    p.add_argument("--app-notes", choices=("off", "on", "both"), default="off", help="tell the model what each app is for (see picker/about.py)")
     p.add_argument("--summary", help="add a Markdown table to this file")
     p.add_argument("--save", help="write every pick to this JSON file")
     p.set_defaults(run=cmd_compare)

@@ -1,0 +1,12 @@
+SearchField "I need help with" @(201,130) 370x44
+Button "Assembly" @(201,174) 370x44
+Button "Mounting" @(201,218) 370x44
+Button "Moving" @(201,262) 370x44
+Button "Cleaning" @(201,306) 370x44
+Button "Outdoor Help" @(201,350) 370x44
+Button "Home Repairs" @(201,394) 370x44
+Button "Painting" @(201,438) 370x44
+Button "Home" @(40,820) 40x40
+Button "Tasks" @(120,820) 40x40
+Button "Messages" @(200,820) 40x40
+Button "Account" @(280,820) 40x40

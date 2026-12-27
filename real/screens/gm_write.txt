@@ -1,0 +1,7 @@
+Button "Close" @(28,80) 40x40
+Button "Attach" @(290,80) 40x40
+Button "Send" @(330,80) 40x40
+Button "More options" @(372,80) 40x40
+TextField "To, rob@work.com" @(201,130) 370x44
+TextField "Subject, Friday" @(201,174) 370x44
+TextField "Compose email" @(201,218) 370x44

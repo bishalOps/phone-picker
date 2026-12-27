@@ -1,0 +1,10 @@
+NavigationBar "Dallas Public Library" @(201,130) 370x44
+Button "Subjects" @(201,174) 370x44
+Cell "Just added" @(201,218) 370x44
+Cell "Available now" @(201,262) 370x44
+Cell "Popular" @(201,306) 370x44
+Button "Search" @(40,820) 40x40
+Button "Library" @(120,820) 40x40
+Button "Libby" @(200,820) 40x40
+Button "Shelf" @(280,820) 40x40
+Button "Tags" @(360,820) 40x40

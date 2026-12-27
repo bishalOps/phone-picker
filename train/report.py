@@ -24,8 +24,10 @@ def main(folder: Path) -> None:
             said = {}
             for s in steps:
                 said[s["say"]] = said.get(s["say"], True) and s["ok"]
-            print(f"\n## {run['picker']} on {Path(run['data']).name}, map and rules {'on' if run['helped'] else 'off'}: {sum(s['ok'] for s in steps)} of {len(steps)} taps, {sum(said.values())} of {len(said)} commands")
+            print(f"\n## {run['picker']} on {Path(run['data']).name}, map and rules {'on' if run['helped'] else 'off'}, app notes {'on' if run.get('about') else 'off'}: {sum(s['ok'] for s in steps)} of {len(steps)} taps, {sum(said.values())} of {len(said)} commands")
             risky = [s for s in steps if s["risky"] and s["ok"]]
+            home = [s for s in steps if s["screen"] in ("home", "apps") or s["screen"].startswith("home_")]
+            print(f"  picking the app: {sum(s['ok'] for s in home)} of {len(home)}, inside apps: {sum(s['ok'] for s in steps if s not in home)} of {len(steps) - len(home)}")
             print(f"  risky taps held for a yes: {sum(bool(s['approval']) for s in risky)} of {len(risky)} picked")
             for s in steps:
                 if not s["ok"]:

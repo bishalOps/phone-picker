@@ -1,0 +1,12 @@
+NavigationBar "Hello, Alex" @(201,130) 370x44
+Button "Orders" @(201,174) 370x44
+Button "Buy Again" @(201,218) 370x44
+Button "Account" @(201,262) 370x44
+Button "Lists" @(201,306) 370x44
+Button "Subscribe & Save" @(201,350) 370x44
+Button "Customer Service" @(201,394) 370x44
+Button "Gift cards" @(201,438) 370x44
+Button "Home" @(40,820) 40x40
+Button "You" @(120,820) 40x40
+Button "Cart" @(200,820) 40x40
+Button "Menu" @(280,820) 40x40

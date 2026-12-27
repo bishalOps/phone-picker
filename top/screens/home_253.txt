@@ -1,0 +1,30 @@
+Icon "Translate" @(201,130) 370x44
+Icon "Lime" @(201,174) 370x44
+Icon "Reminders" @(201,218) 370x44
+Icon "Camera" @(201,262) 370x44
+Icon "Fitness" @(201,306) 370x44
+Icon "FaceTime" @(201,350) 370x44
+Icon "Calendar" @(201,394) 370x44
+Icon "ClassPass" @(201,438) 370x44
+Icon "NYTimes" @(201,482) 370x44
+Icon "Find My" @(201,526) 370x44
+Icon "Best Buy" @(201,570) 370x44
+Icon "AccuWeather" @(201,614) 370x44
+Icon "ReciMe" @(201,658) 370x44
+Icon "Zoom" @(201,702) 370x44
+Icon "Expedia" @(201,746) 370x44
+Icon "Health" @(201,790) 370x44
+Icon "Strava" @(201,834) 370x44
+Icon "Reddit" @(201,878) 370x44
+Icon "Aetna Health" @(201,922) 370x44
+Icon "TV" @(201,966) 370x44
+Icon "Files" @(201,1010) 370x44
+Icon "Wallet" @(201,1054) 370x44
+Icon "Dutch Bros" @(201,1098) 370x44
+Icon "YouTube" @(201,1142) 370x44
+Icon "Bonvoy" @(201,1186) 370x44
+Icon "Slack" @(201,1230) 370x44
+Icon "Photos" @(201,1274) 370x44
+Icon "News" @(201,1318) 370x44
+Icon "Kindle" @(201,1362) 370x44
+Icon "MyChart" @(201,1406) 370x44

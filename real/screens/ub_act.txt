@@ -1,0 +1,10 @@
+NavigationBar "Activity" @(201,130) 370x44
+Cell "No upcoming trips" @(201,174) 370x44
+StaticText "Past" @(201,218) 370x44
+Cell "Deep Ellum, Dec 26, 11:40 PM, $17.80" @(201,262) 370x44
+Cell "Home, Dec 24, 9:15 PM, $22.35" @(201,306) 370x44
+Cell "DFW Airport, Dec 19, 5:30 AM, $41.02" @(201,350) 370x44
+Button "Home" @(40,820) 40x40
+Button "Services" @(120,820) 40x40
+Button "Activity" @(200,820) 40x40
+Button "Account" @(280,820) 40x40

@@ -1,0 +1,30 @@
+Icon "Hinge" @(201,130) 370x44
+Icon "Books" @(201,174) 370x44
+Icon "Stocks" @(201,218) 370x44
+Icon "Capital One" @(201,262) 370x44
+Icon "TV" @(201,306) 370x44
+Icon "Huckleberry" @(201,350) 370x44
+Icon "Photos" @(201,394) 370x44
+Icon "Smule" @(201,438) 370x44
+Icon "Outlook" @(201,482) 370x44
+Icon "Translate" @(201,526) 370x44
+Icon "Best Buy" @(201,570) 370x44
+Icon "Booksy" @(201,614) 370x44
+Icon "SunPass" @(201,658) 370x44
+Icon "Safari" @(201,702) 370x44
+Icon "Clock" @(201,746) 370x44
+Icon "Camera" @(201,790) 370x44
+Icon "Target" @(201,834) 370x44
+Icon "Music" @(201,878) 370x44
+Icon "Oura" @(201,922) 370x44
+Icon "Robinhood" @(201,966) 370x44
+Icon "Chase" @(201,1010) 370x44
+Icon "Todoist" @(201,1054) 370x44
+Icon "News" @(201,1098) 370x44
+Icon "Khan Academy" @(201,1142) 370x44
+Icon "Canva" @(201,1186) 370x44
+Icon "Notes" @(201,1230) 370x44
+Icon "Life360" @(201,1274) 370x44
+Icon "Health" @(201,1318) 370x44
+Icon "App Store" @(201,1362) 370x44
+Icon "Chipotle" @(201,1406) 370x44

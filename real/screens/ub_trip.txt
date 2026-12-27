@@ -1,0 +1,10 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Ride with Marcus" @(201,130) 370x44
+StaticText "Dec 26, 11:40 PM, $17.80" @(201,174) 370x44
+Button "Rate or tip" @(201,218) 370x44
+Button "Rebook" @(201,262) 370x44
+Button "Receipt" @(201,306) 370x44
+StaticText "Help" @(201,350) 370x44
+Button "Find lost item" @(201,394) 370x44
+Button "Report safety issue" @(201,438) 370x44
+Button "Customer support" @(201,482) 370x44

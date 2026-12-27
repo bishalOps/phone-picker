@@ -1,0 +1,10 @@
+NavigationBar "What's that bird?" @(201,130) 370x44
+Cell "Bird of the Day, Painted Bunting" @(201,174) 370x44
+Button "Step-by-Step ID" @(201,218) 370x44
+Button "Sound ID" @(201,262) 370x44
+Button "Photo ID" @(201,306) 370x44
+Button "My Sound Recordings" @(201,350) 370x44
+Button "Identify" @(40,820) 40x40
+Button "Explore" @(120,820) 40x40
+Button "Life List" @(200,820) 40x40
+Button "Settings" @(280,820) 40x40

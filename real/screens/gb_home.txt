@@ -1,0 +1,10 @@
+SearchField "Search city or ZIP" @(201,130) 370x44
+Button "Find Gas" @(201,174) 370x44
+Button "Pay with GasBuddy+" @(201,218) 370x44
+Button "Trip Cost Calculator" @(201,262) 370x44
+Button "Gas Price Alerts" @(201,306) 370x44
+Cell "RaceTrac, $2.59, 0.6 mi" @(201,350) 370x44
+Button "Home" @(40,820) 40x40
+Button "Pay" @(120,820) 40x40
+Button "Cash Back" @(200,820) 40x40
+Button "Profile" @(280,820) 40x40

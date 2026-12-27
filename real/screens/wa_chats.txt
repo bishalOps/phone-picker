@@ -1,0 +1,19 @@
+Button "More" @(28,80) 40x40
+Button "Camera" @(330,80) 40x40
+Button "New chat" @(372,80) 40x40
+NavigationBar "Chats" @(201,130) 370x44
+SearchField "Ask Meta AI or Search" @(201,174) 370x44
+Button "All" @(201,218) 370x44
+Button "Unread" @(201,262) 370x44
+Button "Favorites" @(201,306) 370x44
+Button "Groups" @(201,350) 370x44
+Cell "Nora Kim, See you at 6, 4:12 PM" @(201,394) 370x44
+Cell "Cousins, Ravi: lol, 2:10 PM" @(201,438) 370x44
+Cell "Landlord, The plumber comes Tuesday, 11:02 AM" @(201,482) 370x44
+Cell "Soccer Dads, Lee: field 3, Yesterday" @(201,526) 370x44
+Cell "Mom, Voice message, Yesterday" @(201,570) 370x44
+Button "Updates" @(40,820) 40x40
+Button "Calls" @(120,820) 40x40
+Button "Communities" @(200,820) 40x40
+Button "Chats" @(280,820) 40x40
+Button "Settings" @(360,820) 40x40

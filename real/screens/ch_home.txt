@@ -1,0 +1,15 @@
+Button "Profile" @(28,80) 40x40
+Button "Search" @(330,80) 40x40
+NavigationBar "Good evening, Alex" @(201,130) 370x44
+Button "Send | Zelle" @(201,174) 370x44
+Button "Deposit checks" @(201,218) 370x44
+Button "Pay bills" @(201,262) 370x44
+Cell "Total Checking (...7031), $2,914.60" @(201,306) 370x44
+Cell "Chase Savings (...5518), $6,200.12" @(201,350) 370x44
+Cell "Freedom Unlimited (...4417), $418.22" @(201,394) 370x44
+Button "Link external accounts" @(201,438) 370x44
+Button "Home" @(40,820) 40x40
+Button "Pay & Transfer" @(120,820) 40x40
+Button "Plan & Track" @(200,820) 40x40
+Button "Offers" @(280,820) 40x40
+Button "More" @(360,820) 40x40

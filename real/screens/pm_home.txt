@@ -1,0 +1,9 @@
+SearchField "Search zone or location" @(201,130) 370x44
+Cell "Zone 7704, Elm St, $2.00/hr" @(201,174) 370x44
+Cell "Zone 7711, Commerce St Garage, $5.00/hr" @(201,218) 370x44
+Button "Reserve" @(201,262) 370x44
+Button "Current location" @(372,600) 40x40
+Button "Park" @(40,820) 40x40
+Button "Reservations" @(120,820) 40x40
+Button "History" @(200,820) 40x40
+Button "Account" @(280,820) 40x40

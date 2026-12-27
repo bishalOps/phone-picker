@@ -1,0 +1,237 @@
+{
+ "wa_chats": [
+  "More",
+  "Camera",
+  "New chat"
+ ],
+ "wa_group": [
+  "Back",
+  "Video call",
+  "Voice call",
+  "Attach",
+  "Camera",
+  "Record voice message"
+ ],
+ "wa_ginfo": [
+  "Back"
+ ],
+ "wa_timer": [
+  "Back"
+ ],
+ "wa_set": [
+  "QR code"
+ ],
+ "wa_priv": [
+  "Back"
+ ],
+ "ub_opts": [
+  "Back"
+ ],
+ "ub_pick": [
+  "Back"
+ ],
+ "ub_trip": [
+  "Back"
+ ],
+ "ub_live": [
+  "Call driver"
+ ],
+ "sp_home": [
+  "Profile"
+ ],
+ "sp_now": [
+  "Close",
+  "More options",
+  "Add to Liked Songs",
+  "Shuffle",
+  "Previous",
+  "Pause",
+  "Next",
+  "Repeat",
+  "Connect to a device",
+  "Share",
+  "Queue"
+ ],
+ "yt_home": [
+  "Cast",
+  "Notifications",
+  "Search"
+ ],
+ "yt_play": [
+  "Minimize",
+  "Cast",
+  "Captions",
+  "Settings",
+  "Previous",
+  "Pause",
+  "Next",
+  "Full screen"
+ ],
+ "yt_you": [
+  "Cast",
+  "Notifications",
+  "Search",
+  "Settings"
+ ],
+ "yt_set": [
+  "Back"
+ ],
+ "yt_gen": [
+  "Back"
+ ],
+ "yt_gen_on": [
+  "Back"
+ ],
+ "ig_home": [
+  "New post",
+  "Notifications"
+ ],
+ "ig_prof": [
+  "New post",
+  "More options"
+ ],
+ "ig_set": [
+  "Back"
+ ],
+ "ig_priv": [
+  "Back"
+ ],
+ "ig_priv_on": [
+  "Back"
+ ],
+ "ig_dm": [
+  "Back"
+ ],
+ "gm_home": [
+  "Voice search",
+  "Account",
+  "Layers",
+  "Your location",
+  "Directions"
+ ],
+ "gm_acct": [
+  "Close"
+ ],
+ "gm_off": [
+  "Back",
+  "Settings"
+ ],
+ "gm_route": [
+  "Back",
+  "More options"
+ ],
+ "gm_opt": [
+  "Close"
+ ],
+ "gm_opt_on": [
+  "Close"
+ ],
+ "gm_mail": [
+  "Back",
+  "Archive",
+  "Delete",
+  "More options"
+ ],
+ "gm_write": [
+  "Close",
+  "Attach",
+  "Send",
+  "More options"
+ ],
+ "ch_home": [
+  "Profile",
+  "Search"
+ ],
+ "ch_acct": [
+  "Back"
+ ],
+ "ch_zelle": [
+  "Back"
+ ],
+ "ve_home": [
+  "Notifications"
+ ],
+ "ve_pay": [
+  "Close"
+ ],
+ "dd_home": [
+  "Notifications",
+  "Cart"
+ ],
+ "dd_done": [
+  "Back"
+ ],
+ "am_home": [
+  "Scan"
+ ],
+ "am_orders": [
+  "Back"
+ ],
+ "am_item": [
+  "Back"
+ ],
+ "lb_loan": [
+  "Back"
+ ],
+ "lb_book": [
+  "Back"
+ ],
+ "pm_home": [
+  "Current location"
+ ],
+ "pm_ext": [
+  "Close"
+ ],
+ "sh_home": [
+  "Settings"
+ ],
+ "lf_home": [
+  "Settings",
+  "Chat"
+ ],
+ "md_home": [
+  "Add"
+ ],
+ "md_pill": [
+  "Close"
+ ],
+ "dc_doc": [
+  "Close"
+ ],
+ "qz_set": [
+  "Back",
+  "More"
+ ],
+ "lm_home": [
+  "Menu",
+  "Locate me"
+ ],
+ "pt_home": [
+  "Settings"
+ ],
+ "cv_home": [
+  "Create a design"
+ ],
+ "ga_home": [
+  "Menu",
+  "Add"
+ ],
+ "siri": [
+  "Back"
+ ],
+ "phoneset": [
+  "Back"
+ ],
+ "msgs": [
+  "Compose"
+ ],
+ "mthread": [
+  "Back",
+  "FaceTime",
+  "Add",
+  "Record audio"
+ ],
+ "favs": [
+  "Add"
+ ]
+}

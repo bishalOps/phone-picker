@@ -1,0 +1,14 @@
+SearchField "Search trails, parks and cities" @(201,130) 370x44
+Button "Filters" @(201,174) 370x44
+Button "Near me" @(201,218) 370x44
+Button "Easy" @(201,262) 370x44
+Button "Kid-friendly" @(201,306) 370x44
+Button "Dog-friendly" @(201,350) 370x44
+Button "Waterfalls" @(201,394) 370x44
+Cell "Cedar Ridge Preserve, Moderate, 5.9 mi, 4.6" @(201,438) 370x44
+Cell "White Rock Lake, Easy, 9.3 mi, 4.7" @(201,482) 370x44
+Button "Explore" @(40,820) 40x40
+Button "Community" @(120,820) 40x40
+Button "Navigate" @(200,820) 40x40
+Button "Saved" @(280,820) 40x40
+Button "Profile" @(360,820) 40x40

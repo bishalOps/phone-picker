@@ -1,0 +1,9 @@
+Button "Back" @(28,80) 40x40
+StaticText "Delivered December 21" @(201,130) 370x44
+Cell "Ninja Blender, $89.99" @(201,174) 370x44
+Button "Track package" @(201,218) 370x44
+Button "Return or replace items" @(201,262) 370x44
+Button "Buy it again" @(201,306) 370x44
+Button "Write a product review" @(201,350) 370x44
+Button "Get product support" @(201,394) 370x44
+Button "View order details" @(201,438) 370x44

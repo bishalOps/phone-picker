@@ -1,0 +1,13 @@
+NavigationBar "Uber" @(201,130) 370x44
+Button "Rides" @(201,174) 370x44
+Button "Courier" @(201,218) 370x44
+SearchField "Where to?" @(201,262) 370x44
+Button "Later" @(201,306) 370x44
+Cell "DFW Airport, 2400 Aviation Dr" @(201,350) 370x44
+Cell "Work, 6275 W Plano Pkwy" @(201,394) 370x44
+Button "Reserve" @(201,438) 370x44
+Button "Rental Cars" @(201,482) 370x44
+Button "Home" @(40,820) 40x40
+Button "Services" @(120,820) 40x40
+Button "Activity" @(200,820) 40x40
+Button "Account" @(280,820) 40x40

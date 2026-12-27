@@ -1,0 +1,17 @@
+Button "Minimize" @(28,80) 40x40
+Button "Cast" @(290,80) 40x40
+Button "Captions" @(330,80) 40x40
+Button "Settings" @(372,80) 40x40
+Button "Previous" @(100,200) 40x40
+Button "Pause" @(201,200) 40x40
+Button "Next" @(300,200) 40x40
+Button "Full screen" @(372,260) 40x40
+StaticText "How to fold momo" @(201,130) 370x44
+Button "Like, 48K" @(201,174) 370x44
+Button "Dislike" @(201,218) 370x44
+Button "Share" @(201,262) 370x44
+Button "Download" @(201,306) 370x44
+Button "Clip" @(201,350) 370x44
+Button "Save" @(201,394) 370x44
+Cell "Comments, 1.2K" @(201,438) 370x44
+Button "Subscribe" @(201,482) 370x44

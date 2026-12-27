@@ -1,0 +1,30 @@
+Icon "Kahoot!" @(201,130) 370x44
+Icon "Safari" @(201,174) 370x44
+Icon "Zoom" @(201,218) 370x44
+Icon "Find My" @(201,262) 370x44
+Icon "TV" @(201,306) 370x44
+Icon "Files" @(201,350) 370x44
+Icon "Little Caesars" @(201,394) 370x44
+Icon "Clock" @(201,438) 370x44
+Icon "Shop" @(201,482) 370x44
+Icon "Instagram" @(201,526) 370x44
+Icon "United" @(201,570) 370x44
+Icon "AccuWeather" @(201,614) 370x44
+Icon "Airbnb" @(201,658) 370x44
+Icon "Settings" @(201,702) 370x44
+Icon "Tesla" @(201,746) 370x44
+Icon "SkyView" @(201,790) 370x44
+Icon "ESPN" @(201,834) 370x44
+Icon "Maps" @(201,878) 370x44
+Icon "theScore" @(201,922) 370x44
+Icon "Zocdoc" @(201,966) 370x44
+Icon "Audible" @(201,1010) 370x44
+Icon "Starlink" @(201,1054) 370x44
+Icon "Passwords" @(201,1098) 370x44
+Icon "News" @(201,1142) 370x44
+Icon "Stocks" @(201,1186) 370x44
+Icon "Chick-fil-A" @(201,1230) 370x44
+Icon "App Store" @(201,1274) 370x44
+Icon "Calendar" @(201,1318) 370x44
+Icon "Spectrum" @(201,1362) 370x44
+Icon "Messages" @(201,1406) 370x44

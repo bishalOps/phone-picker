@@ -1,0 +1,7 @@
+Button "Schedule send" @(201,130) 370x44
+Button "Add from Contacts" @(201,174) 370x44
+Button "Confidential mode" @(201,218) 370x44
+Button "Save draft" @(201,262) 370x44
+Button "Discard" @(201,306) 370x44
+Button "Settings" @(201,350) 370x44
+Button "Help & feedback" @(201,394) 370x44

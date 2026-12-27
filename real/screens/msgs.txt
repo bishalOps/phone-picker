@@ -1,0 +1,8 @@
+Button "Edit" @(201,130) 370x44
+Button "Compose" @(372,80) 40x40
+NavigationBar "Messages" @(201,174) 370x44
+SearchField "Search" @(201,218) 370x44
+Cell "Mom, Call me when free, 5:20 PM" @(201,262) 370x44
+Cell "Nora, ok, 4:02 PM" @(201,306) 370x44
+Cell "72000, Your code is 118204, 1:15 PM" @(201,350) 370x44
+Cell "Rob (work), Thanks, Friday" @(201,394) 370x44

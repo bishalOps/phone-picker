@@ -1,0 +1,9 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "General" @(201,130) 370x44
+Switch "Remind me to take a break" value="1" @(201,174) 370x44
+Switch "Remind me when it's bedtime" value="0" @(201,218) 370x44
+Button "Appearance" @(201,262) 370x44
+Button "Playback in feeds, Always on" @(201,306) 370x44
+Button "Location, United States" @(201,350) 370x44
+Switch "Restricted Mode" value="0" @(201,394) 370x44
+Switch "Enable stats for nerds" value="0" @(201,438) 370x44

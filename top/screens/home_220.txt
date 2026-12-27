@@ -1,0 +1,30 @@
+Icon "Fitness" @(201,130) 370x44
+Icon "Todoist" @(201,174) 370x44
+Icon "Podcasts" @(201,218) 370x44
+Icon "Uber Eats" @(201,262) 370x44
+Icon "Pandora" @(201,306) 370x44
+Icon "Life360" @(201,350) 370x44
+Icon "Notes" @(201,394) 370x44
+Icon "Dropbox" @(201,438) 370x44
+Icon "Walgreens" @(201,482) 370x44
+Icon "EveryDollar" @(201,526) 370x44
+Icon "Google Calendar" @(201,570) 370x44
+Icon "Instacart" @(201,614) 370x44
+Icon "TikTok" @(201,658) 370x44
+Icon "Stocks" @(201,702) 370x44
+Icon "Find My" @(201,746) 370x44
+Icon "Bible" @(201,790) 370x44
+Icon "Photos" @(201,834) 370x44
+Icon "Twitch" @(201,878) 370x44
+Icon "Translate" @(201,922) 370x44
+Icon "ADP" @(201,966) 370x44
+Icon "Mail" @(201,1010) 370x44
+Icon "FedEx" @(201,1054) 370x44
+Icon "NFL" @(201,1098) 370x44
+Icon "Perplexity" @(201,1142) 370x44
+Icon "Files" @(201,1186) 370x44
+Icon "Contacts" @(201,1230) 370x44
+Icon "Books" @(201,1274) 370x44
+Icon "Telegram" @(201,1318) 370x44
+Icon "App Store" @(201,1362) 370x44
+Icon "Settings" @(201,1406) 370x44

@@ -1,0 +1,12 @@
+SearchField "Search millions of templates" @(201,130) 370x44
+Button "Presentation" @(201,174) 370x44
+Button "Social media" @(201,218) 370x44
+Button "Video" @(201,262) 370x44
+Button "Invitation" @(201,306) 370x44
+Button "Logo" @(201,350) 370x44
+Button "Resume" @(201,394) 370x44
+Button "Create a design" @(201,820) 40x40
+Button "Home" @(40,820) 40x40
+Button "Projects" @(120,820) 40x40
+Button "Templates" @(200,820) 40x40
+Button "Menu" @(280,820) 40x40

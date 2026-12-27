@@ -15,7 +15,7 @@ from picker.runner import _replay, run  # noqa: E402
 from picker.score import load  # noqa: E402
 from picker.screen import Element, choices  # noqa: E402
 
-SETS = [ROOT / s for s in ("sample", "fresh", "third", "fourth", "fifth")]
+SETS = [ROOT / s for s in ("sample", "fresh", "third", "fourth", "fifth", "real")]
 yes = lambda pick, why: True  # noqa: E731
 
 

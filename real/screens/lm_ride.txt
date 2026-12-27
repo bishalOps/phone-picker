@@ -1,0 +1,5 @@
+StaticText "Riding, 9 min" @(201,130) 370x44
+Button "Pause" @(201,174) 370x44
+Button "End ride" @(201,218) 370x44
+Button "Report an issue" @(201,262) 370x44
+Button "Parking rules" @(201,306) 370x44

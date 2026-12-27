@@ -1,0 +1,11 @@
+Button "Back" @(28,80) 40x40
+Button "Cousins, Ravi, Mia, Sam, You" @(201,130) 370x44
+Button "Video call" @(330,80) 40x40
+Button "Voice call" @(372,80) 40x40
+StaticText "Ravi: who's bringing drinks" @(201,174) 370x44
+StaticText "Mia: not me" @(201,218) 370x44
+StaticText "Ravi: lol" @(201,262) 370x44
+Button "Attach" @(28,790) 40x40
+TextField "Message" @(201,306) 370x44
+Button "Camera" @(330,790) 40x40
+Button "Record voice message" @(372,790) 40x40

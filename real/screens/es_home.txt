@@ -1,0 +1,9 @@
+NavigationBar "Scores" @(201,130) 370x44
+Cell "Final, Mavericks 112, Suns 104" @(201,174) 370x44
+Cell "Final, Lakers 98, Kings 101" @(201,218) 370x44
+Cell "8:30 PM, Spurs at Rockets" @(201,262) 370x44
+Button "Home" @(40,820) 40x40
+Button "Scores" @(120,820) 40x40
+Button "Watch" @(200,820) 40x40
+Button "ESPN BET" @(280,820) 40x40
+Button "More" @(360,820) 40x40

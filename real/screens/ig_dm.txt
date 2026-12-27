@@ -1,0 +1,7 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Hide story" @(201,130) 370x44
+SearchField "Search" @(201,174) 370x44
+Cell "nora.k" @(201,218) 370x44
+Cell "ex.sam" @(201,262) 370x44
+Cell "mia.runs" @(201,306) 370x44
+Button "Done" @(201,350) 370x44

@@ -1,0 +1,16 @@
+Button "New post" @(28,80) 40x40
+NavigationBar "Instagram" @(201,130) 370x44
+Button "Notifications" @(372,80) 40x40
+Cell "Your story" @(201,174) 370x44
+Cell "nora.k, Story" @(201,218) 370x44
+Cell "dallas.eats, Story" @(201,262) 370x44
+Button "Like" @(201,306) 370x44
+Button "Comment" @(201,350) 370x44
+Button "Repost" @(201,394) 370x44
+Button "Share" @(201,438) 370x44
+Button "Save" @(201,482) 370x44
+Button "Home" @(40,820) 40x40
+Button "Reels" @(120,820) 40x40
+Button "Messages" @(200,820) 40x40
+Button "Search" @(280,820) 40x40
+Button "Profile" @(360,820) 40x40

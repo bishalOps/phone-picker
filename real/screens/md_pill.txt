@@ -1,0 +1,7 @@
+Button "Close" @(372,80) 40x40
+NavigationBar "Lisinopril" @(201,130) 370x44
+StaticText "Scheduled for 8:00 AM, today" @(201,174) 370x44
+Button "Skip" @(201,218) 370x44
+Button "Take" @(201,262) 370x44
+Button "Reschedule" @(201,306) 370x44
+Button "Edit" @(201,350) 370x44

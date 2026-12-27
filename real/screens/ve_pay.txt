@@ -1,0 +1,6 @@
+Button "Close" @(28,80) 40x40
+TextField "$0" @(201,130) 370x44
+StaticText "Sam Cooper, @sam-cooper" @(201,174) 370x44
+TextField "What's this for?" @(201,218) 370x44
+Button "Pay" @(201,262) 370x44
+Button "Request" @(201,306) 370x44

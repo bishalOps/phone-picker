@@ -1,0 +1,30 @@
+Icon "Capital One" @(201,130) 370x44
+Icon "Fitness" @(201,174) 370x44
+Icon "Calendar" @(201,218) 370x44
+Icon "Expedia" @(201,262) 370x44
+Icon "Ancestry" @(201,306) 370x44
+Icon "Podcasts" @(201,350) 370x44
+Icon "Dropbox" @(201,394) 370x44
+Icon "LinkedIn" @(201,438) 370x44
+Icon "Lightroom" @(201,482) 370x44
+Icon "Stocks" @(201,526) 370x44
+Icon "Priority Pass" @(201,570) 370x44
+Icon "Passwords" @(201,614) 370x44
+Icon "GasBuddy" @(201,658) 370x44
+Icon "Reminders" @(201,702) 370x44
+Icon "Clock" @(201,746) 370x44
+Icon "EveryDollar" @(201,790) 370x44
+Icon "Spectrum" @(201,834) 370x44
+Icon "OnePay" @(201,878) 370x44
+Icon "eufy" @(201,922) 370x44
+Icon "DraftKings" @(201,966) 370x44
+Icon "Safari" @(201,1010) 370x44
+Icon "Camera" @(201,1054) 370x44
+Icon "Notes" @(201,1098) 370x44
+Icon "Calculator" @(201,1142) 370x44
+Icon "Maps" @(201,1186) 370x44
+Icon "Zillow" @(201,1230) 370x44
+Icon "Booking.com" @(201,1274) 370x44
+Icon "IKEA" @(201,1318) 370x44
+Icon "Cal AI" @(201,1362) 370x44
+Icon "Wallet" @(201,1406) 370x44

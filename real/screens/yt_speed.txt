@@ -1,0 +1,8 @@
+NavigationBar "Playback speed" @(201,130) 370x44
+Button "0.25x" @(201,174) 370x44
+Button "0.5x" @(201,218) 370x44
+Button "0.75x" @(201,262) 370x44
+Button "Normal" value="Selected" @(201,306) 370x44
+Button "1.25x" @(201,350) 370x44
+Button "1.5x" @(201,394) 370x44
+Button "2x" @(201,438) 370x44

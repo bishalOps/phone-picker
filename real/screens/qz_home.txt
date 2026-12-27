@@ -1,0 +1,7 @@
+SearchField "Search for a set" @(201,130) 370x44
+StaticText "Jump back in" @(201,174) 370x44
+Cell "Spanish Unit 4, 48 terms" @(201,218) 370x44
+Cell "AP Biology cells, 60 terms" @(201,262) 370x44
+Button "Home" @(40,820) 40x40
+Button "Create" @(120,820) 40x40
+Button "Library" @(200,820) 40x40

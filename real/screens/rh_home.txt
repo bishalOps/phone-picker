@@ -1,0 +1,11 @@
+NavigationBar "Investing" @(201,130) 370x44
+StaticText "$4,812.66" @(201,174) 370x44
+StaticText "-$38.20 (0.79%) Today" @(201,218) 370x44
+Cell "AAPL, $248.13" @(201,262) 370x44
+Cell "NVDA, $181.90" @(201,306) 370x44
+Cell "VOO, $612.44" @(201,350) 370x44
+Button "Investing" @(40,820) 40x40
+Button "Crypto" @(120,820) 40x40
+Button "Spending" @(200,820) 40x40
+Button "Search" @(280,820) 40x40
+Button "Account" @(360,820) 40x40

@@ -1,0 +1,30 @@
+Icon "Mail" @(201,130) 370x44
+Icon "Wells Fargo" @(201,174) 370x44
+Icon "Calculator" @(201,218) 370x44
+Icon "Wallet" @(201,262) 370x44
+Icon "Stocks" @(201,306) 370x44
+Icon "Contacts" @(201,350) 370x44
+Icon "United" @(201,394) 370x44
+Icon "Google Meet" @(201,438) 370x44
+Icon "Medisafe" @(201,482) 370x44
+Icon "Planet Fitness" @(201,526) 370x44
+Icon "Nike" @(201,570) 370x44
+Icon "Kindle" @(201,614) 370x44
+Icon "Passwords" @(201,658) 370x44
+Icon "Music" @(201,702) 370x44
+Icon "Peloton" @(201,746) 370x44
+Icon "Notes" @(201,790) 370x44
+Icon "Find My" @(201,834) 370x44
+Icon "Camera" @(201,878) 370x44
+Icon "Photos" @(201,922) 370x44
+Icon "SHEIN" @(201,966) 370x44
+Icon "Booking.com" @(201,1010) 370x44
+Icon "Starbucks" @(201,1054) 370x44
+Icon "Facebook" @(201,1098) 370x44
+Icon "Weather" @(201,1142) 370x44
+Icon "Zillow" @(201,1186) 370x44
+Icon "Sweatcoin" @(201,1230) 370x44
+Icon "Robinhood" @(201,1274) 370x44
+Icon "NYTimes" @(201,1318) 370x44
+Icon "Clock" @(201,1362) 370x44
+Icon "Claude" @(201,1406) 370x44

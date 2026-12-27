@@ -1,0 +1,30 @@
+Icon "Yahoo Sports" @(201,130) 370x44
+Icon "Wallet" @(201,174) 370x44
+Icon "AllTrails" @(201,218) 370x44
+Icon "SiriusXM" @(201,262) 370x44
+Icon "Kalshi" @(201,306) 370x44
+Icon "CARFAX" @(201,350) 370x44
+Icon "Spectrum" @(201,394) 370x44
+Icon "News" @(201,438) 370x44
+Icon "Clock" @(201,482) 370x44
+Icon "Google Meet" @(201,526) 370x44
+Icon "Maps" @(201,570) 370x44
+Icon "CNN" @(201,614) 370x44
+Icon "Files" @(201,658) 370x44
+Icon "Stocks" @(201,702) 370x44
+Icon "Calendar" @(201,746) 370x44
+Icon "Nike" @(201,790) 370x44
+Icon "Music" @(201,834) 370x44
+Icon "Uber" @(201,878) 370x44
+Icon "Settings" @(201,922) 370x44
+Icon "DoorDash" @(201,966) 370x44
+Icon "Google Earth" @(201,1010) 370x44
+Icon "Translate" @(201,1054) 370x44
+Icon "Contacts" @(201,1098) 370x44
+Icon "Netflix" @(201,1142) 370x44
+Icon "Yahoo Mail" @(201,1186) 370x44
+Icon "NFL" @(201,1230) 370x44
+Icon "Photos" @(201,1274) 370x44
+Icon "Bonvoy" @(201,1318) 370x44
+Icon "Google Docs" @(201,1362) 370x44
+Icon "FaceTime" @(201,1406) 370x44

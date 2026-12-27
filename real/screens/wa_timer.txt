@@ -1,0 +1,7 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Disappearing messages" @(201,130) 370x44
+StaticText "Make messages in this chat disappear" @(201,174) 370x44
+Button "24 hours" @(201,218) 370x44
+Button "7 days" @(201,262) 370x44
+Button "90 days" @(201,306) 370x44
+Button "Off" value="Selected" @(201,350) 370x44

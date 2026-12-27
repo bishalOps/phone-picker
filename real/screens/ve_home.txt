@@ -1,0 +1,10 @@
+Button "Notifications" @(330,80) 40x40
+StaticText "$84.10 in Venmo" @(201,130) 370x44
+Button "Transfer" @(201,174) 370x44
+Button "Pay/Request" @(201,218) 370x44
+Button "Scan" @(201,262) 370x44
+Cell "Sam Cooper paid you, pizza, Dec 20" @(201,306) 370x44
+Cell "You paid Mia, tickets, Dec 14" @(201,350) 370x44
+Button "Home" @(40,820) 40x40
+Button "Cards" @(120,820) 40x40
+Button "Me" @(200,820) 40x40

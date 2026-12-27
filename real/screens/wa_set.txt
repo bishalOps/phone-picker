@@ -1,0 +1,18 @@
+Button "QR code" @(330,80) 40x40
+NavigationBar "Settings" @(201,130) 370x44
+Cell "Alex Doe, Hey there!" @(201,174) 370x44
+Button "Lists" @(201,218) 370x44
+Button "Broadcast messages" @(201,262) 370x44
+Button "Starred" @(201,306) 370x44
+Button "Linked devices" @(201,350) 370x44
+Button "Account" @(201,394) 370x44
+Button "Privacy" @(201,438) 370x44
+Button "Chats" @(201,482) 370x44
+Button "Notifications" @(201,526) 370x44
+Button "Storage and data" @(201,570) 370x44
+Button "Help and feedback" @(201,614) 370x44
+Button "Updates" @(40,820) 40x40
+Button "Calls" @(120,820) 40x40
+Button "Communities" @(200,820) 40x40
+Button "Chats" @(280,820) 40x40
+Button "Settings" @(360,820) 40x40

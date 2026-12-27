@@ -1,0 +1,30 @@
+Icon "Speedtest" @(201,130) 370x44
+Icon "Shazam" @(201,174) 370x44
+Icon "Ticketmaster" @(201,218) 370x44
+Icon "LG ThinQ" @(201,262) 370x44
+Icon "FaceTime" @(201,306) 370x44
+Icon "ABCmouse" @(201,350) 370x44
+Icon "Kahoot!" @(201,394) 370x44
+Icon "Calculator" @(201,438) 370x44
+Icon "Home" @(201,482) 370x44
+Icon "Chime" @(201,526) 370x44
+Icon "Zoom" @(201,570) 370x44
+Icon "Passwords" @(201,614) 370x44
+Icon "Podcasts" @(201,658) 370x44
+Icon "Music" @(201,702) 370x44
+Icon "Aura" @(201,746) 370x44
+Icon "Google Docs" @(201,790) 370x44
+Icon "Files" @(201,834) 370x44
+Icon "Photos" @(201,878) 370x44
+Icon "Books" @(201,922) 370x44
+Icon "myQ" @(201,966) 370x44
+Icon "Temu" @(201,1010) 370x44
+Icon "Weather" @(201,1054) 370x44
+Icon "Domino's" @(201,1098) 370x44
+Icon "OfferUp" @(201,1142) 370x44
+Icon "Stocks" @(201,1186) 370x44
+Icon "Zocdoc" @(201,1230) 370x44
+Icon "Yahoo Sports" @(201,1274) 370x44
+Icon "Outlook" @(201,1318) 370x44
+Icon "Camera" @(201,1362) 370x44
+Icon "Translate" @(201,1406) 370x44

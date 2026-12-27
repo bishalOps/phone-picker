@@ -1,0 +1,13 @@
+StaticText "Kesariya, Arijit Singh" @(201,130) 370x44
+Button "Share" @(201,174) 370x44
+Button "Add to playlist" @(201,218) 370x44
+Button "Exclude from your taste profile" @(201,262) 370x44
+Button "Add to Queue" @(201,306) 370x44
+Button "Go to Queue" @(201,350) 370x44
+Button "Go to album" @(201,394) 370x44
+Button "Go to artists" @(201,438) 370x44
+Button "Start a Jam" @(201,482) 370x44
+Button "Sleep timer" @(201,526) 370x44
+Button "Go to song radio" @(201,570) 370x44
+Button "View song credits" @(201,614) 370x44
+Button "Close" @(201,658) 370x44

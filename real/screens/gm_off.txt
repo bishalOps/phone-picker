@@ -1,0 +1,5 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Offline maps" @(201,130) 370x44
+Button "Select your own map" @(201,174) 370x44
+Cell "Home, 210 MB, Expires in 24 days" @(201,218) 370x44
+Button "Settings" @(372,80) 40x40

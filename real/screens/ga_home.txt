@@ -1,0 +1,6 @@
+Button "Menu" @(28,80) 40x40
+SearchField "Search" @(201,130) 370x44
+Cell "GitHub, bishal, 482 113" @(201,174) 370x44
+Cell "Google, alex@gmail.com, 907 556" @(201,218) 370x44
+Cell "AWS, admin, 120 884" @(201,262) 370x44
+Button "Add" @(372,780) 40x40

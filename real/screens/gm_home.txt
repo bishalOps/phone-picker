@@ -1,0 +1,13 @@
+SearchField "Search here" @(201,130) 370x44
+Button "Voice search" @(330,80) 40x40
+Button "Account" @(372,80) 40x40
+Button "Work" @(201,174) 370x44
+Button "Restaurants" @(201,218) 370x44
+Button "Gas" @(201,262) 370x44
+Button "Groceries" @(201,306) 370x44
+Button "Layers" @(372,200) 40x40
+Button "Your location" @(372,640) 40x40
+Button "Directions" @(372,700) 40x40
+Button "Explore" @(40,820) 40x40
+Button "You" @(120,820) 40x40
+Button "Contribute" @(200,820) 40x40

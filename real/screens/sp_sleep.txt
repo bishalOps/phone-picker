@@ -1,0 +1,8 @@
+NavigationBar "Stop audio in" @(201,130) 370x44
+Button "5 minutes" @(201,174) 370x44
+Button "10 minutes" @(201,218) 370x44
+Button "15 minutes" @(201,262) 370x44
+Button "30 minutes" @(201,306) 370x44
+Button "45 minutes" @(201,350) 370x44
+Button "1 hour" @(201,394) 370x44
+Button "End of track" @(201,438) 370x44

@@ -22,8 +22,8 @@ from picker.score import load, score  # noqa: E402
 from picker.screen import Element, background, choices, parse  # noqa: E402
 from picker.where import where  # noqa: E402
 
-SAMPLE, FRESH, THIRD, FOURTH, FIFTH = (ROOT / s for s in ("sample", "fresh", "third", "fourth", "fifth"))
-SETS = (SAMPLE, FRESH, THIRD, FOURTH, FIFTH)
+SAMPLE, FRESH, THIRD, FOURTH, FIFTH, REAL, TOP = (ROOT / s for s in ("sample", "fresh", "third", "fourth", "fifth", "real", "top"))
+SETS = (SAMPLE, FRESH, THIRD, FOURTH, FIFTH, REAL, TOP)
 FAKE = [sys.executable, str(ROOT / "tests" / "fake_phone.py")]
 
 
@@ -310,7 +310,7 @@ class WithServer(unittest.TestCase):
             code, out = self.run_cli("compare", "--model", "m", "--url", self.url, "--summary", f"{d}/s.md")
             summary = Path(d, "s.md").read_text()
         self.assertEqual(code, 0, out)
-        for row in ("sample | fixed | off | 1 of 42 (2%)", "fresh | fixed | off | 1 of 43 (2%)"):
+        for row in ("sample | fixed | off | off | 1 of 42 (2%)", "fresh | fixed | off | off | 1 of 43 (2%)"):
             self.assertIn(f"| m | {row} | 0 |", summary)
         said = [s["messages"][-1]["content"] for s in Server.seen]
         self.assertFalse(any("Where it lives" in s for s in said[:42]))

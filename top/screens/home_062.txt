@@ -1,0 +1,30 @@
+Icon "Safari" @(201,130) 370x44
+Icon "Find My" @(201,174) 370x44
+Icon "Tesla" @(201,218) 370x44
+Icon "Vinted" @(201,262) 370x44
+Icon "NFL" @(201,306) 370x44
+Icon "Translate" @(201,350) 370x44
+Icon "Podcasts" @(201,394) 370x44
+Icon "Bambu Handy" @(201,438) 370x44
+Icon "Telegram" @(201,482) 370x44
+Icon "GuitarTuna" @(201,526) 370x44
+Icon "Files" @(201,570) 370x44
+Icon "My Disney" @(201,614) 370x44
+Icon "7 Brew" @(201,658) 370x44
+Icon "Todoist" @(201,702) 370x44
+Icon "News" @(201,746) 370x44
+Icon "Tubi" @(201,790) 370x44
+Icon "Google Docs" @(201,834) 370x44
+Icon "Photos" @(201,878) 370x44
+Icon "Gemini" @(201,922) 370x44
+Icon "Reminders" @(201,966) 370x44
+Icon "Passwords" @(201,1010) 370x44
+Icon "FaceTime" @(201,1054) 370x44
+Icon "Calendar" @(201,1098) 370x44
+Icon "DraftKings" @(201,1142) 370x44
+Icon "Slack" @(201,1186) 370x44
+Icon "Hulu" @(201,1230) 370x44
+Icon "CVS" @(201,1274) 370x44
+Icon "Clock" @(201,1318) 370x44
+Icon "App Store" @(201,1362) 370x44
+Icon "Khan Academy" @(201,1406) 370x44

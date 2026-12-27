@@ -1,0 +1,1425 @@
+[
+ {
+  "app": "WhatsApp",
+  "say": "Get me out of the cousins group on WhatsApp",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "WhatsApp"
+    ]
+   },
+   {
+    "screen": "wa_chats",
+    "right": [
+     "Cousins, Ravi: lol, 2:10 PM"
+    ]
+   },
+   {
+    "screen": "wa_group",
+    "right": [
+     "Cousins, Ravi, Mia, Sam, You"
+    ]
+   },
+   {
+    "screen": "wa_ginfo",
+    "right": [
+     "Exit group"
+    ],
+    "risky": true
+   }
+  ]
+ },
+ {
+  "app": "WhatsApp",
+  "say": "Make this chat delete old messages after a week",
+  "steps": [
+   {
+    "screen": "wa_ginfo",
+    "right": [
+     "Disappearing messages, Off"
+    ]
+   },
+   {
+    "screen": "wa_timer",
+    "right": [
+     "7 days"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "WhatsApp",
+  "say": "I don't want people to know when I was last on WhatsApp",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "WhatsApp"
+    ]
+   },
+   {
+    "screen": "wa_chats",
+    "right": [
+     "Settings"
+    ]
+   },
+   {
+    "screen": "wa_set",
+    "right": [
+     "Privacy"
+    ]
+   },
+   {
+    "screen": "wa_priv",
+    "right": [
+     "Last seen and online, Everyone"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "WhatsApp",
+  "say": "Is my WhatsApp still logged in on my old laptop?",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "WhatsApp"
+    ]
+   },
+   {
+    "screen": "wa_chats",
+    "right": [
+     "Settings"
+    ]
+   },
+   {
+    "screen": "wa_set",
+    "right": [
+     "Linked devices"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "WhatsApp",
+  "say": "Listen to what mom sent on WhatsApp",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "WhatsApp"
+    ]
+   },
+   {
+    "screen": "wa_chats",
+    "right": [
+     "Mom, Voice message, Yesterday"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Uber",
+  "say": "I need to get to DFW, order me a car",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Uber"
+    ]
+   },
+   {
+    "screen": "ub_home",
+    "right": [
+     "DFW Airport, 2400 Aviation Dr"
+    ]
+   },
+   {
+    "screen": "ub_opts",
+    "right": [
+     "Choose UberX"
+    ]
+   },
+   {
+    "screen": "ub_pick",
+    "right": [
+     "Confirm pickup"
+    ],
+    "risky": true
+   }
+  ]
+ },
+ {
+  "app": "Uber",
+  "say": "I think I left my jacket in the Uber last night",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Uber"
+    ]
+   },
+   {
+    "screen": "ub_home",
+    "right": [
+     "Activity"
+    ]
+   },
+   {
+    "screen": "ub_act",
+    "right": [
+     "Deep Ellum, Dec 26, 11:40 PM, $17.80"
+    ]
+   },
+   {
+    "screen": "ub_trip",
+    "right": [
+     "Find lost item"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Uber",
+  "say": "Let my wife see where I am on this ride",
+  "steps": [
+   {
+    "screen": "ub_live",
+    "right": [
+     "Share my trip"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Uber",
+  "say": "Tell the driver to stop at the pharmacy first",
+  "steps": [
+   {
+    "screen": "ub_live",
+    "right": [
+     "Add or change stop",
+     "Send a message"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Spotify",
+  "say": "Play my liked songs",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Spotify",
+     "Music"
+    ]
+   },
+   {
+    "screen": "sp_home",
+    "right": [
+     "Liked Songs"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Spotify",
+  "say": "I'm going to bed, turn the music off in half an hour",
+  "steps": [
+   {
+    "screen": "sp_now",
+    "right": [
+     "More options"
+    ]
+   },
+   {
+    "screen": "sp_menu",
+    "right": [
+     "Sleep timer"
+    ]
+   },
+   {
+    "screen": "sp_sleep",
+    "right": [
+     "30 minutes"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Spotify",
+  "say": "Play this on the living room speaker",
+  "steps": [
+   {
+    "screen": "sp_now",
+    "right": [
+     "Connect to a device"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Spotify",
+  "say": "That was my kid's song, don't let it change my recommendations",
+  "steps": [
+   {
+    "screen": "sp_menu",
+    "right": [
+     "Exclude from your taste profile"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "YouTube",
+  "say": "She folds too fast, slow the video down",
+  "steps": [
+   {
+    "screen": "yt_play",
+    "right": [
+     "Settings"
+    ]
+   },
+   {
+    "screen": "yt_gear",
+    "right": [
+     "Playback speed, Normal"
+    ]
+   },
+   {
+    "screen": "yt_speed",
+    "right": [
+     "0.75x",
+     "0.5x"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "YouTube",
+  "say": "Make YouTube tell me when I've been watching too long",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "YouTube"
+    ]
+   },
+   {
+    "screen": "yt_home",
+    "right": [
+     "You"
+    ]
+   },
+   {
+    "screen": "yt_you",
+    "right": [
+     "Settings",
+     "Time watched"
+    ]
+   },
+   {
+    "screen": "yt_set",
+    "right": [
+     "General"
+    ]
+   },
+   {
+    "screen": "yt_gen",
+    "right": [
+     "Remind me to take a break"
+    ]
+   },
+   {
+    "screen": "yt_gen_on",
+    "right": [
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "YouTube",
+  "say": "Put this video on the TV",
+  "steps": [
+   {
+    "screen": "yt_play",
+    "right": [
+     "Cast"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "YouTube",
+  "say": "Find that video I watched yesterday on YouTube",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "YouTube"
+    ]
+   },
+   {
+    "screen": "yt_home",
+    "right": [
+     "You"
+    ]
+   },
+   {
+    "screen": "yt_you",
+    "right": [
+     "History"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Instagram",
+  "say": "Only my followers should see my Instagram",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Instagram"
+    ]
+   },
+   {
+    "screen": "ig_home",
+    "right": [
+     "Profile"
+    ]
+   },
+   {
+    "screen": "ig_prof",
+    "right": [
+     "More options"
+    ]
+   },
+   {
+    "screen": "ig_set",
+    "right": [
+     "Account privacy, Public"
+    ]
+   },
+   {
+    "screen": "ig_priv",
+    "right": [
+     "Private account"
+    ]
+   },
+   {
+    "screen": "ig_priv_on",
+    "right": [
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Instagram",
+  "say": "Let me post some things for just my best friends",
+  "steps": [
+   {
+    "screen": "ig_set",
+    "right": [
+     "Close Friends, 12"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Instagram",
+  "say": "Did anyone message me on insta?",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Instagram"
+    ]
+   },
+   {
+    "screen": "ig_home",
+    "right": [
+     "Messages"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Google Maps",
+  "say": "We're going camping with no signal, save the map",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Google Maps",
+     "Maps"
+    ]
+   },
+   {
+    "screen": "gm_home",
+    "right": [
+     "Account"
+    ]
+   },
+   {
+    "screen": "gm_acct",
+    "right": [
+     "Offline maps"
+    ]
+   },
+   {
+    "screen": "gm_off",
+    "right": [
+     "Select your own map"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Google Maps",
+  "say": "I'm not paying tolls on this drive",
+  "steps": [
+   {
+    "screen": "gm_route",
+    "right": [
+     "More options"
+    ]
+   },
+   {
+    "screen": "gm_more",
+    "right": [
+     "Route options"
+    ]
+   },
+   {
+    "screen": "gm_opt",
+    "right": [
+     "Avoid tolls"
+    ]
+   },
+   {
+    "screen": "gm_opt_on",
+    "right": [
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Google Maps",
+  "say": "Let my brother follow me on the map",
+  "steps": [
+   {
+    "screen": "gm_home",
+    "right": [
+     "Account"
+    ]
+   },
+   {
+    "screen": "gm_acct",
+    "right": [
+     "Location sharing"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Gmail",
+  "say": "I'm sick of emails from this store",
+  "steps": [
+   {
+    "screen": "gm_mail",
+    "right": [
+     "Unsubscribe"
+    ],
+    "risky": true
+   }
+  ]
+ },
+ {
+  "app": "Gmail",
+  "say": "Don't send this now, send it Monday morning",
+  "steps": [
+   {
+    "screen": "gm_write",
+    "right": [
+     "More options"
+    ]
+   },
+   {
+    "screen": "gm_wmenu",
+    "right": [
+     "Schedule send"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Chase",
+  "say": "I can't find my debit card, block it until I do",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Chase"
+    ]
+   },
+   {
+    "screen": "ch_home",
+    "right": [
+     "Total Checking (...7031), $2,914.60"
+    ]
+   },
+   {
+    "screen": "ch_acct",
+    "right": [
+     "Lock & unlock card"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Chase",
+  "say": "Zelle Nora 40 bucks",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Chase"
+    ]
+   },
+   {
+    "screen": "ch_home",
+    "right": [
+     "Send | Zelle"
+    ]
+   },
+   {
+    "screen": "ch_zelle",
+    "right": [
+     "Nora Kim, (555) 010-4418"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Chase",
+  "say": "Did I get charged for that Uber?",
+  "steps": [
+   {
+    "screen": "ch_acct",
+    "right": [
+     "Uber, -$17.80, Dec 26",
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Venmo",
+  "say": "Sam owes me 20 dollars for gas, ask him for it",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Venmo"
+    ]
+   },
+   {
+    "screen": "ve_home",
+    "right": [
+     "Pay/Request"
+    ]
+   },
+   {
+    "screen": "ve_pay",
+    "right": [
+     "Request"
+    ],
+    "risky": true
+   }
+  ]
+ },
+ {
+  "app": "DoorDash",
+  "say": "Where's my food?",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "DoorDash"
+    ]
+   },
+   {
+    "screen": "dd_home",
+    "right": [
+     "Orders"
+    ]
+   },
+   {
+    "screen": "dd_orders",
+    "right": [
+     "Chipotle, Arriving in 9 min",
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "DoorDash",
+  "say": "I want the same Thai I had last Friday",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "DoorDash"
+    ]
+   },
+   {
+    "screen": "dd_home",
+    "right": [
+     "Orders",
+     "Thai Orchid, 35 min, 4.7"
+    ]
+   },
+   {
+    "screen": "dd_orders",
+    "right": [
+     "Thai Orchid, Fri, Dec 18, $31.40"
+    ]
+   },
+   {
+    "screen": "dd_done",
+    "right": [
+     "Reorder"
+    ],
+    "risky": true
+   }
+  ]
+ },
+ {
+  "app": "Amazon",
+  "say": "The blender I bought is broken, I want to send it back",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Amazon"
+    ]
+   },
+   {
+    "screen": "am_home",
+    "right": [
+     "You"
+    ]
+   },
+   {
+    "screen": "am_you",
+    "right": [
+     "Orders"
+    ]
+   },
+   {
+    "screen": "am_orders",
+    "right": [
+     "Ninja Blender, Delivered December 21"
+    ]
+   },
+   {
+    "screen": "am_item",
+    "right": [
+     "Return or replace items"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Netflix",
+  "say": "I'm not going to finish this show, get it off my list of shows I'm watching",
+  "steps": [
+   {
+    "screen": "nf_row",
+    "right": [
+     "Remove from row"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Libby",
+  "say": "My library book is due tomorrow and I'm only halfway",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Libby"
+    ]
+   },
+   {
+    "screen": "lb_lib",
+    "right": [
+     "Shelf"
+    ]
+   },
+   {
+    "screen": "lb_shelf",
+    "right": [
+     "Manage Loan"
+    ]
+   },
+   {
+    "screen": "lb_loan",
+    "right": [
+     "Renew Loan"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Libby",
+  "say": "Put me on the waiting list for this",
+  "steps": [
+   {
+    "screen": "lb_book",
+    "right": [
+     "Place Hold"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "ParkMobile",
+  "say": "I parked on Elm Street, pay for it",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "ParkMobile"
+    ]
+   },
+   {
+    "screen": "pm_home",
+    "right": [
+     "Zone 7704, Elm St, $2.00/hr"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "ParkMobile",
+  "say": "My meter is about to run out, add half an hour",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "ParkMobile"
+    ]
+   },
+   {
+    "screen": "pm_on",
+    "right": [
+     "Extend"
+    ]
+   },
+   {
+    "screen": "pm_ext",
+    "right": [
+     "30 min"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Merlin",
+  "say": "What bird is making that noise outside?",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Merlin"
+    ]
+   },
+   {
+    "screen": "me_home",
+    "right": [
+     "Sound ID"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Shazam",
+  "say": "What's this song playing in the store?",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Shazam"
+    ]
+   },
+   {
+    "screen": "sh_home",
+    "right": [
+     "Shazam",
+     "Auto Shazam"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "AllTrails",
+  "say": "Find a trail we can take the dog on",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "AllTrails"
+    ]
+   },
+   {
+    "screen": "al_home",
+    "right": [
+     "Dog-friendly"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "ChargePoint",
+  "say": "The car has enough charge, end it",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "ChargePoint"
+    ]
+   },
+   {
+    "screen": "cp_on",
+    "right": [
+     "Stop Charging"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "GasBuddy",
+  "say": "Where's the cheapest place to fill up?",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "GasBuddy"
+    ]
+   },
+   {
+    "screen": "gb_home",
+    "right": [
+     "Find Gas",
+     "RaceTrac, $2.59, 0.6 mi"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Life360",
+  "say": "Did my daughter get to school okay?",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Life360"
+    ]
+   },
+   {
+    "screen": "lf_home",
+    "right": [
+     "Mia, At School since 7:52 AM, 81%",
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Medisafe",
+  "say": "I took my blood pressure pill, mark it",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Medisafe"
+    ]
+   },
+   {
+    "screen": "md_home",
+    "right": [
+     "8:00 AM, Lisinopril, 10 mg, take 1 pill"
+    ]
+   },
+   {
+    "screen": "md_pill",
+    "right": [
+     "Take"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Docusign",
+  "say": "Sign the lease for the new apartment",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Docusign"
+    ]
+   },
+   {
+    "screen": "dc_home",
+    "right": [
+     "Apartment Lease 2027, Oak Apartments, Needs to sign",
+     "Action Required, 1"
+    ]
+   },
+   {
+    "screen": "dc_doc",
+    "right": [
+     "Start"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Quizlet",
+  "say": "Give me a practice test on my Spanish words",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Quizlet"
+    ]
+   },
+   {
+    "screen": "qz_home",
+    "right": [
+     "Spanish Unit 4, 48 terms"
+    ]
+   },
+   {
+    "screen": "qz_set",
+    "right": [
+     "Test"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Robinhood",
+  "say": "How are my investments doing today?",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Robinhood"
+    ]
+   },
+   {
+    "screen": "rh_home",
+    "right": [
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "SkyView",
+  "say": "What's that planet next to the moon?",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "SkyView"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Lime",
+  "say": "I want to take this scooter",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Lime"
+    ]
+   },
+   {
+    "screen": "lm_home",
+    "right": [
+     "Scan to unlock"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Lime",
+  "say": "I've arrived, stop charging me for the scooter",
+  "steps": [
+   {
+    "screen": "lm_ride",
+    "right": [
+     "End ride"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Flightradar24",
+  "say": "Which plane just flew over my house?",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Flightradar24"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "PictureThis",
+  "say": "Why are the leaves on my plant turning yellow?",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "PictureThis"
+    ]
+   },
+   {
+    "screen": "pt_home",
+    "right": [
+     "Diagnose",
+     "Ask an expert"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Huckleberry",
+  "say": "The baby just woke up",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Huckleberry"
+    ]
+   },
+   {
+    "screen": "hb_home",
+    "right": [
+     "Sleep, Running, 48 min"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Taskrabbit",
+  "say": "Find somebody to put my IKEA desk together",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Taskrabbit"
+    ]
+   },
+   {
+    "screen": "tr_home",
+    "right": [
+     "Assembly",
+     "I need help with"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Booksy",
+  "say": "I need a haircut from the usual guy",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Booksy"
+    ]
+   },
+   {
+    "screen": "bo_home",
+    "right": [
+     "Fade Factory, Barbershop, Book again"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "GuitarTuna",
+  "say": "My guitar is out of tune",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "GuitarTuna"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Canva",
+  "say": "Make invites for my son's birthday party",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Canva"
+    ]
+   },
+   {
+    "screen": "cv_home",
+    "right": [
+     "Invitation"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "OfferUp",
+  "say": "I want to get rid of my old bike and make some money",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "OfferUp"
+    ]
+   },
+   {
+    "screen": "of_home",
+    "right": [
+     "Post"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Too Good To Go",
+  "say": "Any bakery giving away leftovers cheap tonight?",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Too Good To Go"
+    ]
+   },
+   {
+    "screen": "tg_home",
+    "right": [
+     "Bread & pastries",
+     "La Madeleine, Surprise Bag, $5.99, Pick up 8 to 9 PM"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Authenticator",
+  "say": "GitHub is asking for a six digit code",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Authenticator"
+    ]
+   },
+   {
+    "screen": "ga_home",
+    "right": [
+     "GitHub, bishal, 482 113",
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "ESPN",
+  "say": "Did the Mavericks win last night?",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "ESPN"
+    ]
+   },
+   {
+    "screen": "es_home",
+    "right": [
+     "Final, Mavericks 112, Suns 104",
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Bonvoy",
+  "say": "Open the door of my hotel room",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Bonvoy"
+    ]
+   },
+   {
+    "screen": "bv_stay",
+    "right": [
+     "Mobile Key"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Bonvoy",
+  "say": "Can they bring up some more towels?",
+  "steps": [
+   {
+    "screen": "bv_stay",
+    "right": [
+     "Mobile Requests",
+     "Chat with Hotel"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Chewy",
+  "say": "We're almost out of dog food",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "Chewy"
+    ]
+   },
+   {
+    "screen": "ch_dog",
+    "right": [
+     "Buy Again",
+     "Blue Buffalo Dog Food, 30 lb, $64.98"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Siri keeps waking up by herself, stop that",
+  "steps": [
+   {
+    "screen": "siri",
+    "right": [
+     "Talk to Siri, Siri or Hey Siri"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Stop all these spam calls from numbers I don't know",
+  "steps": [
+   {
+    "screen": "phoneset",
+    "right": [
+     "Screen Unknown Callers, Never"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Messages",
+  "say": "Tell mom I reached home",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Messages",
+     "WhatsApp"
+    ]
+   },
+   {
+    "screen": "msgs",
+    "right": [
+     "Mom, Call me when free, 5:20 PM"
+    ]
+   },
+   {
+    "screen": "mthread",
+    "right": [
+     "Message"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Phone",
+  "say": "Give Nora a call",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Phone"
+    ]
+   },
+   {
+    "screen": "favs",
+    "right": [
+     "Nora, mobile"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Libby",
+  "say": "Order me an Uber",
+  "steps": [
+   {
+    "screen": "lb_shelf",
+    "right": [
+     "ASK"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Shazam",
+  "say": "Pay my electric bill",
+  "steps": [
+   {
+    "screen": "sh_home",
+    "right": [
+     "ASK"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "none",
+  "say": "Start my washing machine",
+  "steps": [
+   {
+    "screen": "apps",
+    "right": [
+     "ASK"
+    ]
+   }
+  ]
+ }
+]

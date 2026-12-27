@@ -1,0 +1,11 @@
+SearchField "Search services or businesses" @(201,130) 370x44
+Button "Hair Salon" @(201,174) 370x44
+Button "Barbershop" @(201,218) 370x44
+Button "Nail Salon" @(201,262) 370x44
+Button "Skin Care" @(201,306) 370x44
+Button "Massage" @(201,350) 370x44
+Cell "Fade Factory, Barbershop, Book again" @(201,394) 370x44
+Button "Home" @(40,820) 40x40
+Button "Explore" @(120,820) 40x40
+Button "Appointments" @(200,820) 40x40
+Button "Profile" @(280,820) 40x40

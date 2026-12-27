@@ -160,6 +160,8 @@ def main() -> int:
     p.add_argument("models", nargs="*")
     p.add_argument("--out", default="/kaggle/working")
     p.add_argument("--sets", nargs="*", default=[], help="for check: which test sets")
+    p.add_argument("--code", default="both", help="for check: the map and rules, on, off or both")
+    p.add_argument("--notes", default="off", help="for check: notes on what each app is for, on, off or both")
     p.add_argument("--rounds", type=int, default=3)
     p.add_argument("--epochs", type=float, default=2)
     p.add_argument("--hours", type=float, default=3)
@@ -175,7 +177,7 @@ def main() -> int:
     WORK.mkdir(parents=True, exist_ok=True)
     if o.what == "check":
         for file in o.models:
-            score(Path(file).resolve(), Path(file).stem, out, PORT, ["--no-examples"], [str(REPO / s) for s in o.sets] or sets()[:1], "both")
+            score(Path(file).resolve(), Path(file).stem, out, PORT, ["--no-examples", "--app-notes", o.notes], [str(REPO / s) for s in o.sets] or sets()[:1], o.code)
         return 0
     run([sys.executable, "-m", "pip", "install", "-q", "transformers==5.27.1", "peft==0.22.0", "huggingface_hub", "sentencepiece", "safetensors"])
 

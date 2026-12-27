@@ -1,0 +1,11 @@
+SearchField "Search" @(201,130) 370x44
+Button "Buy Again" @(201,174) 370x44
+Button "Autoship" @(201,218) 370x44
+Button "Deals" @(201,262) 370x44
+Button "Pharmacy" @(201,306) 370x44
+Button "Connect with a Vet" @(201,350) 370x44
+Cell "Blue Buffalo Dog Food, 30 lb, $64.98" @(201,394) 370x44
+Button "Home" @(40,820) 40x40
+Button "Shop" @(120,820) 40x40
+Button "Orders" @(200,820) 40x40
+Button "Account" @(280,820) 40x40

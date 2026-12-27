@@ -1,0 +1,16 @@
+Cell "Deliver now, 1200 Main St" @(201,130) 370x44
+Button "Notifications" @(330,80) 40x40
+Button "Cart" @(372,80) 40x40
+SearchField "Search DoorDash" @(201,174) 370x44
+Button "Grocery" @(201,218) 370x44
+Button "Pizza" @(201,262) 370x44
+Button "Thai" @(201,306) 370x44
+Button "Indian" @(201,350) 370x44
+Button "Deals" @(201,394) 370x44
+Cell "Chipotle, 25 min, $0 delivery fee" @(201,438) 370x44
+Cell "Thai Orchid, 35 min, 4.7" @(201,482) 370x44
+Button "Home" @(40,820) 40x40
+Button "Grocery" @(120,820) 40x40
+Button "Retail" @(200,820) 40x40
+Button "Orders" @(280,820) 40x40
+Button "Account" @(360,820) 40x40

@@ -1,0 +1,30 @@
+Icon "My Verizon" @(201,130) 370x44
+Icon "Robinhood" @(201,174) 370x44
+Icon "Stocks" @(201,218) 370x44
+Icon "IKEA" @(201,262) 370x44
+Icon "Calculator" @(201,306) 370x44
+Icon "Fidelity" @(201,350) 370x44
+Icon "Snapchat" @(201,394) 370x44
+Icon "Instacart" @(201,438) 370x44
+Icon "Fly Delta" @(201,482) 370x44
+Icon "WhatsApp" @(201,526) 370x44
+Icon "Photos" @(201,570) 370x44
+Icon "Passwords" @(201,614) 370x44
+Icon "Music" @(201,658) 370x44
+Icon "SpotHero" @(201,702) 370x44
+Icon "Threads" @(201,746) 370x44
+Icon "X" @(201,790) 370x44
+Icon "Rocket Money" @(201,834) 370x44
+Icon "Books" @(201,878) 370x44
+Icon "Uber Driver" @(201,922) 370x44
+Icon "News" @(201,966) 370x44
+Icon "Health" @(201,1010) 370x44
+Icon "Files" @(201,1054) 370x44
+Icon "Wallet" @(201,1098) 370x44
+Icon "ParkMobile" @(201,1142) 370x44
+Icon "Messages" @(201,1186) 370x44
+Icon "TV" @(201,1230) 370x44
+Icon "Goodreads" @(201,1274) 370x44
+Icon "Chrome" @(201,1318) 370x44
+Icon "Aetna Health" @(201,1362) 370x44
+Icon "Home" @(201,1406) 370x44

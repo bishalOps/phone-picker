@@ -1,0 +1,10 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Total Checking (...7031)" @(201,130) 370x44
+StaticText "$2,914.60 available" @(201,174) 370x44
+Button "Transfer money" @(201,218) 370x44
+Button "Statements & documents" @(201,262) 370x44
+Button "Lock & unlock card" @(201,306) 370x44
+Button "Show routing & account numbers" @(201,350) 370x44
+Button "Replace a lost or damaged card" @(201,394) 370x44
+Cell "Kroger, -$64.18, Dec 26" @(201,438) 370x44
+Cell "Uber, -$17.80, Dec 26" @(201,482) 370x44

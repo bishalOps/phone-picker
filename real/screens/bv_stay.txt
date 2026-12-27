@@ -1,0 +1,10 @@
+NavigationBar "My Trips" @(201,130) 370x44
+StaticText "Courtyard Austin Downtown, Room 814" @(201,174) 370x44
+Button "Mobile Key" @(201,218) 370x44
+Button "Mobile Requests" @(201,262) 370x44
+Button "Chat with Hotel" @(201,306) 370x44
+Button "View Bill" @(201,350) 370x44
+Button "Check Out" @(201,394) 370x44
+Button "Book" @(40,820) 40x40
+Button "Trips" @(120,820) 40x40
+Button "Account" @(200,820) 40x40

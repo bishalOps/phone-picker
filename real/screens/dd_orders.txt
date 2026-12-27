@@ -1,0 +1,11 @@
+NavigationBar "Orders" @(201,130) 370x44
+StaticText "In progress" @(201,174) 370x44
+Cell "Chipotle, Arriving in 9 min" @(201,218) 370x44
+StaticText "Completed" @(201,262) 370x44
+Cell "Thai Orchid, Fri, Dec 18, $31.40" @(201,306) 370x44
+Cell "Taco Bell, Sat, Dec 12, $14.05" @(201,350) 370x44
+Button "Home" @(40,820) 40x40
+Button "Grocery" @(120,820) 40x40
+Button "Retail" @(200,820) 40x40
+Button "Orders" @(280,820) 40x40
+Button "Account" @(360,820) 40x40

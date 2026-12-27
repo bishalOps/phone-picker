@@ -1,0 +1,13 @@
+Button "alexdoe" @(201,130) 370x44
+Button "New post" @(330,80) 40x40
+Button "More options" @(372,80) 40x40
+Cell "84 posts" @(201,174) 370x44
+Cell "312 followers" @(201,218) 370x44
+Cell "280 following" @(201,262) 370x44
+Button "Edit profile" @(201,306) 370x44
+Button "Share profile" @(201,350) 370x44
+Button "Home" @(40,820) 40x40
+Button "Reels" @(120,820) 40x40
+Button "Messages" @(200,820) 40x40
+Button "Search" @(280,820) 40x40
+Button "Profile" @(360,820) 40x40

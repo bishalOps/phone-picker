@@ -1,0 +1,30 @@
+Icon "Messages" @(201,130) 370x44
+Icon "Coinbase" @(201,174) 370x44
+Icon "Passwords" @(201,218) 370x44
+Icon "Contacts" @(201,262) 370x44
+Icon "Ring" @(201,306) 370x44
+Icon "Translate" @(201,350) 370x44
+Icon "Camera" @(201,394) 370x44
+Icon "Booksy" @(201,438) 370x44
+Icon "Bonvoy" @(201,482) 370x44
+Icon "Gemini" @(201,526) 370x44
+Icon "Roku" @(201,570) 370x44
+Icon "Twitch" @(201,614) 370x44
+Icon "Facebook" @(201,658) 370x44
+Icon "Amazon" @(201,702) 370x44
+Icon "Notes" @(201,746) 370x44
+Icon "LG ThinQ" @(201,790) 370x44
+Icon "Phone" @(201,834) 370x44
+Icon "Notion" @(201,878) 370x44
+Icon "Find My" @(201,922) 370x44
+Icon "Clock" @(201,966) 370x44
+Icon "Aura" @(201,1010) 370x44
+Icon "TV" @(201,1054) 370x44
+Icon "Google Docs" @(201,1098) 370x44
+Icon "CLEAR" @(201,1142) 370x44
+Icon "FaceTime" @(201,1186) 370x44
+Icon "GoodRx" @(201,1230) 370x44
+Icon "Mail" @(201,1274) 370x44
+Icon "News" @(201,1318) 370x44
+Icon "Shop" @(201,1362) 370x44
+Icon "Fidelity" @(201,1406) 370x44

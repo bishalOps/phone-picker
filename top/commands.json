@@ -1,0 +1,3408 @@
+[
+ {
+  "app": "Kalshi",
+  "kind": "Finance (App Store chart)",
+  "say": "Put ten dollars on the Cowboys winning tonight",
+  "steps": [
+   {
+    "screen": "home_000",
+    "right": [
+     "Kalshi"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Cash App",
+  "kind": "Finance (App Store chart)",
+  "say": "Send my cousin fifty bucks",
+  "steps": [
+   {
+    "screen": "home_001",
+    "right": [
+     "Cash App"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Capital One",
+  "kind": "Finance (App Store chart)",
+  "say": "How much do I owe on my Capital One card?",
+  "steps": [
+   {
+    "screen": "home_002",
+    "right": [
+     "Capital One"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "PayPal",
+  "kind": "Finance (App Store chart)",
+  "say": "Pay the eBay seller with my PayPal",
+  "steps": [
+   {
+    "screen": "home_003",
+    "right": [
+     "PayPal"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Venmo",
+  "kind": "Finance (App Store chart)",
+  "say": "My roommate hasn't paid me back for pizza, ask him",
+  "steps": [
+   {
+    "screen": "home_004",
+    "right": [
+     "Venmo"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Klarna",
+  "kind": "Finance (App Store chart)",
+  "say": "When is my next payment for the couch I'm paying off in four parts?",
+  "steps": [
+   {
+    "screen": "home_005",
+    "right": [
+     "Klarna"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Rocket Money",
+  "kind": "Finance (App Store chart)",
+  "say": "Find subscriptions I forgot about",
+  "steps": [
+   {
+    "screen": "home_006",
+    "right": [
+     "Rocket Money"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "OnePay",
+  "kind": "Finance (App Store chart)",
+  "say": "Check my OnePay balance",
+  "steps": [
+   {
+    "screen": "home_007",
+    "right": [
+     "OnePay"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Chase",
+  "kind": "Finance (App Store chart)",
+  "say": "Did my paycheck land in Chase?",
+  "steps": [
+   {
+    "screen": "home_008",
+    "right": [
+     "Chase"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Chime",
+  "kind": "Finance (App Store chart)",
+  "say": "Put this check into my Chime account",
+  "steps": [
+   {
+    "screen": "home_009",
+    "right": [
+     "Chime"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Polymarket",
+  "kind": "Finance (App Store chart)",
+  "say": "What are the odds on the election right now?",
+  "steps": [
+   {
+    "screen": "home_010",
+    "right": [
+     "Polymarket"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Fidelity",
+  "kind": "Finance (App Store chart)",
+  "say": "How is my 401k doing?",
+  "steps": [
+   {
+    "screen": "home_011",
+    "right": [
+     "Fidelity"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "EveryDollar",
+  "kind": "Finance (App Store chart)",
+  "say": "Add the grocery run to my budget",
+  "steps": [
+   {
+    "screen": "home_012",
+    "right": [
+     "EveryDollar"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Progressive",
+  "kind": "Finance (App Store chart)",
+  "say": "Show my car insurance card",
+  "steps": [
+   {
+    "screen": "home_013",
+    "right": [
+     "Progressive"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Robinhood",
+  "kind": "Finance (App Store chart)",
+  "say": "Buy a share of Apple",
+  "steps": [
+   {
+    "screen": "home_014",
+    "right": [
+     "Robinhood"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Credit Karma",
+  "kind": "Finance (App Store chart)",
+  "say": "What's my credit score?",
+  "steps": [
+   {
+    "screen": "home_015",
+    "right": [
+     "Credit Karma"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "SoFi",
+  "kind": "Finance (App Store chart)",
+  "say": "Check my SoFi savings",
+  "steps": [
+   {
+    "screen": "home_016",
+    "right": [
+     "SoFi"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Dave",
+  "kind": "Finance (App Store chart)",
+  "say": "I need a small advance until payday",
+  "steps": [
+   {
+    "screen": "home_017",
+    "right": [
+     "Dave"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Citi",
+  "kind": "Finance (App Store chart)",
+  "say": "Pay off my Citi card",
+  "steps": [
+   {
+    "screen": "home_018",
+    "right": [
+     "Citi"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Wells Fargo",
+  "kind": "Finance (App Store chart)",
+  "say": "Find a Wells Fargo ATM",
+  "steps": [
+   {
+    "screen": "home_019",
+    "right": [
+     "Wells Fargo"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Coinbase",
+  "kind": "Finance (App Store chart)",
+  "say": "How much is my bitcoin worth?",
+  "steps": [
+   {
+    "screen": "home_020",
+    "right": [
+     "Coinbase"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "TurboTax",
+  "kind": "Finance (App Store chart)",
+  "say": "Start on my taxes",
+  "steps": [
+   {
+    "screen": "home_021",
+    "right": [
+     "TurboTax"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "DoorDash",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "Get some dinner delivered",
+  "steps": [
+   {
+    "screen": "home_022",
+    "right": [
+     "DoorDash"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "McDonald's",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "Two Big Macs and fries for pickup",
+  "steps": [
+   {
+    "screen": "home_023",
+    "right": [
+     "McDonald's"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "7 Brew",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "Order ahead at 7 Brew",
+  "steps": [
+   {
+    "screen": "home_024",
+    "right": [
+     "7 Brew"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Starbucks",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "Get me a caramel macchiato",
+  "steps": [
+   {
+    "screen": "home_025",
+    "right": [
+     "Starbucks"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Instacart",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "Have groceries brought to the house",
+  "steps": [
+   {
+    "screen": "home_026",
+    "right": [
+     "Instacart"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Taco Bell",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "I want a Crunchwrap Supreme",
+  "steps": [
+   {
+    "screen": "home_027",
+    "right": [
+     "Taco Bell"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Chick-fil-A",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "Get a spicy chicken sandwich and waffle fries",
+  "steps": [
+   {
+    "screen": "home_028",
+    "right": [
+     "Chick-fil-A"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Uber Eats",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "Order some food to my place",
+  "steps": [
+   {
+    "screen": "home_029",
+    "right": [
+     "Uber Eats"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Domino's",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "Order a large pepperoni pizza",
+  "steps": [
+   {
+    "screen": "home_030",
+    "right": [
+     "Domino's"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Dutch Bros",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "Get a Dutch Bros drink",
+  "steps": [
+   {
+    "screen": "home_031",
+    "right": [
+     "Dutch Bros"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Wingstop",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "Twenty hot wings please",
+  "steps": [
+   {
+    "screen": "home_032",
+    "right": [
+     "Wingstop"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Chipotle",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "Get me a burrito bowl",
+  "steps": [
+   {
+    "screen": "home_033",
+    "right": [
+     "Chipotle"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Yelp",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "Is that new Thai place any good?",
+  "steps": [
+   {
+    "screen": "home_034",
+    "right": [
+     "Yelp"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "OpenTable",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "Get us a table for four on Saturday",
+  "steps": [
+   {
+    "screen": "home_035",
+    "right": [
+     "OpenTable"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Dunkin'",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "A dozen donuts to pick up",
+  "steps": [
+   {
+    "screen": "home_036",
+    "right": [
+     "Dunkin'"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Little Caesars",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "Order a Hot-N-Ready",
+  "steps": [
+   {
+    "screen": "home_037",
+    "right": [
+     "Little Caesars"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Wendy's",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "I want a Baconator",
+  "steps": [
+   {
+    "screen": "home_038",
+    "right": [
+     "Wendy's"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "ReciMe",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "Find that lasagna recipe I saved",
+  "steps": [
+   {
+    "screen": "home_039",
+    "right": [
+     "ReciMe"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Too Good To Go",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "Any leftover bakery bags going cheap?",
+  "steps": [
+   {
+    "screen": "home_040",
+    "right": [
+     "Too Good To Go"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Panda Express",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "Get some orange chicken",
+  "steps": [
+   {
+    "screen": "home_041",
+    "right": [
+     "Panda Express"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Pizza Hut",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "Order a stuffed crust pizza",
+  "steps": [
+   {
+    "screen": "home_042",
+    "right": [
+     "Pizza Hut"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Subway",
+  "kind": "Food & Drink (App Store chart)",
+  "say": "Make me a footlong turkey sub",
+  "steps": [
+   {
+    "screen": "home_043",
+    "right": [
+     "Subway"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Uber",
+  "kind": "Travel (App Store chart)",
+  "say": "I need a ride home",
+  "steps": [
+   {
+    "screen": "home_044",
+    "right": [
+     "Uber"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Waymo",
+  "kind": "Travel (App Store chart)",
+  "say": "Call one of those cars with no driver",
+  "steps": [
+   {
+    "screen": "home_045",
+    "right": [
+     "Waymo"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Lyft",
+  "kind": "Travel (App Store chart)",
+  "say": "Get me a car to the office",
+  "steps": [
+   {
+    "screen": "home_046",
+    "right": [
+     "Lyft"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Airbnb",
+  "kind": "Travel (App Store chart)",
+  "say": "Find a cabin for the weekend",
+  "steps": [
+   {
+    "screen": "home_047",
+    "right": [
+     "Airbnb"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "American",
+  "kind": "Travel (App Store chart)",
+  "say": "Check me in for my American flight",
+  "steps": [
+   {
+    "screen": "home_048",
+    "right": [
+     "American"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Southwest",
+  "kind": "Travel (App Store chart)",
+  "say": "Change my Southwest seat",
+  "steps": [
+   {
+    "screen": "home_049",
+    "right": [
+     "Southwest"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "United",
+  "kind": "Travel (App Store chart)",
+  "say": "Is my United flight on time?",
+  "steps": [
+   {
+    "screen": "home_050",
+    "right": [
+     "United"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Fly Delta",
+  "kind": "Travel (App Store chart)",
+  "say": "Show my Delta boarding pass",
+  "steps": [
+   {
+    "screen": "home_051",
+    "right": [
+     "Fly Delta"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Expedia",
+  "kind": "Travel (App Store chart)",
+  "say": "Find a flight and hotel deal for Cancun",
+  "steps": [
+   {
+    "screen": "home_052",
+    "right": [
+     "Expedia"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Priority Pass",
+  "kind": "Travel (App Store chart)",
+  "say": "Is there a lounge I can use at this airport?",
+  "steps": [
+   {
+    "screen": "home_053",
+    "right": [
+     "Priority Pass"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Booking.com",
+  "kind": "Travel (App Store chart)",
+  "say": "Book a hotel in Rome",
+  "steps": [
+   {
+    "screen": "home_054",
+    "right": [
+     "Booking.com"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Amtrak",
+  "kind": "Travel (App Store chart)",
+  "say": "When does my train to New York leave?",
+  "steps": [
+   {
+    "screen": "home_055",
+    "right": [
+     "Amtrak"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Turo",
+  "kind": "Travel (App Store chart)",
+  "say": "Rent somebody's Jeep for the weekend",
+  "steps": [
+   {
+    "screen": "home_056",
+    "right": [
+     "Turo"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Hilton Honors",
+  "kind": "Travel (App Store chart)",
+  "say": "How many Hilton points do I have?",
+  "steps": [
+   {
+    "screen": "home_057",
+    "right": [
+     "Hilton Honors"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Google Earth",
+  "kind": "Travel (App Store chart)",
+  "say": "Fly over the Grand Canyon in 3D",
+  "steps": [
+   {
+    "screen": "home_058",
+    "right": [
+     "Google Earth"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Bonvoy",
+  "kind": "Travel (App Store chart)",
+  "say": "Unlock my Marriott room",
+  "steps": [
+   {
+    "screen": "home_059",
+    "right": [
+     "Bonvoy"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Flightradar24",
+  "kind": "Travel (App Store chart)",
+  "say": "What plane is that above me?",
+  "steps": [
+   {
+    "screen": "home_060",
+    "right": [
+     "Flightradar24"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "CLEAR",
+  "kind": "Travel (App Store chart)",
+  "say": "Get me through airport security faster",
+  "steps": [
+   {
+    "screen": "home_061",
+    "right": [
+     "CLEAR"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "My Disney",
+  "kind": "Travel (App Store chart)",
+  "say": "How long is the wait for Space Mountain?",
+  "steps": [
+   {
+    "screen": "home_062",
+    "right": [
+     "My Disney"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Planet Fitness",
+  "kind": "Health & Fitness (App Store chart)",
+  "say": "Pull up my gym barcode",
+  "steps": [
+   {
+    "screen": "home_063",
+    "right": [
+     "Planet Fitness"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Oura",
+  "kind": "Health & Fitness (App Store chart)",
+  "say": "What does my ring say about my sleep?",
+  "steps": [
+   {
+    "screen": "home_064",
+    "right": [
+     "Oura"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Flo",
+  "kind": "Health & Fitness (App Store chart)",
+  "say": "When is my next period due?",
+  "steps": [
+   {
+    "screen": "home_065",
+    "right": [
+     "Flo"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Aetna Health",
+  "kind": "Health & Fitness (App Store chart)",
+  "say": "Is this doctor covered by my health plan?",
+  "steps": [
+   {
+    "screen": "home_066",
+    "right": [
+     "Aetna Health"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Strava",
+  "kind": "Health & Fitness (App Store chart)",
+  "say": "Track my bike ride and share it with friends",
+  "steps": [
+   {
+    "screen": "home_067",
+    "right": [
+     "Strava"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Garmin Connect",
+  "kind": "Health & Fitness (App Store chart)",
+  "say": "Sync my Garmin watch",
+  "steps": [
+   {
+    "screen": "home_068",
+    "right": [
+     "Garmin Connect"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Cal AI",
+  "kind": "Health & Fitness (App Store chart)",
+  "say": "Take a picture of my lunch and count the calories",
+  "steps": [
+   {
+    "screen": "home_069",
+    "right": [
+     "Cal AI"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Sweatcoin",
+  "kind": "Health & Fitness (App Store chart)",
+  "say": "Turn my steps into coins",
+  "steps": [
+   {
+    "screen": "home_070",
+    "right": [
+     "Sweatcoin"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Yuka",
+  "kind": "Health & Fitness (App Store chart)",
+  "say": "Is this shampoo bad for you? Scan it",
+  "steps": [
+   {
+    "screen": "home_071",
+    "right": [
+     "Yuka"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Kaiser",
+  "kind": "Health & Fitness (App Store chart)",
+  "say": "Message my Kaiser doctor",
+  "steps": [
+   {
+    "screen": "home_072",
+    "right": [
+     "Kaiser"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "ClassPass",
+  "kind": "Health & Fitness (App Store chart)",
+  "say": "Find a pilates class tomorrow morning",
+  "steps": [
+   {
+    "screen": "home_073",
+    "right": [
+     "ClassPass"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "MyFitnessPal",
+  "kind": "Health & Fitness (App Store chart)",
+  "say": "Log the two eggs I had for breakfast",
+  "steps": [
+   {
+    "screen": "home_074",
+    "right": [
+     "MyFitnessPal"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Calm",
+  "kind": "Health & Fitness (App Store chart)",
+  "say": "Play me a bedtime story to fall asleep",
+  "steps": [
+   {
+    "screen": "home_075",
+    "right": [
+     "Calm"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Headspace",
+  "kind": "Health & Fitness (App Store chart)",
+  "say": "Do a five minute meditation",
+  "steps": [
+   {
+    "screen": "home_076",
+    "right": [
+     "Headspace"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "AllTrails",
+  "kind": "Health & Fitness (App Store chart)",
+  "say": "Find a waterfall hike near Austin",
+  "steps": [
+   {
+    "screen": "home_077",
+    "right": [
+     "AllTrails"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Peloton",
+  "kind": "Health & Fitness (App Store chart)",
+  "say": "Start a 20 minute spin workout",
+  "steps": [
+   {
+    "screen": "home_078",
+    "right": [
+     "Peloton"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "WhatsApp",
+  "kind": "Social Networking (App Store chart)",
+  "say": "Send a message to my family group in Nepal",
+  "steps": [
+   {
+    "screen": "home_079",
+    "right": [
+     "WhatsApp"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Threads",
+  "kind": "Social Networking (App Store chart)",
+  "say": "See what's new on Threads",
+  "steps": [
+   {
+    "screen": "home_080",
+    "right": [
+     "Threads"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Facebook",
+  "kind": "Social Networking (App Store chart)",
+  "say": "Whose birthday is it today?",
+  "steps": [
+   {
+    "screen": "home_081",
+    "right": [
+     "Facebook"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Telegram",
+  "kind": "Social Networking (App Store chart)",
+  "say": "Check my Telegram channels",
+  "steps": [
+   {
+    "screen": "home_082",
+    "right": [
+     "Telegram"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Life360",
+  "kind": "Social Networking (App Store chart)",
+  "say": "Is my son still at practice?",
+  "steps": [
+   {
+    "screen": "home_083",
+    "right": [
+     "Life360"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Discord",
+  "kind": "Social Networking (App Store chart)",
+  "say": "Hop in the voice channel with my gaming friends",
+  "steps": [
+   {
+    "screen": "home_084",
+    "right": [
+     "Discord"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Messenger",
+  "kind": "Social Networking (App Store chart)",
+  "say": "Reply to my Facebook message",
+  "steps": [
+   {
+    "screen": "home_085",
+    "right": [
+     "Messenger"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "TextNow",
+  "kind": "Social Networking (App Store chart)",
+  "say": "Text from my second phone number",
+  "steps": [
+   {
+    "screen": "home_086",
+    "right": [
+     "TextNow"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Signal",
+  "kind": "Social Networking (App Store chart)",
+  "say": "Send that privately on Signal",
+  "steps": [
+   {
+    "screen": "home_087",
+    "right": [
+     "Signal"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Google Meet",
+  "kind": "Social Networking (App Store chart)",
+  "say": "Join the Google Meet call",
+  "steps": [
+   {
+    "screen": "home_088",
+    "right": [
+     "Google Meet"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Letterboxd",
+  "kind": "Social Networking (App Store chart)",
+  "say": "Log the movie I just watched",
+  "steps": [
+   {
+    "screen": "home_089",
+    "right": [
+     "Letterboxd"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Locket",
+  "kind": "Social Networking (App Store chart)",
+  "say": "Send a pic to my best friend's home screen",
+  "steps": [
+   {
+    "screen": "home_090",
+    "right": [
+     "Locket"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "GroupMe",
+  "kind": "Social Networking (App Store chart)",
+  "say": "What did the softball team say in GroupMe?",
+  "steps": [
+   {
+    "screen": "home_091",
+    "right": [
+     "GroupMe"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Instagram",
+  "kind": "Social Networking (App Store chart)",
+  "say": "Post this to my story",
+  "steps": [
+   {
+    "screen": "home_092",
+    "right": [
+     "Instagram"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Snapchat",
+  "kind": "Social Networking (App Store chart)",
+  "say": "Don't let me lose my streak with Mia",
+  "steps": [
+   {
+    "screen": "home_093",
+    "right": [
+     "Snapchat"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "X",
+  "kind": "Social Networking (App Store chart)",
+  "say": "What are people tweeting about the game?",
+  "steps": [
+   {
+    "screen": "home_094",
+    "right": [
+     "X"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Reddit",
+  "kind": "Social Networking (App Store chart)",
+  "say": "Find a thread about fixing a dishwasher",
+  "steps": [
+   {
+    "screen": "home_095",
+    "right": [
+     "Reddit"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "LinkedIn",
+  "kind": "Social Networking (App Store chart)",
+  "say": "Has any recruiter messaged me?",
+  "steps": [
+   {
+    "screen": "home_096",
+    "right": [
+     "LinkedIn"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Nextdoor",
+  "kind": "Social Networking (App Store chart)",
+  "say": "Did any neighbors hear that loud bang?",
+  "steps": [
+   {
+    "screen": "home_097",
+    "right": [
+     "Nextdoor"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "ChatGPT",
+  "kind": "Productivity (App Store chart)",
+  "say": "Ask ChatGPT to plan my week",
+  "steps": [
+   {
+    "screen": "home_098",
+    "right": [
+     "ChatGPT"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Claude",
+  "kind": "Productivity (App Store chart)",
+  "say": "Ask Claude to explain this contract",
+  "steps": [
+   {
+    "screen": "home_099",
+    "right": [
+     "Claude"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Gemini",
+  "kind": "Productivity (App Store chart)",
+  "say": "Ask Gemini about black holes",
+  "steps": [
+   {
+    "screen": "home_100",
+    "right": [
+     "Gemini"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Gmail",
+  "kind": "Productivity (App Store chart)",
+  "say": "Did the school email me back?",
+  "steps": [
+   {
+    "screen": "home_101",
+    "right": [
+     "Gmail"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Authenticator",
+  "kind": "Productivity (App Store chart)",
+  "say": "Get my two factor code",
+  "steps": [
+   {
+    "screen": "home_102",
+    "right": [
+     "Authenticator"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Google Drive",
+  "kind": "Productivity (App Store chart)",
+  "say": "Open the shared folder from my professor",
+  "steps": [
+   {
+    "screen": "home_103",
+    "right": [
+     "Google Drive"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Outlook",
+  "kind": "Productivity (App Store chart)",
+  "say": "Check my Outlook inbox",
+  "steps": [
+   {
+    "screen": "home_104",
+    "right": [
+     "Outlook"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "HP",
+  "kind": "Productivity (App Store chart)",
+  "say": "Print this on my home printer",
+  "steps": [
+   {
+    "screen": "home_105",
+    "right": [
+     "HP"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Google Docs",
+  "kind": "Productivity (App Store chart)",
+  "say": "Keep writing my essay",
+  "steps": [
+   {
+    "screen": "home_106",
+    "right": [
+     "Google Docs"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Google Sheets",
+  "kind": "Productivity (App Store chart)",
+  "say": "Open my expenses spreadsheet",
+  "steps": [
+   {
+    "screen": "home_107",
+    "right": [
+     "Google Sheets"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Word",
+  "kind": "Productivity (App Store chart)",
+  "say": "Open my resume in Word",
+  "steps": [
+   {
+    "screen": "home_108",
+    "right": [
+     "Word"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Perplexity",
+  "kind": "Productivity (App Store chart)",
+  "say": "Look this up on Perplexity",
+  "steps": [
+   {
+    "screen": "home_109",
+    "right": [
+     "Perplexity"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Yahoo Mail",
+  "kind": "Productivity (App Store chart)",
+  "say": "Check my Yahoo mail",
+  "steps": [
+   {
+    "screen": "home_110",
+    "right": [
+     "Yahoo Mail"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Notion",
+  "kind": "Productivity (App Store chart)",
+  "say": "Open my project wiki",
+  "steps": [
+   {
+    "screen": "home_111",
+    "right": [
+     "Notion"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Todoist",
+  "kind": "Productivity (App Store chart)",
+  "say": "Add take out recycling to my to-do list",
+  "steps": [
+   {
+    "screen": "home_112",
+    "right": [
+     "Todoist"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Google Calendar",
+  "kind": "Productivity (App Store chart)",
+  "say": "Am I free Thursday afternoon?",
+  "steps": [
+   {
+    "screen": "home_113",
+    "right": [
+     "Google Calendar"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Dropbox",
+  "kind": "Productivity (App Store chart)",
+  "say": "Find the video I put in Dropbox",
+  "steps": [
+   {
+    "screen": "home_114",
+    "right": [
+     "Dropbox"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "TikTok",
+  "kind": "Entertainment (App Store chart)",
+  "say": "Show me some funny short videos",
+  "steps": [
+   {
+    "screen": "home_115",
+    "right": [
+     "TikTok"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Prime Video",
+  "kind": "Entertainment (App Store chart)",
+  "say": "Watch The Boys",
+  "steps": [
+   {
+    "screen": "home_116",
+    "right": [
+     "Prime Video"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "AMC Theatres",
+  "kind": "Entertainment (App Store chart)",
+  "say": "What's playing at AMC tonight?",
+  "steps": [
+   {
+    "screen": "home_117",
+    "right": [
+     "AMC Theatres"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Disney+",
+  "kind": "Entertainment (App Store chart)",
+  "say": "Put on Moana for the kids",
+  "steps": [
+   {
+    "screen": "home_118",
+    "right": [
+     "Disney+"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Netflix",
+  "kind": "Entertainment (App Store chart)",
+  "say": "Continue Stranger Things",
+  "steps": [
+   {
+    "screen": "home_119",
+    "right": [
+     "Netflix"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Ticketmaster",
+  "kind": "Entertainment (App Store chart)",
+  "say": "Find tickets for the Taylor Swift concert",
+  "steps": [
+   {
+    "screen": "home_120",
+    "right": [
+     "Ticketmaster"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Roku",
+  "kind": "Entertainment (App Store chart)",
+  "say": "I lost the TV remote, use my phone instead",
+  "steps": [
+   {
+    "screen": "home_121",
+    "right": [
+     "Roku"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Regal",
+  "kind": "Entertainment (App Store chart)",
+  "say": "Buy two movie tickets at Regal",
+  "steps": [
+   {
+    "screen": "home_122",
+    "right": [
+     "Regal"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Tubi",
+  "kind": "Entertainment (App Store chart)",
+  "say": "Watch something for free on Tubi",
+  "steps": [
+   {
+    "screen": "home_123",
+    "right": [
+     "Tubi"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Hulu",
+  "kind": "Entertainment (App Store chart)",
+  "say": "Watch the new episode of The Bear",
+  "steps": [
+   {
+    "screen": "home_124",
+    "right": [
+     "Hulu"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Max",
+  "kind": "Entertainment (App Store chart)",
+  "say": "Put on House of the Dragon",
+  "steps": [
+   {
+    "screen": "home_125",
+    "right": [
+     "Max"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "YouTube",
+  "kind": "Entertainment (App Store chart)",
+  "say": "Find a video on how to tie a tie",
+  "steps": [
+   {
+    "screen": "home_126",
+    "right": [
+     "YouTube"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Twitch",
+  "kind": "Entertainment (App Store chart)",
+  "say": "Is my favorite streamer live?",
+  "steps": [
+   {
+    "screen": "home_127",
+    "right": [
+     "Twitch"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Fandango",
+  "kind": "Entertainment (App Store chart)",
+  "say": "Find showtimes near me",
+  "steps": [
+   {
+    "screen": "home_128",
+    "right": [
+     "Fandango"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Pinterest",
+  "kind": "Lifestyle (App Store chart)",
+  "say": "Find ideas for a small balcony",
+  "steps": [
+   {
+    "screen": "home_129",
+    "right": [
+     "Pinterest"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "T-Life",
+  "kind": "Lifestyle (App Store chart)",
+  "say": "Pay my T-Mobile bill",
+  "steps": [
+   {
+    "screen": "home_130",
+    "right": [
+     "T-Life"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "SmartThings",
+  "kind": "Lifestyle (App Store chart)",
+  "say": "Is the washer done? It's a Samsung",
+  "steps": [
+   {
+    "screen": "home_131",
+    "right": [
+     "SmartThings"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Ring",
+  "kind": "Lifestyle (App Store chart)",
+  "say": "Who's at my front door?",
+  "steps": [
+   {
+    "screen": "home_132",
+    "right": [
+     "Ring"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Google Home",
+  "kind": "Lifestyle (App Store chart)",
+  "say": "Turn off all the lights",
+  "steps": [
+   {
+    "screen": "home_133",
+    "right": [
+     "Google Home"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Alexa",
+  "kind": "Lifestyle (App Store chart)",
+  "say": "Set up my new Echo",
+  "steps": [
+   {
+    "screen": "home_134",
+    "right": [
+     "Alexa"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Partiful",
+  "kind": "Lifestyle (App Store chart)",
+  "say": "Who's coming to my party?",
+  "steps": [
+   {
+    "screen": "home_135",
+    "right": [
+     "Partiful"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Tinder",
+  "kind": "Lifestyle (App Store chart)",
+  "say": "See my new matches",
+  "steps": [
+   {
+    "screen": "home_136",
+    "right": [
+     "Tinder"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Booksy",
+  "kind": "Lifestyle (App Store chart)",
+  "say": "Book my barber for Friday",
+  "steps": [
+   {
+    "screen": "home_137",
+    "right": [
+     "Booksy"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Hinge",
+  "kind": "Lifestyle (App Store chart)",
+  "say": "Did she answer me on Hinge?",
+  "steps": [
+   {
+    "screen": "home_138",
+    "right": [
+     "Hinge"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Zillow",
+  "kind": "Lifestyle (App Store chart)",
+  "say": "How much is the house across the street worth?",
+  "steps": [
+   {
+    "screen": "home_139",
+    "right": [
+     "Zillow"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "eufy",
+  "kind": "Lifestyle (App Store chart)",
+  "say": "Send the eufy robot to clean the kitchen",
+  "steps": [
+   {
+    "screen": "home_140",
+    "right": [
+     "eufy"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "LG ThinQ",
+  "kind": "Lifestyle (App Store chart)",
+  "say": "How long left on my LG dryer?",
+  "steps": [
+   {
+    "screen": "home_141",
+    "right": [
+     "LG ThinQ"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "myQ",
+  "kind": "Lifestyle (App Store chart)",
+  "say": "Did I leave the garage open?",
+  "steps": [
+   {
+    "screen": "home_142",
+    "right": [
+     "myQ"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Toyota",
+  "kind": "Lifestyle (App Store chart)",
+  "say": "Start my Toyota from here",
+  "steps": [
+   {
+    "screen": "home_143",
+    "right": [
+     "Toyota"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Tesla",
+  "kind": "Lifestyle (App Store chart)",
+  "say": "How much charge does my Tesla have?",
+  "steps": [
+   {
+    "screen": "home_144",
+    "right": [
+     "Tesla"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "FordPass",
+  "kind": "Lifestyle (App Store chart)",
+  "say": "Lock the F-150",
+  "steps": [
+   {
+    "screen": "home_145",
+    "right": [
+     "FordPass"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Google",
+  "kind": "Utilities (App Store chart)",
+  "say": "Google the nearest post office",
+  "steps": [
+   {
+    "screen": "home_146",
+    "right": [
+     "Google"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Chrome",
+  "kind": "Utilities (App Store chart)",
+  "say": "Open a new tab in Chrome",
+  "steps": [
+   {
+    "screen": "home_147",
+    "right": [
+     "Chrome"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Cleanup",
+  "kind": "Utilities (App Store chart)",
+  "say": "Get rid of my duplicate photos",
+  "steps": [
+   {
+    "screen": "home_148",
+    "right": [
+     "Cleanup"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "My Verizon",
+  "kind": "Utilities (App Store chart)",
+  "say": "How much data have we used on our Verizon plan?",
+  "steps": [
+   {
+    "screen": "home_149",
+    "right": [
+     "My Verizon"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "AT&T",
+  "kind": "Utilities (App Store chart)",
+  "say": "Upgrade my line at AT&T",
+  "steps": [
+   {
+    "screen": "home_150",
+    "right": [
+     "AT&T"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Apple Support",
+  "kind": "Utilities (App Store chart)",
+  "say": "My iPhone screen is cracked, book a repair with Apple",
+  "steps": [
+   {
+    "screen": "home_151",
+    "right": [
+     "Apple Support"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Govee",
+  "kind": "Utilities (App Store chart)",
+  "say": "Make the LED strip purple",
+  "steps": [
+   {
+    "screen": "home_152",
+    "right": [
+     "Govee"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Edge",
+  "kind": "Utilities (App Store chart)",
+  "say": "Open Microsoft Edge",
+  "steps": [
+   {
+    "screen": "home_153",
+    "right": [
+     "Edge"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Starlink",
+  "kind": "Utilities (App Store chart)",
+  "say": "Why is my satellite internet slow?",
+  "steps": [
+   {
+    "screen": "home_154",
+    "right": [
+     "Starlink"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Bambu Handy",
+  "kind": "Utilities (App Store chart)",
+  "say": "How far along is my 3D print?",
+  "steps": [
+   {
+    "screen": "home_155",
+    "right": [
+     "Bambu Handy"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Proton VPN",
+  "kind": "Utilities (App Store chart)",
+  "say": "Hide where I am online",
+  "steps": [
+   {
+    "screen": "home_156",
+    "right": [
+     "Proton VPN"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Blink",
+  "kind": "Utilities (App Store chart)",
+  "say": "Check my Blink cameras",
+  "steps": [
+   {
+    "screen": "home_157",
+    "right": [
+     "Blink"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Spectrum",
+  "kind": "Utilities (App Store chart)",
+  "say": "Pay the Spectrum bill",
+  "steps": [
+   {
+    "screen": "home_158",
+    "right": [
+     "Spectrum"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Sound Connect",
+  "kind": "Utilities (App Store chart)",
+  "say": "Turn on noise canceling on my Sony headphones",
+  "steps": [
+   {
+    "screen": "home_159",
+    "right": [
+     "Sound Connect"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Brave",
+  "kind": "Utilities (App Store chart)",
+  "say": "Browse without ads in Brave",
+  "steps": [
+   {
+    "screen": "home_160",
+    "right": [
+     "Brave"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Xfinity",
+  "kind": "Utilities (App Store chart)",
+  "say": "Restart my Xfinity router",
+  "steps": [
+   {
+    "screen": "home_161",
+    "right": [
+     "Xfinity"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Speedtest",
+  "kind": "Utilities (App Store chart)",
+  "say": "How fast is my wifi?",
+  "steps": [
+   {
+    "screen": "home_162",
+    "right": [
+     "Speedtest"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Amazon",
+  "kind": "Shopping (my list)",
+  "say": "Where's the package that was supposed to come today?",
+  "steps": [
+   {
+    "screen": "home_163",
+    "right": [
+     "Amazon"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Walmart",
+  "kind": "Shopping (my list)",
+  "say": "Do they have diapers at Walmart?",
+  "steps": [
+   {
+    "screen": "home_164",
+    "right": [
+     "Walmart"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Target",
+  "kind": "Shopping (my list)",
+  "say": "Get my Target order at the curb",
+  "steps": [
+   {
+    "screen": "home_165",
+    "right": [
+     "Target"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Temu",
+  "kind": "Shopping (my list)",
+  "say": "Show me the cheap gadgets on Temu",
+  "steps": [
+   {
+    "screen": "home_166",
+    "right": [
+     "Temu"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "SHEIN",
+  "kind": "Shopping (my list)",
+  "say": "Find a summer dress under 15 dollars",
+  "steps": [
+   {
+    "screen": "home_167",
+    "right": [
+     "SHEIN"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "eBay",
+  "kind": "Shopping (my list)",
+  "say": "How high is the bidding on that watch?",
+  "steps": [
+   {
+    "screen": "home_168",
+    "right": [
+     "eBay"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Etsy",
+  "kind": "Shopping (my list)",
+  "say": "Find a handmade necklace",
+  "steps": [
+   {
+    "screen": "home_169",
+    "right": [
+     "Etsy"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Costco",
+  "kind": "Shopping (my list)",
+  "say": "Show my Costco card at the door",
+  "steps": [
+   {
+    "screen": "home_170",
+    "right": [
+     "Costco"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "IKEA",
+  "kind": "Shopping (my list)",
+  "say": "Is the Billy bookcase in stock?",
+  "steps": [
+   {
+    "screen": "home_171",
+    "right": [
+     "IKEA"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Home Depot",
+  "kind": "Shopping (my list)",
+  "say": "Which aisle has wood screws?",
+  "steps": [
+   {
+    "screen": "home_172",
+    "right": [
+     "Home Depot"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Lowe's",
+  "kind": "Shopping (my list)",
+  "say": "Get paint from Lowe's",
+  "steps": [
+   {
+    "screen": "home_173",
+    "right": [
+     "Lowe's"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Best Buy",
+  "kind": "Shopping (my list)",
+  "say": "Is my TV ready to pick up at Best Buy?",
+  "steps": [
+   {
+    "screen": "home_174",
+    "right": [
+     "Best Buy"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Nike",
+  "kind": "Shopping (my list)",
+  "say": "Get the new Jordans when they drop",
+  "steps": [
+   {
+    "screen": "home_175",
+    "right": [
+     "Nike"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Shop",
+  "kind": "Shopping (my list)",
+  "say": "Track all my online orders in one place",
+  "steps": [
+   {
+    "screen": "home_176",
+    "right": [
+     "Shop"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Vinted",
+  "kind": "Shopping (my list)",
+  "say": "Sell my old jackets",
+  "steps": [
+   {
+    "screen": "home_177",
+    "right": [
+     "Vinted"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "OfferUp",
+  "kind": "Shopping (my list)",
+  "say": "List my old bike for sale",
+  "steps": [
+   {
+    "screen": "home_178",
+    "right": [
+     "OfferUp"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Fetch",
+  "kind": "Shopping (my list)",
+  "say": "Snap a picture of my receipt for points",
+  "steps": [
+   {
+    "screen": "home_179",
+    "right": [
+     "Fetch"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Spotify",
+  "kind": "Music & Audio (my list)",
+  "say": "Play my Discover Weekly",
+  "steps": [
+   {
+    "screen": "home_180",
+    "right": [
+     "Spotify"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "YouTube Music",
+  "kind": "Music & Audio (my list)",
+  "say": "Play something on YouTube Music",
+  "steps": [
+   {
+    "screen": "home_181",
+    "right": [
+     "YouTube Music"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Pandora",
+  "kind": "Music & Audio (my list)",
+  "say": "Start my Fleetwood Mac station",
+  "steps": [
+   {
+    "screen": "home_182",
+    "right": [
+     "Pandora"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "SoundCloud",
+  "kind": "Music & Audio (my list)",
+  "say": "Find that remix by a small DJ",
+  "steps": [
+   {
+    "screen": "home_183",
+    "right": [
+     "SoundCloud"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Shazam",
+  "kind": "Music & Audio (my list)",
+  "say": "What song is this?",
+  "steps": [
+   {
+    "screen": "home_184",
+    "right": [
+     "Shazam"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Audible",
+  "kind": "Music & Audio (my list)",
+  "say": "Carry on with my audiobook",
+  "steps": [
+   {
+    "screen": "home_185",
+    "right": [
+     "Audible"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "GuitarTuna",
+  "kind": "Music & Audio (my list)",
+  "say": "Tune my guitar",
+  "steps": [
+   {
+    "screen": "home_186",
+    "right": [
+     "GuitarTuna"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Amazon Music",
+  "kind": "Music & Audio (my list)",
+  "say": "Play Amazon Music in the kitchen",
+  "steps": [
+   {
+    "screen": "home_187",
+    "right": [
+     "Amazon Music"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "SiriusXM",
+  "kind": "Music & Audio (my list)",
+  "say": "Put on the Howard Stern channel",
+  "steps": [
+   {
+    "screen": "home_188",
+    "right": [
+     "SiriusXM"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Smule",
+  "kind": "Music & Audio (my list)",
+  "say": "Let's do karaoke",
+  "steps": [
+   {
+    "screen": "home_189",
+    "right": [
+     "Smule"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Google Maps",
+  "kind": "Navigation & Cars (my list)",
+  "say": "How do I get to the DMV?",
+  "steps": [
+   {
+    "screen": "home_190",
+    "right": [
+     "Google Maps"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Waze",
+  "kind": "Navigation & Cars (my list)",
+  "say": "Any police or accidents on my way to work?",
+  "steps": [
+   {
+    "screen": "home_191",
+    "right": [
+     "Waze"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Transit",
+  "kind": "Navigation & Cars (my list)",
+  "say": "When is the next bus?",
+  "steps": [
+   {
+    "screen": "home_192",
+    "right": [
+     "Transit"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "ParkMobile",
+  "kind": "Navigation & Cars (my list)",
+  "say": "Pay the parking meter",
+  "steps": [
+   {
+    "screen": "home_193",
+    "right": [
+     "ParkMobile"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "SpotHero",
+  "kind": "Navigation & Cars (my list)",
+  "say": "Reserve a garage near the stadium",
+  "steps": [
+   {
+    "screen": "home_194",
+    "right": [
+     "SpotHero"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "GasBuddy",
+  "kind": "Navigation & Cars (my list)",
+  "say": "Where's gas cheapest?",
+  "steps": [
+   {
+    "screen": "home_195",
+    "right": [
+     "GasBuddy"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "ChargePoint",
+  "kind": "Navigation & Cars (my list)",
+  "say": "Find a plug for my EV",
+  "steps": [
+   {
+    "screen": "home_196",
+    "right": [
+     "ChargePoint"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Lime",
+  "kind": "Navigation & Cars (my list)",
+  "say": "Unlock a scooter",
+  "steps": [
+   {
+    "screen": "home_197",
+    "right": [
+     "Lime"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "CARFAX",
+  "kind": "Navigation & Cars (my list)",
+  "say": "When is my oil change due?",
+  "steps": [
+   {
+    "screen": "home_198",
+    "right": [
+     "CARFAX"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "SunPass",
+  "kind": "Navigation & Cars (my list)",
+  "say": "Top up my toll account",
+  "steps": [
+   {
+    "screen": "home_199",
+    "right": [
+     "SunPass"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "CapCut",
+  "kind": "Photo & Video (my list)",
+  "say": "Cut this clip and put music on it",
+  "steps": [
+   {
+    "screen": "home_200",
+    "right": [
+     "CapCut"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Google Photos",
+  "kind": "Photo & Video (my list)",
+  "say": "Find my pictures from Yellowstone in Google Photos",
+  "steps": [
+   {
+    "screen": "home_201",
+    "right": [
+     "Google Photos"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Canva",
+  "kind": "Photo & Video (my list)",
+  "say": "Make a flyer for the bake sale",
+  "steps": [
+   {
+    "screen": "home_202",
+    "right": [
+     "Canva"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Lightroom",
+  "kind": "Photo & Video (my list)",
+  "say": "Fix the colors in this photo",
+  "steps": [
+   {
+    "screen": "home_203",
+    "right": [
+     "Lightroom"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Facetune",
+  "kind": "Photo & Video (my list)",
+  "say": "Smooth my skin in this selfie",
+  "steps": [
+   {
+    "screen": "home_204",
+    "right": [
+     "Facetune"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "VSCO",
+  "kind": "Photo & Video (my list)",
+  "say": "Put a film filter on my picture",
+  "steps": [
+   {
+    "screen": "home_205",
+    "right": [
+     "VSCO"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Shutterfly",
+  "kind": "Photo & Video (my list)",
+  "say": "Order prints for grandma",
+  "steps": [
+   {
+    "screen": "home_206",
+    "right": [
+     "Shutterfly"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "GoPro",
+  "kind": "Photo & Video (my list)",
+  "say": "Get the footage off my action camera",
+  "steps": [
+   {
+    "screen": "home_207",
+    "right": [
+     "GoPro"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Aura",
+  "kind": "Photo & Video (my list)",
+  "say": "Send this picture to mom's digital frame",
+  "steps": [
+   {
+    "screen": "home_208",
+    "right": [
+     "Aura"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Duolingo",
+  "kind": "Education & Kids (my list)",
+  "say": "Do my Spanish lesson",
+  "steps": [
+   {
+    "screen": "home_209",
+    "right": [
+     "Duolingo"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Quizlet",
+  "kind": "Education & Kids (my list)",
+  "say": "Study my flashcards",
+  "steps": [
+   {
+    "screen": "home_210",
+    "right": [
+     "Quizlet"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Canvas Student",
+  "kind": "Education & Kids (my list)",
+  "say": "When is my essay due?",
+  "steps": [
+   {
+    "screen": "home_211",
+    "right": [
+     "Canvas Student"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Google Classroom",
+  "kind": "Education & Kids (my list)",
+  "say": "What homework did the teacher post?",
+  "steps": [
+   {
+    "screen": "home_212",
+    "right": [
+     "Google Classroom"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "ClassDojo",
+  "kind": "Education & Kids (my list)",
+  "say": "Did the teacher post about my kid today?",
+  "steps": [
+   {
+    "screen": "home_213",
+    "right": [
+     "ClassDojo"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Photomath",
+  "kind": "Education & Kids (my list)",
+  "say": "Solve this equation in my notebook",
+  "steps": [
+   {
+    "screen": "home_214",
+    "right": [
+     "Photomath"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Khan Academy",
+  "kind": "Education & Kids (my list)",
+  "say": "Teach me fractions",
+  "steps": [
+   {
+    "screen": "home_215",
+    "right": [
+     "Khan Academy"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Kahoot!",
+  "kind": "Education & Kids (my list)",
+  "say": "Join the class quiz game",
+  "steps": [
+   {
+    "screen": "home_216",
+    "right": [
+     "Kahoot!"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Remind",
+  "kind": "Education & Kids (my list)",
+  "say": "Message my daughter's teacher",
+  "steps": [
+   {
+    "screen": "home_217",
+    "right": [
+     "Remind"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "ABCmouse",
+  "kind": "Education & Kids (my list)",
+  "say": "Put on the learning game for my 4 year old",
+  "steps": [
+   {
+    "screen": "home_218",
+    "right": [
+     "ABCmouse"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "ESPN",
+  "kind": "Sports & News (my list)",
+  "say": "What was the Mavs score?",
+  "steps": [
+   {
+    "screen": "home_219",
+    "right": [
+     "ESPN"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "NFL",
+  "kind": "Sports & News (my list)",
+  "say": "Watch the Cowboys highlights",
+  "steps": [
+   {
+    "screen": "home_220",
+    "right": [
+     "NFL"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Yahoo Sports",
+  "kind": "Sports & News (my list)",
+  "say": "Set my fantasy lineup",
+  "steps": [
+   {
+    "screen": "home_221",
+    "right": [
+     "Yahoo Sports"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "theScore",
+  "kind": "Sports & News (my list)",
+  "say": "Any late goals in the Arsenal game?",
+  "steps": [
+   {
+    "screen": "home_222",
+    "right": [
+     "theScore"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "DraftKings",
+  "kind": "Sports & News (my list)",
+  "say": "Check my bet slip",
+  "steps": [
+   {
+    "screen": "home_223",
+    "right": [
+     "DraftKings"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "CNN",
+  "kind": "Sports & News (my list)",
+  "say": "What's the breaking news?",
+  "steps": [
+   {
+    "screen": "home_224",
+    "right": [
+     "CNN"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "NYTimes",
+  "kind": "Sports & News (my list)",
+  "say": "Read today's New York Times",
+  "steps": [
+   {
+    "screen": "home_225",
+    "right": [
+     "NYTimes"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "AccuWeather",
+  "kind": "Sports & News (my list)",
+  "say": "Will it storm tonight?",
+  "steps": [
+   {
+    "screen": "home_226",
+    "right": [
+     "AccuWeather"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "SmartNews",
+  "kind": "Sports & News (my list)",
+  "say": "Give me local headlines",
+  "steps": [
+   {
+    "screen": "home_227",
+    "right": [
+     "SmartNews"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "NewsBreak",
+  "kind": "Sports & News (my list)",
+  "say": "What happened in my town today?",
+  "steps": [
+   {
+    "screen": "home_228",
+    "right": [
+     "NewsBreak"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "MyChart",
+  "kind": "Medical & Family (my list)",
+  "say": "Did my lab results come in?",
+  "steps": [
+   {
+    "screen": "home_229",
+    "right": [
+     "MyChart"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "GoodRx",
+  "kind": "Medical & Family (my list)",
+  "say": "Find a coupon for my prescription",
+  "steps": [
+   {
+    "screen": "home_230",
+    "right": [
+     "GoodRx"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "CVS",
+  "kind": "Medical & Family (my list)",
+  "say": "Refill my prescription at CVS",
+  "steps": [
+   {
+    "screen": "home_231",
+    "right": [
+     "CVS"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Walgreens",
+  "kind": "Medical & Family (my list)",
+  "say": "Is my medicine ready at Walgreens?",
+  "steps": [
+   {
+    "screen": "home_232",
+    "right": [
+     "Walgreens"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Zocdoc",
+  "kind": "Medical & Family (my list)",
+  "say": "Find a dentist who takes my insurance",
+  "steps": [
+   {
+    "screen": "home_233",
+    "right": [
+     "Zocdoc"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Medisafe",
+  "kind": "Medical & Family (my list)",
+  "say": "Remind me when it's time for my pills",
+  "steps": [
+   {
+    "screen": "home_234",
+    "right": [
+     "Medisafe"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Huckleberry",
+  "kind": "Medical & Family (my list)",
+  "say": "When should the baby nap next?",
+  "steps": [
+   {
+    "screen": "home_235",
+    "right": [
+     "Huckleberry"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Ancestry",
+  "kind": "Medical & Family (my list)",
+  "say": "Who were my great-grandparents?",
+  "steps": [
+   {
+    "screen": "home_236",
+    "right": [
+     "Ancestry"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Rover",
+  "kind": "Medical & Family (my list)",
+  "say": "Find someone to watch the dog while we're away",
+  "steps": [
+   {
+    "screen": "home_237",
+    "right": [
+     "Rover"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Chewy",
+  "kind": "Medical & Family (my list)",
+  "say": "We're almost out of cat litter",
+  "steps": [
+   {
+    "screen": "home_238",
+    "right": [
+     "Chewy"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Slack",
+  "kind": "Work & Home Services (my list)",
+  "say": "Tell my team I'm running late",
+  "steps": [
+   {
+    "screen": "home_239",
+    "right": [
+     "Slack"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Teams",
+  "kind": "Work & Home Services (my list)",
+  "say": "Join the standup on Teams",
+  "steps": [
+   {
+    "screen": "home_240",
+    "right": [
+     "Teams"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Zoom",
+  "kind": "Work & Home Services (my list)",
+  "say": "Start my video meeting",
+  "steps": [
+   {
+    "screen": "home_241",
+    "right": [
+     "Zoom"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Indeed",
+  "kind": "Work & Home Services (my list)",
+  "say": "Look for warehouse jobs near me",
+  "steps": [
+   {
+    "screen": "home_242",
+    "right": [
+     "Indeed"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Docusign",
+  "kind": "Work & Home Services (my list)",
+  "say": "Sign the offer letter",
+  "steps": [
+   {
+    "screen": "home_243",
+    "right": [
+     "Docusign"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Workday",
+  "kind": "Work & Home Services (my list)",
+  "say": "Ask for Friday off",
+  "steps": [
+   {
+    "screen": "home_244",
+    "right": [
+     "Workday"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "ADP",
+  "kind": "Work & Home Services (my list)",
+  "say": "Show my last pay stub",
+  "steps": [
+   {
+    "screen": "home_245",
+    "right": [
+     "ADP"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Adobe Acrobat",
+  "kind": "Work & Home Services (my list)",
+  "say": "Highlight something in this PDF",
+  "steps": [
+   {
+    "screen": "home_246",
+    "right": [
+     "Adobe Acrobat"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Taskrabbit",
+  "kind": "Work & Home Services (my list)",
+  "say": "Get someone to mount my TV",
+  "steps": [
+   {
+    "screen": "home_247",
+    "right": [
+     "Taskrabbit"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Thumbtack",
+  "kind": "Work & Home Services (my list)",
+  "say": "Find a plumber",
+  "steps": [
+   {
+    "screen": "home_248",
+    "right": [
+     "Thumbtack"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "USPS",
+  "kind": "Work & Home Services (my list)",
+  "say": "Hold my mail while I'm on vacation",
+  "steps": [
+   {
+    "screen": "home_249",
+    "right": [
+     "USPS"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "UPS",
+  "kind": "Work & Home Services (my list)",
+  "say": "Leave my UPS parcel with a neighbor",
+  "steps": [
+   {
+    "screen": "home_250",
+    "right": [
+     "UPS"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "FedEx",
+  "kind": "Work & Home Services (my list)",
+  "say": "Where is my FedEx?",
+  "steps": [
+   {
+    "screen": "home_251",
+    "right": [
+     "FedEx"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Uber Driver",
+  "kind": "Work & Home Services (my list)",
+  "say": "Go online and start driving for Uber",
+  "steps": [
+   {
+    "screen": "home_252",
+    "right": [
+     "Uber Driver"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Kindle",
+  "kind": "Books & Reference (my list)",
+  "say": "Pick up my novel where I left off",
+  "steps": [
+   {
+    "screen": "home_253",
+    "right": [
+     "Kindle"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Libby",
+  "kind": "Books & Reference (my list)",
+  "say": "Borrow an e-book from the library",
+  "steps": [
+   {
+    "screen": "home_254",
+    "right": [
+     "Libby"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Goodreads",
+  "kind": "Books & Reference (my list)",
+  "say": "What did people think of this book?",
+  "steps": [
+   {
+    "screen": "home_255",
+    "right": [
+     "Goodreads"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Bible",
+  "kind": "Books & Reference (my list)",
+  "say": "Read me today's verse",
+  "steps": [
+   {
+    "screen": "home_256",
+    "right": [
+     "Bible"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Google Translate",
+  "kind": "Books & Reference (my list)",
+  "say": "What does this menu say in English?",
+  "steps": [
+   {
+    "screen": "home_257",
+    "right": [
+     "Google Translate"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Merlin",
+  "kind": "Books & Reference (my list)",
+  "say": "Which bird is that singing?",
+  "steps": [
+   {
+    "screen": "home_258",
+    "right": [
+     "Merlin"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "PictureThis",
+  "kind": "Books & Reference (my list)",
+  "say": "What plant is this?",
+  "steps": [
+   {
+    "screen": "home_259",
+    "right": [
+     "PictureThis"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "SkyView",
+  "kind": "Books & Reference (my list)",
+  "say": "Which planet is that in the sky?",
+  "steps": [
+   {
+    "screen": "home_260",
+    "right": [
+     "SkyView"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Wikipedia",
+  "kind": "Books & Reference (my list)",
+  "say": "Read about the Roman Empire on Wikipedia",
+  "steps": [
+   {
+    "screen": "home_261",
+    "right": [
+     "Wikipedia"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,8 @@
+NavigationBar "Today" @(201,130) 370x44
+Cell "8:00 AM, Lisinopril, 10 mg, take 1 pill" @(201,174) 370x44
+Cell "9:00 PM, Atorvastatin, 20 mg, take 1 pill" @(201,218) 370x44
+Button "Add" @(372,80) 40x40
+Button "Home" @(40,820) 40x40
+Button "Updates" @(120,820) 40x40
+Button "Medications" @(200,820) 40x40
+Button "Manage" @(280,820) 40x40

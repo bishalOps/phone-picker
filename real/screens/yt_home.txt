@@ -1,0 +1,15 @@
+Button "Cast" @(290,80) 40x40
+Button "Notifications" @(330,80) 40x40
+Button "Search" @(372,80) 40x40
+Button "All" @(201,130) 370x44
+Button "Music" @(201,174) 370x44
+Button "Live" @(201,218) 370x44
+Button "Cooking" @(201,262) 370x44
+Cell "How to fold momo, Yummy Food World, 2.1M views" @(201,306) 370x44
+Cell "RTX 5080 review, Gamers Nexus, 640K views" @(201,350) 370x44
+Cell "Full match highlights, 3.3M views" @(201,394) 370x44
+Button "Home" @(40,820) 40x40
+Button "Shorts" @(120,820) 40x40
+Button "Create" @(200,820) 40x40
+Button "Subscriptions" @(280,820) 40x40
+Button "You" @(360,820) 40x40

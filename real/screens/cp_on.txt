@@ -1,0 +1,6 @@
+NavigationBar "Charging" @(201,130) 370x44
+StaticText "Added 24 mi, 1 hr 12 min, $6.18" @(201,174) 370x44
+Button "Stop Charging" @(201,218) 370x44
+Button "Notify Me" @(201,262) 370x44
+Button "Station Details" @(201,306) 370x44
+Button "Report a Problem" @(201,350) 370x44

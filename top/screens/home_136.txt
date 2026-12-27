@@ -1,0 +1,30 @@
+Icon "Yahoo Sports" @(201,130) 370x44
+Icon "Settings" @(201,174) 370x44
+Icon "Google Docs" @(201,218) 370x44
+Icon "Shazam" @(201,262) 370x44
+Icon "Fitness" @(201,306) 370x44
+Icon "GasBuddy" @(201,350) 370x44
+Icon "Kaiser" @(201,394) 370x44
+Icon "Google Calendar" @(201,438) 370x44
+Icon "Find My" @(201,482) 370x44
+Icon "Passwords" @(201,526) 370x44
+Icon "Clock" @(201,570) 370x44
+Icon "Stocks" @(201,614) 370x44
+Icon "Polymarket" @(201,658) 370x44
+Icon "Translate" @(201,702) 370x44
+Icon "OfferUp" @(201,746) 370x44
+Icon "Mail" @(201,790) 370x44
+Icon "Photos" @(201,834) 370x44
+Icon "Expedia" @(201,878) 370x44
+Icon "My Disney" @(201,922) 370x44
+Icon "App Store" @(201,966) 370x44
+Icon "Dropbox" @(201,1010) 370x44
+Icon "WhatsApp" @(201,1054) 370x44
+Icon "Khan Academy" @(201,1098) 370x44
+Icon "Capital One" @(201,1142) 370x44
+Icon "Tinder" @(201,1186) 370x44
+Icon "Books" @(201,1230) 370x44
+Icon "CNN" @(201,1274) 370x44
+Icon "Camera" @(201,1318) 370x44
+Icon "Reminders" @(201,1362) 370x44
+Icon "DoorDash" @(201,1406) 370x44

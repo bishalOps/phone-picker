@@ -86,12 +86,14 @@ jobs:
 
   check-trained:
     if: contains(github.event.head_commit.message, '[check-trained]')
+    name: ${{ matrix.set }}, app notes ${{ matrix.notes }}
     runs-on: ubuntu-latest
     timeout-minutes: 180
     strategy:
       fail-fast: false
       matrix:
-        model: [2b, 4b]
+        set: [top, real]
+        notes: ["off", "on"]
     steps:
       - uses: actions/checkout@v5
       - run: pip install -q kaggle==2.2.6
@@ -99,10 +101,10 @@ jobs:
         env:
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
         run: |
-          python3 train/launch.py --name phone-picker-train --commit x --collect --out got --keep '.*picker-${{ matrix.model }}\.gguf$' > /dev/null
+          python3 train/launch.py --name phone-picker-train --commit x --collect --out got --keep '.*picker-4b\.gguf$' > /dev/null
           ls -la got
       - name: Score it on commands it never saw
-        run: python3 -u train/job.py check got/picker-${{ matrix.model }}.gguf --sets fifth --out out
+        run: python3 -u train/job.py check got/picker-4b.gguf --sets ${{ matrix.set }} --notes ${{ matrix.notes }} --code ${{ matrix.set == 'real' && 'both' || 'off' }} --out out
       - if: always()
         run: |
           python3 train/report.py out

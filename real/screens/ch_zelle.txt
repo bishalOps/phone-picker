@@ -1,0 +1,7 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Send money with Zelle" @(201,130) 370x44
+SearchField "Name, email or mobile" @(201,174) 370x44
+Cell "Nora Kim, (555) 010-4418" @(201,218) 370x44
+Cell "Landlord, rent@oakapts.com" @(201,262) 370x44
+Button "Request" @(201,306) 370x44
+Button "Add a recipient" @(201,350) 370x44
