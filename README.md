@@ -45,7 +45,7 @@ python3 -m picker compare
 python3 -m picker compare --model qwen3:0.6b
 ```
 
-The first `compare` uses no AI, only word matching. On `third` it gets 30% alone and 35% with the map and rules, and on `fourth` 21% with them.
+The first `compare` uses no AI, only word matching. On `third` it gets 30% alone and 35% with the map and rules, and on `fourth` 20% with them.
 
 ### Teach once
 

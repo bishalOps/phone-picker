@@ -55,7 +55,7 @@ The 4B gets 100% on `sample` and 86% on `fresh`, which the rules were tuned on. 
 
 | Model | Taps right | Whole commands |
 | --- | --- | --- |
-| Word matching | 21% | 6 of 43 |
+| Word matching | 20% | 5 of 43 |
 | Qwen3.5 2B | 61% | 20 of 43 |
 | Qwen3.5 4B | 71% | 24 of 43 |
 
