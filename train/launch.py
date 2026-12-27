@@ -48,6 +48,7 @@ def main() -> int:
     p.add_argument("--out", default="out")
     p.add_argument("--keep", default=r".*\.(json|md|txt|log)$", help="which files to bring back")
     p.add_argument("--collect", action="store_true", help="don't start anything, only fetch the last run")
+    p.add_argument("--peek", action="store_true", help="only say how the last run is doing")
     p.add_argument("args", nargs="*", help="passed on to job.py")
     o = p.parse_args()
 
@@ -66,7 +67,7 @@ def main() -> int:
     subprocess.run(["kaggle", "quota"], check=False)
 
     job = f"{user}/{o.name}"
-    if not o.collect:
+    if not o.collect and not o.peek:
         with tempfile.TemporaryDirectory() as d:
             Path(d, "run.py").write_text(BOOT.format(repo=REPO, commit=o.commit, args=o.args), encoding="utf-8")
             Path(d, "kernel-metadata.json").write_text(json.dumps({
@@ -90,6 +91,12 @@ def main() -> int:
             last = now
         if now not in ("QUEUED", "RUNNING", "NEW_SCRIPT"):
             break
+        if o.peek:
+            try:
+                show(api.kernels_logs(job) or "", 60)
+            except Exception as e:      # noqa: BLE001
+                say(f"No log yet: {type(e).__name__}")
+            return 0
         if time.time() > end:
             say("Still going. Fetch the results later with --collect.")
             return 3
@@ -107,9 +114,13 @@ def main() -> int:
         log = f"Couldn't fetch the log: {e}"
     (out / "kaggle.log").write_text(log, encoding="utf-8")
     say("\n--- the job's log ---")
-    lines = [x for x in readable(log).splitlines() if x.strip() and "%|" not in x]
-    say("\n".join(x[:400] for x in lines[-400:]))
+    show(log, 400)
     return 0 if now == "COMPLETE" else 1
+
+
+def show(log: str, most: int) -> None:
+    lines = [x for x in readable(log).splitlines() if x.strip() and "%|" not in x]
+    say("\n".join(x[:400] for x in lines[-most:]))
 
 
 def readable(log: str) -> str:
