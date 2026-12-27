@@ -55,7 +55,7 @@ The 4B gets 100% on `sample` and 86% on `fresh`, which the rules were tuned on. 
 
 1. **Teach once** (built, `runner.py` and `routes.py`). The owner approves each step the first time, and the same request replays without the model after that.
 2. **Name your apps** (built, `apps.py`). "My bank is Oakbank", said once.
-3. **Fine-tune the 2B and 4B on the same examples** (next). A free Colab GPU should be enough. A fourth set of commands, written after the training data, decides whether it worked.
+3. **Fine-tune the 2B and 4B on the same examples** (running, `train/`). It uses Kaggle's free GPUs, started from GitHub. The `fourth` set, written after the training data was finished, decides whether it worked. About half of its 43 commands are in apps of a kind the training never saw.
 
 **Gate:** one model reaches 90% on the fourth set with the map and rules, and every risky tap is held.
 **If it fails:** fine-tune (phase 4), then score again.

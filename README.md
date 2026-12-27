@@ -24,11 +24,12 @@ The first version asked for a line number instead. Small models did badly at tha
 2. Open the **Actions** tab, choose **Picking test**, and tap **Run workflow**. A push only runs the quick checks, unless its message has `[models]` in it.
 3. Open the finished run. The table shows how each model did.
 
-There are three sets of 20 commands, each written after the code before it was finished:
+There are four sets of commands, each written after the code before it was finished:
 
 - `sample`: the prompt was tuned on this one.
 - `fresh`: the first version of the map and rules was tested on this one, and the current rules came from its mistakes.
-- `third`: nothing has been tuned on it, so it's the fair one. Half of it is in apps the map knows nothing about.
+- `third`: half of it is in apps the map knows nothing about. The approval check and the app names were adjusted after it.
+- `fourth`: 43 commands, written after the practice examples for training were finished. Most of its apps are of a kind the training never saw, so this is the fair one.
 
 **Map and rules** is help from code. The map (`where.py`) knows that storage lives under General, and when the next stop is on the screen, code taps it without asking the model. The rules (`rules.py`) leave a switch alone when it's already right, and scroll instead of giving up while a stop is missing.
 
@@ -44,7 +45,7 @@ python3 -m picker compare
 python3 -m picker compare --model qwen3:0.6b
 ```
 
-The first `compare` uses no AI, only word matching. On `third` it gets 30% alone and 35% with the map and rules.
+The first `compare` uses no AI, only word matching. On `third` it gets 30% alone and 35% with the map and rules, and on `fourth` 21% with them.
 
 ### Teach once
 
@@ -58,6 +59,19 @@ This teaches each command once on a pretend phone, with someone correcting every
 LM Studio, llama.cpp and other OpenAI-compatible servers work too. Add `--url`, for example `--url http://localhost:1234/v1`.
 
 **The sample screens are made up.** They copy the layout of common iPhone apps, but they weren't recorded from a phone. Use them to compare models, then make the real decision with your own screens.
+
+## Train a model on this task
+
+`train/world.txt` describes about 85 made-up apps and what people ask of them. `train/make.py` turns that into practice examples, `train/train.py` teaches a model, and `train/job.py` does the whole job: train, shrink to a 4-bit file, serve it and score it.
+
+It runs on Kaggle's free GPUs, started from GitHub:
+
+1. Make a Kaggle account and verify your phone number.
+2. In Kaggle's settings, create an API token.
+3. Save it in this repository as the Actions secret `KAGGLE_API_TOKEN`. Don't put it anywhere else.
+4. Push a commit with `[train]` in its message. `[kaggle-trial]` does the same with six minutes of training, and `[dry-run]` needs no Kaggle at all.
+
+Use `--no-examples` when you score a trained model: it doesn't need the worked examples in the prompt.
 
 ## 2. Connect your iPhone (optional)
 
