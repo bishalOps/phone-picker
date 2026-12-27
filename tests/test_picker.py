@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from picker import cli, phone  # noqa: E402
-from picker.brain import LocalModel, WordMatch, read_number  # noqa: E402
+from picker.brain import EXAMPLES, WordMatch, names, read_name, read_number  # noqa: E402
 from picker.eyes import EYES, icon_only, see  # noqa: E402
 from picker.guard import needs_approval  # noqa: E402
 from picker.score import load, score  # noqa: E402
@@ -76,6 +76,29 @@ class Numbers(unittest.TestCase):
             self.assertEqual(read_number(text, {4, 5}), want, text)
 
 
+class Names(unittest.TestCase):
+    def test_every_answer_is_different_and_leads_back_to_its_item(self):
+        options = choices([Element("Icon", "", real=str(i), x=10, y=10 + i) for i in range(3)] + [Element("Button", "Send")])
+        got = names(options)
+        self.assertEqual(list(got), ["no name (icon, top left)", "no name (icon, top left) 2", "no name (icon, top left) 3",
+                                     "Send (button)", "DONE", "ASK", "SCROLL"])
+        self.assertEqual(sorted(got.values()), [c.number for c in options])
+
+    def test_reads_only_answers_on_the_list(self):
+        allowed = {"Send (button)": 4, "DONE": 1}
+        for text, want in [('{"choice": "Send (button)"}', 4), ("DONE", 1), ("Send (button).", 4), ("- Send (button)", 4),
+                           ('{"choice": "Pay"}', None), ('{"choice": 4}', None), ("", None), ("<think>DONE", None), ('["DONE"]', None)]:
+            self.assertEqual(read_name(text, allowed), want, text)
+
+    def test_the_examples_are_not_from_the_test(self):
+        says = {c["say"].lower() for c in load(SAMPLE)}
+        right = {r for c in load(SAMPLE) for s in c["steps"] for r in s["right"]} - {"DONE", "ASK", "SCROLL"}
+        for goal, _, items, answer in EXAMPLES:
+            self.assertNotIn(goal.lower(), says)
+            self.assertNotIn(answer.split(" (")[0], right)
+            self.assertTrue(answer in items or answer in ("DONE", "ASK", "SCROLL"))
+
+
 class Sample(unittest.TestCase):
     def test_every_right_answer_is_on_its_list(self):
         result = score(WordMatch(), SAMPLE)
@@ -131,7 +154,7 @@ class Server(BaseHTTPRequestHandler):
         if "response_format" in body and not self.strict_ok:
             self.send_response(400); self.end_headers(); self.wfile.write(b"unknown field")
             return
-        user = body["messages"][1]["content"]
+        user = body["messages"][-1]["content"]
         reply = json.dumps({"choices": [{"message": {"content": self.answers(user)}}]}).encode()
         self.send_response(200); self.end_headers(); self.wfile.write(reply)
 
@@ -144,6 +167,10 @@ def oracle(user):
     history = re.search(r"already taken: (.*)", user)[1]
     done = 0 if history == "none" else len(history.split("; "))
     right = next(c for c in load(SAMPLE) if c["say"] == say)["steps"][done]["right"][0]
+    if "Items:" in user:
+        if right.isupper():
+            return json.dumps({"choice": right})
+        return json.dumps({"choice": next(t for t in re.findall(r"^- (.*)$", user, re.M) if t.startswith(right + " ("))}, ensure_ascii=False)
     for number, text in re.findall(r"^(\d+)\. (.*)$", user, re.M):
         if text.startswith(right + ":") if right.isupper() else text.startswith(right + " ("):
             return json.dumps({"choice": int(number)})
@@ -174,12 +201,17 @@ class WithServer(unittest.TestCase):
         self.assertIn("20 of 20", out)
         self.assertIn("2 of 2 picked", out)
         self.assertEqual(len(saved["steps"]), 42)
-        self.assertTrue(Server.seen[0]["messages"][1]["content"].endswith("/no_think"))
-        enum = Server.seen[0]["response_format"]["json_schema"]["schema"]["properties"]["choice"]["enum"]
-        self.assertEqual(enum, list(range(1, 25)))
+        self.assertTrue(Server.seen[0]["messages"][-1]["content"].endswith("/no_think"))
+        allowed = Server.seen[0]["response_format"]["json_schema"]["schema"]["properties"]["choice"]
+        self.assertEqual((allowed["type"], len(allowed["enum"]), allowed["enum"][-3:]), ("string", 24, ["DONE", "ASK", "SCROLL"]))
+
+    def test_answering_by_number_still_works(self):
+        code, out = self.run_cli("score", "--model", "m", "--url", self.url, "--by-number")
+        self.assertEqual(code, 0, out)
+        self.assertEqual(len(Server.seen[0]["messages"]), 2)
 
     def test_compare_writes_a_table_and_never_fails_the_build(self):
-        Server.answers = staticmethod(lambda user: '{"choice": 2}')
+        Server.answers = staticmethod(lambda user: '{"choice": "ASK"}')
         with tempfile.TemporaryDirectory() as d:
             code, out = self.run_cli("compare", "--model", "m", "--url", self.url, "--summary", f"{d}/s.md")
             summary = Path(d, "s.md").read_text()
@@ -210,7 +242,7 @@ class WithServer(unittest.TestCase):
         return mock.patch.object(cli, "Phone", lambda: phone.Phone(command, timeout=10))
 
     def test_ask_reads_the_phone_and_flags_a_risky_tap(self):
-        Server.answers = staticmethod(lambda user: '{"choice": %s}' % re.search(r"(\d+)\. Send \(", user)[1])
+        Server.answers = staticmethod(lambda user: '{"choice": "Send (button)"}')
         with self.phone("message_thread"):
             code, out = self.run_cli("ask", "Send this message", "--model", "m", "--url", self.url)
         self.assertEqual(code, 0, out)

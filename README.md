@@ -2,17 +2,21 @@
 
 Can a small AI model running on your own computer pick the right button on an iPhone screen? This finds out, before anyone builds an app.
 
-It turns a screen into a numbered list, asks the model for one number, and counts how often it's right. It never taps your phone.
+It turns a screen into a short list, asks the model for the one item to tap, and counts how often it's right. It never taps your phone.
 
 ```
 Request: Turn on Bluetooth
 
-1. DONE: the request is already finished
-2. ASK: nothing here fits the request
-3. SCROLL: look further down this screen
-4. Settings (button)
-5. Bluetooth (switch, off)        <- the right answer
+Items:
+- Settings (button)
+- Bluetooth (switch, off)        <- the right answer
+
+Reply with one item, or DONE, SCROLL or ASK.
 ```
+
+The server only lets the model answer with something on the list, so it can't tap a button that isn't there.
+
+The first version asked for a line number instead. Small models did badly at that: they kept repeating the number in the example, or landed a line off. `--by-number` still runs it.
 
 ## 1. Run it on GitHub, no computer needed
 

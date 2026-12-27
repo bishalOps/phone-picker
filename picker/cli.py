@@ -19,7 +19,7 @@ HERE = Path(__file__).resolve().parent.parent
 
 
 def _picker(args):
-    return LocalModel(args.model, args.url, args.key) if args.model else WordMatch()
+    return LocalModel(args.model, args.url, args.key, by_number=args.by_number) if args.model else WordMatch()
 
 
 def cmd_score(args) -> int:
@@ -116,6 +116,7 @@ def main(argv: list[str] | None = None) -> int:
     model.add_argument("--model", help="model name on your server, such as qwen3:0.6b. Without it, plain word matching runs")
     model.add_argument("--url", default="http://localhost:11434/v1", help="OpenAI-compatible server (default: Ollama)")
     model.add_argument("--key", default="", help="key for that server, if it needs one")
+    model.add_argument("--by-number", action="store_true", help="make the model answer with a number, as the first version did")
     sub = parser.add_subparsers(required=True)
 
     p = sub.add_parser("score", parents=[model], help="run every command and count the right picks")
