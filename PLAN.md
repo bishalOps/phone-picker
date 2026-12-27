@@ -74,6 +74,22 @@ The 4B gets 100% on `sample` and 86% on `fresh`, which the rules were tuned on. 
 - What still goes wrong: saying DONE one tap early, taking the tab with the same name as the screen, and apps whose name says little (LittleLog, Fetchly). One miss is the map's: it reads "call off the order" as a phone call.
 - The next round trains only the 4B, all the way through. A fifth set, written before that round is scored, has to confirm the result.
 
+**Checked on a fifth set, 27 December 2026** (57 commands, 124 taps, written after training, nothing changed in between). The 89% didn't hold:
+
+| `fifth`, map and rules on | Untrained | Trained |
+| --- | --- | --- |
+| Qwen3.5 2B, taps right | 52% | 75% |
+| Qwen3.5 2B, whole commands | 23 of 57 | 30 of 57 |
+| Qwen3.5 4B, taps right | 65% | 79% (98 of 124) |
+| Qwen3.5 4B, whole commands | 24 of 57 | 33 of 57 |
+
+More than half of the 4B's misses are on the Home Screen: choosing an app from its name alone, when the name says little (Tidewise, Quillbox, Staykey). Three of them are the map's, which sent the request to the wrong app before the model was asked. So before training again:
+
+- Give the model a short note on what each installed app is for, and practise with such notes.
+- Let the map speak up only when it's sure.
+- Practise more roundabout requests and more kinds of apps.
+- Decide on a sixth set.
+
 **What we do about it**
 
 1. **Teach once** (built, `runner.py` and `routes.py`). The owner approves each step the first time, and the same request replays without the model after that.
