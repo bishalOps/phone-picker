@@ -1,0 +1,9 @@
+NavigationBar "Classes, Today" @(201,130) 370x44
+Cell "Aqua Fit, 1:30 PM, 9 spots left" @(201,174) 370x44
+Cell "Zumba, 5:15 PM, 1 spot left" @(201,218) 370x44
+Cell "Spin, 6:30 PM, 4 spots left" @(201,262) 370x44
+Cell "Kettlebells, 7:45 PM, 8 spots left" @(201,306) 370x44
+Button "Check In" @(40,820) 40x40
+Button "Classes" @(120,820) 40x40
+Button "Trainers" @(200,820) 40x40
+Button "More" @(280,820) 40x40

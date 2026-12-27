@@ -1,0 +1,9 @@
+NavigationBar "ParkPay" @(201,130) 370x44
+SearchField "Zone number or address" @(201,174) 370x44
+Cell "Zone 4410, Main St, $1.80 per hour" @(201,218) 370x44
+Cell "Zone 4412, Library Lot, $1.20 per hour" @(201,262) 370x44
+Button "Start Parking" @(201,306) 370x44
+Button "Park" @(40,820) 40x40
+Button "Sessions" @(120,820) 40x40
+Button "Vehicles" @(200,820) 40x40
+Button "Account" @(280,820) 40x40

@@ -4,6 +4,8 @@ name: Training
 # itself: a push has to ask for it in its commit message.
 #   [dry-run]       the whole job in miniature on GitHub's own computer, no GPU
 #   [kaggle-look]   a one-minute job that reports what machine Kaggle gives us
+#   [kaggle-trial]  the whole job on Kaggle with six minutes of training
+#   [train]         the real thing: the 2B and the 4B side by side, a few hours
 on:
   push:
     branches: [main]
@@ -39,3 +41,24 @@ jobs:
         env:
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
         run: python3 train/launch.py --name phone-picker-look --commit "$GITHUB_SHA" --hours 0.5 --limit 0.3 look
+
+  train:
+    if: contains(github.event.head_commit.message, '[train]') || contains(github.event.head_commit.message, '[kaggle-trial]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    concurrency: kaggle
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install -q kaggle==2.2.6
+      - name: Train and score on Kaggle
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          HOURS: ${{ contains(github.event.head_commit.message, '[train]') && '3' || '0.1' }}
+        run: python3 train/launch.py --name phone-picker-train --commit "$GITHUB_SHA" --hours 5.5 --limit 5.3 -- train 2b 4b --hours "$HOURS" --base
+      - if: always()
+        run: cat out/*.md >> "$GITHUB_STEP_SUMMARY" || true
+      - if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: results
+          path: out

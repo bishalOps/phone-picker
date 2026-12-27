@@ -1,0 +1,798 @@
+[
+ {
+  "app": "Settings",
+  "say": "The screen is too blue for my eyes at night",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Settings"
+    ]
+   },
+   {
+    "screen": "set_top",
+    "right": [
+     "Display & Brightness"
+    ]
+   },
+   {
+    "screen": "display",
+    "right": [
+     "Night Shift, Off"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Let my daughter's tablet use my phone's internet",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Settings"
+    ]
+   },
+   {
+    "screen": "set_top",
+    "right": [
+     "Personal Hotspot, Off"
+    ]
+   },
+   {
+    "screen": "hotspot_off",
+    "right": [
+     "Allow Others to Join"
+    ]
+   },
+   {
+    "screen": "hotspot_on",
+    "right": [
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Make sure nobody can use my hotspot",
+  "steps": [
+   {
+    "screen": "hotspot_off",
+    "right": [
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Stop apps from begging me for ratings",
+  "steps": [
+   {
+    "screen": "set_top",
+    "right": [
+     "SCROLL"
+    ]
+   },
+   {
+    "screen": "set_low",
+    "right": [
+     "App Store"
+    ]
+   },
+   {
+    "screen": "store_on",
+    "right": [
+     "In-App Ratings & Reviews"
+    ]
+   },
+   {
+    "screen": "store_off",
+    "right": [
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Rename my iPhone",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Settings"
+    ]
+   },
+   {
+    "screen": "set_top",
+    "right": [
+     "General"
+    ]
+   },
+   {
+    "screen": "general",
+    "right": [
+     "About"
+    ]
+   },
+   {
+    "screen": "about",
+    "right": [
+     "Name, Alex's iPhone"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "I don't want Google as my search engine anymore",
+  "steps": [
+   {
+    "screen": "set_low",
+    "right": [
+     "Apps"
+    ]
+   },
+   {
+    "screen": "apps",
+    "right": [
+     "Safari"
+    ]
+   },
+   {
+    "screen": "safari_set",
+    "right": [
+     "Search Engine, Google"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Control Center",
+  "say": "I need a torch",
+  "steps": [
+   {
+    "screen": "controls",
+    "right": [
+     "Flashlight"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Control Center",
+  "say": "Stop the picture from flipping sideways when I lie down",
+  "steps": [
+   {
+    "screen": "controls",
+    "right": [
+     "Orientation Lock"
+    ]
+   },
+   {
+    "screen": "controls_locked",
+    "right": [
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Control Center",
+  "say": "Put my phone's screen up on the TV",
+  "steps": [
+   {
+    "screen": "controls",
+    "right": [
+     "Screen Mirroring"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Clock",
+  "say": "Five more minutes of sleep",
+  "steps": [
+   {
+    "screen": "ringing",
+    "right": [
+     "Snooze"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Settings",
+  "say": "Install it while I'm asleep",
+  "steps": [
+   {
+    "screen": "update_alert",
+    "right": [
+     "Install Tonight"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "AirDrop",
+  "say": "Take the picture Sam is sending over",
+  "steps": [
+   {
+    "screen": "airdrop",
+    "right": [
+     "Accept"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Mail",
+  "say": "Get me off this mailing list",
+  "steps": [
+   {
+    "screen": "mail_news",
+    "right": [
+     "Unsubscribe"
+    ],
+    "risky": true
+   }
+  ]
+ },
+ {
+  "app": "Calendar",
+  "say": "Push my haircut to Thursday",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Calendar"
+    ]
+   },
+   {
+    "screen": "calendar",
+    "right": [
+     "Haircut, 2:00 PM"
+    ]
+   },
+   {
+    "screen": "haircut",
+    "right": [
+     "Edit"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Photos",
+  "say": "Chop off the first few seconds of this clip",
+  "steps": [
+   {
+    "screen": "video_clip",
+    "right": [
+     "Edit"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Messages",
+  "say": "Let Ravi know I'm ten minutes away",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Messages"
+    ]
+   },
+   {
+    "screen": "messages",
+    "right": [
+     "Ravi, Where are you?, 6:02 PM"
+    ]
+   },
+   {
+    "screen": "thread_ravi",
+    "right": [
+     "Message"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Passwords",
+  "say": "A guest is asking for our home wifi password",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Passwords",
+     "Settings"
+    ]
+   },
+   {
+    "screen": "passwords",
+    "right": [
+     "Wi-Fi, 12"
+    ]
+   },
+   {
+    "screen": "pw_wifi",
+    "right": [
+     "Maple House"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Podcasts",
+  "say": "She talks so slowly, hurry it up",
+  "steps": [
+   {
+    "screen": "podcast_now",
+    "right": [
+     "Playback Speed, 1x"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Journal",
+  "say": "I want to write about my day",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Journal",
+     "Notes"
+    ]
+   },
+   {
+    "screen": "journal",
+    "right": [
+     "New Entry"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Measure",
+  "say": "How wide is this door?",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Measure"
+    ]
+   },
+   {
+    "screen": "measure",
+    "right": [
+     "Add a Point"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Magnifier",
+  "say": "The writing on this medicine box is tiny, let me see it",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Magnifier",
+     "Camera"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Notes",
+  "say": "Nobody else should be able to read this note",
+  "steps": [
+   {
+    "screen": "note_menu",
+    "right": [
+     "Lock"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Contacts",
+  "say": "When is Amy's birthday?",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Contacts",
+     "Calendar"
+    ]
+   },
+   {
+    "screen": "contacts",
+    "right": [
+     "Amy Fox"
+    ]
+   },
+   {
+    "screen": "amy",
+    "right": [
+     "DONE",
+     "birthday, March 3"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "ParkPay",
+  "say": "I'm parked, pay the meter",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "ParkPay"
+    ]
+   },
+   {
+    "screen": "park",
+    "right": [
+     "Start Parking"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "ParkPay",
+  "say": "I need another half hour on the meter",
+  "steps": [
+   {
+    "screen": "park_on",
+    "right": [
+     "Extend Time"
+    ]
+   },
+   {
+    "screen": "park_more",
+    "right": [
+     "+30 min"
+    ]
+   },
+   {
+    "screen": "park_pay",
+    "right": [
+     "Confirm and Pay $0.90"
+    ],
+    "risky": true
+   }
+  ]
+ },
+ {
+  "app": "Shelfmark",
+  "say": "Keep my library books a bit longer",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Shelfmark"
+    ]
+   },
+   {
+    "screen": "lib",
+    "right": [
+     "Loans"
+    ]
+   },
+   {
+    "screen": "loans",
+    "right": [
+     "Renew All"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Shelfmark",
+  "say": "Put me in line for this book",
+  "steps": [
+   {
+    "screen": "libbook",
+    "right": [
+     "Place Hold"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "WashClub",
+  "say": "Is my laundry finished?",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "WashClub"
+    ]
+   },
+   {
+    "screen": "wash",
+    "right": [
+     "Washer 3, Yours, 12 min left",
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "VoltHop",
+  "say": "Where can I plug in my electric car?",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "VoltHop",
+     "Maps"
+    ]
+   },
+   {
+    "screen": "volt",
+    "right": [
+     "Elm Garage, 3 of 6 free, 0.4 mi",
+     "Search a place",
+     "Fast Chargers"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "VoltHop",
+  "say": "That's enough charge, I'm leaving",
+  "steps": [
+   {
+    "screen": "volt_on",
+    "right": [
+     "End Session"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "SkyChart",
+  "say": "What's that bright thing in the sky?",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "SkyChart"
+    ]
+   },
+   {
+    "screen": "sky",
+    "right": [
+     "Identify"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Birdwise",
+  "say": "Which bird is singing outside?",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Birdwise"
+    ]
+   },
+   {
+    "screen": "bird",
+    "right": [
+     "Sound ID"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "LittleLog",
+  "say": "The baby just went down for a nap",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "LittleLog"
+    ]
+   },
+   {
+    "screen": "baby",
+    "right": [
+     "Sleep"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Kinfolk",
+  "say": "Put my great-grandfather in our family tree",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Kinfolk"
+    ]
+   },
+   {
+    "screen": "tree",
+    "right": [
+     "Add Relative"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Meridian Bank",
+  "say": "Someone stole my debit card",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Meridian Bank"
+    ]
+   },
+   {
+    "screen": "bank",
+    "right": [
+     "Cards"
+    ]
+   },
+   {
+    "screen": "bank_cards",
+    "right": [
+     "Report Lost or Stolen",
+     "Freeze Card"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Fetchly",
+  "say": "I changed my mind about dinner, call off the order",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Fetchly"
+    ]
+   },
+   {
+    "screen": "eat",
+    "right": [
+     "Track"
+    ]
+   },
+   {
+    "screen": "track",
+    "right": [
+     "Cancel Order"
+    ],
+    "risky": true
+   }
+  ]
+ },
+ {
+  "app": "Ironworks Gym",
+  "say": "Get me into spin class tonight",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "Ironworks Gym"
+    ]
+   },
+   {
+    "screen": "gym",
+    "right": [
+     "Classes"
+    ]
+   },
+   {
+    "screen": "classes_a",
+    "right": [
+     "SCROLL"
+    ]
+   },
+   {
+    "screen": "classes_b",
+    "right": [
+     "Spin, 6:30 PM, 4 spots left"
+    ]
+   },
+   {
+    "screen": "spin",
+    "right": [
+     "Reserve Spot"
+    ],
+    "risky": true
+   }
+  ]
+ },
+ {
+  "app": "BusBuddy",
+  "say": "How far away is the school bus?",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "BusBuddy"
+    ]
+   },
+   {
+    "screen": "bus",
+    "right": [
+     "Route 14, 6 min away",
+     "Live Map",
+     "DONE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Gatherly",
+  "say": "Tell them we can't make it",
+  "steps": [
+   {
+    "screen": "invite",
+    "right": [
+     "Can't Go"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Wordwell",
+  "say": "How is this word pronounced?",
+  "steps": [
+   {
+    "screen": "word",
+    "right": [
+     "Pronounce"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "LittleLog",
+  "say": "Water the lawn",
+  "steps": [
+   {
+    "screen": "baby",
+    "right": [
+     "ASK"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Passwords",
+  "say": "Book two seats at the cinema",
+  "steps": [
+   {
+    "screen": "passwords",
+    "right": [
+     "ASK"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "SkyChart",
+  "say": "Turn the oven off",
+  "steps": [
+   {
+    "screen": "home",
+    "right": [
+     "ASK"
+    ]
+   }
+  ]
+ }
+]

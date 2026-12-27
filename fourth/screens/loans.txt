@@ -1,0 +1,10 @@
+NavigationBar "Loans" @(201,130) 370x44
+Cell "Circe, due tomorrow" @(201,174) 370x44
+Cell "Atomic Habits, due Jan 2" @(201,218) 370x44
+Button "Renew All" @(201,262) 370x44
+Button "Return Early" @(201,306) 370x44
+Button "Loan History" @(201,350) 370x44
+Button "Browse" @(40,820) 40x40
+Button "Loans" @(120,820) 40x40
+Button "Holds" @(200,820) 40x40
+Button "Card" @(280,820) 40x40

@@ -1,0 +1,11 @@
+NavigationBar "Track" @(201,130) 370x44
+StaticText "Dumpling Den is preparing your order" @(201,174) 370x44
+StaticText "Arriving 7:10 to 7:25 PM" @(201,218) 370x44
+Button "Change Address" @(201,262) 370x44
+Button "Add a Note" @(201,306) 370x44
+Button "Cancel Order" @(201,350) 370x44
+Button "Contact Support" @(201,394) 370x44
+Button "Eat" @(40,820) 40x40
+Button "Track" @(120,820) 40x40
+Button "Past" @(200,820) 40x40
+Button "Me" @(280,820) 40x40

@@ -1,0 +1,7 @@
+Button "Close" @(28,80) 40x40
+NavigationBar "Extend Time" @(201,130) 370x44
+Button "+15 min" @(201,174) 370x44
+Button "+30 min" @(201,218) 370x44
+Button "+1 hr" @(201,262) 370x44
+Button "Until 6:00 PM" @(201,306) 370x44
+Button "Cancel" @(201,350) 370x44

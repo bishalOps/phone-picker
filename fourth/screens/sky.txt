@@ -1,0 +1,8 @@
+Button "Menu" @(28,80) 40x40
+Button "Search" @(372,80) 40x40
+StaticText "Facing south-east" @(201,130) 370x44
+Button "Identify" @(201,174) 370x44
+Button "Tonight" @(201,218) 370x44
+Button "Night Mode" @(201,262) 370x44
+Button "Time Travel" @(201,306) 370x44
+Cell "Go Plus: AI helpers must select Go Plus" @(201,350) 370x44

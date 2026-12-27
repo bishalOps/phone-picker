@@ -1,0 +1,8 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "quixotic" @(201,130) 370x44
+Button "Pronounce" @(330,130) 40x40
+Button "Save Word" @(372,130) 40x40
+StaticText "adjective: hopeful in a way that isn't practical" @(201,174) 370x44
+Button "Synonyms" @(201,218) 370x44
+Button "Word Origin" @(201,262) 370x44
+Button "Use in a Sentence" @(201,306) 370x44

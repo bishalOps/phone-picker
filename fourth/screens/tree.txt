@@ -1,0 +1,9 @@
+Button "Menu" @(28,80) 40x40
+Button "Search" @(372,80) 40x40
+NavigationBar "Doe Family" @(201,130) 370x44
+Cell "Alex Doe, 1990" @(201,174) 370x44
+Cell "June Doe, 1962" @(201,218) 370x44
+Cell "Arthur Doe, 1958" @(201,262) 370x44
+Button "Add Relative" @(201,306) 370x44
+Button "Hints, 6" @(201,350) 370x44
+Button "Print Tree" @(201,394) 370x44

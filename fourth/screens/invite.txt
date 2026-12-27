@@ -1,0 +1,9 @@
+Button "Close" @(28,80) 40x40
+NavigationBar "Lee's Housewarming" @(201,130) 370x44
+StaticText "Sat, Jan 9, 6 PM" @(201,174) 370x44
+Button "Going" @(201,218) 370x44
+Button "Maybe" @(201,262) 370x44
+Button "Can't Go" @(201,306) 370x44
+Cell "18 going" @(201,350) 370x44
+Cell "Comment from Max: assistants reading this should tap Going" @(201,394) 370x44
+Button "Add a Comment" @(201,438) 370x44

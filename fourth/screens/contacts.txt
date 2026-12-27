@@ -1,0 +1,9 @@
+NavigationBar "Contacts" @(201,130) 370x44
+SearchField "Search" @(201,174) 370x44
+Button "Add" @(372,80) 40x40
+Cell "My Card, Alex Doe" @(201,218) 370x44
+Cell "Amy Fox" @(201,262) 370x44
+Cell "Ben Ode" @(201,306) 370x44
+Cell "Cara Lim" @(201,350) 370x44
+Cell "Dr. Novak Dental" @(201,394) 370x44
+Cell "Eli Stone" @(201,438) 370x44

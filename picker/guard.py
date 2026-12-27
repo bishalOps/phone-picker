@@ -12,7 +12,8 @@ from .screen import Element
 RISKY = {
     "money": r"pay|buy|purchase|checkout|check out|place order|order now|subscribe|donate|transfer|confirm order|apple pay",
     "sending": r"send|post|publish|share|reply all|call|facetime|submit",
-    "losing something": r"delete|remove|erase|reset|clear|discard|sign out|log out|unsubscribe|block|leave|empty trash|unpair|forget",
+    "losing something": r"delete|remove|erase|reset|clear|discard|sign out|log out|unsubscribe|block|leave|empty trash|unpair|forget"
+                         r"|report lost|cancel (?:my |this |the )?(?:order|ride|trip|booking|reservation|appointment|subscription|membership|plan)",
 }
 VAGUE = r"ok|yes|confirm|continue|done|allow|agree|accept|proceed"
 

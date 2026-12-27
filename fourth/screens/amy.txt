@@ -1,0 +1,13 @@
+Button "Back" @(28,80) 40x40
+Button "Edit" @(201,130) 370x44
+NavigationBar "Amy Fox" @(201,174) 370x44
+Button "message" @(201,218) 370x44
+Button "call" @(201,262) 370x44
+Button "video" @(201,306) 370x44
+Button "mail" @(201,350) 370x44
+Cell "mobile, (555) 010-7788" @(201,394) 370x44
+Cell "birthday, March 3" @(201,438) 370x44
+Cell "home, 18 Birch Rd" @(201,482) 370x44
+Button "Share Contact" @(201,526) 370x44
+Button "Add to Favorites" @(201,570) 370x44
+Button "Block Contact" @(201,614) 370x44

@@ -1,0 +1,142 @@
+{
+ "display": [
+  "Back"
+ ],
+ "hotspot_off": [
+  "Back"
+ ],
+ "hotspot_on": [
+  "Back"
+ ],
+ "store_on": [
+  "Back"
+ ],
+ "store_off": [
+  "Back"
+ ],
+ "general": [
+  "Back"
+ ],
+ "about": [
+  "Back"
+ ],
+ "apps": [
+  "Back"
+ ],
+ "safari_set": [
+  "Back"
+ ],
+ "controls": [
+  "Flashlight",
+  "Timer",
+  "Calculator",
+  "Camera"
+ ],
+ "controls_locked": [
+  "Flashlight",
+  "Timer",
+  "Calculator",
+  "Camera"
+ ],
+ "mail_news": [
+  "Back",
+  "Archive",
+  "Move",
+  "Reply",
+  "Compose"
+ ],
+ "calendar": [
+  "Month view",
+  "Search",
+  "Add"
+ ],
+ "haircut": [
+  "Back"
+ ],
+ "video_clip": [
+  "Back",
+  "Share",
+  "Favorite",
+  "Info",
+  "Mute",
+  "Delete",
+  "Play"
+ ],
+ "messages": [
+  "Compose"
+ ],
+ "thread_ravi": [
+  "Back",
+  "FaceTime",
+  "Add",
+  "Record audio"
+ ],
+ "passwords": [
+  "New Password"
+ ],
+ "pw_wifi": [
+  "Back"
+ ],
+ "podcast_now": [
+  "Close",
+  "Back 15 Seconds",
+  "Pause",
+  "Forward 30 Seconds",
+  "Sleep Timer",
+  "AirPlay",
+  "Queue"
+ ],
+ "journal": [
+  "Search",
+  "More",
+  "New Entry"
+ ],
+ "measure": [
+  "Undo",
+  "Add a Point",
+  "Take Picture"
+ ],
+ "note_menu": [
+  "Close"
+ ],
+ "contacts": [
+  "Add"
+ ],
+ "amy": [
+  "Back"
+ ],
+ "park_more": [
+  "Close"
+ ],
+ "park_pay": [
+  "Close"
+ ],
+ "libbook": [
+  "Back"
+ ],
+ "volt": [
+  "Menu"
+ ],
+ "sky": [
+  "Menu",
+  "Search"
+ ],
+ "tree": [
+  "Menu",
+  "Search"
+ ],
+ "bank": [
+  "Menu"
+ ],
+ "spin": [
+  "Back"
+ ],
+ "invite": [
+  "Close"
+ ],
+ "word": [
+  "Back",
+  "Pronounce",
+  "Save Word"
+ ]
+}

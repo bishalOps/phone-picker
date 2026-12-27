@@ -1,0 +1,11 @@
+Button "Close" @(28,80) 40x40
+StaticText "The Deep End" @(201,130) 370x44
+StaticText "Episode 88: Whales" @(201,174) 370x44
+Slider "Position" value="12:04" @(201,218) 370x44
+Button "Back 15 Seconds" @(100,600) 40x40
+Button "Pause" @(201,600) 40x40
+Button "Forward 30 Seconds" @(300,600) 40x40
+Button "Playback Speed, 1x" @(201,262) 370x44
+Button "Sleep Timer" @(201,760) 40x40
+Button "AirPlay" @(280,760) 40x40
+Button "Queue" @(340,760) 40x40

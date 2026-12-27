@@ -1,0 +1,8 @@
+NavigationBar "Charging" @(201,130) 370x44
+StaticText "64%, 31 kWh, $9.12" @(201,174) 370x44
+Button "End Session" @(201,218) 370x44
+Button "Notify Me at 80%" @(201,262) 370x44
+Button "Report a Problem" @(201,306) 370x44
+Button "Map" @(40,820) 40x40
+Button "Activity" @(120,820) 40x40
+Button "Wallet" @(200,820) 40x40

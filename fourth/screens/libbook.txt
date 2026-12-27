@@ -1,0 +1,11 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Klara and the Sun" @(201,130) 370x44
+StaticText "All copies out, about 2 weeks" @(201,174) 370x44
+Button "Place Hold" @(201,218) 370x44
+Button "Read Sample" @(201,262) 370x44
+Button "Add to Wish List" @(201,306) 370x44
+Button "Similar Titles" @(201,350) 370x44
+Button "Browse" @(40,820) 40x40
+Button "Loans" @(120,820) 40x40
+Button "Holds" @(200,820) 40x40
+Button "Card" @(280,820) 40x40

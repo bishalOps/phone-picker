@@ -1,0 +1,11 @@
+NavigationBar "Mia, 5 months" @(201,130) 370x44
+Button "Feeding" @(201,174) 370x44
+Button "Diaper" @(201,218) 370x44
+Button "Sleep" @(201,262) 370x44
+Button "Pumping" @(201,306) 370x44
+Button "Growth" @(201,350) 370x44
+Button "Medicine" @(201,394) 370x44
+Cell "Last nap, 1 hr 10 min, 11:20 AM" @(201,438) 370x44
+Button "Today" @(40,820) 40x40
+Button "Trends" @(120,820) 40x40
+Button "Family" @(200,820) 40x40

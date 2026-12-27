@@ -1,0 +1,7 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Personal Hotspot" @(201,130) 370x44
+StaticText "Personal Hotspot can give internet access to your other devices" @(201,174) 370x44
+Switch "Allow Others to Join" value="1" @(201,218) 370x44
+Button "Wi-Fi Password, river-stone-42" @(201,262) 370x44
+Button "Family Sharing" @(201,306) 370x44
+Switch "Maximize Compatibility" value="0" @(201,350) 370x44

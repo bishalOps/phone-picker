@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [picker/**, sample/**, fresh/**, third/**, .github/workflows/picking-test.yml]
+    paths: [picker/**, sample/**, fresh/**, third/**, fourth/**, tests/**, train/**, .github/workflows/picking-test.yml]
 
 permissions:
   contents: read

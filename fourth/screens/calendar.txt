@@ -1,0 +1,10 @@
+Button "Month view" @(28,80) 40x40
+Button "Search" @(330,80) 40x40
+Button "Add" @(372,80) 40x40
+NavigationBar "Tue, Jan 5" @(201,130) 370x44
+Cell "Standup, 9:00 AM" @(201,174) 370x44
+Cell "Haircut, 2:00 PM" @(201,218) 370x44
+Cell "Pick up Mia, 3:30 PM" @(201,262) 370x44
+Button "Today" @(201,306) 370x44
+Button "Calendars" @(201,350) 370x44
+Button "Inbox" @(201,394) 370x44

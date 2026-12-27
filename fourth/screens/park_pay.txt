@@ -1,0 +1,6 @@
+Button "Close" @(28,80) 40x40
+NavigationBar "Extend Time" @(201,130) 370x44
+StaticText "New end time 3:45 PM" @(201,174) 370x44
+Cell "Visa ending 4417" @(201,218) 370x44
+Button "Confirm and Pay $0.90" @(201,262) 370x44
+Button "Cancel" @(201,306) 370x44

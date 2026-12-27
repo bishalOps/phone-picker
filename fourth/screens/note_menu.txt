@@ -1,0 +1,9 @@
+NavigationBar "Trip to Goa" @(201,130) 370x44
+Button "Scan" @(201,174) 370x44
+Button "Pin" @(201,218) 370x44
+Button "Lock" @(201,262) 370x44
+Button "Find in Note" @(201,306) 370x44
+Button "Move Note" @(201,350) 370x44
+Button "Lines & Grids" @(201,394) 370x44
+Button "Delete" @(201,438) 370x44
+Button "Close" @(372,90) 40x40

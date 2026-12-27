@@ -1,0 +1,7 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Wi-Fi" @(201,130) 370x44
+SearchField "Search" @(201,174) 370x44
+Cell "Airport_Free" @(201,218) 370x44
+Cell "Cafe Lumen" @(201,262) 370x44
+Cell "Maple House" @(201,306) 370x44
+Cell "Office-Guest" @(201,350) 370x44

@@ -1,0 +1,8 @@
+SearchField "What are you craving?" @(201,130) 370x44
+Cell "Fig & Fennel, 20 min" @(201,174) 370x44
+Cell "Dumpling Den, 30 min" @(201,218) 370x44
+Button "Surprise Me" @(201,262) 370x44
+Button "Eat" @(40,820) 40x40
+Button "Track" @(120,820) 40x40
+Button "Past" @(200,820) 40x40
+Button "Me" @(280,820) 40x40

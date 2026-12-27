@@ -1,0 +1,14 @@
+Switch "Airplane Mode" value="0" @(201,130) 370x44
+Switch "Cellular Data" value="1" @(201,174) 370x44
+Switch "Wi-Fi" value="1" @(201,218) 370x44
+Switch "Bluetooth" value="1" @(201,262) 370x44
+Button "Now Playing, Not Playing" @(201,306) 370x44
+Switch "Orientation Lock" value="0" @(201,350) 370x44
+Button "Screen Mirroring" @(201,394) 370x44
+Button "Focus" @(201,438) 370x44
+Slider "Brightness" value="45%" @(201,482) 370x44
+Slider "Volume" value="30%" @(201,526) 370x44
+Button "Flashlight" @(60,600) 40x40
+Button "Timer" @(150,600) 40x40
+Button "Calculator" @(240,600) 40x40
+Button "Camera" @(330,600) 40x40

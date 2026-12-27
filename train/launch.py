@@ -106,8 +106,9 @@ def main() -> int:
     except Exception as e:              # noqa: BLE001
         log = f"Couldn't fetch the log: {e}"
     (out / "kaggle.log").write_text(log, encoding="utf-8")
-    say("\n--- the end of the job's log ---")
-    say(readable(log)[-12000:])
+    say("\n--- the job's log ---")
+    lines = [x for x in readable(log).splitlines() if x.strip() and "%|" not in x]
+    say("\n".join(x[:400] for x in lines[-400:]))
     return 0 if now == "COMPLETE" else 1
 
 

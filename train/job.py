@@ -25,6 +25,9 @@ MODELS = {"0.8b": "Qwen/Qwen3.5-0.8B", "2b": "Qwen/Qwen3.5-2B", "4b": "Qwen/Qwen
 BATCH = {"0.8b": 8, "2b": 8, "4b": 4}
 WORK = Path("/tmp/work")
 PORT = 8090
+# One fixed build, so two runs can be compared.
+LLAMA = "b13368"
+CUDA = ("cuda-12.8", "cuda-13.5")
 
 
 def say(*words) -> None:
@@ -56,31 +59,21 @@ def llama() -> tuple[Path, Path]:
     if (home / "ready").exists():
         return Path((home / "ready").read_text()), home / "src"
     home.mkdir(parents=True, exist_ok=True)
-    ask = urllib.request.Request("https://api.github.com/repos/ggml-org/llama.cpp/releases/latest", headers={"User-Agent": "phone-picker"})
-    if os.environ.get("GITHUB_TOKEN"):
-        ask.add_header("Authorization", f"Bearer {os.environ['GITHUB_TOKEN']}")
-    release = json.load(urllib.request.urlopen(ask, timeout=60))
-    files = {a["name"]: a["browser_download_url"] for a in release["assets"]}
-    say("llama.cpp", release["tag_name"])
     gpu = shutil.which("nvidia-smi") is not None
-    plain = [n for n in files if "bin-ubuntu-x64" in n and n.endswith(".tar.gz")]
-    cuda = sorted(n for n in files if "ubuntu" in n and "cuda" in n and "x64" in n and "arm" not in n and n.endswith(".tar.gz"))
-    tries = []
-    if gpu:
-        for version in ("cuda-12", "cuda-13"):
-            main = [n for n in cuda if version in n and not n.startswith("cudart")]
-            libs = [n for n in cuda if version in n and n.startswith("cudart")]
-            if main:
-                tries.append(main[:1] + libs[:1])
-    tries.append(plain[:1])
+    tries = [[f"{kind}llama-{LLAMA}-bin-ubuntu-{v}-x64.tar.gz" for kind in ("", "cudart-")] for v in CUDA if gpu]
+    tries.append([f"llama-{LLAMA}-bin-ubuntu-x64.tar.gz"])
     folder = None
     for names in tries:
         spot = home / names[0].removesuffix(".tar.gz")
-        for name in names:
-            say("Getting", name)
-            urllib.request.urlretrieve(files[name], home / name)
-            with tarfile.open(home / name) as t:
-                t.extractall(spot, filter="data")
+        try:
+            for name in names:
+                say("Getting", name)
+                urllib.request.urlretrieve(f"https://github.com/ggml-org/llama.cpp/releases/download/{LLAMA}/{name}", home / name)
+                with tarfile.open(home / name) as t:
+                    t.extractall(spot, filter="data")
+        except OSError as e:
+            say("Couldn't get it:", e)
+            continue
         found = list(spot.rglob("llama-server"))
         if not found:
             continue
@@ -95,7 +88,7 @@ def llama() -> tuple[Path, Path]:
         folder = None
     if folder is None:
         raise SystemExit("No llama.cpp build runs on this machine.")
-    run(["git", "clone", "-q", "--depth", "1", "--branch", release["tag_name"], "https://github.com/ggml-org/llama.cpp", home / "src"])
+    run(["git", "clone", "-q", "--depth", "1", "--branch", LLAMA, "https://github.com/ggml-org/llama.cpp", home / "src"])
     (home / "ready").write_text(str(folder))
     return folder, home / "src"
 
@@ -169,6 +162,7 @@ def main() -> int:
     p.add_argument("--epochs", type=float, default=2)
     p.add_argument("--hours", type=float, default=3)
     p.add_argument("--lr", type=float, default=1e-4)
+    p.add_argument("--base", action="store_true", help="afterwards, score the untrained models on the newest set too")
     p.add_argument("--trial", action="store_true")
     o = p.parse_args()
     if o.what == "look":
@@ -194,7 +188,7 @@ def main() -> int:
         if o.trial:
             cmd = cmd[:-8] + ["--batch", 2, "--group", 1, "--steps", 6]
         say(f"Training {m}")
-        jobs.append((m, subprocess.Popen([str(c) for c in cmd], stdout=log, stderr=subprocess.STDOUT, env=os.environ | {"CUDA_VISIBLE_DEVICES": str(i)})))
+        jobs.append((m, subprocess.Popen([str(c) for c in cmd], stdout=log, stderr=subprocess.STDOUT, env=os.environ | {"CUDA_VISIBLE_DEVICES": str(i), "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True", "TOKENIZERS_PARALLELISM": "false"})))
     shown = {m: 0 for m, _ in jobs}
     while True:
         busy = [m for m, j in jobs if j.poll() is None]
@@ -218,6 +212,11 @@ def main() -> int:
         shutil.copy(WORK / f"tuned-{m}" / "how.json", out / f"how-{m}.json")
         shutil.rmtree(WORK / f"tuned-{m}")
         score(gguf, f"picker-{m}", out, PORT, ["--no-examples"], sets()[-1:] if o.trial else sets())
+    if o.base:
+        for m in o.models:
+            gguf = shrink(download(MODELS[m]), WORK / f"base-{m}.gguf")
+            score(gguf, f"base-{m}", out, PORT, [], sets()[:1])
+            gguf.unlink()
     return 0 if good else 1
 
 

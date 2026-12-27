@@ -153,7 +153,7 @@ def main(argv: list[str] | None = None) -> int:
     p.set_defaults(run=cmd_score)
 
     p = sub.add_parser("compare", parents=[model], help="score one model with and without the map and rules")
-    p.add_argument("--data", nargs="+", default=[str(HERE / "sample"), str(HERE / "fresh"), str(HERE / "third")])
+    p.add_argument("--data", nargs="+", default=[str(HERE / "sample"), str(HERE / "fresh"), str(HERE / "third"), str(HERE / "fourth")])
     p.add_argument("--eyes", nargs="+", choices=EYES, default=["fixed"])
     p.add_argument("--help-from-code", choices=("off", "on", "both"), default="both", help="the map and rules")
     p.add_argument("--summary", help="add a Markdown table to this file")
@@ -161,7 +161,7 @@ def main(argv: list[str] | None = None) -> int:
     p.set_defaults(run=cmd_compare)
 
     p = sub.add_parser("teach-test", parents=[model], help="teach each command once on a pretend phone, then replay it on another day")
-    p.add_argument("--data", nargs="+", default=[str(HERE / "sample"), str(HERE / "fresh"), str(HERE / "third")])
+    p.add_argument("--data", nargs="+", default=[str(HERE / "sample"), str(HERE / "fresh"), str(HERE / "third"), str(HERE / "fourth")])
     p.add_argument("--my-app", nargs="*", default=[], metavar="KIND=APP", help="such as bank=Oakbank")
     p.set_defaults(run=cmd_teach)
 

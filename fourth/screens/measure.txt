@@ -1,0 +1,7 @@
+Button "Undo" @(28,80) 40x40
+Button "Clear" @(201,130) 370x44
+StaticText "Move iPhone to start" @(201,174) 370x44
+Button "Add a Point" @(201,700) 40x40
+Button "Take Picture" @(330,700) 40x40
+Button "Measure" @(201,218) 370x44
+Button "Level" @(201,262) 370x44

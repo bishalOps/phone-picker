@@ -1,0 +1,11 @@
+NavigationBar "Cards" @(201,130) 370x44
+Cell "Debit, ending 7031" @(201,174) 370x44
+Button "Freeze Card" @(201,218) 370x44
+Button "Show PIN" @(201,262) 370x44
+Button "Spending Limits" @(201,306) 370x44
+Button "Report Lost or Stolen" @(201,350) 370x44
+Button "Add to Apple Wallet" @(201,394) 370x44
+Button "Home" @(40,820) 40x40
+Button "Cards" @(120,820) 40x40
+Button "Invest" @(200,820) 40x40
+Button "Help" @(280,820) 40x40

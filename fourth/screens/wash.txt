@@ -1,0 +1,9 @@
+NavigationBar "WashClub, Building B" @(201,130) 370x44
+Cell "Washer 1, Available" @(201,174) 370x44
+Cell "Washer 3, Yours, 12 min left" @(201,218) 370x44
+Cell "Dryer 2, In use" @(201,262) 370x44
+Button "Reserve a Machine" @(201,306) 370x44
+Button "Notify Me" @(201,350) 370x44
+Button "Machines" @(40,820) 40x40
+Button "Balance" @(120,820) 40x40
+Button "History" @(200,820) 40x40

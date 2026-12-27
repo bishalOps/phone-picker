@@ -1,0 +1,7 @@
+NavigationBar "Journal" @(201,130) 370x44
+Button "Search" @(330,80) 40x40
+Button "More" @(372,80) 40x40
+Cell "Sunday, December 20, Hike at Cedar Lake" @(201,174) 370x44
+Cell "Friday, December 11, Mia's recital" @(201,218) 370x44
+Button "Insights" @(201,262) 370x44
+Button "New Entry" @(201,820) 40x40

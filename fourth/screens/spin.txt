@@ -1,0 +1,7 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Spin" @(201,130) 370x44
+StaticText "6:30 PM, 45 min, with Dana" @(201,174) 370x44
+Button "Reserve Spot" @(201,218) 370x44
+Button "Add to Calendar" @(201,262) 370x44
+Button "Invite a Friend" @(201,306) 370x44
+Cell "About this class" @(201,350) 370x44

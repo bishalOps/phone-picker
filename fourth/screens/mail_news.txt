@@ -1,0 +1,10 @@
+Button "Back" @(28,80) 40x40
+StaticText "This message is from a mailing list." @(201,130) 370x44
+Button "Unsubscribe" @(201,174) 370x44
+Cell "Garden Weekly" @(201,218) 370x44
+StaticText "Ten bulbs to plant now" @(201,262) 370x44
+StaticText "Read more on our site" @(201,306) 370x44
+Button "Archive" @(40,820) 40x40
+Button "Move" @(130,820) 40x40
+Button "Reply" @(220,820) 40x40
+Button "Compose" @(310,820) 40x40

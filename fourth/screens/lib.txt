@@ -1,0 +1,11 @@
+NavigationBar "Shelfmark" @(201,130) 370x44
+SearchField "Search the library" @(201,174) 370x44
+Button "New Arrivals" @(201,218) 370x44
+Button "Audiobooks" @(201,262) 370x44
+Button "Kids" @(201,306) 370x44
+Cell "The Salt Path, Available" @(201,350) 370x44
+Cell "Klara and the Sun, 3 holds" @(201,394) 370x44
+Button "Browse" @(40,820) 40x40
+Button "Loans" @(120,820) 40x40
+Button "Holds" @(200,820) 40x40
+Button "Card" @(280,820) 40x40

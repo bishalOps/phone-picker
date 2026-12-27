@@ -1,0 +1,9 @@
+NavigationBar "Ironworks Gym" @(201,130) 370x44
+Cell "Member since 2024" @(201,174) 370x44
+Button "Show Barcode" @(201,218) 370x44
+Cell "Open until 10 PM" @(201,262) 370x44
+Button "Bring a Guest" @(201,306) 370x44
+Button "Check In" @(40,820) 40x40
+Button "Classes" @(120,820) 40x40
+Button "Trainers" @(200,820) 40x40
+Button "More" @(280,820) 40x40

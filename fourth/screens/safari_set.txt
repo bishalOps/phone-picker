@@ -1,0 +1,13 @@
+Button "Back" @(28,80) 40x40
+NavigationBar "Safari" @(201,130) 370x44
+Button "Siri" @(201,174) 370x44
+StaticText "Search" @(201,218) 370x44
+Button "Search Engine, Google" @(201,262) 370x44
+Switch "Search Engine Suggestions" value="1" @(201,306) 370x44
+Switch "Safari Suggestions" value="1" @(201,350) 370x44
+StaticText "General" @(201,394) 370x44
+Button "AutoFill" @(201,438) 370x44
+Button "Extensions" @(201,482) 370x44
+Switch "Block Pop-ups" value="1" @(201,526) 370x44
+Button "Downloads, iCloud Drive" @(201,570) 370x44
+Button "Clear History and Website Data" @(201,614) 370x44

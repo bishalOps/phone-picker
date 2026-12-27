@@ -1,0 +1,15 @@
+NavigationBar "Settings" @(201,130) 370x44
+Button "StandBy" @(201,174) 370x44
+Button "Wallpaper" @(201,218) 370x44
+Button "Notifications" @(201,262) 370x44
+Button "Sounds & Haptics" @(201,306) 370x44
+Button "Focus" @(201,350) 370x44
+Button "Screen Time" @(201,394) 370x44
+Button "Face ID & Passcode" @(201,438) 370x44
+Button "Emergency SOS" @(201,482) 370x44
+Button "Privacy & Security" @(201,526) 370x44
+Button "App Store" @(201,570) 370x44
+Button "Game Center" @(201,614) 370x44
+Button "iCloud" @(201,658) 370x44
+Button "Wallet & Apple Pay" @(201,702) 370x44
+Button "Apps" @(201,746) 370x44

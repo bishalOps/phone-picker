@@ -1,0 +1,11 @@
+Button "Menu" @(28,80) 40x40
+NavigationBar "Hello, Alex" @(201,130) 370x44
+Cell "Current Account, $2,914.60" @(201,174) 370x44
+Cell "Travel Fund, $610.00" @(201,218) 370x44
+Button "Send" @(201,262) 370x44
+Button "Request" @(201,306) 370x44
+Button "Split a Bill" @(201,350) 370x44
+Button "Home" @(40,820) 40x40
+Button "Cards" @(120,820) 40x40
+Button "Invest" @(200,820) 40x40
+Button "Help" @(280,820) 40x40

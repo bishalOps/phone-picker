@@ -1,0 +1,9 @@
+NavigationBar "Birdwise" @(201,130) 370x44
+Button "Photo ID" @(201,174) 370x44
+Button "Sound ID" @(201,218) 370x44
+Button "Step by Step" @(201,262) 370x44
+Button "Explore Birds" @(201,306) 370x44
+Cell "My Life List, 48 birds" @(201,350) 370x44
+Button "Home" @(40,820) 40x40
+Button "Sightings" @(120,820) 40x40
+Button "Profile" @(200,820) 40x40

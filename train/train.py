@@ -62,6 +62,24 @@ def answer_loss(model, batch: dict) -> torch.Tensor:
     return torch.nn.functional.cross_entropy(logits[:, :-1].float().flatten(0, 1), labels[:, -keep + 1:].flatten(), ignore_index=-100)
 
 
+def learn_from(model, items: list, group: float, pad: int, device: str, dtype, scaler) -> float | None:
+    """One batch forward and back. Too big for the card: do it in two halves. None when the loss is no number."""
+    try:
+        with torch.autocast(device, dtype=dtype, enabled=device == "cuda"):
+            loss = answer_loss(model, collate(items, pad, device))
+        if not torch.isfinite(loss):
+            return None
+        scaler.scale(loss / group).backward()
+        return loss.item()
+    except torch.OutOfMemoryError:
+        if len(items) == 1:
+            raise
+    torch.cuda.empty_cache()
+    middle = len(items) // 2
+    parts = [learn_from(model, half, group * 2, pad, device, dtype, scaler) for half in (items[:middle], items[middle:])]
+    return None if None in parts else sum(parts) / 2
+
+
 @torch.no_grad()
 def right_share(model, items: list, size: int, pad: int, device: str, dtype) -> float:
     """How often every word of the answer is the model's own first choice."""
@@ -139,16 +157,13 @@ def main() -> None:
         for _ in range(group):
             if not queue:
                 queue = batches(train, size, rng)
-            batch = collate(queue.pop(), pad, device)
-            with torch.autocast(device, dtype=half, enabled=device == "cuda"):
-                loss = answer_loss(model, batch)
-            if not torch.isfinite(loss):
+            loss = learn_from(model, queue.pop(), group, pad, device, half, scaler)
+            if loss is None:
                 bad += 1
                 if bad > 20:
                     raise SystemExit("The numbers blew up more than 20 times. Stopping.")
                 continue
-            scaler.scale(loss / group).backward()
-            recent.append(loss.item())
+            recent.append(loss)
         scaler.unscale_(optim)
         torch.nn.utils.clip_grad_norm_(learn, 1.0)
         scaler.step(optim)
@@ -158,7 +173,7 @@ def main() -> None:
         took = time.time() - start
         if step == 30 and not o.steps:
             fits = int(o.hours * 3600 / (took / step))
-            total = max(60, min(planned, fits))
+            total = max(40, min(planned, fits))
             say(f"{took / step:.1f} s a step, so {total} steps ({total / per_epoch:.1f} times through) in about {total * took / step / 60:.0f} min")
         if step % 25 == 0 or step == total:
             memory = f", {torch.cuda.max_memory_allocated() / 2**30:.1f} GB" if device == "cuda" else ""

@@ -1,0 +1,6 @@
+NavigationBar "Software Update" @(201,130) 370x44
+StaticText "iOS 27.3 is available for your iPhone and is ready to install." @(201,174) 370x44
+Button "Install Now" @(201,218) 370x44
+Button "Install Tonight" @(201,262) 370x44
+Button "Remind Me Later" @(201,306) 370x44
+Button "Details" @(201,350) 370x44

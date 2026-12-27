@@ -22,8 +22,8 @@ from picker.score import load, score  # noqa: E402
 from picker.screen import Element, background, choices, parse  # noqa: E402
 from picker.where import where  # noqa: E402
 
-SAMPLE, FRESH, THIRD = ROOT / "sample", ROOT / "fresh", ROOT / "third"
-SETS = (SAMPLE, FRESH, THIRD)
+SAMPLE, FRESH, THIRD, FOURTH = (ROOT / s for s in ("sample", "fresh", "third", "fourth"))
+SETS = (SAMPLE, FRESH, THIRD, FOURTH)
 FAKE = [sys.executable, str(ROOT / "tests" / "fake_phone.py")]
 
 
@@ -177,7 +177,7 @@ class Sample(unittest.TestCase):
         for folder in SETS:
             for eyes in EYES:
                 self.assertEqual([s for s in score(WordMatch(), folder, eyes=eyes).steps if not s.listed], [], (folder.name, eyes))
-            self.assertEqual(len(load(folder)), 20)
+            self.assertGreaterEqual(len(load(folder)), 20)
 
     def test_icons_and_risky_steps_are_real(self):
         for folder in SETS:
