@@ -9,6 +9,7 @@ name: Training
 #   [peek]          how the jobs on Kaggle are doing
 #   [collect]       wait for the last training job and bring back its results, starting nothing
 on:
+  workflow_dispatch:
   push:
     branches: [main]
     paths: [train/**, picker/**, .github/workflows/train.yml]
@@ -67,7 +68,7 @@ jobs:
           path: out
 
   peek:
-    if: contains(github.event.head_commit.message, '[peek]')
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[peek]')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
