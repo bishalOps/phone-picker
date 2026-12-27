@@ -186,7 +186,7 @@ def main() -> int:
         cmd = [sys.executable, "-u", REPO / "train/train.py", "--model", MODELS[m], "--data", WORK / "data", "--out", WORK / f"tuned-{m}",
                "--batch", BATCH[m], "--group", 16 // BATCH[m], "--epochs", o.epochs, "--hours", o.hours, "--lr", o.lr]
         if o.trial:
-            cmd = cmd[:-8] + ["--batch", 2, "--group", 1, "--steps", 6, "--half"]
+            cmd = cmd[:-8] + ["--batch", 2, "--group", 1, "--steps", 6]
         say(f"Training {m}")
         jobs.append((m, subprocess.Popen([str(c) for c in cmd], stdout=log, stderr=subprocess.STDOUT, env=os.environ | {"CUDA_VISIBLE_DEVICES": str(i), "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True", "TOKENIZERS_PARALLELISM": "false"})))
     shown = {m: 0 for m, _ in jobs}

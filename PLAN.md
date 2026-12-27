@@ -51,6 +51,14 @@ The two smallest are out: word matching with no AI gets 43%.
 
 The 4B gets 100% on `sample` and 86% on `fresh`, which the rules were tuned on. On requests it hasn't seen it lands near 80% each time, so the gate isn't met.
 
+**Before training, 27 December 2026** (the `fourth` set, 87 taps, map and rules on). This is the score to beat:
+
+| Model | Taps right | Whole commands |
+| --- | --- | --- |
+| Word matching | 21% | 6 of 43 |
+| Qwen3.5 2B | 61% | 20 of 43 |
+| Qwen3.5 4B | 71% | 24 of 43 |
+
 **What we do about it**
 
 1. **Teach once** (built, `runner.py` and `routes.py`). The owner approves each step the first time, and the same request replays without the model after that.
