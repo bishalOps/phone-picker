@@ -1,20 +1,225 @@
-"""What runs on the GPU machine. `look` only reports what's there."""
+"""What runs on the GPU machine.
+
+    look                         report what the machine has
+    train 2b 4b                  train these models side by side, one per GPU, then score each
+    score 2b 4b --base           score the models as they come, for comparison
+    --trial                      a few steps with a small model on a CPU, to test this file
+
+Everything worth keeping ends up in /kaggle/working (or --out).
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import shutil
 import subprocess
 import sys
+import tarfile
+import time
+import urllib.request
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parent.parent
+MODELS = {"0.8b": "Qwen/Qwen3.5-0.8B", "2b": "Qwen/Qwen3.5-2B", "4b": "Qwen/Qwen3.5-4B"}
+BATCH = {"0.8b": 8, "2b": 8, "4b": 4}
+WORK = Path("/tmp/work")
+PORT = 8090
+
+
+def say(*words) -> None:
+    print(time.strftime("%H:%M:%S"), *words, flush=True)
+
+
+def run(cmd: list, check: bool = True, **kw) -> int:
+    say("$", " ".join(str(c) for c in cmd)[:300])
+    code = subprocess.run([str(c) for c in cmd], **kw).returncode
+    if check and code:
+        raise SystemExit(f"That failed with code {code}.")
+    return code
 
 
 def look() -> None:
     for cmd in ("nvidia-smi", "python --version", "nproc", "free -g", "df -h /kaggle/working /tmp",
                 "pip list 2>/dev/null | grep -iE '^(torch|transformers|peft|accelerate|trl|gguf|tokenizers|numpy|triton) '",
                 "curl -sSI https://huggingface.co/Qwen/Qwen3.5-2B/resolve/main/config.json | head -1",
-                "curl -s https://huggingface.co/Qwen/Qwen3.5-2B/resolve/main/config.json | head -60",
                 "curl -s https://api.github.com/repos/ggml-org/llama.cpp/releases/latest | grep browser_download_url | grep ubuntu"):
         print(f"\n$ {cmd}", flush=True)
         subprocess.run(cmd, shell=True)
 
 
-if __name__ == "__main__":
-    if sys.argv[1:] == ["look"]:
+# ---- llama.cpp: turns the trained model into a phone-sized file and serves it
+
+def llama() -> tuple[Path, Path]:
+    """The official build and its source, both from the same release."""
+    home = WORK / "llama"
+    if (home / "ready").exists():
+        return Path((home / "ready").read_text()), home / "src"
+    home.mkdir(parents=True, exist_ok=True)
+    ask = urllib.request.Request("https://api.github.com/repos/ggml-org/llama.cpp/releases/latest", headers={"User-Agent": "phone-picker"})
+    if os.environ.get("GITHUB_TOKEN"):
+        ask.add_header("Authorization", f"Bearer {os.environ['GITHUB_TOKEN']}")
+    release = json.load(urllib.request.urlopen(ask, timeout=60))
+    files = {a["name"]: a["browser_download_url"] for a in release["assets"]}
+    say("llama.cpp", release["tag_name"])
+    gpu = shutil.which("nvidia-smi") is not None
+    plain = [n for n in files if "bin-ubuntu-x64" in n and n.endswith(".tar.gz")]
+    cuda = sorted(n for n in files if "ubuntu" in n and "cuda" in n and "x64" in n and "arm" not in n and n.endswith(".tar.gz"))
+    tries = []
+    if gpu:
+        for version in ("cuda-12", "cuda-13"):
+            main = [n for n in cuda if version in n and not n.startswith("cudart")]
+            libs = [n for n in cuda if version in n and n.startswith("cudart")]
+            if main:
+                tries.append(main[:1] + libs[:1])
+    tries.append(plain[:1])
+    folder = None
+    for names in tries:
+        spot = home / names[0].removesuffix(".tar.gz")
+        for name in names:
+            say("Getting", name)
+            urllib.request.urlretrieve(files[name], home / name)
+            with tarfile.open(home / name) as t:
+                t.extractall(spot, filter="data")
+        found = list(spot.rglob("llama-server"))
+        if not found:
+            continue
+        folder = found[0].parent
+        for lib in {p.parent for p in spot.rglob("*.so*")}:
+            if lib != folder:
+                for f in lib.glob("*.so*"):
+                    shutil.copy(f, folder)
+        if subprocess.run([folder / "llama-server", "--version"], env=paths(folder)).returncode == 0:
+            break
+        say("That build doesn't run here.")
+        folder = None
+    if folder is None:
+        raise SystemExit("No llama.cpp build runs on this machine.")
+    run(["git", "clone", "-q", "--depth", "1", "--branch", release["tag_name"], "https://github.com/ggml-org/llama.cpp", home / "src"])
+    (home / "ready").write_text(str(folder))
+    return folder, home / "src"
+
+
+def paths(folder: Path) -> dict:
+    return os.environ | {"LD_LIBRARY_PATH": f"{folder}:{os.environ.get('LD_LIBRARY_PATH', '')}"}
+
+
+def shrink(model: Path, out: Path) -> Path:
+    """The whole model as one 4-bit file, the size a phone can hold."""
+    folder, src = llama()
+    big = WORK / f"{out.stem}-f16.gguf"
+    run([sys.executable, src / "convert_hf_to_gguf.py", model, "--outfile", big, "--outtype", "f16"],
+        env=os.environ | {"PYTHONPATH": str(src / "gguf-py")})
+    run([folder / "llama-quantize", big, out, "Q4_K_M"], env=paths(folder), stdout=subprocess.DEVNULL)
+    big.unlink()
+    say(f"{out.name}: {out.stat().st_size / 1e9:.2f} GB")
+    return out
+
+
+def score(gguf: Path, name: str, out: Path, port: int, extra: list[str], sets: list[str]) -> None:
+    """Serves the file and runs the picker's own test over it."""
+    folder, _ = llama()
+    log = open(out / f"server-{name}.log", "w")
+    gpu = ["-ngl", "99"] if shutil.which("nvidia-smi") else []
+    server = subprocess.Popen([folder / "llama-server", "-m", gguf, "--port", str(port), "-c", "8192", "-np", "1", "--jinja",
+                               "--chat-template-kwargs", '{"enable_thinking": false}', *gpu], env=paths(folder), stdout=log, stderr=log)
+    try:
+        for _ in range(180):
+            try:
+                if urllib.request.urlopen(f"http://127.0.0.1:{port}/health", timeout=5).status == 200:
+                    break
+            except OSError:
+                time.sleep(2)
+            if server.poll() is not None:
+                raise SystemExit(f"The server stopped. See server-{name}.log.")
+        check_prompt(port)
+        run([sys.executable, "-m", "picker", "compare", "--model", name, "--url", f"http://127.0.0.1:{port}/v1",
+             "--data", *sets, "--help-from-code", "on", "--summary", out / f"{name}.md", "--save", out / f"{name}.json", *extra], cwd=REPO, check=False)
+    finally:
+        server.terminate()
+        server.wait(30)
+
+
+def check_prompt(port: int) -> None:
+    """The server must build the prompt the way training did, thinking switched off."""
+    body = json.dumps({"messages": [{"role": "system", "content": "S"}, {"role": "user", "content": "U"}]}).encode()
+    try:
+        ask = urllib.request.Request(f"http://127.0.0.1:{port}/apply-template", body, {"Content-Type": "application/json"})
+        say("The server's prompt:", json.dumps(json.load(urllib.request.urlopen(ask, timeout=30)).get("prompt")))
+    except OSError as e:
+        say("Couldn't check the prompt:", e)
+
+
+def sets() -> list[str]:
+    """The newest set first: it's the one that decides."""
+    return [str(REPO / s) for s in ("fourth", "third", "fresh", "sample") if (REPO / s / "commands.json").exists()]
+
+
+def download(repo: str) -> Path:
+    from huggingface_hub import snapshot_download
+    return Path(snapshot_download(repo, allow_patterns=["*.json", "*.safetensors", "*.txt", "*.jinja"]))
+
+
+def main() -> int:
+    p = argparse.ArgumentParser()
+    p.add_argument("what", choices=("look", "train", "score"))
+    p.add_argument("models", nargs="*")
+    p.add_argument("--out", default="/kaggle/working")
+    p.add_argument("--rounds", type=int, default=3)
+    p.add_argument("--epochs", type=float, default=2)
+    p.add_argument("--hours", type=float, default=3)
+    p.add_argument("--lr", type=float, default=1e-4)
+    p.add_argument("--trial", action="store_true")
+    o = p.parse_args()
+    if o.what == "look":
         look()
-    else:
-        sys.exit(f"Unknown job: {sys.argv[1:]}")
+        return 0
+    out = Path(o.out)
+    out.mkdir(parents=True, exist_ok=True)
+    WORK.mkdir(parents=True, exist_ok=True)
+    run([sys.executable, "-m", "pip", "install", "-q", "transformers==5.27.1", "peft==0.22.0", "huggingface_hub", "sentencepiece", "safetensors"])
+
+    if o.what == "score":
+        for m in o.models:
+            gguf = shrink(download(MODELS[m]), WORK / f"base-{m}.gguf")
+            score(gguf, f"base-{m}", out, PORT, [], sets())
+        return 0
+
+    run([sys.executable, REPO / "train/make.py", "--out", WORK / "data", "--rounds", "1" if o.trial else o.rounds])
+    jobs = []
+    for i, m in enumerate(o.models):
+        log = open(out / f"train-{m}.log", "w")
+        cmd = [sys.executable, "-u", REPO / "train/train.py", "--model", MODELS[m], "--data", WORK / "data", "--out", WORK / f"tuned-{m}",
+               "--batch", BATCH[m], "--group", 16 // BATCH[m], "--epochs", o.epochs, "--hours", o.hours, "--lr", o.lr]
+        if o.trial:
+            cmd = cmd[:-8] + ["--batch", 2, "--group", 1, "--steps", 6]
+        say(f"Training {m}")
+        jobs.append((m, subprocess.Popen([str(c) for c in cmd], stdout=log, stderr=subprocess.STDOUT, env=os.environ | {"CUDA_VISIBLE_DEVICES": str(i)})))
+    shown = {m: 0 for m, _ in jobs}
+    while True:
+        busy = [m for m, j in jobs if j.poll() is None]
+        for m, _ in jobs:
+            text = (out / f"train-{m}.log").read_text(errors="replace")
+            for line in text[shown[m]:].splitlines():
+                if line[:2].isdigit() and "%|" not in line:
+                    print(f"[{m}] {line}", flush=True)
+            shown[m] = len(text)
+        if not busy:
+            break
+        time.sleep(20)
+    good = True
+    for m, j in jobs:
+        if j.returncode:
+            good = False
+            say(f"Training {m} failed. The end of its log:")
+            print((out / f"train-{m}.log").read_text(errors="replace")[-3500:], flush=True)
+            continue
+        gguf = shrink(WORK / f"tuned-{m}", out / f"picker-{m}.gguf")
+        shutil.copy(WORK / f"tuned-{m}" / "how.json", out / f"how-{m}.json")
+        shutil.rmtree(WORK / f"tuned-{m}")
+        score(gguf, f"picker-{m}", out, PORT, ["--no-examples"], sets()[-1:] if o.trial else sets())
+    return 0 if good else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

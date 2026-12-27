@@ -1,0 +1,3200 @@
+// Made-up screens and requests for practice. None of the test commands are in here.
+//
+// @ App | other names for it          one of these names is on the Home Screen
+// tabs: A, B, C                       the bar at the bottom, on screens marked +
+// # id "Title" < parent : item  + ~   a screen, how you get there, + has the bar, ~ is long enough to scroll
+// i icon   b button   c row   s switch   t text   f search field
+// *4 c {person}, {msg}                four rows, each filled in differently
+// s Name ~ ways to ask for on ~ ways to ask for off
+// > way to ask | another way : screen>right item ; next screen>DONE
+
+@ Settings
+# main "Settings" ~
+f Search
+s Airplane Mode ~ I'm boarding, cut all the signals/stop every wireless signal ~ I've landed, get me back online
+c Wi-Fi, {wifi}
+c Bluetooth, {onoff}
+c Cellular
+c Personal Hotspot, {onoff}
+c Battery
+c General
+c Accessibility
+c Action Button
+c Camera
+c Control Center
+c Display & Brightness
+c Home Screen & App Library
+c Search
+c Siri
+c StandBy
+c Wallpaper
+c Notifications
+c Sounds & Haptics
+c Focus
+c Screen Time
+c Face ID & Passcode
+c Emergency SOS
+c Privacy & Security
+c App Store
+c Wallet & Apple Pay
+c iCloud
+c Apps
+> Change what the side button on the left does | Make the action button open the flashlight | Set what happens when I hold the action button : main>Action Button
+> Put a different picture behind my icons | Change my wallpaper | I'm bored of my lock screen picture : main>Wallpaper
+> See how long I'm on my phone each day | How much time do I spend on this thing? | Check my screen time : main>Screen Time
+> Change what the emergency button does | Turn off calling for help after a crash | Edit my emergency contacts settings : main>Emergency SOS
+> Change my camera settings | Make videos record in 4K | Turn on the camera grid : main>Camera
+# siri "Siri" < main : Siri
+c Language, English (United States)
+c Voice, American (Voice 4)
+c Talk to Siri, "Siri" or "Hey Siri"
+c Announce Notifications, {onoff}
+c Siri & Dictation History
+c Messaging with Siri
+> Give Siri a different voice | Make Siri sound like someone else | I don't like how Siri sounds : siri>Voice
+> Let me start Siri by talking | Change how I wake Siri up | I want to say Hey Siri : siri>Talk to Siri
+> Delete what Siri has recorded of me | Wipe my Siri history | Erase my dictation history : siri>Siri & Dictation History
+# cell "Cellular" < main : Cellular ~
+s Cellular Data ~ use mobile internet/let me go online without wifi ~ stop using mobile internet/don't use my data plan
+c Cellular Data Options, Roaming Off
+c Personal Hotspot, {onoff}
+c Wi-Fi Calling, {onoff}
+c Add eSIM
+t CELLULAR DATA
+c Current Period, {num} GB
+c Current Period Roaming, 0 bytes
+*5 s {bigapp}, {num} MB
+s Wi-Fi Assist ~ use data when the wifi is weak ~ stop using data when the wifi is bad
+s iCloud Drive
+b Reset Statistics
+> Turn on data roaming | I'm abroad, let me use data here | Stop roaming charges : cell>Cellular Data Options
+> Add a second phone plan | Set up an eSIM | Install a travel SIM : cell>Add eSIM
+> How much data have I used this month? | What's my mobile data usage? : cell>Current Period / DONE
+> Let me make calls over wifi | Set up wifi calling : cell>Wi-Fi Calling
+> Start counting my data from zero | Reset the data counter : cell>Reset Statistics
+> Stop {bigapp} from using my data | Don't let {bigapp} use mobile data | Keep {bigapp} off cellular : cell>{bigapp}
+# battery "Battery" < main : Battery
+s Low Power Mode ~ save battery/make my battery last longer
+s Battery Percentage ~ show the battery number at the top/show how much charge is left as a number ~ hide the battery number
+c Battery Health, Normal
+c Charging, Limit {pct}
+t Daily Usage
+b View All Battery Usage
+c Power Mode
+> Is my battery worn out? | How healthy is my battery? | Does my battery need replacing? : battery>Battery Health
+> Stop charging at 80 percent | Set a charge limit | Don't let it charge all the way : battery>Charging
+# general "General" < main : General ~
+c About
+c Software Update
+c iPhone Storage
+c AirDrop
+c AirPlay & Continuity
+c Picture in Picture
+c CarPlay
+c Background App Refresh
+c Date & Time
+c Keyboard
+c Fonts
+c Language & Region
+c Dictionary
+c VPN & Device Management
+c Legal & Regulatory
+c Transfer or Reset iPhone
+b Shut Down
+> Turn my phone off completely | Power off | Shut the phone down : general>Shut Down
+> Set up my car screen | Connect my car | Change which apps show in the car : general>CarPlay
+> Stop apps from updating in the background | Don't let apps run when I'm not using them : general>Background App Refresh
+> Who can send me files nearby? | Only let contacts AirDrop to me : general>AirDrop
+> What's my phone's serial number? | Which model is this phone? | Find my IMEI : general>About
+> Get ready to move to a new phone | Wipe this phone | Go back to factory settings : general>Transfer or Reset iPhone
+> Change the phone to Spanish | Use a different language | Show prices in euros : general>Language & Region
+> The clock on my phone is wrong | Change my time zone | Use a 24-hour clock : general>Date & Time
+> Stop videos from shrinking into a corner | Turn off picture in picture : general>Picture in Picture
+> Install a font | See the fonts I've added : general>Fonts
+# storage "iPhone Storage" < general : iPhone Storage ~
+t {num} GB of 256 GB used
+b Offload Unused Apps
+b Review Large Attachments
+*8 c {bigapp}, {num} GB
+> Which app takes up the most room? | What's using all my space? | Show me my biggest apps : storage>DONE
+> Get rid of big files people sent me | Clean up large attachments : storage>Review Large Attachments
+> Remove apps I never open but keep their data | Free up room by offloading apps : storage>Offload Unused Apps
+> Delete {bigapp} to make room | See how big {bigapp} is | Clear out {bigapp} : storage>{bigapp}
+# keyb "Keyboard" < general : Keyboard ~
+c Keyboards, 2
+c Text Replacement
+c One-Handed Keyboard, Off
+s Auto-Capitalization ~ start sentences with a capital by itself ~ stop making letters capital by itself
+s Auto-Correction ~ fix my typos for me ~ stop changing the words I type/stop correcting me
+s Check Spelling ~ underline words I spell wrong ~ stop underlining my words
+s Predictive Text ~ suggest words while I type ~ stop guessing my next word/hide the word suggestions
+s Character Preview
+s "." Shortcut
+s Enable Dictation ~ let me talk instead of type ~ remove the microphone from the keyboard
+s Stickers
+> Add a French keyboard | I want to type in Arabic | Get the emoji keyboard back : keyb>Keyboards
+> Make omw turn into on my way | Create a typing shortcut : keyb>Text Replacement
+> Make the keyboard easier to use with one hand | Move the keyboard to the left : keyb>One-Handed Keyboard
+# reset "Transfer or Reset iPhone" < general : Transfer or Reset iPhone
+b Get Started
+b Reset
+b Erase All Content and Settings
+> Forget all my wifi passwords | Reset my network settings | Put my home screen back how it was : reset>Reset
+> Erase everything before I sell this phone | Factory reset : reset>Erase All Content and Settings
+> Move everything to my new iPhone : reset>Get Started
+# access "Accessibility" < main : Accessibility ~
+t VISION
+c VoiceOver, {onoff}
+c Zoom, {onoff}
+c Display & Text Size
+c Motion
+c Read & Speak
+c Audio Descriptions, Off
+t PHYSICAL AND MOTOR
+c Touch
+c Face ID & Attention
+c Switch Control, Off
+c Voice Control, {onoff}
+c Side Button
+c Control Nearby Devices
+c Keyboards & Typing
+t HEARING
+c Hearing Devices
+c Sound & Name Recognition
+c Audio & Visual
+c Subtitles & Captioning
+c Live Captions
+t GENERAL
+c Guided Access, Off
+c Assistive Access
+c Siri
+c Accessibility Shortcut, Off
+> Have the phone read the screen to me | Read out what's on my screen | Speak selected text : access>Read & Speak
+> Lock my kid into one app | Keep my toddler from leaving the game : access>Guided Access
+> Connect my hearing aids | Pair my hearing aids : access>Hearing Devices
+> Tell me when the doorbell rings | Listen for a crying baby | Alert me when it hears a smoke alarm : access>Sound & Name Recognition
+> Control the phone by speaking | Let me use my voice to tap things : access>Voice Control
+> The animations make me dizzy | Stop the screen from moving so much | Reduce motion : access>Motion
+> Flash the light when I get a call | Blink the camera light for alerts | Put all the sound in both ears : access>Audio & Visual
+> Double-clicking the side button is too fast for me : access>Side Button
+> Make taps less sensitive | Turn on the floating button | Set up AssistiveTouch : access>Touch
+> Make colors stand out more | Invert the colors | Increase contrast | Make everything on screen gray : access>Display & Text Size
+> Show me words for what people are saying around me : access>Live Captions
+# atext "Display & Text Size" < access : Display & Text Size
+s Bold Text ~ make letters thicker ~ make letters thin again
+c Larger Text, Off
+s Button Shapes ~ show outlines around buttons ~ remove the lines under buttons
+s On/Off Labels ~ put marks on the switches so I can tell if they're on
+s Reduce Transparency ~ make backgrounds less see-through
+s Increase Contrast ~ make text stand out more
+s Differentiate Without Color ~ I'm color blind, don't rely on color
+s Smart Invert
+s Classic Invert
+c Color Filters, Off
+s Reduce White Point ~ make bright whites less harsh
+s Auto-Brightness ~ let the screen adjust its own brightness ~ stop the screen changing brightness by itself
+> Make letters huge | I need really big text : atext>Larger Text
+> Turn the screen black and white | Put a red tint on the screen : atext>Color Filters
+# amotion "Motion" < access : Motion
+s Reduce Motion ~ stop the zooming animations/cut down on animations ~ bring the animations back
+s Auto-Play Animated Images ~ let GIFs play by themselves ~ stop GIFs from moving
+s Auto-Play Video Previews ~ play previews by themselves ~ stop video previews from playing
+s Show Vehicle Motion Cues ~ help with getting carsick on my phone
+# control "Control Center" < main : Control Center
+s Access Within Apps ~ let me swipe down for controls inside apps ~ stop the control panel opening inside games
+b Reset Control Center
+> Put my quick controls back to normal : control>Reset Control Center
+# display "Display & Brightness" < main : Display & Brightness
+b Light
+b Dark
+s Automatic ~ switch to dark at night by itself ~ stop switching to dark by itself
+c Text Size
+s Bold Text
+c Brightness
+s True Tone ~ match the screen color to the room ~ stop the screen from looking yellow indoors
+c Night Shift, {onoff}
+c Auto-Lock, {num} minutes
+s Raise to Wake ~ wake the screen when I pick it up ~ stop the screen lighting up when I lift it
+c Always On Display, {onoff}
+c Display Zoom, Default
+> Go back to the light look | Make everything white again | Turn off dark mode : display>Light
+> Stop the screen from staying lit on my desk | Turn off the always-on screen : display>Always On Display
+> Make everything on the screen larger, not just text : display>Display Zoom
+# homescr "Home Screen & App Library" < main : Home Screen & App Library
+c Add to Home Screen
+c App Library Only
+s Show in App Library ~ show red dots in the app library
+s Show on Home Screen ~ show search on the home screen ~ hide the search button on my home screen
+> Stop new apps from cluttering my home screen | Put new downloads only in the library : homescr>App Library Only
+# notif "Notifications" < main : Notifications ~
+c Display As, Stack
+c Scheduled Summary, {onoff}
+c Show Previews, When Unlocked
+c Screen Sharing, Off
+c Prioritize Notifications
+c Announce Notifications, {onoff}
+*9 c {bigapp}, Banners, Sounds
+s Emergency Alerts
+> Don't show what messages say on the lock screen | Hide message text until I unlock : notif>Show Previews
+> Give me all my alerts at once in the morning | Bundle my notifications : notif>Scheduled Summary
+> Stop {bigapp} from bothering me | {bigapp} keeps sending me alerts, make it stop | Let {bigapp} send me notifications | Silence {bigapp} : notif>{bigapp}
+# notifapp "{bigapp}" < notif : {bigapp}
+s Allow Notifications ~ let {bigapp} send me alerts/get alerts from {bigapp} ~ stop alerts from {bigapp}/block notifications from {bigapp}/no more alerts from {bigapp}
+s Time Sensitive Notifications
+c Lock Screen
+c Notification Center
+c Banners
+c Banner Style, Temporary
+s Sounds ~ play a sound for {bigapp} alerts ~ keep {bigapp} alerts but make them silent
+s Badges ~ show the red number on {bigapp} ~ remove the red number on {bigapp}
+c Show Previews, Always
+c Notification Grouping, Automatic
+> Make {bigapp} alerts stay on screen until I close them : notifapp>Banner Style
+# sounds "Sounds & Haptics" < main : Sounds & Haptics ~
+s Silent Mode ~ mute my phone/make my phone quiet ~ let my phone ring again
+s Show in Status Bar
+c Ringtone, Reflection
+c Text Tone, Note
+c New Voicemail, Droplet
+c New Mail, None
+c Calendar Alerts, Chord
+c Default Alerts, Rebound
+c Headphone Safety
+s Change with Buttons ~ let the side buttons change ringer volume ~ stop the side buttons from changing ringer volume
+c Haptics, Always Play
+s Keyboard Feedback
+s Lock Sound ~ click when I lock the phone ~ stop the click when I lock the phone
+s System Haptics
+c Personalized Spatial Audio
+> Use another sound for texts | Change the noise when I get a message : sounds>Text Tone
+> Use another song when people call me | Make a different sound when someone rings : sounds>Ringtone
+> Protect my ears from loud headphones | Limit my headphone volume : sounds>Headphone Safety
+# focus "Focus" < main : Focus
+c Do Not Disturb
+c Sleep
+c Work
+c Personal
+c Driving
+c Reduce Interruptions
+s Share Across Devices ~ use the same focus on my iPad too
+i Add
+> Hold my calls while I'm driving | Quiet everything in the car : focus>Driving
+> Make a new focus for reading | Create a study focus : focus>Add
+> Go quiet at bedtime | Set up my bedtime quiet hours : focus>Sleep
+# scrtime "Screen Time" < main : Screen Time
+c See All App & Website Activity
+c App Limits
+c Downtime, Off
+c Always Allowed
+c Screen Distance, {onoff}
+c Communication Limits
+c Content & Privacy Restrictions
+b Lock Screen Time Settings
+s Share Across Devices
+> Only give me 30 minutes of {bigapp} a day | Limit how long I use {bigapp} : scrtime>App Limits
+> Block adult websites | Stop my kid from buying things : scrtime>Content & Privacy Restrictions
+> Keep me off my phone after 10 at night | Schedule time away from the screen : scrtime>Downtime
+> Which apps do I use most? | Show my weekly activity : scrtime>See All App & Website Activity
+# faceid "Face ID & Passcode" < main : Face ID & Passcode ~
+s iPhone Unlock ~ unlock with my face ~ stop unlocking with my face
+s iTunes & App Store ~ use my face to download apps
+s Wallet & Apple Pay
+s Password AutoFill
+c Other Apps, 9
+c Set Up an Alternate Appearance
+b Reset Face ID
+s Require Attention for Face ID ~ make sure I'm looking before it unlocks
+b Turn Passcode Off
+b Change Passcode
+c Stolen Device Protection, {onoff}
+t ALLOW ACCESS WHEN LOCKED
+s Today View and Search
+s Notification Center ~ let me see alerts while locked ~ hide my alerts while locked
+s Control Center
+s Siri ~ let me use Siri while locked ~ stop Siri working while locked
+s Reply with Message
+s USB Accessories
+s Erase Data
+> It doesn't know my face with glasses on | Add my face with a mask : faceid>Set Up an Alternate Appearance
+> Pick a new unlock code | I want a longer code : faceid>Change Passcode
+> Protect me if someone steals my phone : faceid>Stolen Device Protection
+> Start over with Face ID | Scan my face again : faceid>Reset Face ID
+# priv "Privacy & Security" < main : Privacy & Security ~
+c Location Services, On
+c Tracking
+c Calendars
+c Contacts
+c Files & Folders
+c Health
+c Local Network
+c Microphone
+c Motion & Fitness
+c Photos
+c Reminders
+c Camera
+c Bluetooth
+c Safety Check
+c Sensitive Content Warning, Off
+c Analytics & Improvements
+c Apple Advertising
+c App Privacy Report, On
+c Lockdown Mode, Off
+> Which apps can hear me? | Stop {bigapp} from using the microphone : priv>Microphone
+> Which apps can see my pictures? | Take away {bigapp}'s photo access : priv>Photos
+> Stop apps from following me around the web | Don't let apps track me : priv>Tracking
+> Which apps know my contacts? : priv>Contacts
+> See what my apps have been up to : priv>App Privacy Report
+> Stop sending Apple reports about my phone : priv>Analytics & Improvements
+> Someone may be watching my phone | Stop sharing everything with my ex : priv>Safety Check
+# loc "Location Services" < priv : Location Services ~
+s Location Services ~ let apps know where I am ~ stop every app from knowing where I am
+c Location Alerts
+c Share My Location
+*8 c {bigapp}, While Using
+c System Services
+> Never let {bigapp} know where I am | Only let {bigapp} see my location while I'm using it : loc>{bigapp}
+> Stop sharing where I am with people : loc>Share My Location
+# wifi "Wi-Fi" < main : Wi-Fi
+s Wi-Fi
+c {wifi}, Connected
+*5 c {wifi}, Signal strength 2 of 3 bars
+b Other...
+c Ask to Join Networks, Notify
+c Auto-Join Hotspot, Ask to Join
+> Join {wifi} | Get on {wifi} | Use the {wifi} network : wifi>{wifi}, Signal strength 2 of 3 bars
+> Join a network that doesn't show up | Connect to a hidden network : wifi>Other...
+# bt "Bluetooth" < main : Bluetooth
+s Bluetooth
+t MY DEVICES
+*4 c {device}, Not Connected
+t OTHER DEVICES
+> Connect my {device} | Use my {device} | Hook up to the {device} : bt>{device}
+# icloud "iCloud" < main : iCloud
+t {num} GB of 200 GB used
+c Photos, On
+c iCloud Drive, On
+c Passwords, On
+c iCloud Mail
+c iCloud Backup, {onoff}
+c Private Relay, {onoff}
+c Hide My Email
+c Manage Account Storage
+b Upgrade to iCloud+
+> When was my phone last backed up? | Back my phone up now : icloud>iCloud Backup
+> I need more iCloud space | Buy extra cloud storage : icloud>Manage Account Storage / Upgrade to iCloud+
+> Make a throwaway email address | Hide my real email from websites : icloud>Hide My Email
+# backup "iCloud Backup" < icloud : iCloud Backup
+s Back Up This iPhone ~ save a copy of my phone every night ~ stop backing up my phone
+s Back Up Over Cellular
+b Back Up Now
+t Last successful backup: {day} at {time}
+> Do a backup right this minute | Start a backup : backup>Back Up Now
+# apps "Apps" < main : Apps ~
+f Search
+c Default Apps
+*10 c {bigapp}
+> Use another browser by default | Make Chrome open my links : apps>Default Apps
+> Change the settings for {bigapp} | Open {bigapp}'s settings : apps>{bigapp}
+# wallet "Wallet & Apple Pay" < main : Wallet & Apple Pay
+s Apple Cash
+b Add Card
+s Double-Click Side Button ~ open my cards with the side button
+c Express Transit Card, None
+c Default Card, {card}
+c Shipping Address
+c Email
+> Pay with a different card first | Change which card I pay with : wallet>Default Card
+> Pay for the train without unlocking : wallet>Express Transit Card
+
+@ Clock
+tabs: World Clock, Alarms, Stopwatch, Timers
+# main "World Clock" +
+b Edit
+i Add
+*4 c {city}, Today, {num}HRS, {time}
+> Add {city} to my clocks | I want to see the time in Peru too : main>Add
+> What time is it in {city}? | Is it late in {city} right now? : main>{city} / DONE
+# alarms "Alarms" < main : Alarms +
+b Edit
+i Add
+t Sleep | Wake Up
+b Change
+*4 s {time}, {alarm}
+> Get me up at 5:45 | Make an alarm for {time} | I need to be up early tomorrow, set something : alarms>Add
+> Remove an old alarm | Get rid of an alarm : alarms>Edit
+> Change when I go to bed | Wake me later on weekdays : alarms>Change
+# addalarm "Add Alarm" < alarms : Add
+b Cancel
+b Save
+c Hour, 7
+c Minute, 30
+c Repeat, Never
+c Label, Alarm
+c Sound, Radar
+s Snooze ~ let me snooze this one ~ don't let me snooze
+> Ring every weekday | Make this alarm go off every day : addalarm>Repeat
+> Use a gentler alarm sound | Wake me up with a song : addalarm>Sound
+> Keep this alarm | That's right, save the alarm : addalarm>Save
+> Call this alarm pills : addalarm>Label
+# stop "Stopwatch" < main : Stopwatch +
+t 00:00.00
+b Lap
+b Start
+> Time how long I run | Start timing me : stop>Start
+# stoprun "Stopwatch" + < stop : Start
+t 00:42.17
+b Lap
+b Stop
+> Mark a lap | Save this lap : stoprun>Lap
+> Stop timing | That's it, stop the clock : stoprun>Stop
+# timers "Timers" < main : Timers +
+b Edit
+i Add
+*5 b Start {mins} min timer
+t Recents
+> Count down {mins} minutes | Tell me when {mins} minutes are up | {mins} minutes on the clock please : timers>Start {mins} min timer
+# timerrun "Timers"
+t {mins}:12
+b Pause
+b Cancel
+c When Timer Ends, Radar
+> Hold the timer for a second | Freeze the countdown : timerrun>Pause
+> I don't need this timer anymore | Get rid of the timer : timerrun>Cancel
+
+@ Calculator
+# main ""
+b AC
+b Percent
+b Divide
+b Multiply
+b Subtract
+b Add
+b Equals
+b 7
+b 8
+b 9
+b 4
+b 5
+b 6
+b 1
+b 2
+b 3
+b 0
+b Decimal
+b Calculator Mode
+> Start over with this sum | Clear the numbers : main>AC
+> What's the answer? | Work it out : main>Equals
+> Show the scientific buttons | Convert units instead : main>Calculator Mode
+
+@ Phone
+tabs: Favorites, Recents, Contacts, Keypad, Voicemail
+# main "Favorites" +
+b Edit
+i Add
+*4 c {contact}, mobile
+> Put {person} in my favorites | Add someone to my speed dial : main>Add
+> Ring {contact} | Phone {contact} | Get {contact} on the line : main>{contact}
+# recents "Recents" < main : Recents +
+b Edit
+b All
+b Missed
+*7 c {contact}, mobile, {ago}
+> Who rang me earlier? | Did anyone call today? : recents>DONE
+> Call back {contact} | Ring {contact} back : recents>{contact}
+> Clear my call list | Wipe my call history : recents>Edit
+# contacts "Contacts" < main : Contacts + ~
+f Search
+i Add
+*12 c {person}
+> Save a new number | Add my new neighbor's number | Create a contact : contacts>Add
+> Find {person}'s number | What's {person}'s number? | Pull up {person} : contacts>{person}
+# card "{person}" < contacts : {person} ~
+b Message
+b Call
+b Video
+b Mail
+c mobile, (555) 010-{num}
+c Notes
+b Send Message
+b Share Contact
+b Add to Favorites
+b Add to Emergency Contacts
+b Share My Location
+b Block Contact
+b Edit
+> Stop {person} from ever calling me | Block {person} | I never want to hear from {person} again : card>Block Contact
+> Send {person}'s details to someone | Pass this contact on : card>Share Contact
+> {person} has a new number, change it | Fix this contact's name : card>Edit
+> Let {person} see where I am : card>Share My Location
+> Face to face with {person} | See {person} on video : card>Video
+# keypad "Keypad" < main : Keypad +
+b 1
+b 2
+b 3
+b 4
+b 5
+b 6
+b 7
+b 8
+b 9
+b Star
+b 0
+b Pound
+b Call
+b Delete
+> Dial the number I typed : keypad>Call
+> I typed a wrong digit, take it off : keypad>Delete
+# vm "Voicemail" < main : Voicemail +
+b Greeting
+b Edit
+*5 c {contact}, {ago}, 0:{mins}
+> Change what people hear when I don't pick up | Record a new voicemail greeting : vm>Greeting
+> Listen to what {contact} left me | Hear {contact}'s message : vm>{contact}
+# incall "{contact}"
+t 02:14
+b Mute
+b Keypad
+b Speaker
+b Add
+b FaceTime
+b Contacts
+b End
+b More
+> Let everyone in the room hear | Put {contact} on loudspeaker : incall>Speaker
+> Don't let them hear me | Turn off my microphone for a moment : incall>Mute
+> Hang up | We're done talking : incall>End
+> Bring {person} into this call | Make this a three-way call : incall>Add
+> I have to press 2 for billing : incall>Keypad
+# ring "Incoming call"
+t {contact}
+t mobile
+b Decline
+b Accept
+b Message
+b Remind Me
+b Voicemail
+> Pick up | Answer it : ring>Accept
+> I can't talk now, reject it | Don't answer : ring>Decline
+> Tell them I'll text back | Reply with a text instead : ring>Message
+
+@ Messages
+# main "Messages" ~
+b Edit
+i Compose
+f Search
+*9 c {contact}, {msg}, {ago}
+> Text someone new | Write a new message : main>Compose
+> What did {contact} say? | Read {contact}'s text | See what {contact} wrote | Go to {contact}'s messages : main>{contact} ; thread>DONE
+> Reply to {contact} | Text {contact} that I'm late : main>{contact} ; thread>Message field
+> Find the text about the plumber | Look for an old message : main>Search
+> Clean up my texts | Choose several conversations to delete : main>Edit
+# thread "{contact}" < main : {contact}
+i FaceTime
+c {contact}
+*4 t {msg}
+b Add
+c Message field
+i Record audio
+> Write back | Type an answer : thread>Message field
+> Video call {contact} from here | Switch to video : thread>FaceTime
+> Send a picture here | Attach a photo : thread>Add
+> Leave a voice clip instead of typing | Say it out loud and send the recording : thread>Record audio
+> See this person's details | Who is this chat with? : thread>{contact}
+# tinfo "{contact}" < thread : {contact}
+b Call
+b Video
+b Mail
+b Info
+b Request Location
+b Send My Current Location
+b Share Indefinitely
+s Hide Alerts ~ mute this chat/stop this chat from buzzing ~ let this chat notify me again
+s Send Read Receipts ~ let them know when I've read it ~ don't show when I've read it
+c Photos
+c Links
+c Documents
+> Tell them where I am right now | Share my spot once : tinfo>Send My Current Location
+> Ask where they are : tinfo>Request Location
+> Find the pictures we sent each other : tinfo>Photos
+> Find that link they sent me : tinfo>Links
+# press "{contact}"
+t {msg}
+b Heart
+b Thumbs up
+b Thumbs down
+b Haha
+b Exclamation
+b Question mark
+b Reply
+b Add Sticker
+b Copy
+b Translate
+b More...
+> Say I love it with a reaction | Heart this : press>Heart
+> Answer just this one message | Reply right under this text : press>Reply
+> What does this mean in English? | I can't read this language : press>Translate
+> Laugh at this | React that it's funny : press>Haha
+> Copy what it says : press>Copy
+
+@ FaceTime
+# main "FaceTime"
+b Edit
+b Create Link
+b New FaceTime
+*5 c {contact}, FaceTime Video, {ago}
+> Start a video call | Call somebody on video : main>New FaceTime
+> Make a link so others can join my video call : main>Create Link
+# call "{contact}"
+b Effects
+b Mute
+b Flip
+b Speaker
+b Camera
+b SharePlay
+b End
+> Show what's in front of me | Switch to the back camera : call>Flip
+> Hide my face | Turn my video off : call>Camera
+> Leave the call | Say goodbye and close it : call>End
+> Watch something together | Let them see my screen : call>SharePlay
+
+@ Mail
+# main "Mailboxes"
+b Edit
+c All Inboxes, {num}
+c iCloud, {num}
+c Work, {num}
+c VIP
+c Flagged, {num}
+c Drafts
+c Sent
+c Junk
+c Trash
+c Archive
+i Compose
+> Look at mail from important people : main>VIP
+> Find the email I started but never sent | Go to my unfinished emails : main>Drafts
+> Did it end up in spam? | Check my spam folder : main>Junk
+> See what I sent yesterday | Check that my email went out : main>Sent
+> Get back an email I deleted : main>Trash
+> Write to my landlord | Start a new email : main>Compose
+> Look at all my mail in one place : main>All Inboxes
+# inbox "All Inboxes" < main : All Inboxes ~
+b Select
+f Search
+*8 c {person}, {subj}, {msg}, {ago}
+i Compose
+> Open the one about {subj} | Read the email about {subj} : inbox>{subj}
+> See what {person} mailed me | Open {person}'s email : inbox>{person}
+> Choose a bunch of emails | Mark several as read : inbox>Select
+# mail "{subj}" < inbox : {subj}
+c {person}
+t To: Me
+t {msg}
+i Archive
+i Move
+i Reply
+i Compose
+i More
+i Previous message
+i Next message
+> Answer this email | Write back to {person} : mail>Reply
+> Put this in another folder | File this away under receipts : mail>Move
+> I'm done with this one, get it out of my inbox : mail>Archive
+> Go to the one after this | Read the next email : mail>Next message
+# mreply "Reply" < mail : Reply
+b Reply
+b Reply All
+b Forward
+b Archive
+b Flag
+b Mark as Unread
+b Move to Junk
+b Mute
+b Trash Message
+b Print
+> Pass this on to {person} | Send this email along to someone else : mreply>Forward
+> Answer everybody on this : mreply>Reply All
+> Mark this so I can find it later | Put a flag on it : mreply>Flag
+> Make it look like I haven't read it | Show this as new again : mreply>Mark as Unread
+> This is spam : mreply>Move to Junk
+> Get this on paper : mreply>Print
+> Stop telling me about replies to this : mreply>Mute
+# compose "New Message" < main : Compose
+b Cancel
+c To:
+c Cc/Bcc, From:
+c Subject:
+c Message body
+b Send
+i Attach
+> Mail it | OK, it can go out now : compose>Send
+> Copy {person} on this : compose>Cc/Bcc
+> Fill in who it's for : compose>To:
+> Give it a title : compose>Subject:
+> Put a file in this email : compose>Attach
+
+@ Calendar
+# main "{date}" ~
+i Month view
+i Search
+i Add
+*6 c {event}, {time}
+b Today
+b Calendars
+b Inbox
+> What do I have on today? | Am I busy this afternoon? : main>DONE
+> Jump back to today | Which day is it, go to now : main>Today
+> Hide my work calendar | Choose which calendars I see : main>Calendars
+> Did someone invite me to something? | Answer a meeting invite : main>Inbox
+> See the whole month | Zoom out to the month : main>Month view
+> When is {event}? | Open {event} | Show me the details of {event} : main>{event}
+> Find the dentist visit from last spring : main>Search
+> Put {event} on {day} | Block out {time} for {event} : main>Add
+# ev "{event}" < main : {event}
+b Edit
+t {time}
+c Calendar, Home
+c Alert, 30 minutes before
+c Second Alert, None
+c Travel Time, None
+c Invitees
+c Notes
+b Delete Event
+> Move this to {time} | Change the time of this : ev>Edit
+> Cancel this event | It's not happening anymore, take it off : ev>Delete Event
+> Warn me an hour ahead | Remind me sooner about this : ev>Alert
+> Who's coming to this? | Invite {person} to this : ev>Invitees
+# newev "New Event" < main : Add
+b Cancel
+b Add
+c Title
+c Location or Video Call
+s All-day ~ make it last the whole day ~ it only takes an hour, not the whole day
+c Starts, {date}, {time}
+c Ends, {date}, {time}
+c Repeat, Never
+c Travel Time, None
+c Calendar, Home
+c Alert, None
+> Do this every week | Make it happen each month : newev>Repeat
+> Save this event | Done, put it in : newev>Add
+> Set where it is : newev>Location or Video Call
+> Start it later : newev>Starts
+> Throw this away, I changed my mind : newev>Cancel
+
+@ Reminders
+# main "Reminders"
+f Search
+c Today, {num}
+c Scheduled, {num}
+c All, {num}
+c Flagged, {num}
+c Completed
+t My Lists
+c Family, {num}
+c Work, {num}
+c House, {num}
+b New Reminder
+b Add List
+> What do I have to get done today? | Show what's due today : main>Today
+> What have I already finished? : main>Completed
+> Make a separate list for the move | Start another list : main>Add List
+> Don't let me forget to {task} | Remind me to {task} : main>New Reminder
+> See the things I marked as important : main>Flagged
+# list "House" < main : House
+i More
+*6 b {task}
+b New Reminder
+> I did {task} | Check off {task} | {task} is done : list>{task}
+> Put {task} on this list : list>New Reminder
+> Sort this list | Share this list with my wife | Hide what's done on this list : list>More
+
+@ Notes
+# folders "Folders"
+b Edit
+c All iCloud, {num}
+c Notes, {num}
+c Recipes, {num}
+c Work, {num}
+c Recently Deleted, {num}
+i New Folder
+i New Note
+> Bring back a note I threw out | Find a note I deleted : folders>Recently Deleted
+> Make a place for my travel notes : folders>New Folder
+> See my cooking notes : folders>Recipes
+# main "Notes" < folders : Notes ~
+i More
+f Search
+*8 c {note}, {msg}, {day}
+i New Note
+> Open {note} | Read what I wrote about {note} | Go to the note called {note} : main>{note} ; note>DONE
+> Write something down | I have an idea, get it down : main>New Note
+> Find the note with the door code : main>Search
+> Show notes as pictures instead of a list : main>More
+# note "{note}" < main : {note}
+i Share
+i More
+t {msg}
+i Checklist
+i Attachment
+i Markup
+i New Note
+b Done
+> Make boxes I can tick | Turn this into a to-do list : note>Checklist
+> Draw in this note | Sketch something here : note>Markup
+> Let {person} edit this with me | Send this note to {person} : note>Share
+> Add a photo to this : note>Attachment
+> I'm finished typing : note>Done
+# nmenu "{note}" < note : More
+b Scan
+b Unpin
+b Unlock
+b Find in Note
+b Move Note
+b Recent Notes
+b Use Light Background
+b Delete
+b Print
+b Close
+> Take this note off the top : nmenu>Unpin
+> Look for a word in here : nmenu>Find in Note
+> Put this in my Work folder : nmenu>Move Note
+> Turn a paper into a scan : nmenu>Scan
+> Print this note : nmenu>Print
+> Bin it : nmenu>Delete
+
+@ Photos
+# main "Library" ~
+b Select
+i Account
+c Recent Days
+c Collections
+c Memories
+c Trips
+c People & Pets
+c Pinned
+c Albums, {num}
+c Media Types
+c Videos, {num}
+c Selfies, {num}
+c Live Photos, {num}
+c Utilities
+c Hidden
+c Recently Deleted, {num}
+c Receipts
+c Imports
+f Search
+> Show me my videos | Just the videos please : main>Videos
+> Find pictures of my dog | See everyone in my photos : main>People & Pets
+> Get back a picture I deleted | I deleted a photo by accident : main>Recently Deleted
+> Show pictures from our holiday : main>Trips
+> Pictures I took of myself : main>Selfies
+> Open the album from the wedding : main>Albums
+> Pick a few pictures at once : main>Select
+> Look for photos of the beach | Search my pictures for a cake : main>Search
+> See the photos I hid : main>Hidden
+# photo "{date}"
+b Back
+b Edit
+i Share
+i Favorite
+i Info
+i Adjust
+i Delete
+b More
+> Keep this one as a favorite | I love this picture, mark it : photo>Favorite
+> Send this picture to {person} | Text this photo to someone : photo>Share
+> Where was this taken? | When did I take this? : photo>Info
+> Crop this | Make this picture brighter | Fix this photo : photo>Edit
+> Hide this picture | Make this a slideshow | Copy this photo to an album : photo>More
+# edit "Edit" < photo : Edit
+b Cancel
+b Done
+b Adjust
+b Filters
+b Crop
+b Clean Up
+b Auto
+b Exposure
+b Brilliance
+b Highlights
+b Shadows
+> Take the stranger out of the background | Remove that thing from the picture : edit>Clean Up
+> Just make it look better for me | Fix it automatically : edit>Auto
+> Turn the picture sideways | Cut off the edges : edit>Crop
+> Make it look like an old film photo : edit>Filters
+> Keep these changes : edit>Done
+> Forget these edits : edit>Cancel
+# share "Share"
+b Messages
+b Mail
+b AirDrop
+*3 b {contact}
+b Copy Photo
+b Add to Album
+b Use as Wallpaper
+b Save to Files
+b Print
+b Close
+> Put this photo behind my home screen | Set this as my background : share>Use as Wallpaper
+> Send it to my laptop over here : share>AirDrop
+> Put it in an album : share>Add to Album
+> Email this picture : share>Mail
+
+@ Camera
+# main ""
+b Flash
+b Live Photo
+b Photo
+b Video
+b Portrait
+b Pano
+b Slo-Mo
+b Cinematic
+b Time-lapse
+b Take Picture
+b Switch Camera
+b 0.5x
+b 1x
+b 5x
+i Last photo
+i Controls
+> Snap it | Take the shot now : main>Take Picture
+> Turn the camera around to me | I want to take a selfie : main>Switch Camera
+> Blur the background behind her : main>Portrait
+> Film this in slow motion : main>Slo-Mo
+> Get closer with the zoom : main>5x
+> Fit more into the picture | Zoom out wide : main>0.5x
+> It's dark, use the light : main>Flash
+> Take one long photo of the whole view : main>Pano
+> See the picture I just took : main>Last photo
+> Speed up this sunset into a short clip : main>Time-lapse
+> Set a self-timer | Change the photo shape to square : main>Controls
+# rec "00:00:12"
+b Pause
+b Stop
+b Take Picture
+> Quit filming | End the recording : rec>Stop
+
+@ Safari
+# main "{site}"
+i Back
+i Forward
+c Address, {site}
+i Reload
+i Share
+i Bookmarks
+i Tabs
+b Page Menu
+*4 c {headline}
+> Refresh this | The page is stuck, load it again : main>Reload
+> Type in a web address | Look up {word} | Search for {word} : main>Address
+> See my other tabs | How many pages do I have open? : main>Tabs
+> Read the story about {headline} | Open {headline} : main>{headline}
+> Return to where I just was : main>Back
+> Send this page to {person} : main>Share
+> Go to my saved pages | Open my reading list | Which sites did I visit yesterday? : main>Bookmarks
+> Make the words on this page bigger | Find a word on this page | Hide the ads on this page | See the desktop version : main>Page Menu
+# menu "Page Menu" < main : Page Menu
+b Show Reader
+b Listen to Page
+b Translate to English
+b Find on Page
+b Hide Distracting Items
+b Request Desktop Website
+b Zoom, 100%
+b Website Settings
+b Close
+> Just show me the text without junk | Make this easier to read : menu>Show Reader
+> Read this page to me aloud : menu>Listen to Page
+> Put this page in English : menu>Translate to English
+> Where on this page does it say {word}? : menu>Find on Page
+> Show it like on a computer : menu>Request Desktop Website
+> Get rid of that annoying box : menu>Hide Distracting Items
+# tabs "{num} Tabs" < main : Tabs
+f Search Tabs
+*5 c {headline}
+b Private
+b New Tab
+b Done
+b Edit
+> Browse without saving history | Go incognito : tabs>Private
+> Switch to the page about {headline} : tabs>{headline}
+> Close all of them | Shut every tab : tabs>Done / Edit
+# sshare "Share" < main : Share
+b AirDrop
+b Messages
+b Mail
+b Copy
+b Add to Reading List
+b Add Bookmark
+b Add to Favorites
+b Find on Page
+b Add to Home Screen
+b Print
+b Close
+> Save this for later | Let me read this another time : sshare>Add to Reading List
+> Put this site next to my apps : sshare>Add to Home Screen
+> Copy the link : sshare>Copy
+> Remember this page | Bookmark this : sshare>Add Bookmark
+# marks "Bookmarks" < main : Bookmarks
+b Bookmarks
+b Reading List
+b History
+f Search
+c Favorites
+*3 c {site}
+b Done
+> Pages I looked at last week | Find a site I was on yesterday : marks>History
+> Things I saved to read : marks>Reading List
+
+@ Maps
+# main "Maps" ~
+f Search Maps
+c Work, {mins} min
+c Transit
+c Add Place
+c Favorites
+c Places, {num}
+c Guides
+*3 c {place}, {addr}
+b Map Settings
+b My Location
+b Mark My Location
+b Report an Issue
+> How do I get to {place}? | Drive to {place} | Get me to {place} : main>{place}
+> Find a gas station near me | Where's the nearest pharmacy? | Look for coffee nearby : main>Search Maps
+> How long to get to work? | Directions to the office : main>Work
+> Show the satellite picture | See traffic on the map : main>Map Settings
+> Where am I? | Center the map on me : main>My Location
+> Remember where I parked : main>Mark My Location
+> There's an accident here, report it : main>Report an Issue
+# place "{place}" < main : {place}
+b Directions, {mins} min
+b Call
+b Website
+b More
+t Open until {time}
+c {addr}
+b Add to Favorites
+b Look Around
+b Close
+> Start going there | Navigate there : place>Directions
+> Phone this place | Ask them if they're open : place>Call
+> See what the street looks like : place>Look Around
+> Save this place : place>Add to Favorites
+> When does it close? : place>DONE
+# route "Directions" < place : Directions
+b Drive
+b Walk
+b Transit
+b Cycle
+c {addr}
+b Add Stop
+b Avoid, None
+b Now
+b GO, {mins} min
+b Close
+> I'll go by bus | Take the train instead : route>Transit
+> I'm on foot | Walk there : route>Walk
+> Stop for gas on the way | Pass by the bank first : route>Add Stop
+> Stay off toll roads | No highways please : route>Avoid
+> OK let's go | Begin the trip : route>GO
+> I'll leave at {time} : route>Now
+# nav ""
+t In 400 ft, turn right onto {addr}
+b Mute
+b Overview
+b Add Stop
+b Share ETA
+b Report
+b End Route
+> Stop the directions | I know the way from here : nav>End Route
+> Tell {person} when I'll get there : nav>Share ETA
+> Quiet the voice : nav>Mute
+> Show me the whole route : nav>Overview
+
+@ Weather
+# main "{city}"
+t {num}°, Cloudy
+t Feels like {num}°
+c Hourly Forecast
+c 10-Day Forecast
+c Air Quality, Good
+c UV Index, 4
+c Wind, 9 mph
+c Sunset, {time}
+c Humidity, 61%
+i Map
+i Locations
+> Will it be nice this weekend? | Forecast for next week : main>10-Day Forecast
+> When does it get dark today? : main>Sunset / DONE
+> Is the air bad today? | Is it smoky out? : main>Air Quality / DONE
+> Look at the rain radar | See the storm on a map : main>Map
+> Check another city | Weather in {city} : main>Locations
+> Do I need sunscreen? : main>UV Index / DONE
+# places "Weather" < main : Locations
+b Menu
+f Search for a city or airport
+*5 c {city}, {time}, Partly Cloudy, {num}°
+> How is it in {city}? | Is it cold in {city}? : places>{city}
+> Add my parents' town : places>Search for a city or airport
+> Show it in Celsius | Get a warning when it's about to rain : places>Menu
+
+@ Music | Apple Music
+tabs: Home, New, Radio, Library, Search
+# main "Home" +
+i Account
+c Top Picks for You
+*3 c {playlist}
+c Recently Played
+*3 c {album}, {artist}
+> Put on {playlist} | Listen to {playlist} : main>{playlist}
+> Find me something new | What came out this week? : main>New
+> Listen to a live station : main>Radio
+> Play something by {artist} | Look for {song} : main>Search
+# lib "Library" < main : Library +
+b Edit
+c Playlists
+c Artists
+c Albums
+c Songs
+c Made for You
+c Downloaded
+t Recently Added
+*4 c {album}, {artist}
+> See the music I can play on the plane | What do I have saved offline? : lib>Downloaded
+> List my singers | Go through my artists : lib>Artists
+> Play the album {album} : lib>{album}
+# now "Now Playing"
+t {song}
+t {artist}
+i Favorite
+i More
+b Previous Track
+b Play
+b Next Track
+c Volume
+i Lyrics
+i AirPlay
+i Queue
+> Carry on playing | Unpause it : now>Play
+> Play that one again from the start | Go back a song : now>Previous Track
+> What comes after this? | See what's next : now>Queue
+> Show me the words | I want to sing along : now>Lyrics
+> Play this on the kitchen speaker | Send the sound to the TV : now>AirPlay
+> I like this one | Give this song a star : now>Favorite
+> Put this song in a playlist | Go to this album | Set music to stop later : now>More
+# q "Playing Next" < now : Queue
+b Shuffle
+b Repeat
+b Autoplay
+b Crossfade
+*6 c {song}, {artist}
+b Clear
+> Mix up the order | Play these randomly : q>Shuffle
+> Keep playing this over and over | Loop it : q>Repeat
+> Play {song} now : q>{song}
+> Empty the queue : q>Clear
+
+@ App Store
+tabs: Today, Games, Apps, Arcade, Search
+# main "Today" +
+i Account
+c APP OF THE DAY
+c {game}
+b Get
+> Download a game | Find a fun game : main>Games
+> Look for an app that tracks sleep | Install {bigapp} | Find {bigapp} : main>Search
+> See what I've bought | Cancel a subscription | See my subscriptions : main>Account
+# acct "Account" < main : Account
+b Done
+c {person}, {email}
+c Notifications
+c Apps
+c Subscriptions
+c Purchase History
+b Redeem Gift Card or Code
+b Send Gift Card by Email
+b Add Money to Account
+c Personalized Recommendations
+b Sign Out
+> Stop paying for something I don't use | What am I paying for every month? : acct>Subscriptions
+> Use a gift card | I have a code to enter : acct>Redeem Gift Card or Code
+> See what I spent on apps : acct>Purchase History
+# page "{bigapp}"
+i Back
+t {bigapp}
+b Open
+i Share
+c {num}K Ratings, 4.7
+c Age, 12+
+c What's New, Version History
+c Preview
+c App Privacy
+b Write a Review
+b Report a Problem
+> What does this app know about me? : page>App Privacy
+> Start this app : page>Open
+> Rate this app : page>Write a Review
+> What changed in the last version? : page>What's New
+
+@ Files
+tabs: Recents, Shared, Browse
+# main "Recents" + ~
+i More
+f Search
+*8 c {file}, {day}
+> Open {file} | Show me {file} | I need {file} : main>{file}
+> See what others shared with me : main>Shared
+> Look in my folders | Go to my downloads : main>Browse
+# browse "Browse" < main : Browse +
+f Search
+c iCloud Drive
+c On My iPhone
+c Downloads
+c Recently Deleted
+c Red
+c Work
+> Find the thing I downloaded : browse>Downloads
+> Get back a file I erased : browse>Recently Deleted
+> See files kept only on this phone : browse>On My iPhone
+# fpress "{file}"
+b Copy
+b Duplicate
+b Move
+b Rename
+b Compress
+b Get Info
+b Quick Look
+b Tags
+b Share
+b Delete
+> Give this file another name : fpress>Rename
+> Make this into a zip | Make this file smaller to send : fpress>Compress
+> How big is this file? : fpress>Get Info
+> Put this in another folder : fpress>Move
+> Make a second copy : fpress>Duplicate
+
+@ Wallet
+# main "Wallet"
+i Add
+i More
+*3 c {card}
+c Apple Cash, ${num}
+c {airline}, Gate B{num}
+*2 c {event}, {date}
+> Add a new card | Put my gym card in here : main>Add
+> Show my {card} | Pay with {card} : main>{card}
+> Show my {airline} pass | I'm at the airport, show my flight : main>{airline}
+> Let me into {event} : main>{event}
+# card "{card}" < main : {card}
+i More
+b Pay
+t Hold Near Reader
+t Latest Transactions
+*4 c {shop}, ${num}.40, {day}
+> What did I pay at {shop}? | Look at the {shop} payment : card>{shop} / DONE
+> Remove this card | See my card number | Turn on alerts for this card : card>More
+
+@ Health
+tabs: Summary, Sharing, Browse
+# main "Summary" + ~
+i Account
+b Edit
+c Activity, {num} cal
+c Heart Rate, {num} BPM
+c Sleep, 7 hr {mins} min
+c Walking + Running Distance, 3.1 mi
+c Flights Climbed, {num}
+b Show All Health Data
+c Trends
+> How did I sleep? | How long was I asleep? : main>Sleep / DONE
+> How far did I walk? : main>Walking + Running Distance / DONE
+> What's my pulse been like? : main>Heart Rate / DONE
+> How many stairs did I climb? : main>Flights Climbed / DONE
+> Fill in my blood type for emergencies | Set up my medical ID : main>Account
+# browse "Browse" < main : Browse + ~
+f Search
+c Activity
+c Body Measurements
+c Cycle Tracking
+c Hearing
+c Heart
+c Medications
+c Mental Wellbeing
+c Mobility
+c Nutrition
+c Respiratory
+c Sleep
+c Symptoms
+c Vitals
+> Log my weight | Write down my height : browse>Body Measurements
+> Remind me to take my pills | Add a medicine : browse>Medications
+> Note that I have a headache : browse>Symptoms
+> Log how I feel today : browse>Mental Wellbeing
+> Track how much I eat : browse>Nutrition
+
+@ Fitness
+tabs: Summary, Workouts, Sharing
+# main "Summary" +
+i Account
+c Activity Ring, {num} of 500 cal
+c Step Count, 5,118
+c Step Distance, 2.4 mi
+c Sessions
+c Awards
+c Trends
+c Trainer Tips
+> See my medals | What have I won for moving? : main>Awards
+> Look at my old workouts | See yesterday's run : main>Sessions
+> Compete with {person} | See how active my friends are : main>Sharing
+> Begin a workout | Start a class : main>Workouts
+# work "Workouts" < main : Workouts +
+c Outdoor Walk
+c Outdoor Run
+c Outdoor Cycle
+c Indoor Run
+c Yoga
+c Core Training
+c HIIT
+b Add Workout
+> I'm going for a jog outside | Track my run in the park : work>Outdoor Run
+> I'm riding my bike | Track my bike ride : work>Outdoor Cycle
+> Treadmill today : work>Indoor Run
+> Walk with the dog, track it : work>Outdoor Walk
+> Do some stretching and breathing : work>Yoga
+
+@ Home
+tabs: Home, Automation, Discover
+# main "My Home" + ~
+i Add
+i More
+b Climate, {num}°
+b Lights, 3 On
+b Security, All Good
+b Speakers & TVs
+t Scenes
+b Good Morning
+b Good Night
+b I'm Leaving
+*4 c {room} Light, Off
+*2 c {room} Light, On
+c Front Door, Locked
+c Garage Door, Closed
+c Thermostat, {num}°
+c {room} Plug, Off
+> Unlock the front door | Let the guest in : main>Front Door
+> Open the garage : main>Garage Door
+> It's too cold in here | Make the house warmer | Turn the heating down : main>Thermostat / Climate
+> I'm going out, shut everything off : main>I'm Leaving
+> We're going to bed | Set the house for sleeping : main>Good Night
+> {room} is dark, light it up | Lights on in the {room} | Switch on the {room} light : main>{room} Light, Off
+> Kill the {room} light | It's too bright in the {room} | Lights out in the {room} : main>{room} Light, On
+> Add a smart bulb | Connect a new device to the house : main>Add
+> Have the porch light come on at sunset by itself : main>Automation
+
+@ Find My
+tabs: People, Devices, Items, Me
+# main "People" +
+i Add
+*4 c {contact}, {city}, Now
+> Where is {contact}? | Has {contact} left work yet? | Track down {contact} : main>{contact} / DONE
+> I can't find my keys | Where did I leave my bag? : main>Items
+> My iPad is lost | Where's my watch? : main>Devices
+> Stop everyone seeing where I am : main>Me
+# dev "Devices" < main : Devices +
+i Add
+*4 c {device}, With You
+> Where did my {device} go? | Locate my {device} : dev>{device}
+# one "{device}" < dev : {device}
+b Play Sound
+b Directions
+b Share Item Location
+c Notifications
+b Lost Mode
+b Rename Item
+b Remove This Device
+b Close
+> Make it beep so I can hear it | Ring it, it's in this room somewhere : one>Play Sound
+> Someone took it, lock it : one>Lost Mode
+> Take me to it : one>Directions
+
+@ Translate
+tabs: Translation, Camera, Conversation, Favorites
+# main "Translation" +
+c {lang}
+c English
+c Enter text
+i Microphone
+i Swap languages
+> How do you say thank you in {lang}? | Type something to translate : main>Enter text
+> Let me say it and translate it : main>Microphone
+> Translate this menu I'm looking at | Read this sign for me : main>Camera
+> Talk with someone who speaks {lang} : main>Conversation
+> Pick another language : main>{lang}
+> Other way round, to English : main>Swap languages
+
+@ Stocks
+# main "Stocks" ~
+i More
+f Search
+*8 c {stock}, {num}.12, +1.{num}%
+t Business News
+*2 c {headline}
+> How is {stock} doing? | What's {stock} trading at? : main>{stock} / DONE
+> Follow another company | Add {word} to my list : main>Search
+> Reorder my watchlist : main>More
+
+@ Books | Kindle | Audible
+tabs: Home, Library, Book Store, Audiobooks, Search
+# main "Home" +
+i Account
+t Continue
+c {book}, {author}, {pct}
+t Previous
+*3 c {book}, {author}
+c Reading Goals, {mins} of 20 min
+> Get back to my book | Keep reading {book} : main>{book}
+> Buy another book | See the bestsellers : main>Book Store
+> Find a book by {author} : main>Search
+> Something to listen to in the car : main>Audiobooks
+> Read more each day, set a target : main>Reading Goals
+# read "{book}" < main : {book}
+i Close
+i Table of Contents
+i Search Book
+i Themes & Settings
+i Bookmark
+b Lock Rotation
+t Page {num} of 412
+> Jump to chapter 9 | See the chapters : read>Table of Contents
+> Mark my place | Remember this page of the book : read>Bookmark
+> Make the letters in this book bigger | Read white on black | Change the font of this book : read>Themes & Settings
+> Look for {word} in the book : read>Search Book
+> I'm done reading for now : read>Close
+
+@ News | BBC News | Apple News
+tabs: Today, News+, Sports, Audio, Following
+# main "Today" + ~
+i Account
+t Top Stories
+*7 c {headline}, {ago}
+> Read about {headline} | Open the article on {headline} : main>{headline}
+> How did {team} do? | Latest on {team} : main>Sports
+> Choose which topics I get | Follow gardening : main>Following
+> Have the news read to me : main>Audio
+# art "{headline}" < main : {headline}
+i Back
+i Share
+i Save
+i Text size
+i Like
+i Dislike
+t {msg}
+c {headline}
+> Keep this story for tonight : art>Save
+> Bigger print for this story : art>Text size
+> I want less of this kind of story : art>Dislike
+> Send this story to {person} : art>Share
+
+@ Shortcuts
+tabs: Shortcuts, Automation, Gallery
+# main "All Shortcuts" +
+i Add
+f Search
+*5 b {scut}
+> Run {scut} | Do my {scut} shortcut : main>{scut}
+> Make a new shortcut | Build my own shortcut : main>Add
+> Do something every time I get home : main>Automation
+> Show me ready-made ones : main>Gallery
+
+// ---- Other people's apps. The names on the Home Screen are real or made up.
+
+@ Spotify | Tidal | Deezer | Tunebox
+tabs: Home, Search, Your Library, Create
+# main "Good evening" +
+i Profile
+b All
+b Music
+b Podcasts
+*4 c {playlist}
+t Made for you
+*2 c {album}, {artist}
+> Play {playlist} | Put on my {playlist} mix : main>{playlist}
+> Find {song} by {artist} | Look up {artist} : main>Search
+> Show what I've saved | See my own playlists : main>Your Library
+> Start a new playlist : main>Create
+> Change the sound quality | Log out of my music account : main>Profile
+# pl "{playlist}" < main : {playlist}
+i Back
+i Download
+i More options
+b Shuffle
+b Play
+*6 c {song}, {artist}
+> Let me hear this offline | Keep these songs on my phone : pl>Download
+> Begin from the first song : pl>Play
+> Rename this playlist | Add friends to this playlist : pl>More options
+> Skip straight to {song} : pl>{song}
+# now "{playlist}"
+i Close
+i More options
+t {song}
+t {artist}
+i Like
+b Shuffle
+b Previous
+b Pause
+b Next
+b Repeat
+i Devices
+i Share
+i Queue
+i Lyrics
+> Hold the song | Quiet, someone's talking | Freeze the music : now>Pause
+> I don't like this one, play another | Next one please : now>Next
+> Save this song | Add this to my likes : now>Like
+> Let me hear the last one again : now>Previous
+> Move the music to my {device} : now>Devices
+> What are they singing? : now>Lyrics
+> Set a sleep timer | Go to the artist's page : now>More options
+> Let {person} hear this too, send it : now>Share
+
+@ YouTube | Vimeo | Clipster
+tabs: Home, Shorts, Create, Subscriptions, You
+# main "Home" + ~
+i Cast
+i Notifications
+i Search
+*5 c {vid}, {channel}, {num}K views
+> Find videos about {word} | Look for how to fix a tap : main>Search
+> Anything new from people I follow? : main>Subscriptions
+> Put this on the TV : main>Cast
+> What did I watch yesterday? | Open my watch history : main>You
+> Watch {vid} : main>{vid}
+> Upload a video : main>Create
+# play "{vid}" < main : {vid}
+i Minimize
+b Pause
+b Full screen
+i Settings
+b Like
+b Dislike
+b Share
+b Download
+b Save
+b Subscribe
+c Comments, {num}
+c {channel}
+*3 c {vid}, {channel}
+> Make it fill the screen | Turn it sideways and big : play>Full screen
+> Play it at double speed | Change the picture quality : play>Settings
+> Follow this channel | Get more from {channel} : play>Subscribe
+> See what people are saying | Read the comments : play>Comments
+> Keep this for my flight : play>Download
+> Add this to a list for later : play>Save
+> Give it a thumbs up : play>Like
+> Hold on, freeze the video : play>Pause
+# you "You" < main : You +
+c History
+*2 c {vid}, {channel}
+c Playlists
+c Your videos
+c Downloads
+c Your movies
+c Get Premium
+c Time watched
+i Settings
+> See the videos I kept offline : you>Downloads
+> How long have I been watching? : you>Time watched
+> Clear what I've watched : you>History
+
+@ Netflix | Hulu | Max | Showbarn | Disney+
+tabs: Home, New & Hot, My Shows
+# main "For You" + ~
+i Downloads
+i Search
+b Shows
+b Movies
+b Categories
+c {series}
+b Play
+b My List
+t Continue Watching
+*3 c {series}
+t Trending Now
+*3 c {movie}
+> Keep watching {series} | Get back to {series} : main>{series}
+> Find a film with {word} in it : main>Search
+> Only show films : main>Movies
+> What's coming out soon? : main>New & Hot
+> Put on {movie} : main>{movie}
+> What can I watch without internet? : main>Downloads
+# title "{series}" < main : {series}
+i Close
+b Resume
+b Download S2:E4
+b My List
+b Rate
+b Share
+t Season 2, Episode 4
+b Episodes
+b Trailers & More
+b More Like This
+b Season 2
+> Go on from where I stopped : title>Resume
+> Pick another episode | See all the episodes : title>Episodes
+> Remember this show for later : title>My List
+> Get this one for the plane : title>Download S2:E4
+> Find something similar : title>More Like This
+> Go to the first season : title>Season 2
+# watch ""
+i Close
+i Cast
+b Rewind 10 seconds
+b Pause
+b Forward 10 seconds
+c Brightness
+b Speed
+b Lock
+b Episodes
+b Audio & Subtitles
+b Next Episode
+> I missed what he said, go back a bit : watch>Rewind 10 seconds
+> Show it in Spanish with English words | Change the spoken language | I can't hear them, show the words : watch>Audio & Subtitles
+> Skip ahead a little : watch>Forward 10 seconds
+> Play the one after this : watch>Next Episode
+> Stop the kids from touching the screen : watch>Lock
+> Close the show : watch>Close
+
+@ WhatsApp | Telegram | Signal | Chatterly
+tabs: Updates, Calls, Communities, Chats, You
+# main "Chats" + ~
+i More
+i Camera
+i New chat
+f Search
+b All
+b Unread
+b Favorites
+b Groups
+c Archived, {num}
+*7 c {contact}, {msg}, {ago}
+*2 c {group}, {msg}, {ago}
+> Message a new person : main>New chat
+> Open {group} | What's going on in {group}? : main>{group}
+> Go to my conversation with {contact} | Check {contact}'s messages here : main>{contact} ; chat>DONE
+> Which chats haven't I read? : main>Unread
+> See my group chats : main>Groups
+> See people's status posts : main>Updates
+> Find the chat I put away : main>Archived
+> Link this to my computer | Change who can see my last seen : main>You
+# chat "{contact}" < main : {contact}
+i Back
+c {contact}, online
+i Video call
+i Voice call
+*4 t {msg}
+i Attach
+f Message
+i Camera
+i Record voice
+> Ring them from here | Call {contact} in this app : chat>Voice call
+> Send my location here | Send a file to {contact} | Start a poll in here : chat>Attach
+> Send a voice note : chat>Record voice
+> Snap a picture and send it here : chat>Camera
+> See {contact}'s profile | Make messages disappear in this chat : chat>{contact}
+# ginfo "Group Info"
+b Audio
+b Video
+b Add
+b Search
+c Media, Links and Docs
+c Starred
+c Notifications
+c Chat Theme
+c Save to Photos, Default
+c Disappearing Messages, Off
+s Lock Chat ~ hide this chat behind my face ~ stop locking this chat
+c Group Permissions
+*4 c {person}
+b Clear Chat
+b Exit Group
+b Report Group
+> Get me out of this group | I don't want to be in here anymore : ginfo>Exit Group
+> This group is too noisy, quiet it down : ginfo>Notifications
+> Bring {person} into the group : ginfo>Add
+> Find old photos from this group : ginfo>Media, Links and Docs
+> Make messages vanish after a day : ginfo>Disappearing Messages
+
+@ Instagram | Threads | Pixnest
+tabs: Home, Search, New Post, Reels, Profile
+# main "For you" +
+i Notifications
+i Messages
+*4 c {handle}, Story
+c {handle}
+b Follow
+i More
+b Like
+b Comment
+b Repost
+b Share
+b Save
+t {msg}
+> Put up a picture | Post something : main>New Post
+> Read my DMs | Who messaged me here? : main>Messages
+> Who liked my photo? : main>Notifications
+> Watch {handle}'s story : main>{handle}, Story
+> Heart this post : main>Like
+> Say something under this post : main>Comment
+> Keep this post : main>Save
+> See my own page : main>Profile
+> Not interested in this post | Report this : main>More
+# prof "{handle}" < main : Profile +
+i Add
+i Settings
+c {num} posts
+c {num} followers
+c 210 following
+b Edit profile
+b Share profile
+b Posts
+b Reels
+b Tagged
+> Change my bio | Use another profile picture : prof>Edit profile
+> Who follows me? : prof>{num} followers
+> Make my account private | Sign out of here : prof>Settings
+# set "Settings and activity" < prof : Settings
+f Search
+c Accounts Center
+c Saved
+c Archive
+c Your activity
+c Notifications
+c Time management
+c Account privacy, Public
+c Close Friends
+c Blocked, {num}
+c Story and live
+c Messages and story replies
+c Comments
+c Muted accounts
+c Language
+c Help
+b Log out
+> Only let people I approve see my posts : set>Account privacy
+> Let me see posts I kept : set>Saved
+> Unblock someone : set>Blocked
+> Stop me from scrolling too long : set>Time management
+
+@ Facebook | Nextdoor | Townsquare
+tabs: Home, Friends, Watch, Marketplace, Notifications, Menu
+# main "Home" +
+i Create
+i Search
+i Messenger
+c What's on your mind?
+*3 c {person}, {msg}, {ago}
+b Like
+b Comment
+b Share
+> Write a post | Tell everyone my news : main>What's on your mind?
+> Buy a used couch | Sell my old desk : main>Marketplace
+> Who wants to be my friend? | Accept a friend request : main>Friends
+> See my groups | Whose birthday is it? : main>Menu
+> Look someone up : main>Search
+# menu "Menu" < main : Menu +
+c {person}
+c Groups
+c Events
+c Memories
+c Saved
+c Birthdays
+c Feeds
+c Pages
+c Help & Support
+c Settings & Privacy
+b Log Out
+> What's happening near me this weekend? : menu>Events
+> Show what I posted years ago today : menu>Memories
+> Whose birthday is coming up? : menu>Birthdays
+> Change who can see my posts here : menu>Settings & Privacy
+
+@ TikTok | Loopclip
+tabs: Home, Shop, Create, Inbox, Profile
+# main "For You" +
+b LIVE
+b Following
+b For You
+i Search
+c {handle}
+b Follow
+b Like
+b Comments
+b Favorite
+b Share
+c Sound, {song}
+> Only show videos from people I follow : main>Following
+> What song is this? | Use this sound : main>Sound
+> Make my own video : main>Create
+> Bookmark this video : main>Favorite
+> Send this video to {person} : main>Share
+
+@ X | Bluesky | Mastodon | Chirper
+tabs: Home, Search, Notifications, Messages
+# main "Home" +
+i Profile menu
+b For you
+b Following
+*3 c {handle}, {msg}, {ago}
+b Reply
+b Repost
+b Like
+b Bookmark
+b Share
+i New post
+> Write something for my followers | Say good morning to everyone here : main>New post
+> What's trending? : main>Search
+> Pass this on to my followers : main>Repost
+> Answer this person : main>Reply
+> Keep this one for later : main>Bookmark
+
+@ Gmail | Outlook | Yahoo Mail | Proton Mail | Postbird
+tabs: Mail, Meet
+# main "Primary" + ~
+i Menu
+f Search in mail
+i Account
+*7 c {person}, {subj}, {msg}, {time}
+i Compose
+> Write an email to {person} | Send a new email : main>Compose
+> See my promotions | Go to spam | Find my drafts : main>Menu
+> Read the one from {person} | What did {person} send? : main>{person}
+> Use my work address instead | Switch to my other mailbox : main>Account
+> Look for the receipt from {shop} : main>Search in mail
+# menu "Menu" < main : Menu
+c Primary
+c Promotions
+c Social
+c Updates
+c All inboxes
+c Starred
+c Snoozed
+c Important
+c Sent
+c Scheduled
+c Outbox
+c Drafts
+c All mail
+c Spam
+c Trash
+c Create new
+c Settings
+c Help & feedback
+> See emails I put a star on : menu>Starred
+> Where are the sales emails? : menu>Promotions
+> What have I got set to go out later? : menu>Scheduled
+> Get my messages back from the bin : menu>Trash
+> Turn on dark mode in here | Change my signature : menu>Settings
+> See everything, even archived ones : menu>All mail
+# mail "{subj}" < main : {person}
+i Back
+i Archive
+i Delete
+i Mark unread
+i More
+c {person}
+t {msg}
+i Star
+b Reply
+b Reply all
+b Forward
+> Get rid of this email : mail>Delete
+> Come back to this tomorrow | Snooze this : mail>More
+> Star it : mail>Star
+> Write back : mail>Reply
+> Let {person} read this too : mail>Forward
+
+@ Google Maps | Waze | Roadie
+tabs: Explore, You, Contribute
+# main "Explore" +
+f Search here
+i Voice search
+i Account
+b Restaurants
+b Gas
+b Groceries
+b Coffee
+b Hotels
+b Parking
+i Layers
+i My location
+b Directions
+> Where can I eat around here? : main>Restaurants
+> I'm low on fuel : main>Gas
+> Somewhere to leave the car : main>Parking
+> Show where the jams are | Use the satellite view : main>Layers
+> See places I've saved | My timeline : main>You
+> Take me to {place} | Find {place} : main>Search here
+> Download this area for offline | Share my live location : main>Account
+
+@ Uber | Lyft | Bolt | Hopcar | Curbside
+tabs: Home, Services, Activity, Account
+# main "Home" +
+f Where to?
+b Later
+c {place}, {addr}
+c Work, {addr}
+c Home, {addr}
+b Ride
+b Reserve
+b Rentals
+b Courier
+> Book a car to {place} | I need a lift to {place} : main>{place}
+> Get a car to the office : main>Work, {addr}
+> Schedule a pickup for {time} tomorrow : main>Later / Reserve
+> What did my last trip cost? | I left my umbrella in the car : main>Activity
+> Change how I pay : main>Account
+> Send a package across town : main>Courier
+# opts "Choose a ride" < main : {place}
+i Back
+c Economy, 3 min, ${num}.90
+c Comfort, 6 min, ${num}.15
+c XL, 8 min, ${num}.40
+c Electric, 5 min, ${num}.75
+c Personal, {card}
+b Schedule
+b Choose Economy
+> There are six of us, get a big one : opts>XL
+> Give me the nicer car : opts>Comfort
+> Use an electric car : opts>Electric
+> Pay with another card : opts>Personal
+> The cheap one is fine, get it : opts>Choose Economy
+# trip "Pickup in {mins} min"
+c {person}, 4.9, Gray Camry
+b Contact driver
+b Safety
+b Edit destination
+b Share trip
+b Split fare
+b Cancel ride
+> Tell the driver I'm at the side door : trip>Contact driver
+> Never mind, I don't need the car : trip>Cancel ride
+> Let {person} follow my trip : trip>Share trip
+> We're going somewhere else instead : trip>Edit destination
+> Share the cost with {person} : trip>Split fare
+> How long until the car's here? : trip>DONE
+
+@ DoorDash | Uber Eats | Grubhub | Deliveroo | Platter | Spoonly
+tabs: Home, Pickup, Search, Orders, Account
+# main "Home" + ~
+c Deliver to {addr}
+i Notifications
+i Cart
+f Search
+b Offers
+b Pizza
+b Sushi
+b Burgers
+b Healthy
+*6 c {restaurant}, {mins} min, $1.99 delivery
+> Get me some sushi | I'm craving sushi : main>Sushi
+> Order from {restaurant} | Open {restaurant} : main>{restaurant}
+> Where's my food? | Track my dinner : main>Orders
+> Bring it to my office instead : main>Deliver to {addr}
+> Any deals today? : main>Offers
+> I'll collect it myself : main>Pickup
+> What have I picked so far? : main>Cart
+# rest "{restaurant}" < main : {restaurant}
+i Back
+i Search menu
+i Save
+b Delivery
+b Pickup
+b Group Order
+c Reviews, 4.6
+b Popular Items
+*6 c {food}, ${num}.50
+b View Cart
+> Add {food} | I'll have {food} | One {food} please : rest>{food}
+> Let everyone at the office pick their own : rest>Group Order
+> Is this place any good? : rest>Reviews
+> That's all, show my order : rest>View Cart
+> Keep this place in my favorites : rest>Save
+# item "{food}" < rest : {food}
+i Close
+t ${num}.50
+b Small
+b Medium
+b Large
+s Extra cheese ~ put more cheese on it
+s No onions ~ leave the onions off
+s Make it spicy ~ I want it hot
+f Special instructions
+b Decrease quantity
+b Increase quantity
+b Add to Cart
+> I want two of these | One more : item>Increase quantity
+> Biggest size please : item>Large
+> OK put it in my order : item>Add to Cart
+> Tell them I have a nut problem : item>Special instructions
+# cart "Your Order" < rest : View Cart
+i Close
+*3 c {food}, ${num}.50
+b Add more items
+b Promo code
+c Tip, 15%
+c Delivery time, Standard
+c Payment, {card}
+t Total ${num}.32
+b Place Order
+> I have a coupon : cart>Promo code
+> Give the driver more | Change the tip : cart>Tip
+> Finish and pay | Order it now : cart>Place Order
+> How much is it all together? : cart>DONE
+> I forgot the drinks, go back for more : cart>Add more items
+> Bring it at {time} : cart>Delivery time
+
+@ Amazon | eBay | Etsy | Target | Walmart | Bargo | Cartwheel
+tabs: Home, You, Cart, Menu
+# main "Home" + ~
+f Search
+i Scan
+c Deliver to {addr}
+c Buy Again
+c Deals
+c Keep shopping for
+*5 c {product}, ${num}.99
+> Look for {product} | I need a new {product} : main>Search
+> Get the same thing I bought last time : main>Buy Again
+> What's on sale? : main>Deals
+> Where's the thing I ordered? | Send something back | See what I've bought : main>You
+> What have I got ready to buy? : main>Cart
+> Look something up by its barcode : main>Scan
+# you "Your Account" < main : You +
+b Orders
+b Buy Again
+b Lists
+b Account
+c Track package, Arriving {day}
+c Returns & Refunds
+c Gift cards
+c Customer Service
+c Settings
+> When does my parcel come? : you>Track package
+> This broke, I want my money back : you>Returns & Refunds
+> Talk to someone about a problem : you>Customer Service
+> See my wish list : you>Lists
+> Did I already buy this last year? : you>Orders
+# prod "{product}" < main : {product}
+i Back
+i Share
+i Add to list
+t ${num}.99
+t FREE delivery {day}
+c Color, Black
+c Size, Medium
+c Quantity, 1
+b Add to Cart
+b Buy Now
+c Reviews, {num}
+c Similar items
+c Compare
+> I want this in blue : prod>Color
+> Put this in my basket : prod>Add to Cart
+> Just get it now : prod>Buy Now
+> What do others think of it? : prod>Reviews
+> Save it to my wish list : prod>Add to list
+> I need three of them : prod>Quantity
+> When would it get here? : prod>DONE
+# cart "Cart" < main : Cart +
+*3 c {product}, ${num}.99
+b Delete
+b Save for later
+b Increase quantity
+b Select all
+c Apply a coupon
+c Send as a gift
+t Subtotal ${num}.97
+b Proceed to Pay
+> Wrap it, it's a present : cart>Send as a gift
+> Not now, keep it for another day : cart>Save for later
+> Pay for all this : cart>Proceed to Pay
+> I have a discount code : cart>Apply a coupon
+
+@ Chase | Wells Fargo | Capital One | Harbor Bank | Pinecrest Credit Union | Monzo
+tabs: Accounts, Pay & Transfer, Deposit, Offers, Profile
+# main "Accounts" +
+i Messages
+c Everyday Account (...{num}), $2,310.08
+c Rainy Day Savings (...{num}), $5,120.00
+c Credit Card (...{num}), $418.22
+c Spending this month
+c Credit score
+c Upcoming bills
+> Send money to {person} | Pay my rent | Move money between my accounts : main>Pay & Transfer
+> Put this check in | I have a paper check : main>Deposit
+> What's left in my savings? : main>Rainy Day Savings / DONE
+> How much do I owe on my card? : main>Credit Card / DONE
+> What have I been spending on? : main>Spending this month
+> What bills are coming up? : main>Upcoming bills
+> My address changed : main>Profile
+# acct "Everyday Account" < main : Everyday Account
+i Back
+i Search
+t Available balance $2,310.08
+b Transfer
+b Statements
+b Details
+*6 c {shop}, -${num}.20, {day}
+> Did my {shop} payment go through? | What's this {shop} charge? : acct>{shop} / DONE
+> Find what I paid the plumber : acct>Search
+> Get last month's statement : acct>Statements
+> What's my account number? : acct>Details
+# pay "Pay & Transfer" < main : Pay & Transfer +
+c Send money with Zelle
+c Pay bills
+c Transfer between accounts
+c Wire money
+c Scheduled payments
+c Recipients
+> Pay the electricity company : pay>Pay bills
+> Move 200 into savings : pay>Transfer between accounts
+> Send {person} what I owe : pay>Send money with Zelle
+> Stop a payment that's set for next week : pay>Scheduled payments
+# cardset "Credit Card" < main : Credit Card
+i Back
+b Pay card
+s Lock card ~ freeze my card/I lost my card, block it for now ~ unfreeze my card/I found my card, let me use it again
+c Replace a lost card
+c Dispute a charge
+c Rewards, {num} points
+c Autopay, Off
+c Travel notice
+c Digital card
+c Change PIN
+> I didn't buy this | Someone used my card : cardset>Dispute a charge
+> I'm travelling, don't block my card : cardset>Travel notice
+> How many points have I got? : cardset>Rewards / DONE
+> Pay it by itself each month : cardset>Autopay
+> Pay off the card : cardset>Pay card
+> I forgot my PIN : cardset>Change PIN
+
+@ Venmo | Cash App | PayPal | Splitwise | Pocketpay
+tabs: Home, Cards, Scan, Me
+# main "Home" +
+i Notifications
+t $84.10
+b Pay or Request
+b Transfer to Bank
+b Add Money
+*5 c {person}, {food}, -${num}, {ago}
+> Pay {person} back for lunch | Ask {person} for the {num} dollars : main>Pay or Request
+> Move this money to my bank : main>Transfer to Bank
+> Show my code so someone can pay me : main>Scan
+> Top it up : main>Add Money
+> How much have I got here? : main>DONE
+
+@ Zoom | Google Meet | Microsoft Teams | Webex | Huddle
+tabs: Home, Meetings, Chat, Calls, More
+# main "Home" +
+i Search
+b New Meeting
+b Join
+b Schedule
+b Share Screen
+c {event}, {time}
+b Start
+> I have a code for a meeting, let me in : main>Join
+> Start a call with the team right now : main>New Meeting
+> Set up a call for {day} : main>Schedule
+# meet "{event}"
+b Leave
+b Unmute
+b Start Video
+b Share Content
+b Participants, {num}
+b Reactions
+b Chat
+b More
+i Speaker
+> Let them hear me : meet>Unmute
+> Turn my camera on | Let them see me : meet>Start Video
+> I want to ask something, put my hand up : meet>Reactions
+> Who's here? : meet>Participants
+> I have to go | Get out of this meeting : meet>Leave
+> Type something to everybody : meet>Chat
+> Show my slides : meet>Share Content
+> Record this meeting | Change my background : meet>More
+
+@ Slack | Discord | Basecamp | Deskchat
+tabs: Home, DMs, Activity, Search
+# main "Acme" +
+b Threads
+b Huddles
+b Drafts & Sent
+t Channels
+*5 c # {word}
+t Direct messages
+*3 c {person}
+b Invite People
+i New message
+> Open the {word} channel | What's new in {word}? : main># {word}
+> Message {person} at work : main>{person}
+> Did anyone mention me? : main>Activity
+> Ask a new teammate to join : main>Invite People
+# chan "# {word}" < main : # {word}
+i Back
+c # {word}, {num} members
+i Huddle
+*4 c {person}, {msg}
+i Add
+f Message # {word}
+i Record audio clip
+> Tell the channel I'm running late : chan>Message # {word}
+> Talk to everyone here right now : chan>Huddle
+> Mute this channel | Leave this channel : chan># {word}, {num} members
+> Put a document in here : chan>Add
+# status "Profile"
+c {person}, Active
+b Update your status
+b Pause notifications
+b Set yourself as away
+c Preferences
+c Invitations
+b Sign out
+> Tell people I'm at lunch : status>Update your status
+> Stop pinging me for an hour : status>Pause notifications
+> Make it look like I'm not here : status>Set yourself as away
+
+@ Google Drive | Dropbox | OneDrive | Box | Cloudbox
+tabs: Home, Starred, Shared, Files
+# main "Home" + ~
+f Search in Drive
+i Account
+b Suggested
+b Activity
+*6 c {file}, Opened {day}
+i New
+i Scan
+> Pull up {file} | Read {file} : main>{file}
+> Upload something | Make a new folder here : main>New
+> Turn this paper into a PDF : main>Scan
+> What did {person} share with me? : main>Shared
+# fmenu "{file}"
+b Share
+b Manage access
+b Add to Starred
+b Make available offline
+b Copy link
+b Make a copy
+b Download
+b Rename
+b Move
+b Details & activity
+b Print
+b Remove
+> Let me open this with no internet : fmenu>Make available offline
+> Get a link I can paste : fmenu>Copy link
+> Who can open this? : fmenu>Manage access
+> Who changed this last? : fmenu>Details & activity
+> Throw this file out : fmenu>Remove
+
+@ Google Photos | Amazon Photos | Snapbox
+tabs: Photos, Collections, Create, Ask
+# main "Photos" + ~
+i Account
+i Add
+i Share
+*4 c {day}
+b Select
+> Make a collage | Put a video together : main>Create
+> See my albums | Go to the bin : main>Collections
+> Is everything backed up? : main>Account
+
+@ Airbnb | Booking.com | Expedia | Hotels.com | Staylo
+tabs: Explore, Wishlists, Trips, Messages, Profile
+# main "Explore" +
+f Where to?
+b Filters
+b Homes
+b Experiences
+*5 c {hotel}, {city}, ${num} night
+b Map
+> Find a place to stay in {city} | Book a room in {city} : main>Where to?
+> Only show places with a kitchen | Nothing over {num} dollars : main>Filters
+> See where these places are : main>Map
+> What's the address of my booking? | When's my check-in? : main>Trips
+> Write to the host : main>Messages
+> Places I liked before : main>Wishlists
+> Look at {hotel} : main>{hotel}
+# stay "{hotel}" < main : {hotel}
+i Back
+i Share
+i Save
+c Show all photos
+c Reviews, 4.8
+c What this place offers
+c House rules
+c Cancellation policy
+c Dates, {date}
+c Contact host
+t ${num} for 2 nights
+b Reserve
+> Can I bring my dog? : stay>House rules
+> Do they have wifi and a washer? : stay>What this place offers
+> Can I get my money back if I cancel? : stay>Cancellation policy
+> Book it | We'll take this one : stay>Reserve
+> Stay different days : stay>Dates
+
+@ Delta | United | Southwest | Emirates | Skylark Air
+tabs: Home, Book, My Trips, Status, More
+# main "Welcome" +
+c {city}, {date}, {num} days away
+b Check In
+b Boarding Pass
+b Change Seat
+b Upgrade
+b Bags
+b Change Flight
+b Menu
+> Check me in | I want to check in for tomorrow : main>Check In
+> I'd rather sit by the window : main>Change Seat
+> Is my flight late? : main>Status
+> Where's my luggage? : main>Bags
+> Get a new flight to {city} : main>Book
+> Fly a day later : main>Change Flight
+> Show the thing they scan at the gate : main>Boarding Pass
+
+@ Transit | Citymapper | Metro | Railtime
+tabs: Go, Lines, Alerts, Tickets
+# main "Nearby" +
+f Where to?
+i Settings
+*5 c {line}, {addr}, {mins} min
+b Map
+> When's the next {line}? : main>{line} / DONE
+> Are the trains running normally? | Any delays? : main>Alerts
+> Buy a day pass : main>Tickets
+> How do I get to {place} by train? : main>Where to?
+
+@ Yelp | OpenTable | TripAdvisor | Tablefind
+tabs: Search, Collections, Reservations, Me
+# main "{city}" +
+f Search
+b Open Now
+b Outdoor Seating
+b Takeout
+b Reservations
+*5 c {restaurant}, 4.3, {food}
+> Which places are open right now? : main>Open Now
+> Somewhere we can sit outside : main>Outdoor Seating
+> Tell me about {restaurant} : main>{restaurant}
+# biz "{restaurant}" < main : {restaurant}
+i Back
+b Call
+b Directions
+b Website
+b Save
+b Write a Review
+c Menu
+c Hours, Open until {time}
+c Photos, {num}
+b Find a Table
+> Get us a table for four : biz>Find a Table
+> What do they serve? : biz>Menu
+> How late are they open? : biz>Hours / DONE
+> Tell others it was great : biz>Write a Review
+> Ring them : biz>Call
+
+@ Ticketmaster | StubHub | Eventbrite | Seatly
+tabs: Discover, For You, Favorites, My Tickets, Account
+# main "{city}" +
+f Search artist or event
+b Concerts
+b Sports
+b Theater
+*4 c {event}, {date}
+> When's {artist} playing? : main>Search artist or event
+> Show me games to go to : main>Sports
+> Get my seats for tonight : main>My Tickets
+# tix "{event}"
+i Back
+t Section 104, Row {num}
+b Transfer
+b Sell
+b View Barcode
+b Add to Wallet
+c Venue Info
+c Order Details
+> Give one seat to {person} : tix>Transfer
+> I can't go, get rid of my seats : tix>Sell
+> Let them scan me in : tix>View Barcode
+> Where can I park there? : tix>Venue Info
+
+@ Todoist | Things | TickTick | Microsoft To Do | Listly
+tabs: Inbox, Today, Upcoming, Browse
+# main "Today" +
+i More
+*6 b {task}
+i Add task
+> Tick {task} | I finished {task}, cross it off : main>{task}
+> New task: {task} | Write down that I must {task} : main>Add task
+> What's due next week? : main>Upcoming
+> Show my projects : main>Browse
+# task "{task}"
+b Complete
+c Date, Today
+c Priority, None
+c Reminders
+c Labels
+c Description
+c Sub-tasks
+c Comments
+b Delete
+> Push it to {day} : task>Date
+> This one is urgent : task>Priority
+> Break it into smaller steps : task>Sub-tasks
+> Nudge me about this at {time} : task>Reminders
+
+@ Notion | Evernote | OneNote | Google Keep | Jotpad
+tabs: Home, Search, Inbox, New
+# main "Home" + ~
+i Settings
+t Recents
+*4 c {note}
+t Private
+*4 c {note}
+c Trash
+c Templates
+> Get to {note} : main>{note}
+> Start a blank page : main>New
+> Which page mentions {word}? : main>Search
+> Use a ready-made page : main>Templates
+> I threw a page away, get it back : main>Trash
+
+@ Google Calendar | Fantastical | Dayplan
+# main "{date}" ~
+i Menu
+i Search
+i Today
+i Account
+*6 c {event}, {time}
+i Create
+> Show a week at a time | Switch to month : main>Menu
+> Set up {event} for {day} : main>Create
+> What's {event} about? : main>{event}
+> Jump to now : main>Today
+
+@ Duolingo | Babbel | Lingopop
+tabs: Learn, Practice, Leagues, Quests, Profile
+# main "{lang}" +
+c Streak, {num} days
+c Gems, {num}
+c Hearts, 5
+b Continue
+b Review
+c Unit 3, Order food
+> Do today's lesson | Teach me a bit of {lang} : main>Continue
+> How am I doing against others? : main>Leagues
+> Go over my mistakes : main>Practice
+> How many days in a row have I done? : main>Streak / DONE
+
+@ Strava | Nike Run Club | MapMyRun | Trailmate
+tabs: Home, Maps, Record, Groups, You
+# main "Home" +
+i Notifications
+*3 c {person}, {exercise}, {mins} min
+b Kudos
+b Comment
+> I'm about to run, track me : main>Record
+> See my own runs : main>You
+> Find a nice route : main>Maps
+> Cheer {person} on : main>Kudos
+# rec "Record" < main : Record
+b Close
+b Settings
+c Sport, Run
+b Add Route
+b Start
+b Beacon
+> Go, I'm running : rec>Start
+> I'm on the bike, not running : rec>Sport
+> Let my family see where I run : rec>Beacon
+
+@ Peloton | Fitbod | Freeletics | Sweatbox
+tabs: Home, Classes, Plans, Profile
+# main "Home" +
+c Today's plan, {exercise}
+b Start Workout
+c Challenges
+c Schedule
+*3 c {exercise}, {mins} min
+> Do the {exercise} class : main>{exercise}
+> Begin what's planned : main>Start Workout
+> Find a short yoga class : main>Classes
+> Show my records : main>Profile
+# wk "{exercise}"
+b Pause
+b Skip
+b Previous
+b Finish
+b Swap Exercise
+c Rest Timer, 1:30
+c Weight, {num} lb
+c Reps, 10
+> I need a break : wk>Pause
+> My knee hurts, give me another one : wk>Swap Exercise
+> That's enough for today : wk>Finish
+> Lift heavier : wk>Weight
+
+@ Headspace | Calm | Insight Timer | Stillwater
+tabs: Today, Explore, Sleep, Profile
+# main "Good morning" +
+c Breathe, 3 min
+c Daily Meditation, {mins} min
+c Focus Music
+c Reminders
+> Help me fall asleep : main>Sleep
+> I'm stressed, help me breathe : main>Breathe
+> Play something to work to : main>Focus Music
+> Tell me each day to sit down and relax : main>Reminders
+
+@ MyFitnessPal | Lose It! | Plateful
+tabs: Dashboard, Diary, Add, Progress, More
+# main "Today" +
+c Water, 4 cups
+c Steps, 3,204
+c Exercise
+*3 c {food}
+b Scan Barcode
+b Quick Add
+> I drank a glass of water : main>Water
+> Write down that I had {food} : main>Add / Quick Add
+> Look up this packet by its code : main>Scan Barcode
+
+@ Hue | Google Home | SmartThings | Kasa | Lampio
+tabs: Favorites, Devices, Automations, Activity, Settings
+# main "Favorites" +
+i Add
+*3 s {room} lamp
+s Hallway lamp ~ light up the hallway ~ make the hallway dark
+s Fan ~ get some air moving ~ stop the fan spinning
+s Coffee machine ~ start the coffee machine ~ shut the coffee machine down
+c Robot vacuum, Docked
+c Thermostat, {num}°
+c Front Camera, Live
+c Scenes
+> Vacuum the floor | Clean the rug : main>Robot vacuum
+> Who's at the door? | See the front of the house : main>Front Camera
+> Set a movie mood : main>Scenes
+> Did anything happen while I was out? : main>Activity
+> Lamps on when it gets dark : main>Automations
+# vac "Robot vacuum" < main : Robot vacuum
+b Start
+b Pause
+b Return to Dock
+b Find Robot
+c Suction, Standard
+c Rooms
+c Schedule
+c Battery, {pct}
+> Send it home to charge : vac>Return to Dock
+> Only do the {room} : vac>Rooms
+> Clean each Monday : vac>Schedule
+> I can't see where it's stuck : vac>Find Robot
+> Get it going : vac>Start
+# lamp "{room} lamp"
+s Power ~ light it ~ put it out
+c Brightness, {pct}
+c Color
+c White
+b Set Timer
+b Rename
+> Not so bright | Half as bright : lamp>Brightness
+> Make it red : lamp>Color
+> Switch itself off in an hour : lamp>Set Timer
+
+@ Tesla | FordPass | Toyota | Carlink
+# main "My Car"
+c Range, {num} mi
+b Unlock
+b Lock
+b Climate
+b Charge Port
+b Trunk
+b Flash Lights
+b Horn
+c Controls
+c Location
+c Security
+c Service
+> Warm the car up before I leave : main>Climate
+> Did I lock the car? Lock it anyway : main>Lock
+> Open the back of the car : main>Trunk
+> Where did I park? : main>Location
+> How far can I still drive? : main>Range / DONE
+> It needs new tires, book it in : main>Service
+> Let me into the car : main>Unlock
+
+@ ChatGPT | Gemini | Claude | Perplexity | Askwise
+# main ""
+i Menu
+i New chat
+f Ask anything
+i Attach
+i Voice mode
+*3 c {word} ideas
+> Ask it for a recipe : main>Ask anything
+> Speak with it out loud : main>Voice mode
+> Start fresh on another subject : main>New chat
+> Find what I asked last week : main>Menu
+> Show it a picture : main>Attach
+
+@ Google | Chrome | Firefox | Brave | DuckDuckGo
+# main "{site}"
+i Back
+i Forward
+i New tab
+i Tabs
+i Menu
+c Address, {site}
+i Share
+i Voice search
+> Take me back one page : main>Back
+> One more tab please : main>New tab
+> Open something without it being remembered | Clear my browsing data | Find my bookmarks : main>Menu
+> Go to {site} : main>Address
+> All the pages I have open : main>Tabs
+# menu "Menu" < main : Menu
+b New Tab
+b New Incognito Tab
+b Bookmarks
+b History
+b Reading List
+b Password Manager
+b Downloads
+b Recent Tabs
+b Delete Browsing Data
+b Settings
+b Translate
+b Desktop Site
+b Zoom Text
+b Find in Page
+> Private window please : menu>New Incognito Tab
+> Forget the sites I've been on : menu>Delete Browsing Data
+> What's my login for this site? : menu>Password Manager
+> The page I was on this morning : menu>History
+> Text on this site is tiny : menu>Zoom Text
+
+@ Pinterest | Moodwall
+tabs: Home, Search, Create, Notifications, Saved
+# main "All" +
+*5 c {recipe}
+> Look for ideas for a small garden : main>Search
+> See the pins I kept : main>Saved
+
+@ Reddit | Quora | Forumly
+tabs: Home, Answers, Create, Chat, Inbox
+# main "Home" +
+i Menu
+i Search
+i Profile
+*4 c {headline}, {num} comments
+b Upvote
+b Downvote
+b Comments
+b Share
+> Ask everyone a question : main>Create
+> See what people answered : main>Comments
+> Vote this up : main>Upvote
+
+@ LinkedIn | Indeed | Jobvine
+tabs: Home, My Network, Post, Notifications, Jobs
+# main "Home" +
+i Profile
+f Search
+i Messaging
+*3 c {person}, {msg}
+b Like
+b Comment
+> Find me a new job | See openings near me : main>Jobs
+> Who wants to connect? : main>My Network
+> Update my work history : main>Profile
+> A recruiter wrote to me, open it : main>Messaging
+# job "{word} Engineer"
+i Back
+b Easy Apply
+b Save
+c About the job
+c Salary
+c Company
+b Not interested
+> Send in my application : job>Easy Apply
+> Keep this job for later : job>Save
+> How much does it pay? : job>Salary / DONE
+
+@ Zillow | Redfin | Apartments.com | Homely
+tabs: Search, Updates, Saved Homes, Inbox, More
+# main "{city}" +
+f City, neighborhood or ZIP
+b Filters
+b Map
+b Sort
+b Save Search
+*4 c ${num}00/mo, 2 bd, {addr}
+> At least three bedrooms : main>Filters
+> Tell me when new ones come up like this : main>Save Search
+> Cheapest first : main>Sort
+> Homes I liked : main>Saved Homes
+
+@ PlantIn | Planta | Leafy
+tabs: Today, My Plants, Add Plant, Light Meter, Profile
+# main "Today" +
+*4 c {plant}, Water today
+b Mark All Done
+> I watered the {plant} : main>{plant}
+> I got a new plant : main>Add Plant
+> Is this corner bright enough? : main>Light Meter
+
+@ PetDesk | Chewy | Rover | Pawtrack
+tabs: Home, Appointments, Shop, Messages, Profile
+# main "{pet}" +
+c Next visit, {date}
+c Vaccinations
+c Medications
+c Weight, {num} lb
+b Request Appointment
+b Call Vet
+> When's {pet}'s shot due? : main>Vaccinations
+> Get {pet} seen by the vet : main>Request Appointment
+> Ring the vet, it's urgent : main>Call Vet
+> Order dog food : main>Shop
+
+@ MyChart | Teladoc | CVS | Walgreens | Clinicly
+tabs: Home, Messages, Visits, Test Results, Menu
+# main "Welcome" +
+i Account
+b Schedule a Visit
+b Message Care Team
+b Refill a Prescription
+c Upcoming, {date}
+c Medications
+c Billing
+c Immunizations
+> I need to see a doctor : main>Schedule a Visit
+> Did my blood test come back? : main>Test Results
+> Get more of my medicine : main>Refill a Prescription
+> Ask my doctor a question : main>Message Care Team
+> Pay the clinic : main>Billing
+> When did I last get a flu shot? : main>Immunizations
+
+@ Ring | Nest | Arlo | Doorview
+tabs: Dashboard, History, Alarm, Neighbors, Menu
+# main "Dashboard" +
+b Disarmed
+b Home
+b Away
+c Front Door, Live
+c Backyard, Live
+c Driveway, Live
+> Watch the yard : main>Backyard
+> We're leaving, arm the house : main>Away
+> Who came by today? : main>History
+# cam "Front Door" < main : Front Door
+b Talk
+b Siren
+b Snapshot
+b Light
+s Motion Alerts ~ tell me when someone walks up ~ stop alerts about every car
+s Record Audio ~ keep the sound too ~ don't record sound
+b Event History
+> Tell the delivery guy to leave it there : cam>Talk
+> Scare them away : cam>Siren
+> Shine a light out there : cam>Light
+
+@ Instacart | Whole Foods | Kroger | Freshly | Pantrio
+tabs: Shop, Browse, Lists, Orders, Account
+# main "{shop}" +
+f Search
+i Cart
+c Delivery by {time}
+b Produce
+b Dairy & Eggs
+b Bakery
+b Frozen
+b Snacks
+c Your Usuals
+*4 c {ingredient}, ${num}.29
+b Add
+> We're out of {ingredient}, get some : main>{ingredient} / Search
+> Buy bread : main>Bakery / Search
+> The things I always get : main>Your Usuals
+> Come at a different time : main>Delivery by
+> Vegetables please : main>Produce
+> When is my shopper coming? : main>Orders
+
+@ Paprika | Tasty | NYT Cooking | Allrecipes | Skillet
+tabs: Recipes, Meal Plan, Groceries, Saved
+# main "Recipes" + ~
+f Search
+i Add
+b Breakfast
+b Dinner
+b Dessert
+b Quick
+*6 c {recipe}, {mins} min
+> How do I make {recipe}? | Show me {recipe} : main>{recipe}
+> Something sweet : main>Dessert
+> I only have twenty minutes : main>Quick
+> Plan my dinners this week : main>Meal Plan
+> What do I need to buy? : main>Groceries
+# recipe "{recipe}" < main : {recipe}
+i Back
+i Save
+i Print
+b Servings, 4
+b Ingredients
+b Steps
+b Add to Groceries
+b Start Cooking
+b Rate
+b Nutrition
+> There are only two of us : recipe>Servings
+> Put these on my shopping : recipe>Add to Groceries
+> Take me through it step by step : recipe>Start Cooking / Steps
+> How many calories is it? : recipe>Nutrition
+
+@ Xfinity | Verizon | AT&T | T-Mobile | Wavecom
+tabs: Home, Bill, Devices, Shop, Support
+# main "Hi" +
+c Balance due, ${num}.00
+b Pay Bill
+c Data used, {num} GB
+c Plan details
+c Usage alerts
+c Report an outage
+> How much is my phone bill? : main>Balance due / DONE
+> Settle my bill : main>Pay Bill
+> My internet is down : main>Report an outage
+> Get a cheaper plan : main>Plan details
+
+@ UPS | FedEx | USPS | Parcelpal
+tabs: Home, Track, Ship, Locations, Profile
+# main "Deliveries" +
+*4 c {shop}, Arriving {day}
+b Add Tracking Number
+> Follow my box from {shop} : main>{shop}
+> I have a tracking number : main>Add Tracking Number
+> Mail a parcel : main>Ship
+> Where can I drop this off? : main>Locations
+# pk "{shop}" < main : {shop}
+c Status, Out for delivery
+b Change Delivery
+b Leave Instructions
+b Share
+b Get Alerts
+c Proof of delivery
+> I won't be home, bring it another day : pk>Change Delivery
+> Tell them to hide it behind the plant : pk>Leave Instructions
+
+@ Starbucks | Dunkin' | Beanhouse
+tabs: Home, Scan, Order, Gift, Offers
+# main "Good morning" +
+c {num} Stars
+c {food}, Your usual
+b Order Again
+i Inbox
+> Get my usual coffee : main>Order Again / Your usual
+> Pay at the counter : main>Scan
+> Send {person} a coffee gift : main>Gift
+> Do I have enough points for a free one? : main>{num} Stars / DONE
+
+@ Chess.com | Wordle | Candy Crush | Blockade | Tilefall
+# main "{game}"
+b Play
+b Resume Game
+b Daily Challenge
+b Leaderboard
+b Shop
+c Level {num}
+i Settings
+> Start a round : main>Play
+> Go on with my last game : main>Resume Game
+> Who's best this week? : main>Leaderboard
+> Do the puzzle of the day : main>Daily Challenge
+> Shut off the game noises : main>Settings
+# gset "Settings" < main : Settings
+s Music ~ play the game's tune ~ stop the game's tune
+s Sound Effects ~ bring back the game sounds ~ silence the clicks and bangs
+s Vibration ~ buzz when I match ~ stop the buzzing in this game
+s Notifications ~ remind me to play ~ stop reminding me to play
+b Restore Purchases
+b Help
+b Close
+> I paid for this before, give it back : gset>Restore Purchases
+
+@ 1Password | Bitwarden | LastPass | Keyring
+tabs: Home, Items, Search, Settings
+# main "Home" +
+i Add
+*5 c {bigapp}, {email}
+c Watchtower
+c Password Generator
+> What's my {bigapp} login? : main>{bigapp}
+> Make me a strong password : main>Password Generator
+> Are any of my passwords leaked? : main>Watchtower
+# login "{bigapp}" < main : {bigapp}
+c username, {email}
+c password
+b Copy Password
+b Reveal
+b Open Website
+b Edit
+b Archive
+> Let me see what it is : login>Reveal
+> Copy it so I can paste it : login>Copy Password
+
+@ Photoshop | Lightroom | VSCO | Snapseed | Tintbox
+# main "Edit"
+i Close
+b Undo
+b Redo
+b Auto
+b Light
+b Color
+b Crop
+b Heal
+b Presets
+b Effects
+b Remove Background
+b Export
+> Oops, take that back : main>Undo
+> I changed my mind, put it back in : main>Redo
+> Cut me out of the background : main>Remove Background
+> Get rid of a pimple : main>Heal
+> Save the finished picture : main>Export
+> Make the colors warmer : main>Color
+
+@ Otter | Rev | Just Press Record | Dictafy
+tabs: Home, Record, Search, Account
+# main "Conversations" +
+*5 c {event}, {date}, {mins} min
+b Import
+> Tape this lecture : main>Record
+> Play the one from {event} : main>{event}
+# play "{event}" < main : {event}
+b Play
+b Back 15 seconds
+b Skip 15 seconds
+b Speed, 1x
+b Share
+b Edit
+b Summary
+b Highlight
+> They talk too slowly : play>Speed
+> Just the main points : play>Summary
+> I want to hear that bit again : play>Back 15 seconds
+
+@ Overcast | Pocket Casts | Castro | Earful
+tabs: Home, Library, Discover, Search
+# main "Home" +
+c Continue, {show}, {mins} min left
+t New Episodes
+*4 c {show}, {word}, {ago}
+i Settings
+> Find a show about {word} : main>Search / Discover
+> Play the newest {show} : main>{show}
+> Shows I follow : main>Library
+# now "{show}"
+i Close
+b Back 30 seconds
+b Pause
+b Forward 30 seconds
+b Speed, 1x
+b Sleep Timer
+b Chapters
+b Share
+b Show Notes
+s Smart Speed ~ cut out the silences ~ keep the silences
+s Voice Boost ~ make the voices louder ~ stop boosting the voices
+> Skip the ad : now>Forward 30 seconds
+> Play this faster : now>Speed
+> Stop by itself when I nod off : now>Sleep Timer
+> What are they talking about in this one? : now>Show Notes
+
+@ Tinder | Hinge | Bumble | Sparkle
+tabs: Discover, Likes, Chats, Profile
+# main "Discover" +
+c {person}, 29
+b Pass
+b Like
+b Super Like
+i Filters
+> No thanks, next : main>Pass
+> Who's into me? : main>Likes
+> Only people close by : main>Filters
+
+@ Canvas | Google Classroom | Blackboard | Schoolbox
+tabs: Dashboard, Calendar, To Do, Notifications, Inbox
+# main "Dashboard" +
+i Menu
+*4 c {word} 101
+> What homework is due? : main>To Do
+> Open my {word} class : main>{word} 101
+# course "{word} 101" < main : {word} 101
+i Back
+c Announcements
+c Assignments
+c Grades
+c Syllabus
+c People
+c Quizzes
+c Files
+> How did I do on the last test? : course>Grades
+> Hand in my essay : course>Assignments
+> Who else is in this class? : course>People
+> What books do I need? : course>Syllabus
+
+// ---- Boxes that pop up over any app
+
+@ Popups
+# track "Allow this app to track your activity?" 
+b Ask App Not to Track
+b Allow
+> Don't let it follow me | No tracking | Say no to this : track>Ask App Not to Track
+# notif "This app would like to send you notifications"
+b Don't Allow
+b Allow
+> No alerts from this one | Say no : notif>Don't Allow
+> Yes, let it tell me things | That's fine : notif>Allow
+# loc "Allow this app to use your location?"
+b Allow Once
+b Allow While Using App
+b Don't Allow
+> Only this time | Just for now : loc>Allow Once
+> OK when I have it open : loc>Allow While Using App
+> No, it can't know where I am : loc>Don't Allow
+# rate "Enjoying this app?"
+b Rate
+b Not Now
+b No, Thanks
+> Go away | Close this box | Maybe later : rate>Not Now
+# ad "Go Premium"
+i Close
+c Yearly, $59.99
+c Monthly, $9.99
+b Start Free Trial
+b Restore
+b Terms
+> Get rid of this ad | I don't want premium, let me in | Close this offer : ad>Close
+> Start the free week : ad>Start Free Trial
+# save "Save changes?"
+b Save
+b Don't Save
+b Cancel
+> Keep what I wrote : save>Save
+> Throw my changes away : save>Don't Save
+> Wait, let me go back to it : save>Cancel
+# del "Delete this item?"
+t This can't be undone.
+b Delete
+b Cancel
+> Yes, get rid of it : del>Delete
+> No, keep it | Wait, don't : del>Cancel
+# cookie "This site uses cookies"
+b Accept All
+b Reject All
+b Manage Options
+> No cookies : cookie>Reject All
+> Let me choose which cookies : cookie>Manage Options
+# upd "Update Available"
+b Update Now
+b Remind Me Later
+b Details
+> Not now, later : upd>Remind Me Later
+> Yes, update it : upd>Update Now
+# signin "Sign in"
+b Continue with Apple
+b Continue with Google
+b Use email
+b Create account
+b Skip
+> I don't have a login yet, make one : signin>Create account
+> Use my Apple account : signin>Continue with Apple
+> Go on without logging in : signin>Skip
+
+// ---- Asked from the Home Screen without naming the app: the name has to give it away
+^ Spotify : Play some jazz | I want to hear my chill mix | Put on something to dance to
+^ YouTube : Watch a cooking video | Find a video on tying a tie
+^ Netflix : I want to watch a movie | Put on a show | Carry on with my series
+^ WhatsApp : Send a WhatsApp to my cousin
+^ Gmail : Did my landlord email me back? | Check my email | Write an email to the school
+^ Google Maps : How's the traffic to the stadium? | Find me a way downtown
+^ Uber : Book me a ride home | I need a taxi | Call a cab | Get a car to the train station
+^ DoorDash : I'm hungry, order dinner | Order some takeout | Get tacos delivered
+^ Amazon : Order more paper towels | Buy a phone charger | Where's my package?
+^ Chase : Check my bank balance | Send my rent | Deposit a check | Did my paycheck come in?
+^ Venmo : Pay my friend back | Ask my roommate for his half
+^ Zoom : Join my video meeting | I have an online meeting now
+^ Slack : Message my team | See what my coworkers wrote
+^ Google Drive : Open the budget spreadsheet | Find my scanned papers
+^ Airbnb : Find a place to stay in Rome | When's my hotel check-in?
+^ Delta : Check in for my flight | Is my plane on time? | Pick my seat on the plane
+^ Transit : When's the next bus? | Is the subway running?
+^ Yelp : Find a good place for dinner | Book a table for tonight
+^ Ticketmaster : Get concert tickets | Show my tickets for the game
+^ Todoist : What's on my to-do list? | Add a task
+^ Duolingo : Practice my Spanish | Do my language lesson
+^ Strava : Track my run | How far did I run last week?
+^ Peloton : Start my workout | Let me exercise
+^ Headspace : Help me calm down | Do a short meditation
+^ MyFitnessPal : Log my breakfast | How many calories have I had?
+^ Hue : Dim the lights | Switch on the hallway lamp
+^ Tesla : Is my car charged? | Warm up the car | Lock the car
+^ ChatGPT : Ask the AI for gift ideas | Help me write a poem
+^ Google : Look something up online | Open a website
+^ Zillow : Look for an apartment | Find houses for sale near me
+^ PetDesk : Book the dog in at the vet
+^ MyChart : Book a doctor's appointment | See my test results | Refill my medicine
+^ Ring : Who rang the doorbell? | Look at the front door camera
+^ Instacart : Get my groceries delivered | Order milk and eggs
+^ Paprika : Find a soup recipe | What can I cook tonight?
+^ Xfinity : Pay my internet bill
+^ UPS : Track my parcel | Where's my delivery?
+^ Starbucks : Order my coffee | Get me a latte
+^ 1Password : Find my password for the bank | I need my wifi password
+^ Photoshop : Edit a photo | Touch up my picture
+^ Overcast : Play my podcast | Put on the new episode of my show
+^ LinkedIn : Look for jobs | Check my work messages from recruiters
+^ Books : Read my book | Go on with my audiobook
+^ Canvas : What homework do I have? | Check my grades
+^ Google Calendar : What's on my calendar? | Am I free on Friday?
+^ Notion : Open my notes page
+^ Otter : Record this meeting
+^ Reddit : See what's new on Reddit
+^ Calculator : What's 18 percent of 64? | Split 90 by 4
+^ Weather : Do I need an umbrella? | How hot is it outside?
+^ Find My : Find my watch | Where are my kids?
+^ Translate : How do you say good night in Greek?
+^ Files : Open the form I downloaded
+^ Wallet : Show my concert ticket | Pull up my insurance card
+^ Phone : Call the pharmacy | Phone my boss
+^ Stocks : How's the stock market today?
+^ Home : Lock the front door | Turn the heating up
+^ Fitness : Close my rings | How active was I today?
+^ FaceTime : Video call grandma
+^ News : What's happening in the world? | Read me the headlines
+^ Maps : Get directions to the zoo | How far is the beach?
+^ App Store : Get a new game | Update my apps please
+^ Photos : Show me last summer's pictures
+^ Camera : Take a photo | Scan this code
+^ Reminders : Remind me to water the plants at six
+^ Notes : Jot something down
+^ Clock : Wake me at 6 | Time me for ten minutes
+^ Messages : Text my sister | Tell Dad I'm on my way
+^ Mail : Any new mail? | Email my teacher
+^ Music : Put some music on
+^ Health : Log my weight for today

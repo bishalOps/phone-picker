@@ -105,8 +105,9 @@ class LocalModel:
     """Any OpenAI-compatible server: Ollama, LM Studio, llama.cpp, vLLM."""
 
     def __init__(self, model: str, url: str = "http://localhost:11434/v1", key: str = "", timeout: float = 120,
-                 by_number: bool = False):
+                 by_number: bool = False, examples: bool = True):
         self.by_number = by_number
+        self.examples = examples    # a model trained on this task doesn't need the worked examples
         self.name, self.url, self.key, self.timeout = model, url.rstrip("/"), key, timeout
         self._plain = False         # set when the server refuses the extra settings
 
@@ -120,7 +121,7 @@ class LocalModel:
             by_name = names(options)
             allowed = list(by_name)
             messages = [{"role": "system", "content": SYSTEM_NAMES}]
-            for g, h, items, answer in EXAMPLES:
+            for g, h, items, answer in EXAMPLES if self.examples else []:
                 messages += [{"role": "user", "content": prompt_names(g, items, [], h, where(g) if path else ())},
                              {"role": "assistant", "content": json.dumps({"choice": answer}, ensure_ascii=False)}]
             user, kind = prompt_names(goal, allowed, notes, history, path), "string"

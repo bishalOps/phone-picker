@@ -3,3 +3,5 @@ __pycache__/
 my-screens/
 my-phone.json
 results*.json
+train/data/
+out/

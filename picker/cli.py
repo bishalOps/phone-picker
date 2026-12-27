@@ -23,7 +23,7 @@ HERE = Path(__file__).resolve().parent.parent
 
 
 def _picker(args):
-    return LocalModel(args.model, args.url, args.key, by_number=args.by_number) if args.model else WordMatch()
+    return LocalModel(args.model, args.url, args.key, by_number=args.by_number, examples=not args.no_examples) if args.model else WordMatch()
 
 
 def cmd_score(args) -> int:
@@ -51,6 +51,10 @@ def cmd_compare(args) -> int:
     if args.summary:
         with open(args.summary, "a", encoding="utf-8") as f:
             f.write(table(results))
+    if args.save:
+        Path(args.save).write_text(json.dumps(
+            [{"picker": r.picker, "data": r.data, "eyes": r.eyes, "helped": r.helped, "taps_right": r.taps_right,
+              "steps": [asdict(s) for s in r.steps]} for r in results], indent=1, ensure_ascii=False), encoding="utf-8")
     return 0
 
 
@@ -138,6 +142,7 @@ def main(argv: list[str] | None = None) -> int:
     model.add_argument("--url", default="http://localhost:11434/v1", help="OpenAI-compatible server (default: Ollama)")
     model.add_argument("--key", default="", help="key for that server, if it needs one")
     model.add_argument("--by-number", action="store_true", help="make the model answer with a number, as the first version did")
+    model.add_argument("--no-examples", action="store_true", help="leave out the worked examples, for a model trained on this task")
     sub = parser.add_subparsers(required=True)
 
     p = sub.add_parser("score", parents=[model], help="run every command and count the right picks")
@@ -152,6 +157,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--eyes", nargs="+", choices=EYES, default=["fixed"])
     p.add_argument("--help-from-code", choices=("off", "on", "both"), default="both", help="the map and rules")
     p.add_argument("--summary", help="add a Markdown table to this file")
+    p.add_argument("--save", help="write every pick to this JSON file")
     p.set_defaults(run=cmd_compare)
 
     p = sub.add_parser("teach-test", parents=[model], help="teach each command once on a pretend phone, then replay it on another day")

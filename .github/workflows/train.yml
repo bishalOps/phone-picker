@@ -1,22 +1,37 @@
 name: Training
 
-# Trains on Kaggle's free GPUs. Runs only for the owner's pushes that ask for it:
-#   [kaggle-look]  a one-minute job that reports what machine we get
+# Trains on Kaggle's free GPUs, which need the owner's KAGGLE_API_TOKEN secret. Nothing here runs by
+# itself: a push has to ask for it in its commit message.
+#   [dry-run]       the whole job in miniature on GitHub's own computer, no GPU
+#   [kaggle-look]   a one-minute job that reports what machine Kaggle gives us
 on:
   push:
     branches: [main]
-    paths: [train/**, .github/workflows/train.yml]
+    paths: [train/**, picker/**, .github/workflows/train.yml]
 
 permissions:
   contents: read
 
-concurrency: kaggle
-
 jobs:
+  dry-run:
+    if: contains(github.event.head_commit.message, '[dry-run]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install -q torch numpy --index-url https://download.pytorch.org/whl/cpu
+      - name: Train a few steps, shrink, serve, score
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -u train/job.py train 0.8b --trial --out out
+      - if: always()
+        run: tail -n 40 out/*.log; ls -la out; cat out/*.md >> "$GITHUB_STEP_SUMMARY"
+
   look:
     if: contains(github.event.head_commit.message, '[kaggle-look]')
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    concurrency: kaggle
     steps:
       - uses: actions/checkout@v5
       - run: pip install -q kaggle==2.2.6
