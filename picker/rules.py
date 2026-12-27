@@ -1,6 +1,7 @@
 """Sure things that code can settle, so the model doesn't have to get them right.
 
-Both rules need to see whether a switch is on or off.
+follow   The map's next stop is on the screen: tap it, without asking the model.
+settle   Corrects the model where the screen or the map proves it wrong.
 """
 from __future__ import annotations
 
@@ -29,8 +30,44 @@ def _is_switch(c: Choice | None) -> bool:
     return c is not None and c.element is not None and c.element.kind in ("Switch", "Toggle") and c.element.value in ("0", "1")
 
 
-def settle(goal: str, options: list[Choice], picked: Choice | None) -> Choice | None:
-    """The model's pick, corrected where the switches on screen prove it wrong."""
+def _is(c: Choice, stop: str) -> bool:
+    """Whether an item is this stop on the map. A row can carry its setting: "Auto-Lock, 1 minute"."""
+    if c.element is None or c.element.inert:
+        return False
+    label = c.element.label.lower()
+    return label == stop.lower() or label.startswith(stop.lower() + ", ")
+
+
+def _is_back(c: Choice) -> bool:
+    """The arrow in the top left corner carries the name of the screen before this one."""
+    return c.element.kind in ("Icon", "Button") and c.element.x < 60 and c.element.y < 130
+
+
+def stops_left(path: tuple[str, ...], app: str | None, history: list[str]) -> tuple[str, ...]:
+    """The part of the path still ahead. `app` is the open app, None on the Home Screen."""
+    if not path or (app and app != path[0]):
+        return ()               # the map leads to another app: no use on this screen
+    taken = [h.removeprefix("tapped ").lower() for h in history]
+    done = [i for i, stop in enumerate(path) if any(t == stop.lower() or t.startswith(stop.lower() + ", ") for t in taken)]
+    return path[max(done, default=0 if app else -1) + 1:]
+
+
+def follow(stops: tuple[str, ...], options: list[Choice]) -> Choice | None:
+    """The furthest stop that is on this screen, or None when the model has to look."""
+    for stop in reversed(stops):
+        hits = [c for c in options if _is(c, stop) and not _is_back(c)]
+        if hits:
+            # Two things with that name: let the model read them.
+            return hits[0] if len(hits) == 1 else None
+    return None
+
+
+def settle(goal: str, options: list[Choice], picked: Choice | None,
+           stops: tuple[str, ...] = (), app: str | None = None) -> Choice | None:
+    """The pick, corrected where the switches on screen or the map prove it wrong."""
+    # It gave up, but the map still has a stop inside this app that isn't on the screen yet.
+    if picked is not None and picked.action == "ask" and app and stops:
+        return next(c for c in options if c.action == "scroll")
     want = wanted(goal)
     if want is None or picked is None:
         return picked

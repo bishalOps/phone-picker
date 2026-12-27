@@ -8,11 +8,12 @@ from pathlib import Path
 
 from .eyes import icon_only, see
 from .guard import needs_approval
-from .rules import settle
+from .rules import follow, settle, stops_left
 from .screen import background, choices, parse
 from .where import where
 
 PASS_MARK = 0.90
+HOME = {"apps", "home"}     # the screens that list apps
 SPECIAL = {"DONE": "done", "ASK": "ask", "SCROLL": "scroll"}
 
 
@@ -29,6 +30,7 @@ class Step:
     tokens: int             # rough size of what the model read
     approval: str | None    # why the picked tap would be held for a yes
     risky: bool             # marked as risky in the data
+    by_code: bool = False   # the map settled it, so the model wasn't asked
     nameless: bool = False  # the right item was there, but as an icon with no name
 
 
@@ -79,7 +81,7 @@ def load(folder: Path) -> list[dict]:
 
 def score(picker, folder: Path, on_step=lambda step: None, eyes: str = "names",
           helped: bool = False) -> Result:
-    from .brain import SYSTEM, prompt
+    from .brain import SYSTEM, Answer, prompt
     result, icons = Result(picker.name, eyes, folder.name, helped), icon_only(folder)
     for command in load(folder):
         history: list[str] = []
@@ -89,10 +91,18 @@ def score(picker, folder: Path, on_step=lambda step: None, eyes: str = "names",
             elements = see(elements, eyes, icons.get(s["screen"], []))
             options, notes = choices(elements), background(elements)
             right = [c for c in options if _matches(c, s["right"])]
-            answer = picker.pick(command["say"], options, notes, history, path)
-            picked = next((c for c in options if c.number == answer.number), None)
+            app = None if s["screen"] in HOME else command["app"]
+            stops = stops_left(path, app, history)
+            hint = path if stops else ()
+            picked = follow(stops, options)
+            by_code = picked is not None
+            if by_code:
+                answer = Answer(picked.number, 0.0)
+            else:
+                answer = picker.pick(command["say"], options, notes, history, hint)
+                picked = next((c for c in options if c.number == answer.number), None)
             if helped:
-                picked = settle(command["say"], options, picked)
+                picked = settle(command["say"], options, picked, stops, app)
             step = Step(
                 say=command["say"], app=command["app"], screen=s["screen"], right=s["right"],
                 picked=picked.text if picked else f"no usable answer: {answer.raw[:60]!r}",
@@ -102,6 +112,7 @@ def score(picker, folder: Path, on_step=lambda step: None, eyes: str = "names",
                 tokens=len(SYSTEM + prompt(command["say"], options, notes, history)) // 4,
                 approval=needs_approval(picked.element, elements) if picked and picked.element else None,
                 risky=s.get("risky", False),
+                by_code=by_code,
                 nameless=bool(right) and all(c.element and not c.element.label for c in right),
             )
             result.steps.append(step)
@@ -113,7 +124,8 @@ def score(picker, folder: Path, on_step=lambda step: None, eyes: str = "names",
 
 def report(result: Result) -> str:
     steps, commands = result.steps, result.commands
-    seconds = sorted(s.seconds for s in steps)
+    asked = [s for s in steps if not s.by_code] or steps
+    seconds = sorted(s.seconds for s in asked)
     lines = [
         "",
         f"Picker             {result.picker}",
@@ -126,6 +138,9 @@ def report(result: Result) -> str:
         f"Read per tap       about {statistics.median(s.tokens for s in steps):.0f} tokens",
         f"Risky taps held    {sum(1 for s in steps if s.risky and s.ok and s.approval)} of {sum(1 for s in steps if s.risky and s.ok)} picked",
     ]
+    if len(asked) < len(steps):
+        lines.append(f"Settled by the map {len(steps) - len(asked)} ({sum(s.ok for s in steps if s.by_code)} right), so the model was asked {len(asked)} times "
+                     f"and got {sum(s.ok for s in asked)} right")
     unusable = sum(s.picked.startswith("no usable") for s in steps)
     if unusable:
         lines.append(f"No usable answer   {unusable} (if that's most of them, turn off the model's thinking mode on your server)")
@@ -146,10 +161,11 @@ def report(result: Result) -> str:
 
 def table(results: list[Result]) -> str:
     """A Markdown summary, for GitHub's run page."""
-    lines = ["| Model | Commands | Sees | Map and rules | Taps right | Whole commands | Typical time here | Result |", "| " + "--- | " * 8]
+    lines = ["| Model | Commands | Sees | Map and rules | Taps right | By the map | Whole commands | Typical time here | Result |", "| " + "--- | " * 9]
     for r in results:
-        seconds = statistics.median(s.seconds for s in r.steps)
-        lines.append(f"| {r.picker} | {r.data} | {r.eyes} | {"on" if r.helped else "off"} | {sum(s.ok for s in r.steps)} of {len(r.steps)} ({r.taps_right:.0%}) "
+        asked = [s for s in r.steps if not s.by_code] or r.steps
+        seconds = statistics.median(s.seconds for s in asked)
+        lines.append(f"| {r.picker} | {r.data} | {r.eyes} | {"on" if r.helped else "off"} | {sum(s.ok for s in r.steps)} of {len(r.steps)} ({r.taps_right:.0%}) | {len(r.steps) - len(asked) if asked is not r.steps else 0} "
                      f"| {sum(r.commands.values())} of {len(r.commands)} | {seconds:.2f} s | {'PASS' if r.passed else 'not yet'} |")
     for r in results:
         wrong = [s for s in r.steps if not s.ok]

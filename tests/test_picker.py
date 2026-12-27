@@ -17,7 +17,7 @@ from picker import cli, phone  # noqa: E402
 from picker.brain import EXAMPLES, WordMatch, names, read_name, read_number  # noqa: E402
 from picker.eyes import EYES, icon_only, see  # noqa: E402
 from picker.guard import needs_approval  # noqa: E402
-from picker.rules import settle, wanted  # noqa: E402
+from picker.rules import follow, settle, stops_left, wanted  # noqa: E402
 from picker.score import load, score  # noqa: E402
 from picker.screen import Element, background, choices, parse  # noqa: E402
 from picker.where import where  # noqa: E402
@@ -133,6 +133,42 @@ class Rules(unittest.TestCase):
     def test_other_picks_are_not_touched(self):
         self.assertEqual(self.pick("Turn on Bluetooth", "Back"), "Back (button)")
         self.assertIsNone(settle("Turn on Bluetooth", self.options, None))
+
+
+class Follow(unittest.TestCase):
+    path = ("Settings", "Display & Brightness", "Auto-Lock")
+
+    def go(self, screen, app, history=(), path=path):
+        elements = see(parse((FRESH / "screens" / f"{screen}.txt").read_text()), "fixed", icon_only(FRESH).get(screen, []))
+        hit = follow(stops_left(path, app, list(history)), choices(elements))
+        return hit and hit.element.label
+
+    def test_one_stop_at_a_time(self):
+        self.assertEqual(self.go("home", None), "Settings")
+        self.assertEqual(self.go("settings_1", "Settings"), "Display & Brightness")
+        self.assertEqual(self.go("display", "Settings", ["tapped Display & Brightness"]), "Auto-Lock, 30 seconds")
+        self.assertIsNone(self.go("auto_lock", "Settings", ["tapped Display & Brightness", "tapped Auto-Lock, 30 seconds"]))
+
+    def test_never_back_and_never_in_another_app(self):
+        self.assertIsNone(self.go("night_shift", "Settings"))                           # only the back arrow has that name
+        self.assertIsNone(self.go("phone_favorites", "Phone", path=("Settings", "Recents")))
+        self.assertIsNone(self.go("reminders", "Reminders", path=()))
+
+    def test_two_with_the_same_name_are_left_to_the_model(self):
+        twice = choices([Element("Text", "Alarms", x=100, y=300), Element("Text", "Alarms", x=100, y=600)])
+        self.assertIsNone(follow(("Alarms",), twice))
+
+    def test_it_scrolls_instead_of_giving_up_while_a_stop_is_missing(self):
+        options = choices([Element("Button", "General")])
+        ask, stop = options[1], ("Privacy & Security",)
+        self.assertEqual(settle("See my privacy settings", options, ask, stop, "Settings").action, "scroll")
+        self.assertEqual(settle("See my privacy settings", options, ask, stop, None).action, "ask")
+        self.assertEqual(settle("Order a pizza", options, ask, (), "Settings").action, "ask")
+
+    def test_titles_are_no_longer_choices(self):
+        elements = see(parse((FRESH / "screens" / "night_shift.txt").read_text()), "fixed", [])
+        self.assertNotIn("Night Shift (text)", [c.text for c in choices(elements)])
+        self.assertIn("Night Shift", background(elements))
 
 
 class Sample(unittest.TestCase):
@@ -262,11 +298,11 @@ class WithServer(unittest.TestCase):
             code, out = self.run_cli("compare", "--model", "m", "--url", self.url, "--summary", f"{d}/s.md")
             summary = Path(d, "s.md").read_text()
         self.assertEqual(code, 0, out)
-        for row in ("sample | fixed | off | 1 of 42 (2%)", "sample | fixed | on | 1 of 42 (2%)", "fresh | fixed | on | 1 of 43 (2%)"):
-            self.assertIn(f"| m | {row} |", summary)
-        first, later = Server.seen[0]["messages"][-1]["content"], Server.seen[42]["messages"][-1]["content"]
-        self.assertNotIn("Where it lives", first)
-        self.assertIn("Where it lives: Settings > Bluetooth", later)
+        for row in ("sample | fixed | off | 1 of 42 (2%)", "fresh | fixed | off | 1 of 43 (2%)"):
+            self.assertIn(f"| m | {row} | 0 |", summary)
+        said = [s["messages"][-1]["content"] for s in Server.seen]
+        self.assertFalse(any("Where it lives" in s for s in said[:42]))
+        self.assertTrue(any("Where it lives: Settings > Focus > Do Not Disturb" in s for s in said[42:]))
 
     def test_a_server_without_strict_answers_still_works(self):
         Server.strict_ok = False

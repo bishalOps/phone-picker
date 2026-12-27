@@ -8,11 +8,11 @@ import sys
 from dataclasses import asdict
 from pathlib import Path
 
-from .brain import LocalModel, WordMatch
+from .brain import Answer, LocalModel, WordMatch
 from .eyes import EYES
 from .guard import needs_approval
 from .phone import Phone, PhoneError
-from .rules import settle
+from .rules import follow, settle, stops_left
 from .score import report, score, table
 from .screen import background, choices
 from .where import where
@@ -43,7 +43,7 @@ def cmd_compare(args) -> int:
     results = []
     for data in args.data:
         for eyes in args.eyes:
-            for helped in (False, True):
+            for helped in {"off": (False,), "on": (True,), "both": (False, True)}[args.help_from_code]:
                 results.append(score(_picker(args), Path(data), eyes=eyes, helped=helped))
                 print(report(results[-1]), flush=True)
     if args.summary:
@@ -57,8 +57,12 @@ def cmd_ask(args) -> int:
     with Phone() as phone:
         _, elements = phone.look()
     options = choices(elements)
-    answer = _picker(args).pick(args.say, options, background(elements), [], where(args.say))
-    picked = settle(args.say, options, next((c for c in options if c.number == answer.number), None))
+    stops = stops_left(where(args.say), args.app, [])
+    picked, answer = follow(stops, options), Answer(None, 0.0)
+    if picked is None:
+        answer = _picker(args).pick(args.say, options, background(elements), [], where(args.say) if stops else ())
+        picked = next((c for c in options if c.number == answer.number), None)
+    picked = settle(args.say, options, picked, stops, args.app)
     if picked is None:
         print(f"No usable answer: {answer.raw[:200]!r}")
         return 1
@@ -133,11 +137,13 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("compare", parents=[model], help="score one model with and without the map and rules")
     p.add_argument("--data", nargs="+", default=[str(HERE / "sample"), str(HERE / "fresh")])
     p.add_argument("--eyes", nargs="+", choices=EYES, default=["fixed"])
+    p.add_argument("--help-from-code", choices=("off", "on", "both"), default="both", help="the map and rules")
     p.add_argument("--summary", help="add a Markdown table to this file")
     p.set_defaults(run=cmd_compare)
 
     p = sub.add_parser("ask", parents=[model], help="show what it would tap on your iPhone now, without tapping")
     p.add_argument("say")
+    p.add_argument("--app", help="the app that is open, such as Settings. Leave it out on the Home Screen")
     p.set_defaults(run=cmd_ask)
 
     p = sub.add_parser("capture", help="record a command from your own iPhone")

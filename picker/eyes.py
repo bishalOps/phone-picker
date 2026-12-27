@@ -3,7 +3,8 @@
 names   Exact names from iOS, as iphone-control reads them.
 app     What the Manina app reads off the picture: words and icons. An icon has no name, a
         switch doesn't say on or off, and a title looks as tappable as a button.
-fixed   The app's view after two additions of ours: common icons named, switches read by colour.
+fixed   The app's view after three additions of ours: common icons named, switches read by colour,
+        and the title at the top of a screen no longer offered as something to tap.
 """
 from __future__ import annotations
 
@@ -28,6 +29,9 @@ def see(elements: list[Element], eyes: str, icons: list[str]) -> list[Element]:
         return elements
     out = []
     for e in elements:
+        if eyes == "fixed" and e.kind == "NavigationBar":
+            out.append(e)
+            continue
         name = e.label or e.id
         bare = name in icons
         kind = "Icon" if bare else _KINDS.get(e.kind, "Text")
