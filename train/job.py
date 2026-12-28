@@ -12,6 +12,7 @@ Everything worth keeping ends up in /kaggle/working (or --out).
 from __future__ import annotations
 
 import argparse
+import collections
 import gzip
 import json
 import os
@@ -156,11 +157,25 @@ def add_real(folder: Path, most: int) -> None:
     """Mixes taps from real recordings (train/android.py, kept on the branch `data`) into the practice."""
     sys.path.insert(0, str(REPO))
     from picker.brain import SYSTEM_NAMES
+    from make import TESTS, words       # next to this file
+    tests = [words(c["say"]) for s in TESTS for c in json.loads((REPO / s / "commands.json").read_text(encoding="utf-8"))]
     run(["git", "-C", REPO, "fetch", "-q", "--depth", "1", "origin", "data"])
     packed = subprocess.run(["git", "-C", str(REPO), "show", "FETCH_HEAD:android.jsonl.gz"], check=True, capture_output=True).stdout
     rows = [json.loads(line) for line in gzip.decompress(packed).decode().splitlines()]
     rng = random.Random(5)
     rng.shuffle(rows)
+    per_app, close, keep = collections.Counter(), {}, []
+    for r in rows:
+        say_ = r["user"].split("\n", 1)[0].removeprefix("Request: ")
+        if say_ not in close:
+            w = words(say_)
+            close[say_] = any(w and len(w & t) / len(w | t) >= 0.6 for t in tests)
+        if close[say_] or per_app[r["app"]] >= 100 or len(r["user"]) > 3200:
+            continue            # too near a test command, enough of this app, or very long
+        per_app[r["app"]] += 1
+        keep.append({k: r[k] for k in ("user", "answer", "tag")})
+    say(f"{len(rows)} real taps, {len(keep)} after leaving out {sum(close.values())} requests like a test's and capping each of {len(per_app)} apps")
+    rows = keep
     ours = (folder / "train.jsonl").read_text(encoding="utf-8").splitlines()
     say(f"{len(ours)} iPhone examples and {min(most, len(rows))} of {len(rows)} real taps")
     lines = ours + [json.dumps({"system": SYSTEM_NAMES} | r, ensure_ascii=False) for r in rows[:most]]

@@ -179,9 +179,13 @@ def box(b) -> tuple[int, int, int, int]:
     return tuple(out)
 
 
+# Web addresses and other text no person reads, mostly from ads.
+JUNK = re.compile(r"%[0-9A-F]{2}|https?:|^\S{36,}$|^\d{9,}\W*$")
+
+
 def iphone(label: str) -> str:
     """The words an iPhone would show: no Android names for buttons, no notes for screen readers."""
-    label = re.sub(r"^(Image|Button|Icon), |, (Tab|Button|Image|Icon|Link|Heading)(?=$|,)|, ?double tap to .*$|, (Tab )?\d+ of \d+$", "", label, flags=re.I).strip(" ,")
+    label = re.sub(r"^(Image|Button|Icon|Thumbnail), |, (Tab|Button|Image|Icon|Link|Heading)(?=$|,)|, ?double tap to .*$|, (Tab )?\d+ of \d+$", "", label, flags=re.I).strip(" ,")
     if re.search(r"\bnavigate (up|back)$|^back( button)?$|^go back$", label, re.I):
         return "Back"
     return RENAME.get(label.lower(), label)
@@ -269,7 +273,7 @@ def shown(b, width: int, height: int) -> tuple[list[tuple[Element, tuple]], str]
     def add(kind: str, label: str, n: Node, value: str = "") -> None:
         label = iphone(label)[:100].strip()
         a, b_, c, d = n.box
-        if not label or (b_ + d) / 2 > height:
+        if not label or (b_ + d) / 2 > height or JUNK.search(label):
             return
         x, y = (a + c) / 2 * 402 / width, (b_ + d) / 2 * 874 / height
         out.append((Element(kind, label, value=value, x=int(x), y=int(y), w=int((c - a) * 402 / width), h=int((d - b_) * 874 / height)), n.box))
@@ -387,6 +391,14 @@ def recording(ex: dict, count: collections.Counter) -> dict | None:
             history.append("tapped Back")
         elif kind == "scroll" and right:
             history.append("scroll")
+    # People also scroll just to look around. When the next tap was already in view, that scroll teaches nothing.
+    for i in reversed(range(len(steps))):
+        after = next((s for s in steps[i + 1:] if s["kind"] != "scroll"), None)
+        if steps[i]["kind"] == "scroll" and after and after["right"] != "DONE" and any(e.label == after["right"] for e in steps[i]["items"]):
+            count["scroll, not needed"] += 1
+            del steps[i]
+    # The same tap over and over ("Previous month") is one lesson, not twenty.
+    steps = [s for s in steps if [h.removeprefix("tapped ") for h in s["history"][-3:]] != [s["right"]] * 3 and s["history"][-4:] != ["scroll"] * 4]
     if not steps:
         return None
     return {"id": ex["episode_id"][0], "goal": goal, "app": opened, "package": packages.most_common(1)[0][0], "steps": steps, "whole": whole}
@@ -499,7 +511,7 @@ def main() -> int:
     (folder / "icons.json").write_text(json.dumps(icons, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 
     # Every recording ends in DONE. Keep some of those: saying it too early is the mistake to unlearn.
-    rows = [x for r in learn for s in steps_of(r) if (s["kind"] != "finished" or r["id"] % 5 < 2) and (x := to_example(r["goal"], s))]
+    rows = [x | {"app": r["package"]} for r in learn for s in steps_of(r) if (s["kind"] != "finished" or r["id"] % 5 < 2) and (x := to_example(r["goal"], s))]
     with gzip.open(out / "android.jsonl.gz", "wt", encoding="utf-8") as f:
         for x in rows:
             f.write(json.dumps({k: v for k, v in x.items() if k != "system"}, ensure_ascii=False) + "\n")

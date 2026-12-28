@@ -94,12 +94,14 @@ More than half of the 4B's misses are on the Home Screen: choosing an app from i
 
 | | No app notes | With app notes |
 | --- | --- | --- |
-| Opening the right app, `top` | 246 of 262 (94%) | running |
+| Opening the right app, `top` | 246 of 262 (94%) | 259 of 262 (99%) |
 | Opening the right app, `real` | 41 of 49 (84%) | 48 of 49 (98%) |
 | Taps inside the apps, `real` | 97 of 113 (86%) | 95 of 113 (84%) |
 | All taps, `real` | 138 of 162 (85%) | 143 of 162 (88%) |
 | Whole tasks, `real` | 50 of 71 | 56 of 71 |
 
+- The same 4B before training, with app notes: `top` 213 of 262 (81%), `real` 112 of 162 (69%), 35 of 71 tasks. So the training is worth 18 points on both.
+- I wrote the notes and the requests, so 99% is on the kind side. Real people will ask odder things.
 - The notes (`picker/about.py`, about 430 apps) fix choosing the app. They aren't shown inside apps, so the difference there is noise: a tap or two between runs.
 - Apps the training never had do as well inside (30 of 35) as the ones it had (65 of 78).
 - The map hurts when it chooses the app: on `top` it stepped in 7 times and was wrong 7 times. It should leave the Home Screen to the model.
