@@ -19,7 +19,7 @@ from pathlib import Path
 
 import torch
 import torch.distributed as dist
-from peft import LoraConfig, get_peft_model
+from peft import LoraConfig, PeftModel, get_peft_model
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
 
@@ -142,6 +142,8 @@ def main() -> None:
     p.add_argument("--steps", type=int, default=0, help="stop after this many steps, for a trial")
     p.add_argument("--half", action="store_true", help="16-bit floats even on a CPU, to try what a T4 does")
     p.add_argument("--seed", type=int, default=7)
+    p.add_argument("--adapter", help="go on from what an earlier training learned")
+    p.add_argument("--skip", type=int, default=0, help="examples the earlier training already saw, one card, same data")
     o = p.parse_args()
 
     torch.manual_seed(o.seed)
@@ -171,32 +173,50 @@ def main() -> None:
     parts = sorted({n.rsplit(".", 1)[-1] for n, m in model.named_modules() if isinstance(m, torch.nn.Linear) and "layers." in n and "visual" not in n})
     say("Learning in:", ", ".join(parts))
     model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
-    model = get_peft_model(model, LoraConfig(r=o.rank, lora_alpha=o.rank * 2, lora_dropout=0.05, target_modules=parts, task_type="CAUSAL_LM"))
+    if o.adapter:
+        model = PeftModel.from_pretrained(model, o.adapter, is_trainable=True)
+        say("Going on from", o.adapter)
+    else:
+        model = get_peft_model(model, LoraConfig(r=o.rank, lora_alpha=o.rank * 2, lora_dropout=0.05, target_modules=parts, task_type="CAUSAL_LM"))
     learn = [x for x in model.parameters() if x.requires_grad]
     for x in learn:
         x.data = x.data.float()
         if WORLD > 1:
             dist.broadcast(x.data, 0)       # every card starts from the same numbers
     model.print_trainable_parameters()
+    # The first switch to each mode downloads faster code and checks its signature. Two processes doing
+    # that at once trip over each other's files, so the first card goes first.
+    if WORLD > 1 and RANK:
+        dist.barrier()
+    model.eval()
     model.train()
+    if WORLD > 1 and not RANK:
+        dist.barrier()
 
     optim = torch.optim.AdamW(learn, lr=o.lr, weight_decay=0.01)
     scaler = torch.amp.GradScaler(device, enabled=base == torch.float16, init_scale=1024)
     size, group = o.batch, o.group
     per_epoch = math.ceil(len(train) / size / group / WORLD)
-    planned = o.steps or int(per_epoch * o.epochs)
+    planned = o.steps or int(per_epoch * o.epochs) - o.skip // (size * group * WORLD)
     say(f"Before: {right_share(model, held, size, pad, device):.0%} right on apps kept out of training")
 
     start, step, total, recent, bad = time.time(), 0, planned, [], 0
+    # Both cards' shares are cut from one batch, so they read about as much and neither waits for the other.
+    def deal(items: list) -> list:
+        return [part for b in batches(items, size * WORLD, rng) if (part := b[RANK::WORLD])]
+
     queue: list = []
+    if o.skip:                  # the same shuffle as last time, minus what was taken from its end
+        first = batches(train, size, rng)
+        queue = deal([x for b in first[:len(first) - o.skip // size] for x in b])
+        say(f"{len(queue) * size * WORLD} examples it hasn't seen yet come first")
     while step < total:
         rate = o.lr * min(1, (step + 1) / 20) * max(0.05, 0.5 * (1 + math.cos(math.pi * step / total)))
         for g in optim.param_groups:
             g["lr"] = rate
         for _ in range(group):
             if not queue:
-                # Cut from one batch, so both cards read about as much and neither waits for the other.
-                queue = [part for b in batches(train, size * WORLD, rng) if (part := b[RANK::WORLD])]
+                queue = deal(train)
             loss = learn_from(model, queue.pop(), group, pad, device, scaler)
             if loss is None:
                 bad += 1

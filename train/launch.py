@@ -48,6 +48,7 @@ def main() -> int:
     p.add_argument("--out", default="out")
     p.add_argument("--keep", default=r".*\.(json|md|txt|log)$", help="which files to bring back")
     p.add_argument("--collect", action="store_true", help="don't start anything, only fetch the last run")
+    p.add_argument("--after", help="a finished job whose files this one needs")
     p.add_argument("--peek", action="store_true", help="only say how the last run is doing")
     p.add_argument("args", nargs="*", help="passed on to job.py")
     o = p.parse_args()
@@ -73,6 +74,7 @@ def main() -> int:
             Path(d, "kernel-metadata.json").write_text(json.dumps({
                 "id": job, "title": o.name, "code_file": "run.py", "language": "python", "kernel_type": "script",
                 "is_private": "true", "enable_gpu": "true", "enable_internet": "true",
+                "kernel_sources": [f"{user}/{o.after}"] if o.after else [],
             }), encoding="utf-8")
             # Not retried: a second push would start a second job.
             reply = api.kernels_push(d, timeout=str(int(o.limit * 3600)), acc="NvidiaTeslaT4")

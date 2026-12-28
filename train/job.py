@@ -205,6 +205,8 @@ def main() -> int:
     p.add_argument("--epochs", type=float, default=2)
     p.add_argument("--hours", type=float, default=3)
     p.add_argument("--lr", type=float, default=1e-4)
+    p.add_argument("--more", action="store_true", help="go on from the adapter an earlier job left (launch.py --after)")
+    p.add_argument("--skip", type=int, default=0, help="how many examples that job already saw")
     p.add_argument("--base", action="store_true", help="afterwards, score the untrained models on the newest set too")
     p.add_argument("--trial", action="store_true")
     o = p.parse_args()
@@ -230,11 +232,17 @@ def main() -> int:
     if o.real:
         add_real(WORK / "data", o.real)
 
+    old = {m: next(iter(sorted(Path("/kaggle/input").rglob(f"adapter-{m}"))), None) for m in o.models} if o.more else {}
+    if o.more and None in old.values():
+        raise SystemExit("The earlier job's adapter isn't here: " + ", ".join(map(str, Path("/kaggle/input").glob("*/*/*"))))
+
     def begin(i: int, m: str, cards: int) -> subprocess.Popen:
         log = open(out / f"train-{m}.log", "a")
         start = ["-m", "torch.distributed.run", "--nproc_per_node", cards] if cards > 1 else ["-u"]
         cmd = [sys.executable, *start, REPO / "train/train.py", "--model", MODELS[m], "--data", WORK / "data", "--out", WORK / f"tuned-{m}",
                "--batch", BATCH[m], "--group", 16 // BATCH[m] // cards, "--epochs", o.epochs, "--hours", o.hours, "--lr", o.lr]
+        if o.more:
+            cmd[-10:-10] = ["--adapter", old[m], "--skip", o.skip]
         if o.trial:
             cmd = cmd[:-8] + ["--batch", 2, "--group", 1, "--steps", 6]
         say(f"Training {m} on {cards} GPU{'s' if cards > 1 else ''}")
