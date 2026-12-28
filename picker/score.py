@@ -93,6 +93,7 @@ def score(picker, folder: Path, on_step=lambda step: None, eyes: str = "names",
         history: list[str] = []
         path = where(command["say"]) if helped else ()
         for s in command["steps"]:
+            history = list(s.get("history", history))   # a recording knows what was typed in between
             elements = parse((folder / "screens" / f"{s['screen']}.txt").read_text(encoding="utf-8"))
             elements = see(elements, eyes, icons.get(s["screen"], []))
             options, notes = choices(elements), background(elements)

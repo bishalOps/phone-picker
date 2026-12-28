@@ -7,6 +7,8 @@ name: Training
 #   [kaggle-trial]  the whole job on Kaggle with six minutes of training
 #   [train]         the real thing: the 2B and the 4B side by side, a few hours
 #   [check-trained] score the trained models from the last job on the newest set, on GitHub's own computer
+#   [android]       turn Google's AndroidControl recordings into practice and a test, kept on the branch `data`
+#   [android-trial] the same with a few recordings, only printed
 #   [peek]          how the jobs on Kaggle are doing
 #   [collect]       wait for the last training job and bring back its results, starting nothing
 on:
@@ -109,3 +111,32 @@ jobs:
         run: |
           python3 train/report.py out
           cat out/*.md >> "$GITHUB_STEP_SUMMARY"
+
+  android:
+    if: contains(github.event.head_commit.message, '[android]') || contains(github.event.head_commit.message, '[android-trial]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - name: Try a few
+        if: contains(github.event.head_commit.message, '[android-trial]')
+        run: python3 -u train/android.py --shards 0 7 --most 250 --test 12 --show 6 --out /tmp/android
+      - name: Convert all of them
+        if: contains(github.event.head_commit.message, '[android]')
+        run: python3 -u train/android.py --show 3 --out /tmp/android
+      - name: Keep the result
+        if: contains(github.event.head_commit.message, '[android]')
+        run: |
+          ls -la /tmp/android; du -sh /tmp/android
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan data && git rm -rfq .
+          cp -r /tmp/android/. . && cat > README.md <<'END'
+          Made by `train/android.py` on the main branch from Google's AndroidControl
+          (https://github.com/google-research/google-research/tree/master/android_control),
+          Copyright 2024 The Google Research Authors, Apache License 2.0. Changed: screenshots left out,
+          item lists rewritten in our format, some buttons renamed to their iPhone names.
+          END
+          git add android android.jsonl.gz README.md && git commit -qm "AndroidControl in our format" && git push -qf origin data
