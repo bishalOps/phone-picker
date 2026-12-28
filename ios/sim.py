@@ -1,0 +1,221 @@
+"""An iPhone Simulator on a Mac, behind the same few calls as a real phone: look, tap, scroll, type.
+
+WebDriverAgent runs inside the simulator and answers over HTTP. It reads the same descriptions that
+VoiceOver reads. Standard library only.
+"""
+from __future__ import annotations
+
+import base64
+import json
+import re
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from picker.screen import Element                               # noqa: E402
+
+TAPS = {"Button", "Cell", "Switch", "Toggle", "TextField", "SecureTextField", "SearchField", "TextView", "Link",
+        "Slider", "Stepper", "MenuItem", "Icon", "CheckBox", "RadioButton", "PickerWheel", "SegmentedControl", "Tab", "DatePicker"}
+FIELDS = {"TextField", "SecureTextField", "SearchField", "TextView"}
+BOARD = "com.apple.springboard"
+
+
+def sh(*cmd, check: bool = True, timeout: float = 300) -> str:
+    r = subprocess.run([str(c) for c in cmd], capture_output=True, text=True, timeout=timeout)
+    if check and r.returncode:
+        raise RuntimeError(f"{' '.join(map(str, cmd))}: {r.stderr.strip()[-400:]}")
+    return r.stdout
+
+
+def words(node: dict) -> list[str]:
+    """Every piece of text inside a node, top to bottom."""
+    out = []
+    for k in node.get("children") or []:
+        said = (k.get("label") or "").strip()
+        if said and k.get("type") not in ("Image", "Other"):
+            out.append(said)
+        out += [w for w in words(k) if w not in out]
+    return out
+
+
+def items(tree: dict, width: int, height: int) -> tuple[list[Element], list[str], bool]:
+    """What a person can see on this screen, which of it is a bare icon, and whether the keyboard is up."""
+    out: list[Element] = []
+    icons: list[str] = []
+    keyboard = False
+
+    def seen(n: dict) -> bool:
+        r = n.get("rect") or {}
+        x, y, w, h = (r.get(k) or 0 for k in ("x", "y", "width", "height"))
+        middle = (x + w / 2, y + h / 2)
+        return w >= 6 and h >= 6 and 0 <= middle[0] <= width and 0 <= middle[1] <= height and str(n.get("isVisible", "1")) != "0"
+
+    def add(n: dict, kind: str, label: str, value: str = "") -> None:
+        r = n["rect"]
+        label = " ".join(label.split()).replace('"', "'")[:140]
+        x, y = int(r["x"] + r["width"] / 2), int(r["y"] + r["height"] / 2)
+        out.append(Element(kind, label, "", value.replace('"', "'")[:60], x, y, int(r["width"]), int(r["height"])))
+
+    def walk(n: dict, inside: bool) -> None:
+        nonlocal keyboard
+        kind = n.get("type") or "Other"
+        if kind == "Keyboard":
+            keyboard = True
+            return
+        if kind in ("StatusBar", "ScrollBar"):
+            return
+        said = (n.get("label") or "").strip()
+        value = str(n.get("value") or "").strip()
+        ok = seen(n)
+        # Boxes that only hold other boxes with their own buttons are not one item.
+        inner = [k for k in walk_all(n) if k.get("type") in TAPS and k is not n and seen(k)]
+        if ok and kind in TAPS and not (kind == "Cell" and inner):
+            parts = words(n)
+            if kind in FIELDS:
+                shown = value or n.get("placeholderValue") or said
+                name = said if said and said != shown else ""
+                add(n, kind, ", ".join(x for x in (name, shown) if x) or "Text field")
+                return
+            label = said or ", ".join(parts)
+            if kind in ("Switch", "Toggle"):
+                if inside:              # iOS nests the switch in a switch of the same name
+                    return
+                add(n, "Switch", label or "Switch", value if value in ("0", "1") else "")
+                return
+            if not label:
+                label = pretty(n.get("rawIdentifier") or n.get("name") or "")
+            if label:
+                add(n, kind, label)
+                if not parts and n["rect"]["width"] <= 64 and n["rect"]["height"] <= 64 and kind in ("Button", "Icon"):
+                    icons.append(out[-1].label)
+            return
+        if ok and kind in ("StaticText", "NavigationBar", "Image", "Heading") and said:
+            if kind == "NavigationBar":
+                add(n, kind, said)
+            elif kind != "Image":
+                add(n, "StaticText", said)
+        for k in n.get("children") or []:
+            walk(k, inside or kind in ("Switch", "Toggle"))
+
+    walk(tree, False)
+    # One thing is often described twice: a cell and the text in it, a title and its bar.
+    kept: list[Element] = []
+    for e in out:
+        twin = next((k for k in kept if k.label == e.label and abs(k.x - e.x) < 30 and abs(k.y - e.y) < 14), None)
+        if twin is None:
+            kept.append(e)
+        elif twin.kind in ("StaticText", "NavigationBar") and e.kind not in ("StaticText", "NavigationBar"):
+            kept[kept.index(twin)] = e
+    return kept, list(dict.fromkeys(icons)), keyboard
+
+
+def walk_all(n: dict):
+    yield n
+    for k in n.get("children") or []:
+        yield from walk_all(k)
+
+
+def pretty(name: str) -> str:
+    """"cart.badge.plus" and "tab_home" are names from the code, never shown to anyone."""
+    return "" if re.search(r"[._]|[a-z][A-Z]", name) else name
+
+
+def write(elements: list[Element]) -> str:
+    return "\n".join(f'{e.kind} "{e.label}"' + (f' value="{e.value}"' if e.value else "") + f" @({e.x},{e.y}) {e.w}x{e.h}" for e in elements) + "\n"
+
+
+class Sim:
+    def __init__(self, udid: str, port: int = 8100):
+        self.udid, self.url, self.session = udid, f"http://127.0.0.1:{port}", ""
+        self.width = self.height = 0
+        self.icons: list[str] = []
+        self.keyboard = False
+        self.tree: dict = {}
+
+    def call(self, method: str, path: str, body: dict | None = None, timeout: float = 90):
+        data = json.dumps(body or {}).encode() if method == "POST" else None
+        req = urllib.request.Request(self.url + path, data, {"Content-Type": "application/json"}, method=method)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return json.load(r).get("value")
+        except urllib.error.HTTPError as e:
+            raise RuntimeError(f"{method} {path}: {e.read()[:300]!r}") from e
+
+    def start(self, wda: Path) -> None:
+        sh("xcrun", "simctl", "install", self.udid, wda)
+        bundle = sh("/usr/libexec/PlistBuddy", "-c", "Print CFBundleIdentifier", wda / "Info.plist").strip()
+        sh("xcrun", "simctl", "launch", self.udid, bundle)
+        end = time.time() + 240
+        while True:
+            try:
+                self.call("GET", "/status", timeout=5)
+                break
+            except (OSError, RuntimeError):
+                if time.time() > end:
+                    raise
+                time.sleep(2)
+        self.open_session()
+
+    def open_session(self) -> None:
+        got = self.call("POST", "/session", {"capabilities": {"alwaysMatch": {}}})
+        self.session = got["sessionId"]
+        self.call("POST", f"/session/{self.session}/appium/settings",
+                  {"settings": {"snapshotMaxDepth": 62, "waitForIdleTimeout": 3, "animationCoolOffTimeout": 1}})
+        size = self.call("GET", f"/session/{self.session}/window/size")
+        self.width, self.height = int(size["width"]), int(size["height"])
+
+    def launch(self, bundle: str, fresh: bool = True) -> None:
+        if fresh:
+            sh("xcrun", "simctl", "terminate", self.udid, bundle, check=False)
+        self.call("POST", f"/session/{self.session}/wda/apps/launch", {"bundleId": bundle, "shouldWaitForQuiescence": False})
+        time.sleep(1.5)
+
+    def home(self) -> None:
+        self.call("POST", "/wda/homescreen")
+        time.sleep(1)
+
+    def app(self) -> str:
+        return (self.call("GET", "/wda/activeAppInfo") or {}).get("bundleId", "")
+
+    def look(self) -> list[Element]:
+        tree = self.call("GET", f"/session/{self.session}/source?format=json")
+        self.tree = json.loads(tree) if isinstance(tree, str) else tree
+        out, self.icons, self.keyboard = items(self.tree, self.width, self.height)
+        return out
+
+    def tap(self, x: int, y: int) -> None:
+        self.call("POST", f"/session/{self.session}/wda/tap", {"x": x, "y": y})
+        time.sleep(1.2)
+
+    def scroll(self) -> None:
+        self.call("POST", f"/session/{self.session}/wda/dragfromtoforduration",
+                  {"fromX": self.width / 2, "fromY": self.height * 0.72, "toX": self.width / 2, "toY": self.height * 0.28, "duration": 0.1})
+        time.sleep(1)
+
+    def type(self, text: str) -> None:
+        self.call("POST", f"/session/{self.session}/wda/keys", {"value": list(text)})
+        time.sleep(1)
+
+    def picture(self, file: Path) -> None:
+        file.write_bytes(base64.b64decode(self.call("GET", "/screenshot")))
+
+
+def boot(name: str = "iPhone 17 Pro") -> str:
+    """A freshly started simulator of that model."""
+    devices = json.loads(sh("xcrun", "simctl", "list", "devices", "available", "-j"))["devices"]
+    found = [(runtime, d["udid"]) for runtime, all_ in devices.items() if "iOS" in runtime for d in all_ if d["name"] == name]
+    if not found:
+        raise RuntimeError(f"No {name} here: " + ", ".join(sorted({d["name"] for all_ in devices.values() for d in all_})))
+    runtime, udid = max(found)
+    print(f"{name}, {runtime.rsplit('.', 1)[-1]}", flush=True)
+    sh("xcrun", "simctl", "boot", udid, check=False)
+    sh("xcrun", "simctl", "bootstatus", udid, "-b", timeout=900)
+    return udid
+
+
+def bundle_of(app: Path) -> str:
+    return sh("/usr/libexec/PlistBuddy", "-c", "Print CFBundleIdentifier", app / "Info.plist").strip()
