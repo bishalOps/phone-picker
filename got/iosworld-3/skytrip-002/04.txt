@@ -1,0 +1,32 @@
+Link "Go to Google Home" @(201,97) 92x70
+Link "Sign in" @(353,91) 43x18
+Button "Google Search" @(40,147) 48x44
+TextField "Google Search, SkyTrip" @(174,147) 220x24
+Button "Search by voice" @(308,147) 48x44
+Button "Search using your camera or photos" @(356,147) 48x44
+Link "AI Mode" @(43,192) 55x19
+Link "All" @(102,192) 17x19
+Link "Images" @(158,192) 48x19
+Link "Shopping" @(236,192) 63x19
+Link "Videos" @(313,192) 45x19
+Link "News" @(377,192) 37x19
+StaticText "Search Results" @(47,234) 94x17
+StaticText "AI Overview" @(73,244) 78x19
+StaticText "SkyTrip" @(44,283) 57x21
+StaticText "refers to" @(106,283) 69x21
+StaticText "a few different travel platforms, agencies, and projects rather than one single service" @(195,307) 354x69
+StaticText "—most notably the" @(143,331) 142x21
+Link "SkyTrip AI Travel Planner" @(176,343) 320x45
+StaticText "and online booking sites like" @(178,355) 212x21
+Link "SkyTrip online flight booking" @(177,367) 323x45
+StaticText "." @(168,379) 6x21
+Button "Related results" @(184,380) 21x20
+StaticText "Travel Platforms & Agencies" @(150,422) 268x26
+Button "Show more AI Overview" @(201,523) 402x50
+StaticText "Sponsored Results" @(95,599) 158x24
+Link "ReservationsDeal https://www.reservationsdeal.com › germany › reservations Round Trip Flights - Low Fares & Nonstop Flights" @(201,692) 402x129
+Button "Why this ad?" @(387,660) 33x44
+StaticText "ReservationsDeal- Germany Flight Reservations. Book Now" @(186,773) 340x37
+StaticText "View Bookmarks, Share Menu, and Open Tabs" @(244,643) 185x65
+StaticText "You can now view these items in the menu. You can change this at any time in Safari settings." @(261,718) 218x79
+Button "Close" @(364,620) 27x26

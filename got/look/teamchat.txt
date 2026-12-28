@@ -1,0 +1,29 @@
+Button "D, Delta Ops" @(81,88) 130x28
+Button "Filter" @(324,88) 36x36
+Button "J" @(371,88) 30x30
+Button "Catch up, 26 unread" @(81,180) 138x92
+Button "Threads, 116 new" @(229,180) 138x97
+Button "Huddles, 0 live" @(377,180) 138x96
+Button "Channels" @(60,256) 97x21
+Button "#hiring-panel" @(203,293) 365x20
+Button "#leadership" @(203,327) 365x20
+Button "#launch-war-room, 2" @(203,360) 366x21
+Button "#design" @(203,394) 366x20
+Button "#product, 2" @(203,427) 366x21
+Button "#general, 2" @(203,461) 366x21
+Button "#incident-bridge" @(95,495) 149x20
+Button "#random" @(78,529) 117x20
+Button "#support-ops" @(84,562) 128x20
+Button "#eng-mobile" @(80,595) 121x20
+Button "#announcements" @(97,629) 154x20
+Button "Direct Messages" @(90,665) 156x21
+Button "ST, Support Triage, 4" @(99,706) 167x29
+Button "LC, Launch Core, 4" @(91,748) 151x29
+Button "Riley Shah" @(74,792) 116x32
+Button "Nora Bennett" @(84,834) 137x32
+Button "Compose" @(354,728) 60x60
+Button "6, Home" @(54,802) 72x47
+Button "8, DMs" @(131,800) 33x40
+Button "10, Activity" @(201,800) 45x40
+Button "More" @(274,803) 29x20
+Button "Search" @(358,800) 64x64

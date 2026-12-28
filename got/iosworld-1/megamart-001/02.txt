@@ -1,0 +1,10 @@
+StaticText "Start Page" @(201,112) 84x21
+StaticText "Customize your wallpaper and sections that appear when creating new tabs." @(201,295) 330x39
+Button "Customize Start Page" @(201,343) 330x35
+Button "close" @(358,109) 23x23
+StaticText "Privacy Report" @(91,423) 151x27
+Cell "In the last seven days, Safari has prevented 0 trackers from profiling you." @(201,486) 370x78
+Button "Edit" @(201,580) 72x35
+Button "Back" @(58,816) 48x48
+Button "microphone" @(290,816) 18x22
+Button "More" @(344,816) 48x48

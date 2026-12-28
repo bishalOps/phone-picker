@@ -1,0 +1,26 @@
+Link "Go to Google Home" @(201,97) 92x70
+Link "Sign in" @(353,91) 43x18
+Button "Google Search" @(40,147) 48x44
+TextField "Google Search, mega mart" @(174,147) 220x24
+Button "Search by voice" @(308,147) 48x44
+Button "Search using your camera or photos" @(356,147) 48x44
+Link "AI Mode" @(43,192) 55x19
+Link "All" @(102,192) 17x19
+Link "Shopping" @(166,192) 64x19
+Link "Images" @(245,192) 48x19
+Link "Maps" @(310,192) 37x19
+Link "News" @(370,192) 37x19
+StaticText "Search Results" @(47,234) 94x17
+StaticText "Web Result with Site Links" @(151,252) 303x31
+Link "megamart-usa https://megamart-usa.com megamart-usa" @(201,266) 402x97
+Button "About this result" @(377,250) 48x48
+StaticText "Easily cook various Korean food at home! Don't miss special experiences of K-food in daily life! READ MORE ▷. Banner linking to the Basquiat" @(200,347) 368x57
+Link "LOCATION & INFO" @(91,420) 151x24
+Link "DELI" @(34,481) 37x24
+Link "MEGA MART ONLINE STORE ..." @(140,542) 248x24
+Link "Club M" @(45,603) 58x24
+Link "MAGAZINE" @(62,664) 92x24
+Link "BUSINESS" @(56,725) 81x24
+StaticText "View Bookmarks, Share Menu, and Open Tabs" @(244,643) 185x65
+StaticText "You can now view these items in the menu. You can change this at any time in Safari settings." @(261,718) 218x79
+Button "Close" @(364,620) 27x26

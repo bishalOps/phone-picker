@@ -1,0 +1,8 @@
+Button "More" @(364,84) 36x36
+StaticText "Recents" @(81,140) 130x42
+SearchField "Search" @(201,191) 370x44
+StaticText "No Recents" @(201,533) 118x27
+StaticText "Recently opened documents will appear here." @(201,559) 314x18
+Button "Recents" @(115,822) 94x54
+Button "Shared" @(201,822) 94x54
+Button "Browse" @(287,822) 94x54

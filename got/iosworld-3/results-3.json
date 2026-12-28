@@ -1,0 +1,501 @@
+[
+ {
+  "name": "clock-001",
+  "say": "Set a new alarm for 6:45 AM labeled 'Gym' in the Clock app and confirm it's set.",
+  "ended": "stuck",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 13,
+    "pick": "Clock (icon)",
+    "seconds": 61.9
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 11,
+    "pick": "Alarm (text)",
+    "seconds": 18.8
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 15,
+    "pick": "Add (icon)",
+    "seconds": 23.3
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 7,
+    "pick": "Label (text)",
+    "seconds": 21.3
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 7,
+    "pick": "Label (text)",
+    "seconds": 19.0
+   },
+   {
+    "n": 6,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 7,
+    "pick": "Label (text)",
+    "seconds": 13.2
+   }
+  ],
+  "history": [
+   "tapped Clock",
+   "tapped Alarm",
+   "tapped Add",
+   "tapped Label",
+   "tapped Label"
+  ]
+ },
+ {
+  "name": "cloudslides-002",
+  "say": "Open the '[Draft] Autonomous Agents' presentation in CloudSlides and edit slide 2 to add a bullet about 'safety' to the agenda list. What's the updated agenda?",
+  "ended": "stuck",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 13,
+    "pick": "Files (icon)",
+    "seconds": 15.3
+   },
+   {
+    "n": 2,
+    "app": "com.apple.DocumentsApp",
+    "home": false,
+    "items": 4,
+    "pick": "Recents (text)",
+    "seconds": 9.9
+   },
+   {
+    "n": 3,
+    "app": "com.apple.DocumentsApp",
+    "home": false,
+    "items": 8,
+    "pick": "Browse (text)",
+    "seconds": 12.3
+   },
+   {
+    "n": 4,
+    "app": "com.apple.DocumentsApp",
+    "home": false,
+    "items": 8,
+    "pick": "Browse (icon)",
+    "seconds": 17.8
+   },
+   {
+    "n": 5,
+    "app": "com.apple.DocumentsApp",
+    "home": false,
+    "items": 17,
+    "pick": "Browse (text)",
+    "seconds": 25.0
+   },
+   {
+    "n": 6,
+    "app": "com.apple.DocumentsApp",
+    "home": false,
+    "items": 17,
+    "pick": "Browse (text)",
+    "seconds": 15.4
+   },
+   {
+    "n": 7,
+    "app": "com.apple.DocumentsApp",
+    "home": false,
+    "items": 17,
+    "pick": "Browse (text)",
+    "seconds": 21.7
+   }
+  ],
+  "history": [
+   "tapped Files",
+   "tapped Recents",
+   "tapped Browse",
+   "tapped Browse",
+   "tapped Browse",
+   "tapped Browse"
+  ]
+ },
+ {
+  "name": "lockedin-004",
+  "say": "I received an InMail from Rachel Torres at Netflix about a Platform Engineering Lead role. Open LockedIn and read the full InMail, then compose a professional reply expressing interest with at least 3 specific questions about the team, tech stack, or role scope. Navigate to Jobs, find the Platform Engineering Lead posting at Netflix, and save it. Finally, tap 'Follow' on Netflix from the job detail to follow the company. What are the role details (comp range, location, team size), what questions did you ask Rachel, and confirm the job was saved and Netflix was followed.",
+  "ended": "too many steps",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 13,
+    "pick": "Mail (icon)",
+    "seconds": 32.4
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 16,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 24.4
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 17,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 24.5
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 17,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 27.7
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 17,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 37.6
+   },
+   {
+    "n": 6,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 17,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 35.4
+   },
+   {
+    "n": 7,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 17,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 52.0
+   },
+   {
+    "n": 8,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 16,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 28.1
+   },
+   {
+    "n": 9,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 17,
+    "pick": "LockedIn, Dec 22, L, Devon Hart endorsed you for Product Strategy, Devon Hart has endorsed you for Product Strategy and 2 other skills. You (text)",
+    "seconds": 37.8
+   },
+   {
+    "n": 10,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 12,
+    "pick": "reply (icon)",
+    "seconds": 24.4
+   },
+   {
+    "n": 11,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 14,
+    "pick": "Text field (text)",
+    "seconds": 14.5,
+    "typed": "Hi Rachel, I'm very interested in the Platform Engineering Lead role. Could you share more about the team size, the tech stack you use, and the scope of the role? Thanks!"
+   },
+   {
+    "n": 12,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 13,
+    "pick": "Send (text)",
+    "seconds": 18.9,
+    "held": "sending"
+   },
+   {
+    "n": 13,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 22,
+    "pick": "reply (icon)",
+    "seconds": 23.9
+   },
+   {
+    "n": 14,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 14,
+    "pick": "Send (text)",
+    "seconds": 11.4,
+    "held": "sending"
+   },
+   {
+    "n": 15,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 22,
+    "pick": "reply (icon)",
+    "seconds": 30.1
+   },
+   {
+    "n": 16,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 14,
+    "pick": "Send (text)",
+    "seconds": 19.7,
+    "held": "sending"
+   },
+   {
+    "n": 17,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 22,
+    "pick": "reply (icon)",
+    "seconds": 17.1
+   },
+   {
+    "n": 18,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 14,
+    "pick": "Send (text)",
+    "seconds": 14.1,
+    "held": "sending"
+   },
+   {
+    "n": 19,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 22,
+    "pick": "reply (icon)",
+    "seconds": 24.1
+   },
+   {
+    "n": 20,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 14,
+    "pick": "Send (text)",
+    "seconds": 26.9,
+    "held": "sending"
+   }
+  ],
+  "history": [
+   "tapped Mail",
+   "scroll",
+   "scroll",
+   "scroll",
+   "scroll",
+   "scroll",
+   "scroll",
+   "scroll",
+   "tapped LockedIn, Dec 22, L, Devon Hart endorsed you for Product Strategy, Devon Hart has endorsed you for Product Strategy and 2 other skills. You ",
+   "tapped reply",
+   "tapped Text field",
+   "typed Hi Rachel, I'm very interested in the Platform Engineering L",
+   "tapped Send",
+   "tapped reply",
+   "tapped Send",
+   "tapped reply",
+   "tapped Send",
+   "tapped reply",
+   "tapped Send",
+   "tapped reply",
+   "tapped Send"
+  ]
+ },
+ {
+  "name": "notes-001",
+  "say": "Open the Work folder in Notes, find the 'Team Standup Notes' note, and add a new bullet point about a bug fix completed today. Confirm the note was updated.",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 13,
+    "pick": "Notes (icon)",
+    "seconds": 24.7
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.notes",
+    "home": false,
+    "items": 12,
+    "pick": "Work, 3 (text)",
+    "seconds": 20.2
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.notes",
+    "home": false,
+    "items": 10,
+    "pick": "Team Standup Notes, 9:35 AM, ·, December 26 Standup (text)",
+    "seconds": 39.4
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.notes",
+    "home": false,
+    "items": 11,
+    "pick": "checklist (icon)",
+    "seconds": 11.3
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.notes",
+    "home": false,
+    "items": 11,
+    "pick": "DONE: the request is already finished",
+    "seconds": 21.5
+   }
+  ],
+  "history": [
+   "tapped Notes",
+   "tapped Work, 3",
+   "tapped Team Standup Notes, 9:35 AM, ·, December 26 Standup",
+   "tapped checklist"
+  ]
+ },
+ {
+  "name": "skytrip-002",
+  "say": "Search for flights from SFO to JFK for the next few days on SkyTrip and compare prices. What are the cheapest and most expensive options with their times and prices?",
+  "ended": "stuck",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 14,
+    "pick": "Safari (icon)",
+    "seconds": 13.2
+   },
+   {
+    "n": 2,
+    "app": "com.apple.mobilesafari",
+    "home": false,
+    "items": 9,
+    "pick": "Search or enter website (text)",
+    "seconds": 31.0,
+    "typed": "SkyTrip"
+   },
+   {
+    "n": 3,
+    "app": "com.apple.mobilesafari",
+    "home": false,
+    "items": 0,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 9.3
+   },
+   {
+    "n": 4,
+    "app": "com.apple.mobilesafari",
+    "home": false,
+    "items": 32,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 35.9
+   },
+   {
+    "n": 5,
+    "app": "com.apple.mobilesafari",
+    "home": false,
+    "items": 32,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 28.0
+   },
+   {
+    "n": 6,
+    "app": "com.apple.mobilesafari",
+    "home": false,
+    "items": 32,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 25.8
+   }
+  ],
+  "history": [
+   "tapped Safari",
+   "tapped Search or enter website",
+   "typed SkyTrip",
+   "scroll",
+   "scroll",
+   "scroll"
+  ]
+ },
+ {
+  "name": "teamchat-003",
+  "say": "Check my DMs in TeamChat, find the most recent unread direct message, and send a reply. Who was it from, and confirm the reply was sent.",
+  "ended": "stuck",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 14,
+    "pick": "Messages (icon)",
+    "seconds": 20.7
+   },
+   {
+    "n": 2,
+    "app": "com.apple.MobileSMS",
+    "home": false,
+    "items": 6,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 19.7
+   },
+   {
+    "n": 3,
+    "app": "com.apple.MobileSMS",
+    "home": false,
+    "items": 4,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 9.5
+   },
+   {
+    "n": 4,
+    "app": "com.apple.MobileSMS",
+    "home": false,
+    "items": 4,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 10.3
+   },
+   {
+    "n": 5,
+    "app": "com.apple.MobileSMS",
+    "home": false,
+    "items": 4,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 14.5
+   }
+  ],
+  "history": [
+   "tapped Messages",
+   "scroll",
+   "scroll",
+   "scroll"
+  ]
+ }
+]

@@ -1,0 +1,16 @@
+Button "Mailboxes" @(71,84) 104x36
+Button "Settings" @(270,84) 37x36
+Button "Select" @(345,84) 74x36
+StaticText "All Inboxes" @(102,140) 172x42
+StaticText "15 unread • Updated just now" @(201,178) 362x17
+Button "Primary" @(65,215) 98x33
+Button "Transactions" @(188,215) 131x33
+Button "Updates" @(312,215) 98x37
+Cell "MB, Morning Brew, Dec 25, Daily Brew: Fed signals rate pause through summer, Good morning. The Fed held rates steady and signaled no cuts be" @(201,268) 402x97
+Cell "HH, Hilton Honors, Dec 25, Booking confirmation — Hilton Union Square, Your booking is confirmed! Hilton San Francisco Union Square 333 O'Fa" @(201,364) 402x97
+Cell "G, GitHub, Dec 24, [mobile-app] PR #482: Refactor auth token refresh logic, Arnav Srikanth requested your review on pull request #482 in mob" @(201,460) 402x97
+Cell "C, CityRide, Dec 24, Your ride receipt from Saturday, Trip from Mission District to SFO International Airport. Total: $38.14. You save..." @(201,556) 402x97
+Cell "MB, Marriott Bonvoy, Dec 24, Your reservation is confirmed — San Diego, Reservation Confirmed Marriott Marquis San Diego Marina 333 W Harbor" @(201,652) 402x97
+Cell "TN, Theo Nguyen, Dec 23, Dinner Friday?, Hey Jordan, a few of us are grabbing dinner at Flour + Water on Friday around 7:..." @(201,748) 402x97
+Button "Compose" @(356,742) 56x56
+SearchField "Search Mail" @(200,822) 337x38

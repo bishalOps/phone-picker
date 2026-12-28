@@ -1,0 +1,17 @@
+Button "More" @(364,84) 36x36
+StaticText "Browse" @(75,140) 120x42
+SearchField "Search" @(201,191) 370x44
+Cell "Locations" @(201,250) 370x44
+Cell "iCloud Drive" @(201,298) 370x52
+Cell "On My iPhone" @(201,350) 370x52
+Cell "Recently Deleted" @(201,402) 370x52
+Cell "Tags" @(201,467) 370x45
+Cell "Red" @(201,515) 370x53
+Cell "Orange" @(201,567) 370x53
+Cell "Yellow" @(201,619) 370x53
+Cell "Green" @(201,671) 370x53
+Cell "Blue" @(201,723) 370x53
+Cell "Purple" @(201,775) 370x53
+Button "Recents" @(115,822) 94x54
+Button "Shared" @(201,822) 94x54
+Button "Browse" @(287,822) 94x54

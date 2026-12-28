@@ -1,0 +1,12 @@
+Button "Edit" @(355,84) 54x36
+StaticText "Folders" @(74,140) 119x42
+SearchField "Search" @(201,191) 370x44
+Cell "iCloud" @(201,248) 370x41
+Button "All iCloud, 13" @(201,294) 370x53
+Button "Notes, 5" @(201,346) 370x53
+Button "Work, 3" @(201,398) 370x53
+Button "Personal, 3" @(201,450) 370x53
+Button "Recipes, 2" @(201,502) 370x53
+Button "Recently Deleted, 1" @(201,555) 370x55
+Button "New Folder" @(96,822) 126x36
+Button "Compose" @(350,822) 30x36

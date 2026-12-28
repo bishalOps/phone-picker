@@ -1,0 +1,7 @@
+Button "Browse" @(38,84) 44x44
+StaticText "iCloud Drive" @(201,84) 98x22
+Button "More" @(364,84) 36x36
+SearchField "Search" @(201,139) 370x44
+Button "Recents" @(115,822) 94x54
+Button "Shared" @(201,822) 94x54
+Button "Browse" @(287,822) 94x54

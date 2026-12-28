@@ -1,0 +1,9 @@
+StaticText "Start Page" @(201,112) 84x21
+StaticText "Customize your wallpaper and sections that appear when creating new tabs." @(201,295) 330x39
+Button "Customize Start Page" @(201,343) 330x35
+Button "close" @(358,109) 23x23
+Button "Edit" @(201,435) 72x35
+Button "Back" @(58,816) 48x48
+StaticText "Search or enter website" @(210,816) 148x21
+Button "microphone" @(290,816) 18x22
+Button "More" @(344,816) 48x48

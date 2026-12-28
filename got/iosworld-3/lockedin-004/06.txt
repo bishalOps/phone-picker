@@ -1,0 +1,17 @@
+Button "Mailboxes" @(71,84) 104x36
+Button "Settings" @(270,84) 37x36
+Button "Select" @(345,84) 74x36
+StaticText "All Inboxes" @(102,140) 172x42
+StaticText "15 unread • Updated just now" @(201,178) 362x17
+Button "Primary" @(65,215) 98x33
+Button "Transactions" @(188,215) 131x33
+Button "Updates" @(312,215) 98x37
+Cell "QuickBite, Yesterday, Q, Your Chipotle order receipt, Hi Jordan, here's your receipt. Chipotle Mexican Grill Burrito Bowl, Chips & Gu..." @(201,239) 402x97
+Cell "Netflix, Yesterday, N, New on Netflix this week: titles you'll love, Don't miss what's new this week! ★ The Wandering Dark — Season 2 premie" @(201,335) 402x97
+Cell "Marriott Bonvoy, Yesterday, MB, Your Bonvoy points summary — April 2026, Here's your Marriott Bonvoy points update. Current balance: 48,320 " @(201,431) 402x97
+Cell "DevOps Team, Dec 26, DT, Cancelled: Infrastructure review meeting, The infrastructure review meeting scheduled for Wednesday has been cancel" @(201,527) 402x97
+Cell "MegaMart, Dec 26, M, Your order has shipped!, Your order #112-4839201-7782943 containing Anker USB-C Hub and 2 other items has..." @(201,623) 402x97
+Cell "Maya Patel, Dec 26, MP, Quick question about the deck, Hey Jordan, Do you want me to pull the usage metrics from last quarter or this ..." @(201,719) 402x97
+Cell "TeamChat, Dec 26, T, You have 14 unread messages in #product-launches, Catch up on what you missed in #product-launches. Leo Chen, Nina Broo" @(201,815) 402x97
+Button "Compose" @(356,742) 56x56
+SearchField "Search Mail" @(200,822) 337x38

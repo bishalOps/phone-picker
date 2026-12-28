@@ -1,0 +1,24 @@
+StaticText "Good evening, Jordan" @(148,88) 264x32
+Button "JA" @(364,94) 44x44
+StaticText "San Francisco" @(65,116) 99x19
+Button "2 • 7:00 PM Tonight" @(121,165) 212x42
+Button "Nearby" @(290,165) 112x42
+Button "Upcoming reservation, Lakefront Room, Tue, Dec 29, •, 8:15 PM, 3 guests • RSV2004" @(201,266) 372x124
+StaticText "Book for dinner tonight" @(129,360) 226x26
+Button "View all" @(357,360) 57x19
+Button "Main Dining Room, Warm lighting and full service, Lazy Bear, $$$$, •, New American, •, 4.9, 1.2 mi • Mission, ★★★★★, 920 reviews" @(161,488) 292x308
+StaticText "Chef's Counter" @(386,464) 92x15
+StaticText "Mister Jiu's" @(373,521) 86x19
+StaticText "$$$$" @(347,542) 34x17
+StaticText "•" @(370,542) 7x17
+StaticText "★★★★★" @(363,586) 67x16
+Button "5:00 PM" @(369,616) 78x30
+StaticText "Recently viewed" @(97,673) 162x27
+Button "View all" @(357,673) 57x19
+Button "Window Table, Natural light and skyline backdrop, Harborline Chophouse, $$$$, •, Steakhouse, •, 4.7, 2.2 mi • Belltown, ★★★★☆, 1,993 reviews" @(161,807) 292x282
+StaticText "Bar Lounge" @(374,784) 68x15
+Button "Home" @(62,822) 74x54
+Button "Search" @(125,822) 75x54
+Button "Rewards" @(190,822) 76x54
+Button "Reservations" @(265,822) 97x54
+Button "Updates" @(340,822) 74x54

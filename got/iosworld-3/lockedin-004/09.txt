@@ -1,0 +1,17 @@
+Button "Mailboxes" @(71,84) 104x36
+Button "Settings" @(270,84) 37x36
+Button "Select" @(345,84) 74x36
+StaticText "All Inboxes" @(102,140) 172x42
+StaticText "15 unread • Updated just now" @(201,178) 362x17
+Button "Primary" @(65,215) 98x33
+Button "Transactions" @(188,215) 131x33
+Button "Updates" @(312,215) 98x37
+Cell "QuickBite, Dec 23, Q, Your Shake Shack order receipt, Hi Jordan, here's your receipt. Shake Shack ShackBurger, Crinkle Cut Fries, Sha..." @(201,222) 402x97
+Cell "GitHub, Dec 23, G, GitHub Pro billing receipt — April 2026, Thanks for using GitHub Pro! Plan: GitHub Pro Amount: $4.00 Billing period: Apr." @(201,318) 402x97
+Cell "LockedIn, Dec 22, L, Devon Hart endorsed you for Product Strategy, Devon Hart has endorsed you for Product Strategy and 2 other skills. You " @(201,414) 402x97
+Cell "REI, Dec 22, R, Member exclusive: 20% off one full-price item, As a valued REI Co-op member, enjoy 20% off one full-price item now through S" @(201,510) 402x97
+Cell "YouTube Premium, Dec 21, YP, Your YouTube Premium billing receipt, Your YouTube Premium membership has been renewed. Plan: YouTube Premium I" @(201,606) 402x97
+Cell "TrailBlaze, Dec 20, T, Your weekly activity summary, This week: 3 runs, 14.2 miles total, 1h 52m moving time. You set a new personal ..." @(201,702) 402x97
+Cell "Nina Brooks, Dec 20, NB, Design review feedback, Jordan, I went through the latest mockups this morning. Overall looking great. ..." @(201,798) 402x97
+Button "Compose" @(356,742) 56x56
+SearchField "Search Mail" @(200,822) 337x38

@@ -1,0 +1,16 @@
+Button "Mailboxes" @(71,84) 104x36
+Button "Settings" @(270,84) 37x36
+Button "Select" @(345,84) 74x36
+StaticText "All Inboxes" @(102,140) 172x42
+StaticText "15 unread • Updated just now" @(201,178) 362x17
+Button "Primary" @(65,215) 98x33
+Button "Transactions" @(188,215) 131x33
+Button "Updates" @(312,215) 98x37
+Cell "Robinhood, 10:23 PM, Discover what Wall Street analysts are buying, With the analyst ratings screener, find stocks with analyst buy ratings " @(201,298) 402x96
+Cell "iCloud, 10:22 PM, Critical security alert for jordan.avery@icloud.com, A sign-in attempt on macOS Ventura was blocked until you verified you" @(201,394) 402x96
+Cell "Omar Reyes, 10:03 PM, OR, Transaction receipt, Hi Jordan, I just submitted this for approval. I attached the signed receipt an..." @(201,490) 402x96
+Cell "OpenAI, 9:56 PM, Introducing GPT-5.4, Designed for complex, long-running professional work, GPT-5.4 improves instructi..." @(201,586) 402x96
+Cell "Chase, 9:53 PM, Chase security alert: You signed in with a new device, You signed in with a new device and successfully validated your ident" @(201,682) 402x96
+Cell "Seattle Mariners, 9:33 PM, Watch our guys in the World Baseball Classic, Cal, Julio, and more are hitting the global stage on Friday night. " @(201,778) 402x96
+Button "Compose" @(356,742) 56x56
+SearchField "Search Mail" @(200,822) 337x38

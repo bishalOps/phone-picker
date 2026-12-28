@@ -1,0 +1,43 @@
+Button "Menu" @(50,103) 23x12
+Button "Search in Drive" @(199,103) 226x24
+StaticText "J" @(349,103) 12x26
+Button "My Drive" @(114,170) 119x37
+Button "Shared drives" @(287,162) 105x20
+Button "Date modified" @(83,237) 119x24
+Button "Down" @(174,237) 49x49
+Button "Move" @(40,312) 32x27
+Button "Projects" @(108,301) 69x24
+StaticText "Modified 3/5/26" @(125,327) 103x18
+Button "More" @(366,312) 32x33
+Button "Move" @(40,386) 32x27
+Button "Design Sprint" @(131,375) 114x24
+StaticText "Modified 3/5/26" @(125,401) 103x18
+Button "More" @(366,386) 32x33
+Button "Move" @(40,460) 32x27
+Button "Research" @(113,449) 79x24
+StaticText "Modified 3/3/26" @(125,475) 103x18
+Button "More" @(366,460) 32x33
+Button "Move" @(40,534) 32x27
+Button "Product Strategy" @(146,523) 144x24
+StaticText "Modified 3/3/26" @(125,549) 103x18
+Button "More" @(366,534) 32x33
+Button "Move" @(40,608) 32x27
+Button "Ops Review" @(124,597) 100x24
+StaticText "Modified 3/2/26" @(125,623) 103x18
+Button "More" @(366,608) 32x33
+Button "Shared Assets" @(135,671) 122x24
+StaticText "Modified 3/2/26" @(125,697) 103x18
+Button "More" @(366,682) 32x33
+Button "Move" @(40,756) 32x27
+Button "Research Ops" @(133,745) 119x24
+StaticText "Modified 3/1/26" @(124,771) 101x18
+Button "More" @(366,756) 32x33
+Button "Move" @(40,830) 32x27
+Button "Recruiting" @(117,819) 86x24
+StaticText "Modified 2/24/26" @(129,845) 111x18
+Button "More" @(366,830) 32x33
+Button "Scan" @(350,605) 56x56
+Button "Home" @(65,792) 40x63
+Button "Starred" @(155,792) 51x63
+Button "Shared" @(246,793) 48x62
+Button "Files" @(336,786) 79x75

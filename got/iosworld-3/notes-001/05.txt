@@ -1,0 +1,11 @@
+Button "Work" @(38,84) 44x44
+Button "Share" @(321,84) 29x36
+Button "More" @(367,84) 30x36
+TextField "Team Standup Notes" @(201,141) 370x34
+StaticText "December 28, 2026 at 9:35 AM" @(201,174) 192x16
+TextView "December 26 Standup Yesterday: - Finished auth flow refactor - Code review for PR #847 - 1:1 with manager Today: - Start API migration v2 → " @(201,377) 378x369
+Button "Text Formatting" @(52,822) 34x36
+Button "checklist" @(126,822) 33x36
+Button "Camera" @(201,822) 34x36
+Button "Markup" @(275,822) 29x36
+Button "Compose" @(350,822) 30x36

@@ -1,0 +1,14 @@
+Button "Cancel" @(59,100) 78x36
+StaticText "Reply" @(201,100) 46x22
+Button "Send" @(349,100) 65x36
+TextField "LockedIn" @(217,174) 230x52
+StaticText "To" @(61,174) 58x21
+Button "Add People/Follow" @(356,174) 28x28
+StaticText "From" @(61,226) 58x21
+StaticText "jordan.avery@email.com" @(236,226) 268x21
+TextField "Re: Devon Hart endorsed you for Product Strategy" @(236,279) 268x52
+StaticText "Subject" @(61,279) 58x21
+TextView "Text field" @(201,467) 338x321
+StaticText "Images" @(60,676) 56x20
+Button "Add Image" @(334,676) 72x30
+StaticText "No images attached yet." @(201,711) 338x18

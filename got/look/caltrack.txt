@@ -1,0 +1,35 @@
+StaticText "Today" @(64,140) 96x42
+StaticText "Remaining" @(201,235) 58x14
+StaticText "921" @(201,263) 58x40
+StaticText "Calories" @(201,291) 45x14
+StaticText "2450" @(40,381) 40x18
+StaticText "−" @(90,381) 14x25
+StaticText "1669" @(140,382) 39x18
+StaticText "+" @(190,381) 14x25
+StaticText "140" @(243,381) 29x19
+StaticText "=" @(296,381) 14x25
+StaticText "921" @(355,381) 28x19
+StaticText "Goal" @(39,401) 25x14
+StaticText "Food" @(140,402) 27x14
+StaticText "Exercise" @(243,401) 45x14
+StaticText "Remaining" @(354,401) 55x14
+StaticText "Protein" @(37,451) 43x15
+StaticText "Carbs" @(162,451) 36x15
+StaticText "Fat" @(282,451) 19x15
+StaticText "125.8 / 170 g" @(49,481) 67x14
+StaticText "163 / 250 g" @(174,481) 61x14
+StaticText "58.8 / 75 g" @(301,481) 57x14
+StaticText "Breakfast" @(88,524) 77x22
+StaticText "385" @(331,524) 29x18
+Button "Add" @(370,524) 32x32
+Button "Banana, 1 1 medium banana, 105" @(201,579) 402x55
+Button "Greek yogurt, 1 1 cup, 130" @(201,634) 402x55
+Button "Oatmeal, 1 1 cup cooked, 150" @(201,688) 402x55
+Button "Add Food" @(201,739) 402x47
+StaticText "Lunch" @(69,798) 50x21
+StaticText "385" @(331,798) 29x19
+Button "Add" @(370,798) 32x33
+Button "Add" @(354,747) 56x56
+Button "Today" @(115,822) 94x54
+Button "Progress" @(201,822) 94x54
+Button "More" @(287,822) 94x54
