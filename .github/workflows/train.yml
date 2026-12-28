@@ -95,9 +95,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        set: [android]
-        notes: ["off"]
-        part: [0, 1, 2, 3]
+        set: [fifth, fourth, third, fresh, sample]
+        notes: ["on"]
+        part: [0, 1]
     steps:
       - uses: actions/checkout@v5
       - run: pip install -q kaggle==2.2.6
@@ -110,12 +110,12 @@ jobs:
       - name: Get the real recordings
         if: matrix.set == 'android'
         run: git fetch -q --depth 1 origin data && git archive FETCH_HEAD android | tar x
-      - name: A quarter of the commands each
+      - name: Half of the commands each
         run: |
           python3 - <<'END'
           import json
           f = "${{ matrix.set }}/commands.json"
-          c = json.load(open(f))[${{ matrix.part }}::4]
+          c = json.load(open(f))[${{ matrix.part }}::2]
           json.dump(c, open(f, "w"))
           print(len(c), "commands,", sum(len(x["steps"]) for x in c), "taps")
           END
