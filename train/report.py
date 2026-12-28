@@ -15,6 +15,10 @@ def main(folder: Path) -> None:
         steps = [x for x in lines if re.search(r"step \d+/", x)]
         keep = set(steps[:: max(1, len(steps) // 12)] + steps[-1:])
         print("\n".join(x for x in lines if x not in steps or x in keep))
+        other = [x for x in log.read_text(errors="replace").splitlines() if x.strip() and x not in lines and "%|" not in x]
+        first = next((i for i, x in enumerate(other) if "Traceback" in x or "Error" in x), None)
+        if first is not None:
+            print("Something broke along the way:\n  " + "\n  ".join(x[:300] for x in other[max(0, first - 5):first + 70]))
     for file in sorted(folder.glob("*.json")):
         runs = json.loads(file.read_text())
         if not isinstance(runs, list):
