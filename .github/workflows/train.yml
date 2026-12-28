@@ -6,7 +6,7 @@ name: Training
 #   [kaggle-look]   a one-minute job that reports what machine Kaggle gives us
 #   [kaggle-trial]  the whole job on Kaggle with six minutes of training
 #   [train]         the real thing: the 4B on both GPUs with taps from real recordings, about 11 hours
-#   [check-trained] score the trained 4B from the first training on the set-aside apps, on GitHub's own computers
+#   [check-trained] score the trained 4B we kept, on GitHub's own computers
 #   [android]       turn Google's AndroidControl recordings into practice and a test, kept on the branch `data`
 #   [android-trial] the same with a few recordings, only printed
 #   [peek]          how the jobs on Kaggle are doing
@@ -105,7 +105,7 @@ jobs:
         env:
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
         run: |
-          python3 train/launch.py --name phone-picker-train --commit x --collect --out got --keep '.*picker-4b\.gguf$' > /dev/null
+          python3 train/launch.py --name phone-picker-real --commit x --collect --out got --keep '.*picker-4b\.gguf$' > /dev/null
           ls -la got
       - name: Get the real recordings
         if: matrix.set == 'android'

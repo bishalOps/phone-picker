@@ -132,6 +132,22 @@ More than half of the 4B's misses are on the Home Screen: choosing an app from i
 - Every risky tap it picked was held for a yes.
 - It only saw 18,300 of the 43,000 examples (43%). The two-GPU start crashed in the first two minutes (both processes set up the same download at once), and the job went on with one GPU, as planned for that case. The rest runs in `phone-picker-more`, on both GPUs, from where this one stopped.
 
+**The rest of the examples, same day: not kept.** Both GPUs worked (11.9 seconds a step instead of 24), and it went through the 24,700 examples left over.
+
+| Set | Kept 4B (`phone-picker-real`) | After the rest (`phone-picker-more`) |
+|---|---|---|
+| Real recordings, apps set aside | 219 of 307 taps (71%), 31 of 80 | 227 of 307 (74%), 29 of 80 |
+| `real`, iPhone | 149 of 162, 60 of 71 | 148 of 162, 60 of 71 |
+| `top`, opening the right app | 257 of 262 | 251 of 262 |
+| `fifth` | 103 of 124, 39 of 57 | 100 of 124, 34 of 57 |
+| `fourth` | 74 of 87, 31 of 43 | 73 of 87, 31 of 43 |
+| `third`, `fresh`, `sample` | 122 of 128 | 121 of 128 |
+| All seven iPhone sets | 705 of 763 (92%) | 693 of 763 (91%) |
+
+- By the rule set before the run (better on the set-aside apps and no worse on iPhone), the earlier one stays.
+- Half of what it lost is choosing the app. The recordings have no Home Screens, and it now leans to Apple's own apps (Phone, Calendar, Music) where another app was meant.
+- If we train again: fewer recordings and more Home Screens in the mix.
+
 **What we do about it**
 
 1. **Teach once** (built, `runner.py` and `routes.py`). The owner approves each step the first time, and the same request replays without the model after that.
