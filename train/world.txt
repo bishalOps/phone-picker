@@ -1511,7 +1511,7 @@ f Search
 
 // ---- Other people's apps. The names on the Home Screen are real or made up.
 
-@ Spotify | Tidal | Deezer | Tunebox
+@ Spotify | Tidal | Deezer
 tabs: Home, Search, Your Library, Create
 # main "Good evening" +
 i Profile
@@ -1561,7 +1561,7 @@ i Lyrics
 > Set a sleep timer | Go to the artist's page : now>More options
 > Let {person} hear this too, send it : now>Share
 
-@ YouTube | Vimeo | Clipster
+@ YouTube | Vimeo
 tabs: Home, Shorts, Create, Subscriptions, You
 # main "Home" + ~
 i Cast
@@ -1610,7 +1610,7 @@ i Settings
 > How long have I been watching? : you>Time watched
 > Clear what I've watched : you>History
 
-@ Netflix | Hulu | Max | Showbarn | Disney+
+@ Netflix | Hulu | Max | Disney+
 tabs: Home, New & Hot, My Shows
 # main "For You" + ~
 i Downloads
@@ -1668,7 +1668,7 @@ b Next Episode
 > Stop the kids from touching the screen : watch>Lock
 > Close the show : watch>Close
 
-@ WhatsApp | Telegram | Signal | Chatterly
+@ WhatsApp | Telegram | Signal
 tabs: Updates, Calls, Communities, Chats, You
 # main "Chats" + ~
 i More
@@ -1728,7 +1728,7 @@ b Report Group
 > Find old photos from this group : ginfo>Media, Links and Docs
 > Make messages vanish after a day : ginfo>Disappearing Messages
 
-@ Instagram | Threads | Pixnest
+@ Instagram | Threads
 tabs: Home, Search, New Post, Reels, Profile
 # main "For you" +
 i Notifications
@@ -1789,7 +1789,7 @@ b Log out
 > Unblock someone : set>Blocked
 > Stop me from scrolling too long : set>Time management
 
-@ Facebook | Nextdoor | Townsquare
+@ Facebook | Nextdoor
 tabs: Home, Friends, Watch, Marketplace, Notifications, Menu
 # main "Home" +
 i Create
@@ -1822,7 +1822,7 @@ b Log Out
 > Whose birthday is coming up? : menu>Birthdays
 > Change who can see my posts here : menu>Settings & Privacy
 
-@ TikTok | Loopclip
+@ TikTok
 tabs: Home, Shop, Create, Inbox, Profile
 # main "For You" +
 b LIVE
@@ -1842,7 +1842,7 @@ c Sound, {song}
 > Bookmark this video : main>Favorite
 > Send this video to {person} : main>Share
 
-@ X | Bluesky | Mastodon | Chirper
+@ X | Bluesky | Mastodon
 tabs: Home, Search, Notifications, Messages
 # main "Home" +
 i Profile menu
@@ -1861,7 +1861,7 @@ i New post
 > Answer this person : main>Reply
 > Keep this one for later : main>Bookmark
 
-@ Gmail | Outlook | Yahoo Mail | Proton Mail | Postbird
+@ Gmail | Outlook | Yahoo Mail | Proton Mail
 tabs: Mail, Meet
 # main "Primary" + ~
 i Menu
@@ -1917,7 +1917,7 @@ b Forward
 > Write back : mail>Reply
 > Let {person} read this too : mail>Forward
 
-@ Google Maps | Waze | Roadie
+@ Google Maps | Waze
 tabs: Explore, You, Contribute
 # main "Explore" +
 f Search here
@@ -1940,7 +1940,7 @@ b Directions
 > Take me to {place} | Find {place} : main>Search here
 > Download this area for offline | Share my live location : main>Account
 
-@ Uber | Lyft | Bolt | Hopcar | Curbside
+@ Uber | Lyft | Bolt
 tabs: Home, Services, Activity, Account
 # main "Home" +
 f Where to?
@@ -1987,7 +1987,7 @@ b Cancel ride
 > Share the cost with {person} : trip>Split fare
 > How long until the car's here? : trip>DONE
 
-@ DoorDash | Uber Eats | Grubhub | Deliveroo | Platter | Spoonly
+@ DoorDash | Uber Eats | Grubhub | Deliveroo
 tabs: Home, Pickup, Search, Orders, Account
 # main "Home" + ~
 c Deliver to {addr}
@@ -2057,7 +2057,7 @@ b Place Order
 > I forgot the drinks, go back for more : cart>Add more items
 > Bring it at {time} : cart>Delivery time
 
-@ Amazon | eBay | Etsy | Target | Walmart | Bargo | Cartwheel
+@ Amazon | eBay | Etsy | Target | Walmart
 tabs: Home, You, Cart, Menu
 # main "Home" + ~
 f Search
@@ -2124,7 +2124,7 @@ b Proceed to Pay
 > Pay for all this : cart>Proceed to Pay
 > I have a discount code : cart>Apply a coupon
 
-@ Chase | Wells Fargo | Capital One | Harbor Bank | Pinecrest Credit Union | Monzo
+@ Chase | Wells Fargo | Capital One | Monzo
 tabs: Accounts, Pay & Transfer, Deposit, Offers, Profile
 # main "Accounts" +
 i Messages
@@ -2182,7 +2182,7 @@ c Change PIN
 > Pay off the card : cardset>Pay card
 > I forgot my PIN : cardset>Change PIN
 
-@ Venmo | Cash App | PayPal | Splitwise | Pocketpay
+@ Venmo | Cash App | PayPal | Splitwise
 tabs: Home, Cards, Scan, Me
 # main "Home" +
 i Notifications
@@ -2197,7 +2197,7 @@ b Add Money
 > Top it up : main>Add Money
 > How much have I got here? : main>DONE
 
-@ Zoom | Google Meet | Microsoft Teams | Webex | Huddle
+@ Zoom | Google Meet | Microsoft Teams | Webex
 tabs: Home, Meetings, Chat, Calls, More
 # main "Home" +
 i Search
@@ -2229,7 +2229,7 @@ i Speaker
 > Show my slides : meet>Share Content
 > Record this meeting | Change my background : meet>More
 
-@ Slack | Discord | Basecamp | Deskchat
+@ Slack | Discord | Basecamp
 tabs: Home, DMs, Activity, Search
 # main "Acme" +
 b Threads
@@ -2269,7 +2269,7 @@ b Sign out
 > Stop pinging me for an hour : status>Pause notifications
 > Make it look like I'm not here : status>Set yourself as away
 
-@ Google Drive | Dropbox | OneDrive | Box | Cloudbox
+@ Google Drive | Dropbox | OneDrive | Box
 tabs: Home, Starred, Shared, Files
 # main "Home" + ~
 f Search in Drive
@@ -2302,7 +2302,7 @@ b Remove
 > Who changed this last? : fmenu>Details & activity
 > Throw this file out : fmenu>Remove
 
-@ Google Photos | Amazon Photos | Snapbox
+@ Google Photos | Amazon Photos
 tabs: Photos, Collections, Create, Ask
 # main "Photos" + ~
 i Account
@@ -2314,7 +2314,7 @@ b Select
 > See my albums | Go to the bin : main>Collections
 > Is everything backed up? : main>Account
 
-@ Airbnb | Booking.com | Expedia | Hotels.com | Staylo
+@ Airbnb | Booking.com | Expedia | Hotels.com
 tabs: Explore, Wishlists, Trips, Messages, Profile
 # main "Explore" +
 f Where to?
@@ -2349,7 +2349,7 @@ b Reserve
 > Book it | We'll take this one : stay>Reserve
 > Stay different days : stay>Dates
 
-@ Delta | United | Southwest | Emirates | Skylark Air
+@ Delta | United | Southwest | Emirates
 tabs: Home, Book, My Trips, Status, More
 # main "Welcome" +
 c {city}, {date}, {num} days away
@@ -2368,7 +2368,7 @@ b Menu
 > Fly a day later : main>Change Flight
 > Show the thing they scan at the gate : main>Boarding Pass
 
-@ Transit | Citymapper | Metro | Railtime
+@ Transit | Citymapper
 tabs: Go, Lines, Alerts, Tickets
 # main "Nearby" +
 f Where to?
@@ -2380,7 +2380,7 @@ b Map
 > Buy a day pass : main>Tickets
 > How do I get to {place} by train? : main>Where to?
 
-@ Yelp | OpenTable | TripAdvisor | Tablefind
+@ Yelp | OpenTable | TripAdvisor
 tabs: Search, Collections, Reservations, Me
 # main "{city}" +
 f Search
@@ -2409,7 +2409,7 @@ b Find a Table
 > Tell others it was great : biz>Write a Review
 > Ring them : biz>Call
 
-@ Ticketmaster | StubHub | Eventbrite | Seatly
+@ Ticketmaster | StubHub | Eventbrite
 tabs: Discover, For You, Favorites, My Tickets, Account
 # main "{city}" +
 f Search artist or event
@@ -2434,7 +2434,7 @@ c Order Details
 > Let them scan me in : tix>View Barcode
 > Where can I park there? : tix>Venue Info
 
-@ Todoist | Things | TickTick | Microsoft To Do | Listly
+@ Todoist | Things | TickTick | Microsoft To Do
 tabs: Inbox, Today, Upcoming, Browse
 # main "Today" +
 i More
@@ -2459,7 +2459,7 @@ b Delete
 > Break it into smaller steps : task>Sub-tasks
 > Nudge me about this at {time} : task>Reminders
 
-@ Notion | Evernote | OneNote | Google Keep | Jotpad
+@ Notion | Evernote | OneNote | Google Keep
 tabs: Home, Search, Inbox, New
 # main "Home" + ~
 i Settings
@@ -2475,7 +2475,7 @@ c Templates
 > Use a ready-made page : main>Templates
 > I threw a page away, get it back : main>Trash
 
-@ Google Calendar | Fantastical | Dayplan
+@ Google Calendar | Fantastical
 # main "{date}" ~
 i Menu
 i Search
@@ -2488,7 +2488,7 @@ i Create
 > What's {event} about? : main>{event}
 > Jump to now : main>Today
 
-@ Duolingo | Babbel | Lingopop
+@ Duolingo | Babbel
 tabs: Learn, Practice, Leagues, Quests, Profile
 # main "{lang}" +
 c Streak, {num} days
@@ -2502,7 +2502,7 @@ c Unit 3, Order food
 > Go over my mistakes : main>Practice
 > How many days in a row have I done? : main>Streak / DONE
 
-@ Strava | Nike Run Club | MapMyRun | Trailmate
+@ Strava | Nike Run Club | MapMyRun
 tabs: Home, Maps, Record, Groups, You
 # main "Home" +
 i Notifications
@@ -2524,7 +2524,7 @@ b Beacon
 > I'm on the bike, not running : rec>Sport
 > Let my family see where I run : rec>Beacon
 
-@ Peloton | Fitbod | Freeletics | Sweatbox
+@ Peloton | Fitbod | Freeletics
 tabs: Home, Classes, Plans, Profile
 # main "Home" +
 c Today's plan, {exercise}
@@ -2550,7 +2550,7 @@ c Reps, 10
 > That's enough for today : wk>Finish
 > Lift heavier : wk>Weight
 
-@ Headspace | Calm | Insight Timer | Stillwater
+@ Headspace | Calm | Insight Timer
 tabs: Today, Explore, Sleep, Profile
 # main "Good morning" +
 c Breathe, 3 min
@@ -2562,7 +2562,7 @@ c Reminders
 > Play something to work to : main>Focus Music
 > Tell me each day to sit down and relax : main>Reminders
 
-@ MyFitnessPal | Lose It! | Plateful
+@ MyFitnessPal | Lose It!
 tabs: Dashboard, Diary, Add, Progress, More
 # main "Today" +
 c Water, 4 cups
@@ -2575,7 +2575,7 @@ b Quick Add
 > Write down that I had {food} : main>Add / Quick Add
 > Look up this packet by its code : main>Scan Barcode
 
-@ Hue | Google Home | SmartThings | Kasa | Lampio
+@ Hue | Google Home | SmartThings | Kasa
 tabs: Favorites, Devices, Automations, Activity, Settings
 # main "Favorites" +
 i Add
@@ -2617,7 +2617,7 @@ b Rename
 > Make it red : lamp>Color
 > Switch itself off in an hour : lamp>Set Timer
 
-@ Tesla | FordPass | Toyota | Carlink
+@ Tesla | FordPass | Toyota
 # main "My Car"
 c Range, {num} mi
 b Unlock
@@ -2639,7 +2639,7 @@ c Service
 > It needs new tires, book it in : main>Service
 > Let me into the car : main>Unlock
 
-@ ChatGPT | Gemini | Claude | Perplexity | Askwise
+@ ChatGPT | Gemini | Claude | Perplexity
 # main ""
 i Menu
 i New chat
@@ -2689,14 +2689,14 @@ b Find in Page
 > The page I was on this morning : menu>History
 > Text on this site is tiny : menu>Zoom Text
 
-@ Pinterest | Moodwall
+@ Pinterest
 tabs: Home, Search, Create, Notifications, Saved
 # main "All" +
 *5 c {recipe}
 > Look for ideas for a small garden : main>Search
 > See the pins I kept : main>Saved
 
-@ Reddit | Quora | Forumly
+@ Reddit | Quora
 tabs: Home, Answers, Create, Chat, Inbox
 # main "Home" +
 i Menu
@@ -2711,7 +2711,7 @@ b Share
 > See what people answered : main>Comments
 > Vote this up : main>Upvote
 
-@ LinkedIn | Indeed | Jobvine
+@ LinkedIn | Indeed
 tabs: Home, My Network, Post, Notifications, Jobs
 # main "Home" +
 i Profile
@@ -2736,7 +2736,7 @@ b Not interested
 > Keep this job for later : job>Save
 > How much does it pay? : job>Salary / DONE
 
-@ Zillow | Redfin | Apartments.com | Homely
+@ Zillow | Redfin | Apartments.com
 tabs: Search, Updates, Saved Homes, Inbox, More
 # main "{city}" +
 f City, neighborhood or ZIP
@@ -2750,7 +2750,7 @@ b Save Search
 > Cheapest first : main>Sort
 > Homes I liked : main>Saved Homes
 
-@ PlantIn | Planta | Leafy
+@ PlantIn | Planta
 tabs: Today, My Plants, Add Plant, Light Meter, Profile
 # main "Today" +
 *4 c {plant}, Water today
@@ -2759,7 +2759,7 @@ b Mark All Done
 > I got a new plant : main>Add Plant
 > Is this corner bright enough? : main>Light Meter
 
-@ PetDesk | Chewy | Rover | Pawtrack
+@ PetDesk | Chewy | Rover
 tabs: Home, Appointments, Shop, Messages, Profile
 # main "{pet}" +
 c Next visit, {date}
@@ -2773,7 +2773,7 @@ b Call Vet
 > Ring the vet, it's urgent : main>Call Vet
 > Order dog food : main>Shop
 
-@ MyChart | Teladoc | CVS | Walgreens | Clinicly
+@ MyChart | Teladoc | CVS | Walgreens
 tabs: Home, Messages, Visits, Test Results, Menu
 # main "Welcome" +
 i Account
@@ -2791,7 +2791,7 @@ c Immunizations
 > Pay the clinic : main>Billing
 > When did I last get a flu shot? : main>Immunizations
 
-@ Ring | Nest | Arlo | Doorview
+@ Ring | Nest | Arlo
 tabs: Dashboard, History, Alarm, Neighbors, Menu
 # main "Dashboard" +
 b Disarmed
@@ -2815,7 +2815,7 @@ b Event History
 > Scare them away : cam>Siren
 > Shine a light out there : cam>Light
 
-@ Instacart | Whole Foods | Kroger | Freshly | Pantrio
+@ Instacart | Whole Foods | Kroger
 tabs: Shop, Browse, Lists, Orders, Account
 # main "{shop}" +
 f Search
@@ -2836,7 +2836,7 @@ b Add
 > Vegetables please : main>Produce
 > When is my shopper coming? : main>Orders
 
-@ Paprika | Tasty | NYT Cooking | Allrecipes | Skillet
+@ Paprika | Tasty | NYT Cooking | Allrecipes
 tabs: Recipes, Meal Plan, Groceries, Saved
 # main "Recipes" + ~
 f Search
@@ -2867,7 +2867,7 @@ b Nutrition
 > Take me through it step by step : recipe>Start Cooking / Steps
 > How many calories is it? : recipe>Nutrition
 
-@ Xfinity | Verizon | AT&T | T-Mobile | Wavecom
+@ Xfinity | Verizon | AT&T | T-Mobile
 tabs: Home, Bill, Devices, Shop, Support
 # main "Hi" +
 c Balance due, ${num}.00
@@ -2881,7 +2881,7 @@ c Report an outage
 > My internet is down : main>Report an outage
 > Get a cheaper plan : main>Plan details
 
-@ UPS | FedEx | USPS | Parcelpal
+@ UPS | FedEx | USPS
 tabs: Home, Track, Ship, Locations, Profile
 # main "Deliveries" +
 *4 c {shop}, Arriving {day}
@@ -2900,7 +2900,7 @@ c Proof of delivery
 > I won't be home, bring it another day : pk>Change Delivery
 > Tell them to hide it behind the plant : pk>Leave Instructions
 
-@ Starbucks | Dunkin' | Beanhouse
+@ Starbucks | Dunkin'
 tabs: Home, Scan, Order, Gift, Offers
 # main "Good morning" +
 c {num} Stars
@@ -2912,7 +2912,7 @@ i Inbox
 > Send {person} a coffee gift : main>Gift
 > Do I have enough points for a free one? : main>{num} Stars / DONE
 
-@ Chess.com | Wordle | Candy Crush | Blockade | Tilefall
+@ Chess.com | Wordle | Candy Crush
 # main "{game}"
 b Play
 b Resume Game
@@ -2936,7 +2936,7 @@ b Help
 b Close
 > I paid for this before, give it back : gset>Restore Purchases
 
-@ 1Password | Bitwarden | LastPass | Keyring
+@ 1Password | Bitwarden | LastPass
 tabs: Home, Items, Search, Settings
 # main "Home" +
 i Add
@@ -2957,7 +2957,7 @@ b Archive
 > Let me see what it is : login>Reveal
 > Copy it so I can paste it : login>Copy Password
 
-@ Photoshop | Lightroom | VSCO | Snapseed | Tintbox
+@ Photoshop | Lightroom | VSCO | Snapseed
 # main "Edit"
 i Close
 b Undo
@@ -2978,7 +2978,7 @@ b Export
 > Save the finished picture : main>Export
 > Make the colors warmer : main>Color
 
-@ Otter | Rev | Just Press Record | Dictafy
+@ Otter | Rev | Just Press Record
 tabs: Home, Record, Search, Account
 # main "Conversations" +
 *5 c {event}, {date}, {mins} min
@@ -2998,7 +2998,7 @@ b Highlight
 > Just the main points : play>Summary
 > I want to hear that bit again : play>Back 15 seconds
 
-@ Overcast | Pocket Casts | Castro | Earful
+@ Overcast | Pocket Casts | Castro
 tabs: Home, Library, Discover, Search
 # main "Home" +
 c Continue, {show}, {mins} min left
@@ -3025,7 +3025,7 @@ s Voice Boost ~ make the voices louder ~ stop boosting the voices
 > Stop by itself when I nod off : now>Sleep Timer
 > What are they talking about in this one? : now>Show Notes
 
-@ Tinder | Hinge | Bumble | Sparkle
+@ Tinder | Hinge | Bumble
 tabs: Discover, Likes, Chats, Profile
 # main "Discover" +
 c {person}, 29
@@ -3037,7 +3037,7 @@ i Filters
 > Who's into me? : main>Likes
 > Only people close by : main>Filters
 
-@ Canvas | Google Classroom | Blackboard | Schoolbox
+@ Canvas | Google Classroom | Blackboard
 tabs: Dashboard, Calendar, To Do, Notifications, Inbox
 # main "Dashboard" +
 i Menu

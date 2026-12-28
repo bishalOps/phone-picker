@@ -19,13 +19,14 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
+from picker.about import NOTES, notes_for                             # noqa: E402
 from picker.brain import SYSTEM_NAMES, names, prompt_names     # noqa: E402
 from picker.eyes import see                                    # noqa: E402
 from picker.rules import follow, settle, stops_left            # noqa: E402
 from picker.screen import Element, background, choices         # noqa: E402
 from picker.where import where                                 # noqa: E402
 
-TESTS = ("sample", "fresh", "third", "fourth")
+TESTS = ("sample", "fresh", "third", "fourth", "fifth", "real", "top")
 HELD = {"Translate", "Overcast", "Hue", "Zillow", "PetDesk", "UPS", "1Password", "Strava", "Yelp", "Xfinity"}
 APPLE = {"Settings", "Clock", "Calculator", "Phone", "Messages", "FaceTime", "Mail", "Calendar", "Reminders", "Notes",
          "Photos", "Camera", "Safari", "Maps", "Weather", "Music", "App Store", "Files", "Wallet", "Health", "Fitness",
@@ -285,6 +286,8 @@ class Writer:
             if a.id == "Popups" or a is app or (not named and a.id in kin):
                 continue
             pool.append(a.names[0] if a.id in APPLE else self.r.choice(a.names))
+        if named:           # it says which app, so any other real app may stand next to it
+            pool += self.r.sample(sorted(set(NOTES) - {n for a in apps.values() for n in a.names}), 25)
         pool = [p for p in pool if p not in avoid]
         shown = self.r.sample(pool, min(len(pool), self.r.randint(9, 25)))
         if name and "Settings" not in shown and self.r.random() < 0.7 and "Settings" not in avoid:
@@ -343,7 +346,7 @@ class Writer:
         hint: tuple[str, ...] = ()
         if self.r.random() < 0.65:
             path = where(say)
-            stops = stops_left(path, app_name, history)
+            stops = stops_left(path, app_name, history) if app_name else ()
             hint = path if stops else ()
             by_code = follow(stops, options)
             if by_code is not None:
@@ -360,7 +363,9 @@ class Writer:
                 return None
         by_name = names(options)
         answer = next(n for n, number in by_name.items() if number == picked.number)
-        return {"system": SYSTEM_NAMES, "user": prompt_names(say, list(by_name), notes, history, hint),
+        # On the Home Screen the picker says what the apps are for. Not always: it can't know every app.
+        about = notes_for([c.element.label for c in options if c.element]) if app_name is None and self.r.random() < 0.8 else None
+        return {"system": SYSTEM_NAMES, "user": prompt_names(say, list(by_name), notes, history, hint, about),
                 "answer": json.dumps({"choice": answer}, ensure_ascii=False), "tag": tag, "held": held}
 
     def step(self, say, app, app_name, s: Screen, bound, target: str, history, held, switches=None, after=False) -> tuple[list[dict], str | None]:
