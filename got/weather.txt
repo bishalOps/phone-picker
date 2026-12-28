@@ -1,0 +1,4 @@
+Cell "San Francisco, 54°, Rain, 58° / 58°, Rain. Cloudy. High near 58, with temperatures falling to around 52 in the afternoon. South southwest wi" @(201,437) 402x874
+Button "Add city" @(371,87) 26x26
+StaticText "Updated 9:35 PM" @(201,793) 102x15
+Button "Manage cities" @(370,818) 27x20

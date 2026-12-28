@@ -1,0 +1,22 @@
+Button "Drag" @(44,111) 25x14
+TextField "Search in Slides" @(172,111) 206x24
+Button "Move" @(300,111) 27x22
+Button "JA" @(348,111) 44x44
+Button "Last opened by me" @(124,181) 212x27
+Button "Grid 2x2" @(370,181) 28x26
+Button "Product Demo, Q2 Preview Release" @(105,330) 177x227
+StaticText "Product Demo Deck" @(94,476) 103x49
+StaticText "Mar 5, 2026" @(80,512) 74x17
+Button "More" @(180,465) 26x27
+Button "Design System, Component updates, documentation improvements, and migration timing." @(296,330) 177x227
+StaticText "Design System Update" @(284,476) 100x49
+StaticText "Mar 5, 2026" @(271,512) 74x17
+Button "More" @(371,465) 26x27
+Button "All Hands, What changed, what shipped, and where we are investing next." @(105,654) 177x227
+StaticText "All Hands Storyline" @(87,800) 89x49
+StaticText "Mar 5, 2026" @(80,836) 74x17
+Button "More" @(180,789) 26x27
+Button "Journeys: A True User Distribution Benchmark for Web Agents, Benchmark Working Group" @(296,654) 177x227
+StaticText "Conference Practice Deck" @(287,800) 107x49
+StaticText "Mar 5, 2026" @(271,836) 74x17
+Button "More" @(371,789) 26x27
