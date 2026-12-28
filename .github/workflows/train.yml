@@ -5,7 +5,7 @@ name: Training
 #   [dry-run]       the whole job in miniature on GitHub's own computer, no GPU
 #   [kaggle-look]   a one-minute job that reports what machine Kaggle gives us
 #   [kaggle-trial]  the whole job on Kaggle with six minutes of training
-#   [train]         the real thing: the 2B and the 4B side by side, a few hours
+#   [train]         the real thing: the 4B on both GPUs with taps from real recordings, about 11 hours
 #   [check-trained] score the trained models from the last job on the newest set, on GitHub's own computer
 #   [android]       turn Google's AndroidControl recordings into practice and a test, kept on the branch `data`
 #   [android-trial] the same with a few recordings, only printed
@@ -31,7 +31,7 @@ jobs:
       - name: Train a few steps, shrink, serve, score
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python3 -u train/job.py train 0.8b --trial --out out
+        run: python3 -u train/job.py train 0.8b --trial --cards 2 --real 300 --out out
       - if: always()
         run: tail -n 40 out/*.log; ls -la out; cat out/*.md >> "$GITHUB_STEP_SUMMARY"
 
@@ -60,8 +60,9 @@ jobs:
         env:
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
           COLLECT: ${{ contains(github.event.head_commit.message, '[collect]') && '--collect' || '' }}
-          HOURS: ${{ contains(github.event.head_commit.message, '[train]') && '3' || '0.1' }}
-        run: python3 train/launch.py --name phone-picker-train --commit "$GITHUB_SHA" --hours 5.6 --limit 6 $COLLECT -- train 2b 4b --hours "$HOURS" --base
+          HOURS: ${{ contains(github.event.head_commit.message, '[train]') && '9.3' || '0.1' }}
+        # Its own name, so the model from the first training (phone-picker-train) stays where it is.
+        run: python3 train/launch.py --name phone-picker-real --commit "$GITHUB_SHA" --hours 5.6 --limit 11.8 $COLLECT -- train 4b --cards 2 --real 30000 --rounds 6 --epochs 1 --hours "$HOURS"
       - if: always()
         run: cat out/*.md >> "$GITHUB_STEP_SUMMARY" || true
       - name: Every score and wrong pick
@@ -83,8 +84,7 @@ jobs:
       - env:
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
         run: |
-          python3 train/launch.py --name phone-picker-look --commit x --peek --out look || true
-          python3 train/launch.py --name phone-picker-train --commit x --peek
+          python3 train/launch.py --name phone-picker-real --commit x --peek
 
   check-trained:
     if: contains(github.event.head_commit.message, '[check-trained]')

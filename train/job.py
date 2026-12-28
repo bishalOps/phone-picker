@@ -150,7 +150,7 @@ def check_prompt(port: int) -> None:
 
 def sets() -> list[str]:
     """The newest set first: it's the one that decides."""
-    return [str(REPO / s) for s in ("real", "fifth", "fourth", "third", "fresh", "sample") if (REPO / s / "commands.json").exists()]
+    return [str(REPO / s) for s in ("android", "real", "top", "fifth", "fourth", "third", "fresh", "sample") if (REPO / s / "commands.json").exists()]
 
 
 def add_real(folder: Path, most: int) -> None:
@@ -161,6 +161,9 @@ def add_real(folder: Path, most: int) -> None:
     tests = [words(c["say"]) for s in TESTS for c in json.loads((REPO / s / "commands.json").read_text(encoding="utf-8"))]
     run(["git", "-C", REPO, "fetch", "-q", "--depth", "1", "origin", "data"])
     packed = subprocess.run(["git", "-C", str(REPO), "show", "FETCH_HEAD:android.jsonl.gz"], check=True, capture_output=True).stdout
+    # The test on apps set aside comes along too.
+    shelf = subprocess.run(["git", "-C", str(REPO), "archive", "FETCH_HEAD", "android"], check=True, capture_output=True).stdout
+    subprocess.run(["tar", "x", "-C", str(REPO)], input=shelf, check=True)
     rows = [json.loads(line) for line in gzip.decompress(packed).decode().splitlines()]
     rng = random.Random(5)
     rng.shuffle(rows)
@@ -226,30 +229,39 @@ def main() -> int:
     run([sys.executable, REPO / "train/make.py", "--out", WORK / "data", "--rounds", "1" if o.trial else o.rounds])
     if o.real:
         add_real(WORK / "data", o.real)
-    jobs = []
-    for i, m in enumerate(o.models):
-        log = open(out / f"train-{m}.log", "w")
-        start = ["-m", "torch.distributed.run", "--nproc_per_node", o.cards] if o.cards > 1 else ["-u"]
+
+    def begin(i: int, m: str, cards: int) -> subprocess.Popen:
+        log = open(out / f"train-{m}.log", "a")
+        start = ["-m", "torch.distributed.run", "--nproc_per_node", cards] if cards > 1 else ["-u"]
         cmd = [sys.executable, *start, REPO / "train/train.py", "--model", MODELS[m], "--data", WORK / "data", "--out", WORK / f"tuned-{m}",
-               "--batch", BATCH[m], "--group", 16 // BATCH[m] // o.cards, "--epochs", o.epochs, "--hours", o.hours, "--lr", o.lr]
+               "--batch", BATCH[m], "--group", 16 // BATCH[m] // cards, "--epochs", o.epochs, "--hours", o.hours, "--lr", o.lr]
         if o.trial:
             cmd = cmd[:-8] + ["--batch", 2, "--group", 1, "--steps", 6]
-        say(f"Training {m}")
-        jobs.append((m, subprocess.Popen([str(c) for c in cmd], stdout=log, stderr=subprocess.STDOUT, env=os.environ | {"CUDA_VISIBLE_DEVICES": ",".join(str(i * o.cards + c) for c in range(o.cards)), "PYTHONUNBUFFERED": "1", "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True", "TOKENIZERS_PARALLELISM": "false"})))
-    shown = {m: 0 for m, _ in jobs}
+        say(f"Training {m} on {cards} GPU{'s' if cards > 1 else ''}")
+        return subprocess.Popen([str(c) for c in cmd], stdout=log, stderr=subprocess.STDOUT, env=os.environ | {
+            "CUDA_VISIBLE_DEVICES": ",".join(str(i * cards + c) for c in range(cards)), "NCCL_P2P_DISABLE": "1", "PYTHONUNBUFFERED": "1",
+            "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True", "TOKENIZERS_PARALLELISM": "false"})
+
+    jobs, shown, began = {m: begin(i, m, o.cards) for i, m in enumerate(o.models)}, {m: 0 for m in o.models}, time.time()
     while True:
-        busy = [m for m, j in jobs if j.poll() is None]
-        for m, _ in jobs:
+        busy = [m for m, j in jobs.items() if j.poll() is None]
+        for m in jobs:
             text = (out / f"train-{m}.log").read_text(errors="replace")
             for line in text[shown[m]:].splitlines():
                 if line[:2].isdigit() and "%|" not in line:
                     print(f"[{m}] {line}", flush=True)
             shown[m] = len(text)
+        if o.cards > 1 and time.time() - began < 3600 and any(jobs[m].returncode for m in jobs if m not in busy):
+            say("Two GPUs together didn't work here. The end of the log, then again on one:")
+            print((out / f"train-{o.models[0]}.log").read_text(errors="replace")[-3500:], flush=True)
+            o.cards = 1
+            jobs = {o.models[0]: begin(0, o.models[0], 1)}
+            continue
         if not busy:
             break
         time.sleep(20)
     good = True
-    for m, j in jobs:
+    for m, j in jobs.items():
         if j.returncode:
             good = False
             say(f"Training {m} failed. The end of its log:")
@@ -260,7 +272,7 @@ def main() -> int:
         if (WORK / f"tuned-{m}" / "adapter").exists():      # small, and lets a later job go on from here
             shutil.copytree(WORK / f"tuned-{m}" / "adapter", out / f"adapter-{m}", dirs_exist_ok=True)
         shutil.rmtree(WORK / f"tuned-{m}")
-        score(gguf, f"picker-{m}", out, PORT, ["--no-examples"], sets()[-1:] if o.trial else sets())
+        score(gguf, f"picker-{m}", out, PORT, ["--no-examples", "--app-notes", "on"], sets()[-1:] if o.trial else sets(), "both")
     if o.base:
         for m in o.models:
             gguf = shrink(download(MODELS[m]), WORK / f"base-{m}.gguf")
