@@ -107,13 +107,30 @@ More than half of the 4B's misses are on the Home Screen: choosing an app from i
 - The map hurts when it chooses the app: on `top` it stepped in 7 times and was wrong 7 times. Over all sets it was wrong 12 times out of 31. Since then it leaves the Home Screen to the model.
 - Left to fix: taps inside apps. Too early DONE, tapping a label or heading instead of the control, and menus behind a "More" button.
 
-**Second training, started 27 December 2026.** One 4B on both T4s, one pass through 44,200 examples:
+**Second training, started 27 December 2026.** One 4B, 43,000 examples:
 
-- 26,600 taps by real people in 749 real apps, from Google's [AndroidControl](https://github.com/google-research/google-research/tree/master/android_control) (Apache 2.0). `train/android.py` turns its item lists into ours. Android's own Settings and system screens are left out, buttons get their iPhone names, no app gives more than 100 taps, and scrolls that only looked around are dropped.
+- 25,400 taps by real people in about 750 real apps, from Google's [AndroidControl](https://github.com/google-research/google-research/tree/master/android_control) (Apache 2.0). `train/android.py` turns its item lists into ours. Android's own Settings and system screens are left out, buttons get their iPhone names, no app gives more than 100 taps, and scrolls that only looked around are dropped.
 - 17,600 iPhone examples from `world.txt`, now with real app names only and app notes on the Home Screens.
 - The test on real screens: 80 whole recordings (307 taps) in 46 apps that Google set aside. A person's way isn't always the only right one, so this score runs low. Compare models with it, don't read it as a success rate.
-- What today's 4B gets on it, trained only on my invented screens: 205 of 307 taps (67%), 26 of 80 recordings from start to end. Its most common mistake is saying DONE too early.
+- What the first 4B gets on it, trained only on my invented screens: 205 of 307 taps (67%), 26 of 80 recordings from start to end. Its most common mistake is saying DONE too early.
 - The rule for keeping the new model: better on the set-aside apps, and no worse on the iPhone sets (`real`, `top`).
+
+**Result, 28 December 2026: keep the new one.** Both models with app notes on, map and rules off:
+
+| Set | First 4B | New 4B |
+|---|---|---|
+| Real recordings, apps set aside | 205 of 307 taps (67%), 26 of 80 recordings | 219 of 307 (71%), 31 of 80 |
+| `real`, iPhone | 143 of 162 (88%), 56 of 71 tasks | 149 of 162 (92%), 60 of 71 |
+| `top`, opening the right app | 259 of 262 (99%) | 257 of 262 (98%) |
+| `fifth` | 96 of 124 (77%), 32 of 57 | 103 of 124 (83%), 39 of 57 |
+| `fourth` | 76 of 87 (87%), 32 of 43 | 74 of 87 (85%), 31 of 43 |
+| `third` | 40 of 43, 17 of 20 | 43 of 43, 20 of 20 |
+| `fresh` | 39 of 43, 16 of 20 | 39 of 43, 16 of 20 |
+| `sample` | 40 of 42, 18 of 20 | 40 of 42, 18 of 20 |
+
+- Android recordings didn't hurt the iPhone sets. Over the seven iPhone sets it went from 693 to 705 of 763 taps. One or two taps either way is noise.
+- Every risky tap it picked was held for a yes.
+- It only saw 18,300 of the 43,000 examples (43%). The two-GPU start crashed in the first two minutes (both processes set up the same download at once), and the job went on with one GPU, as planned for that case. The rest runs in `phone-picker-more`, on both GPUs, from where this one stopped.
 
 **What we do about it**
 
