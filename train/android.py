@@ -19,6 +19,7 @@ import json
 import pickle
 import re
 import resource
+import signal
 import struct
 import sys
 import urllib.request
@@ -214,10 +215,19 @@ def shown(b, width: int, height: int) -> tuple[list[tuple[Element, tuple]], str]
         return [], ""
     nodes = max(app, key=lambda x: x[0])[1]         # a box that pops up covers what's below
     by_id = {n.id: n for n in nodes}
+    # Some screens have boxes that contain themselves. Every box gets one parent, from the top down.
+    parent: dict[int, int] = {}
     for n in nodes:
+        n.kids = [k for k in dict.fromkeys(n.kids) if k in by_id and k != n.id and k not in parent and by_id[n.id] is n]
         for k in n.kids:
-            if k in by_id:
+            up, loop = n.id, False
+            while up in parent and not loop:
+                up = parent[up]
+                loop = up == k
+            if not loop:
+                parent[k] = n.id
                 by_id[k].up = n
+        n.kids = [k for k in n.kids if parent.get(k) == n.id]
     packages = collections.Counter(n.pkg for n in nodes if n.pkg)
     package = packages.most_common(1)[0][0] if packages else ""
 
@@ -410,16 +420,23 @@ def steps_of(r: dict) -> list[dict]:
 def shard(job: tuple) -> tuple[list, collections.Counter]:
     n, most = job
     count, out = collections.Counter(), []
+
+    def late(*_):
+        raise TimeoutError
+    signal.signal(signal.SIGALRM, late)
     url = f"{HOME}/android_control-{n:05d}-of-{SHARDS:05d}"
     with urllib.request.urlopen(url, timeout=120) as net, gzip.GzipFile(fileobj=net) as stream:
         for i, b in enumerate(records(stream)):
             if most and i >= most:
                 break
+            signal.alarm(30)            # no recording needs that long
             try:
                 r = recording(example(b), count)
-            except (KeyError, ValueError, IndexError) as e:
+            except (KeyError, ValueError, IndexError, RecursionError, TimeoutError) as e:
                 count[f"unreadable: {type(e).__name__}"] += 1
                 continue
+            finally:
+                signal.alarm(0)
             if r:           # 15,000 recordings only fit in memory packed
                 r["count"], r["steps"] = len(r["steps"]), zlib.compress(pickle.dumps(r["steps"]), 1)
                 out.append(r)
