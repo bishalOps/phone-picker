@@ -391,12 +391,16 @@ def recording(ex: dict, count: collections.Counter) -> dict | None:
             history.append("tapped Back")
         elif kind == "scroll" and right:
             history.append("scroll")
-    # People also scroll just to look around. When the next tap was already in view, that scroll teaches nothing.
+    # People also scroll just to look around, or to read the page they were after. Only a scroll that
+    # brings the next tap into view is a step.
     for i in reversed(range(len(steps))):
         after = next((s for s in steps[i + 1:] if s["kind"] != "scroll"), None)
-        if steps[i]["kind"] == "scroll" and after and after["right"] != "DONE" and any(e.label == after["right"] for e in steps[i]["items"]):
-            count["scroll, not needed"] += 1
+        if steps[i]["kind"] == "scroll" and (after is None or after["right"] == "DONE" or any(e.label == after["right"] for e in steps[i]["items"])):
+            count["scroll, only reading" if after is None or after["right"] == "DONE" else "scroll, not needed"] += 1
             del steps[i]
+    if steps and steps[-1]["right"] == "DONE":
+        while steps[-1]["history"][-1:] == ["scroll"]:
+            steps[-1]["history"].pop()
     # The same tap over and over ("Previous month") is one lesson, not twenty.
     steps = [s for s in steps if [h.removeprefix("tapped ") for h in s["history"][-3:]] != [s["right"]] * 3 and s["history"][-4:] != ["scroll"] * 4]
     if not steps:
