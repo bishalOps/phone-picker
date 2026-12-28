@@ -22,6 +22,9 @@ TAPS = {"Button", "Cell", "Switch", "Toggle", "TextField", "SecureTextField", "S
         "Slider", "Stepper", "MenuItem", "Icon", "CheckBox", "RadioButton", "PickerWheel", "SegmentedControl", "Tab", "DatePicker"}
 FIELDS = {"TextField", "SecureTextField", "SearchField", "TextView"}
 BOARD = "com.apple.springboard"
+# Short buttons that are a word on the screen, not a picture.
+WRITTEN = set("""Add All Apply Back Book Buy Cancel Clear Close Create Delete Done Edit Filter Follow Join Menu More Next OK Open Order Pay
+Post Request Reset Save Search See Select Send Show Skip Sort Start Stop Today View Yes No Reply Go""".split()) - {"Add", "Back", "Close", "Menu", "More", "Search", "Filter", "Sort", "Send"}
 
 
 def sh(*cmd, check: bool = True, timeout: float = 300) -> str:
@@ -60,6 +63,20 @@ def items(tree: dict, width: int, height: int) -> tuple[list[Element], list[str]
         x, y = int(r["x"] + r["width"] / 2), int(r["y"] + r["height"] / 2)
         out.append(Element(kind, label, "", value.replace('"', "'")[:60], x, y, int(r["width"]), int(r["height"])))
 
+    def row(n: dict, inner: list[dict]) -> bool:
+        """A row with its own switch or small button: the text is one item, each control another."""
+        control = {id(x) for k in inner for x in walk_all(k)}
+        said = [(k.get("label") or "").strip() for k in walk_all(n) if id(k) not in control and k is not n and k.get("type") == "StaticText"]
+        said = list(dict.fromkeys(s for s in said if s))
+        if not said or len(said) > 6 or len([k for k in inner if k.get("type") not in ("Switch", "Toggle")]) > 1:
+            return False
+        add(n, "Cell", ", ".join(said))
+        for k in inner:
+            if not (k.get("label") or "").strip() and k.get("type") in ("Switch", "Toggle"):
+                k["label"] = ", ".join(said)
+            walk(k, False)
+        return True
+
     def walk(n: dict, inside: bool) -> None:
         nonlocal keyboard
         kind = n.get("type") or "Other"
@@ -72,7 +89,9 @@ def items(tree: dict, width: int, height: int) -> tuple[list[Element], list[str]
         value = str(n.get("value") or "").strip()
         ok = seen(n)
         # Boxes that only hold other boxes with their own buttons are not one item.
-        inner = [k for k in walk_all(n) if k.get("type") in TAPS and k is not n and seen(k)]
+        inner = [k for k in walk_all(n) if k.get("type") in TAPS and k is not n and seen(k)] if kind == "Cell" else []
+        if ok and inner and row(n, inner):
+            return
         if ok and kind in TAPS and not (kind == "Cell" and inner):
             parts = words(n)
             if kind in FIELDS:
@@ -90,7 +109,7 @@ def items(tree: dict, width: int, height: int) -> tuple[list[Element], list[str]
                 label = pretty(n.get("rawIdentifier") or n.get("name") or "")
             if label:
                 add(n, kind, label)
-                if not parts and n["rect"]["width"] <= 64 and n["rect"]["height"] <= 64 and kind in ("Button", "Icon"):
+                if not parts and n["rect"]["width"] <= 64 and n["rect"]["height"] <= 64 and kind in ("Button", "Icon") and label not in WRITTEN:
                     icons.append(out[-1].label)
             return
         if ok and kind in ("StaticText", "NavigationBar", "Image", "Heading") and said:

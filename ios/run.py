@@ -1,0 +1,149 @@
+"""Lets our picker use the simulator for real: look, pick, tap, until it says it's done.
+
+    python3 ios/run.py apps tasks.json out --url http://127.0.0.1:8080/v1 --part 0/4
+
+A task is {"name", "say", "apps": [...]}. Every run starts on the Home Screen with the apps as they came.
+Nobody corrects it on the way. A tap the approval check would hold gets a yes here, and is written down.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+import time
+import traceback
+from pathlib import Path
+
+from sim import BOARD, Sim, boot, bundle_of, sh, write
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from picker.about import notes_for                              # noqa: E402
+from picker.brain import LocalModel                             # noqa: E402
+from picker.eyes import see                                     # noqa: E402
+from picker.guard import needs_approval                         # noqa: E402
+from picker.screen import background, choices                   # noqa: E402
+
+TYPIST = """You type on an iPhone for its owner. You get the owner's request, the steps already taken, and the field that is open. Reply with only the text to type into that field, nothing else. Use the owner's own words where the request gives them."""
+
+
+def to_type(model: LocalModel, say: str, history: list[str], field: str, notes: list[str]) -> str:
+    user = f"Request: {say}\n\nSteps already taken: {'; '.join(history[-8:]) or 'none'}\n\n"
+    if notes:
+        user += "Text on screen: " + " | ".join(notes) + "\n\n"
+    said = model._send({"model": model.name, "temperature": 0, "max_tokens": 200, "stream": False, "messages": [
+        {"role": "system", "content": TYPIST}, {"role": "user", "content": user + f"Field: {field}\n\nReply with the text to type."}],
+        "chat_template_kwargs": {"enable_thinking": False}})
+    said = said.split("</think>")[-1].strip()
+    if said.startswith("{"):        # it was trained to answer like this
+        try:
+            said = str(next(iter(json.loads(said).values())))
+        except (ValueError, StopIteration, AttributeError):
+            pass
+    return said.strip().strip('"“”').removesuffix(" (text)")
+
+
+def one(sim: Sim, model: LocalModel, task: dict, out: Path, most: int) -> dict:
+    out.mkdir(parents=True, exist_ok=True)
+    history: list[str] = []
+    steps: list[dict] = []
+    ended, same, last = "too many steps", 0, None
+    sim.home()
+    for n in range(1, most + 1):
+        elements = sim.look()
+        app = sim.app()
+        home = app == BOARD
+        (out / f"{n:02}.txt").write_text(write(elements))
+        sim.picture(out / f"{n:02}.png")
+        seen = see(elements, "fixed", sim.icons)
+        options, notes = choices(seen), background(elements)
+        extra = {"about": notes_for([c.element.label for c in options if c.element])} if home else {}
+        answer = model.pick(task["say"], options, notes, history[-8:], (), **extra)
+        pick = next((c for c in options if c.number == answer.number), None)
+        step = {"n": n, "app": app, "home": home, "items": len(options) - 3, "pick": pick.text if pick else f"?? {answer.raw[:80]}", "seconds": round(answer.seconds, 1)}
+        steps.append(step)
+        print(f"  {n:2} {app.rsplit('.', 1)[-1]:12} {step['pick'][:90]}  ({answer.seconds:.0f} s)", flush=True)
+        if pick is None or pick.action in ("done", "ask"):
+            ended = pick.action if pick else "no answer"
+            break
+        now = (pick.text, write(elements))
+        same = same + 1 if now == last else 0
+        last = now
+        if same >= 2:
+            ended = "stuck"
+            break
+        if pick.action == "scroll":
+            if home:
+                sim.call("POST", f"/session/{sim.session}/wda/dragfromtoforduration", {
+                    "fromX": sim.width * 0.85, "fromY": sim.height * 0.4, "toX": sim.width * 0.15, "toY": sim.height * 0.4, "duration": 0.1})
+                time.sleep(1)
+            else:
+                sim.scroll()
+            history.append("scroll")
+            continue
+        held = needs_approval(pick.element, seen)
+        if held:
+            step["held"] = held
+        sim.tap(pick.element.x, pick.element.y)
+        history.append(f"tapped {pick.element.label or pick.element.real}")
+        original = next((e for e in elements if (e.x, e.y) == (pick.element.x, pick.element.y)), None)
+        if home:
+            time.sleep(2)
+            continue
+        after = sim.look()
+        if sim.keyboard and original is not None:
+            field = original.label or "Text field"
+            text = to_type(model, task["say"], history, field, background(after))
+            if text:
+                find = original.kind == "SearchField" or "search" in field.lower()
+                sim.type(text + ("\n" if find else ""))
+                history.append(f"typed {text[:60]}")
+                step["typed"] = text
+                print(f"     typed: {text[:150]}", flush=True)
+    return {"name": task["name"], "say": task["say"], "ended": ended, "steps": steps, "history": history}
+
+
+def main() -> None:
+    p = argparse.ArgumentParser()
+    p.add_argument("apps", type=Path)
+    p.add_argument("tasks", type=Path)
+    p.add_argument("out", type=Path)
+    p.add_argument("--url", default="http://127.0.0.1:8080/v1")
+    p.add_argument("--part", default="0/1")
+    p.add_argument("--most", type=int, default=20)
+    o = p.parse_args()
+    part, parts = map(int, o.part.split("/"))
+    tasks = json.loads(o.tasks.read_text())[part::parts]
+    model = LocalModel("picker-4b", o.url, examples=False, timeout=400)
+    sim = Sim(boot())
+    sim.start(o.apps / "wda.app")
+    # All apps are on the Home Screen, not only the one a task needs, or finding it would be no test.
+    bundles = {}
+    for a in sorted(o.apps.glob("*.app")):
+        if a.name != "wda.app":
+            sh("xcrun", "simctl", "install", sim.udid, a)
+            bundles[a.stem] = bundle_of(a)
+            sh("xcrun", "simctl", "privacy", sim.udid, "grant", "all", bundles[a.stem], check=False)
+    o.out.mkdir(parents=True, exist_ok=True)
+    results = []
+    for task in tasks:
+        print(f"\n## {task['name']}: {task['say']}", flush=True)
+        try:
+            for a in task["apps"]:      # the app as it came: a fresh copy, with its own example data
+                sh("xcrun", "simctl", "uninstall", sim.udid, bundles[a], check=False)
+                sh("xcrun", "simctl", "install", sim.udid, o.apps / f"{a}.app")
+                sh("xcrun", "simctl", "privacy", sim.udid, "grant", "all", bundles[a], check=False)
+            r = one(sim, model, task, o.out / task["name"], o.most)
+        except Exception as e:      # noqa: BLE001
+            traceback.print_exc()
+            r = {"name": task["name"], "say": task["say"], "ended": f"broke: {type(e).__name__} {e}"[:300], "steps": []}
+            try:
+                sim.open_session()
+            except Exception:       # noqa: BLE001
+                sim.start(o.apps / "wda.app")
+        print(f"  -> {r['ended']} after {len(r['steps'])} steps", flush=True)
+        results.append(r)
+        (o.out / f"results-{part}.json").write_text(json.dumps(results, indent=1, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

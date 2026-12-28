@@ -15,55 +15,46 @@ env:
   WORLD: c59287b6ec9a9d0d7269613ad873f6aa9db0f42c
 
 jobs:
-  build:
-    if: contains(github.event.head_commit.message, '[ios-')
-    runs-on: macos-26
-    timeout-minutes: 90
+  look:
+    if: contains(github.event.head_commit.message, '[ios-look]')
+    strategy:
+      fail-fast: false
+      matrix:
+        mac: [macos-26, macos-26-intel]
+    runs-on: ${{ matrix.mac }}
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v5
         with:
           persist-credentials: false
       - id: cache
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: apps.tgz
-          key: apps-${{ env.WORLD }}-${{ hashFiles('ios/build.sh') }}
-      - if: steps.cache.outputs.cache-hit != 'true'
+          key: apps-${{ matrix.mac }}-${{ env.WORLD }}-${{ hashFiles('ios/build.sh') }}
+      - name: Build the apps
+        if: steps.cache.outputs.cache-hit != 'true'
         run: |
           xcodebuild -version; xcrun simctl list runtimes | grep iOS; sysctl -n hw.ncpu hw.memsize; df -h / | tail -1
           mkdir world && cd world && git init -q && git remote add origin https://github.com/ljang0/iosworld.git
           git fetch -q --depth 1 origin "$WORLD" && git checkout -q FETCH_HEAD && cd ..
           bash ios/build.sh world apps
-          rm -rf apps/logs && tar czf apps.tgz apps && ls -la apps.tgz
-      - uses: actions/upload-artifact@v5
+          rm -rf apps/logs && tar czf apps.tgz apps && ls -la apps.tgz && rm -rf apps world
+      - if: steps.cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
         with:
-          name: apps
           path: apps.tgz
-          retention-days: 3
-          compression-level: 0
-
-  look:
-    if: contains(github.event.head_commit.message, '[ios-look]')
-    needs: build
-    runs-on: macos-26
-    timeout-minutes: 45
-    steps:
-      - uses: actions/checkout@v5
-        with:
-          persist-credentials: false
-      - uses: actions/download-artifact@v5
-        with:
-          name: apps
+          key: ${{ steps.cache.outputs.cache-primary-key }}
       - run: tar xzf apps.tgz && python3 ios/look.py apps out
       - if: always()
         uses: actions/upload-artifact@v5
         with:
-          name: look
+          name: look-${{ matrix.mac }}
           path: out
 
   # Only this job may write to the repository, and it runs none of the apps' code.
   keep:
-    if: contains(github.event.head_commit.message, '[ios-look]')
+    if: always() && contains(github.event.head_commit.message, '[ios-look]')
     needs: look
     runs-on: ubuntu-latest
     permissions:
@@ -72,8 +63,7 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/download-artifact@v5
         with:
-          name: look
-          path: look
+          path: got
       - run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -q --orphan ios-data && git rm -rqf . && git add -f look && git commit -q -m "First screens of the iOSWorld apps (Apache 2.0, github.com/ljang0/iosworld)" && git push -qf origin ios-data
+          git checkout -q --orphan ios-data && git rm -rqf . && git add -f got && git commit -q -m "First screens of the iOSWorld apps (Apache 2.0, github.com/ljang0/iosworld)" && git push -qf origin ios-data

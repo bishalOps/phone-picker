@@ -14,7 +14,7 @@ while IFS='|' read -r name path; do
   scheme=$(xcodebuild -list $kind "$what" 2>/dev/null | awk '/Schemes:/{s=1;next} s&&NF{gsub(/^ +/,"");print}' | grep -viE "test|widget|extension" | head -1)
   if xcodebuild $kind "$what" -scheme "$scheme" -configuration Debug -sdk iphonesimulator \
        -destination "generic/platform=iOS Simulator" -derivedDataPath "$RUNNER_TEMP/dd/$name" \
-       ARCHS=arm64 ONLY_ACTIVE_ARCH=NO COMPILER_INDEX_STORE_ENABLE=NO build > "$LOGS/$name.log" 2>&1; then
+       ARCHS="$(uname -m)" ONLY_ACTIVE_ARCH=NO COMPILER_INDEX_STORE_ENABLE=NO build > "$LOGS/$name.log" 2>&1; then
     app=$(find "$RUNNER_TEMP/dd/$name/Build/Products/Debug-iphonesimulator" -maxdepth 1 -name "*.app" | head -1)
     cp -R "$app" "$OUT/$name.app"; good=$((good + 1)); echo "ok    $name  $((SECONDS - start)) s  ($scheme)"
   else
@@ -27,7 +27,7 @@ echo "$good apps built, failed: ${bad[*]:-none}"
 cd "$RUNNER_TEMP" && npm pack --silent appium-webdriveragent@"${WDA_VERSION:-latest}" && mkdir -p wda && tar xzf appium-webdriveragent-*.tgz -C wda --strip-components 1
 echo "WebDriverAgent $(python3 -c 'import json;print(json.load(open("wda/package.json"))["version"])')"
 xcodebuild build-for-testing -project wda/WebDriverAgent.xcodeproj -scheme WebDriverAgentRunner -sdk iphonesimulator \
-  -destination "generic/platform=iOS Simulator" -derivedDataPath "$RUNNER_TEMP/dd-wda" ARCHS=arm64 ONLY_ACTIVE_ARCH=NO \
+  -destination "generic/platform=iOS Simulator" -derivedDataPath "$RUNNER_TEMP/dd-wda" ARCHS="$(uname -m)" ONLY_ACTIVE_ARCH=NO \
   COMPILER_INDEX_STORE_ENABLE=NO > "$LOGS/wda.log" 2>&1 || { grep -E "error:" "$LOGS/wda.log" | head; exit 1; }
 cp -R "$RUNNER_TEMP/dd-wda/Build/Products/Debug-iphonesimulator/WebDriverAgentRunner-Runner.app" "$OUT/wda.app"
 du -sh "$OUT"; [[ $good -ge 20 ]]
