@@ -26,6 +26,7 @@ while IFS='|' read -r name path; do
     cp -R "$app" "$OUT/$name.app"; good=$((good + 1)); echo "ok    $name  $((SECONDS - start)) s  ($scheme)"
   else
     bad+=("$name"); echo "FAILED $name  ($scheme)"; grep -E "error:|fatal|crash|Killed|signal" "$LOGS/$name.log" | sort -u | head -8 | cut -c1-600
+    grep -nE "SwiftCompile|Failed frontend|Stack dump|Command SwiftCompile failed|exit code|The following build commands" -A6 "$LOGS/$name.log" | cut -c1-300 | tail -40
   fi
   rm -rf "$RUNNER_TEMP/dd/$name"
 done < "$WORLD/iphone/bootstrap/repos.txt"

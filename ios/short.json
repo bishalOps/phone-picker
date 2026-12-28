@@ -1,0 +1,436 @@
+[
+ {
+  "name": "caltrack-1",
+  "say": "Open my progress in CalTrack",
+  "apps": [
+   "caltrack"
+  ],
+  "want": "the Progress tab"
+ },
+ {
+  "name": "caltrack-2",
+  "say": "Add a food to lunch in CalTrack",
+  "apps": [
+   "caltrack"
+  ],
+  "want": "the add food screen for lunch"
+ },
+ {
+  "name": "cinephile-1",
+  "say": "Show my wishlist in Cinephile",
+  "apps": [
+   "cinephile"
+  ],
+  "want": "the wishlist"
+ },
+ {
+  "name": "cityride-1",
+  "say": "Show my past rides in CityRide",
+  "apps": [
+   "cityride"
+  ],
+  "want": "the Activity tab"
+ },
+ {
+  "name": "cityride-2",
+  "say": "Rent a car with CityRide",
+  "apps": [
+   "cityride"
+  ],
+  "want": "the rental screen"
+ },
+ {
+  "name": "clock-1",
+  "say": "Show my alarms in Clock",
+  "apps": [
+   "clock"
+  ],
+  "want": "the Alarm tab"
+ },
+ {
+  "name": "clock-2",
+  "say": "Open the stopwatch",
+  "apps": [
+   "clock"
+  ],
+  "want": "Clock's Stopwatch tab"
+ },
+ {
+  "name": "clouddocs-1",
+  "say": "Open the Feature Spec Draft in CloudDocs",
+  "apps": [
+   "clouddocs"
+  ],
+  "want": "that document"
+ },
+ {
+  "name": "clouddrive-1",
+  "say": "Show my starred files in CloudDrive",
+  "apps": [
+   "clouddrive"
+  ],
+  "want": "the Starred tab"
+ },
+ {
+  "name": "clouddrive-2",
+  "say": "Open the Research folder in CloudDrive",
+  "apps": [
+   "clouddrive"
+  ],
+  "want": "that folder"
+ },
+ {
+  "name": "cloudsheets-1",
+  "say": "Open the QA Test Matrix in CloudSheets",
+  "apps": [
+   "cloudsheets"
+  ],
+  "want": "that spreadsheet"
+ },
+ {
+  "name": "cloudslides-1",
+  "say": "Open the All Hands Storyline in CloudSlides",
+  "apps": [
+   "cloudslides"
+  ],
+  "want": "that presentation"
+ },
+ {
+  "name": "dinespot-1",
+  "say": "Show my reservations in DineSpot",
+  "apps": [
+   "dinespot"
+  ],
+  "want": "the Reservations tab or the upcoming reservation"
+ },
+ {
+  "name": "dinespot-2",
+  "say": "How many points do I have in DineSpot?",
+  "apps": [
+   "dinespot"
+  ],
+  "want": "the Rewards tab"
+ },
+ {
+  "name": "freshcart-1",
+  "say": "Open my cart in FreshCart",
+  "apps": [
+   "freshcart"
+  ],
+  "want": "the cart"
+ },
+ {
+  "name": "freshcart-2",
+  "say": "Show my past orders in FreshCart",
+  "apps": [
+   "freshcart"
+  ],
+  "want": "the Orders tab"
+ },
+ {
+  "name": "lockedin-1",
+  "say": "Show me jobs on LockedIn",
+  "apps": [
+   "lockedin"
+  ],
+  "want": "the Jobs tab"
+ },
+ {
+  "name": "lockedin-2",
+  "say": "Check my LockedIn notifications",
+  "apps": [
+   "lockedin"
+  ],
+  "want": "the Notifications tab"
+ },
+ {
+  "name": "mail-1",
+  "say": "Show only my transaction emails in Mail",
+  "apps": [
+   "mail"
+  ],
+  "want": "Mail with the Transactions filter on"
+ },
+ {
+  "name": "mail-2",
+  "say": "Start a new email in Mail",
+  "apps": [
+   "mail"
+  ],
+  "want": "an empty new email"
+ },
+ {
+  "name": "megamart-1",
+  "say": "Open my cart in MegaMart",
+  "apps": [
+   "megamart"
+  ],
+  "want": "the cart"
+ },
+ {
+  "name": "mybank-1",
+  "say": "Show my savings account in MyBank",
+  "apps": [
+   "mybank"
+  ],
+  "want": "the savings account"
+ },
+ {
+  "name": "mybank-2",
+  "say": "Deposit a check in MyBank",
+  "apps": [
+   "mybank"
+  ],
+  "want": "the check deposit screen"
+ },
+ {
+  "name": "notes-1",
+  "say": "Open my Recipes folder in Notes",
+  "apps": [
+   "notes"
+  ],
+  "want": "that folder"
+ },
+ {
+  "name": "notes-2",
+  "say": "Start a new note in Notes",
+  "apps": [
+   "notes"
+  ],
+  "want": "an empty new note"
+ },
+ {
+  "name": "quickbite-1",
+  "say": "Show my orders in QuickBite",
+  "apps": [
+   "quickbite"
+  ],
+  "want": "the Orders tab"
+ },
+ {
+  "name": "quickbite-2",
+  "say": "Switch QuickBite to pickup",
+  "apps": [
+   "quickbite"
+  ],
+  "want": "Pickup is chosen"
+ },
+ {
+  "name": "quickchat-1",
+  "say": "Start a new chat in QuickChat",
+  "apps": [
+   "quickchat"
+  ],
+  "want": "the new chat screen"
+ },
+ {
+  "name": "scorezone-1",
+  "say": "Show today's scores in ScoreZone",
+  "apps": [
+   "scorezone"
+  ],
+  "want": "the Scores tab"
+ },
+ {
+  "name": "skytrip-1",
+  "say": "Show my boarding pass in SkyTrip",
+  "apps": [
+   "skytrip"
+  ],
+  "want": "the boarding pass"
+ },
+ {
+  "name": "skytrip-2",
+  "say": "Track my bags in SkyTrip",
+  "apps": [
+   "skytrip"
+  ],
+  "want": "the bag tracking screen"
+ },
+ {
+  "name": "splitpay-1",
+  "say": "Show my cards in SplitPay",
+  "apps": [
+   "splitpay"
+  ],
+  "want": "the Cards tab"
+ },
+ {
+  "name": "splitpay-2",
+  "say": "Show what my friends paid for in SplitPay",
+  "apps": [
+   "splitpay"
+  ],
+  "want": "the Friends feed"
+ },
+ {
+  "name": "stayfinder-1",
+  "say": "Open my wishlists in StayFinder",
+  "apps": [
+   "stayfinder"
+  ],
+  "want": "the Wishlists tab"
+ },
+ {
+  "name": "stayfinder-2",
+  "say": "Check my StayFinder messages",
+  "apps": [
+   "stayfinder"
+  ],
+  "want": "the Messages tab"
+ },
+ {
+  "name": "tasterank-1",
+  "say": "Show my lists in TasteRank",
+  "apps": [
+   "tasterank"
+  ],
+  "want": "the Your Lists tab"
+ },
+ {
+  "name": "tasterank-2",
+  "say": "What's trending in TasteRank?",
+  "apps": [
+   "tasterank"
+  ],
+  "want": "the trending list"
+ },
+ {
+  "name": "teamchat-1",
+  "say": "Open the design channel in TeamChat",
+  "apps": [
+   "teamchat"
+  ],
+  "want": "#design"
+ },
+ {
+  "name": "teamchat-2",
+  "say": "Show my unread threads in TeamChat",
+  "apps": [
+   "teamchat"
+  ],
+  "want": "the Threads screen"
+ },
+ {
+  "name": "ticketbox-1",
+  "say": "Show my tickets in TicketBox",
+  "apps": [
+   "ticketbox"
+  ],
+  "want": "the Tickets tab"
+ },
+ {
+  "name": "ticketbox-2",
+  "say": "Show comedy shows in TicketBox",
+  "apps": [
+   "ticketbox"
+  ],
+  "want": "the Comedy list"
+ },
+ {
+  "name": "trailblaze-1",
+  "say": "Check my TrailBlaze notifications",
+  "apps": [
+   "trailblaze"
+  ],
+  "want": "the notifications"
+ },
+ {
+  "name": "weather-1",
+  "say": "Show the weather in Dallas",
+  "apps": [
+   "weather"
+  ],
+  "want": "Weather on Dallas"
+ },
+ {
+  "name": "apple-1",
+  "say": "Which iOS version do I have?",
+  "apps": [],
+  "want": "Settings, General, About"
+ },
+ {
+  "name": "apple-2",
+  "say": "Turn on bold text",
+  "apps": [],
+  "want": "Settings, Accessibility, Display & Text Size, Bold Text on"
+ },
+ {
+  "name": "apple-3",
+  "say": "Turn on reduce motion",
+  "apps": [],
+  "want": "Settings, Accessibility, Motion, Reduce Motion on"
+ },
+ {
+  "name": "apple-4",
+  "say": "Use 24-hour time",
+  "apps": [],
+  "want": "Settings, General, Date & Time, 24-Hour Time on"
+ },
+ {
+  "name": "apple-5",
+  "say": "Turn off auto-correction",
+  "apps": [],
+  "want": "Settings, General, Keyboard, Auto-Correction off"
+ },
+ {
+  "name": "apple-6",
+  "say": "Change my iPhone's language",
+  "apps": [],
+  "want": "Settings, General, Language & Region"
+ },
+ {
+  "name": "apple-7",
+  "say": "Make the text on my phone bigger",
+  "apps": [],
+  "want": "Settings, Accessibility, Display & Text Size, Larger Text"
+ },
+ {
+  "name": "apple-8",
+  "say": "Turn on VoiceOver captions",
+  "apps": [],
+  "want": "Settings, Accessibility, VoiceOver, Caption Panel on"
+ },
+ {
+  "name": "apple-9",
+  "say": "Remind me to buy milk",
+  "apps": [],
+  "want": "a reminder that says buy milk"
+ },
+ {
+  "name": "apple-10",
+  "say": "Make a new reminders list called Trip",
+  "apps": [],
+  "want": "a list called Trip"
+ },
+ {
+  "name": "apple-11",
+  "say": "Add lunch with Sam to my calendar",
+  "apps": [],
+  "want": "a new event called lunch with Sam"
+ },
+ {
+  "name": "apple-12",
+  "say": "Show my whole year in Calendar",
+  "apps": [],
+  "want": "Calendar's year view"
+ },
+ {
+  "name": "apple-13",
+  "say": "Show my photo albums",
+  "apps": [],
+  "want": "Photos, Albums or Collections"
+ },
+ {
+  "name": "apple-14",
+  "say": "Show my Safari bookmarks",
+  "apps": [],
+  "want": "Safari's bookmarks"
+ },
+ {
+  "name": "apple-15",
+  "say": "Open a private tab in Safari",
+  "apps": [],
+  "want": "a private tab"
+ }
+]
