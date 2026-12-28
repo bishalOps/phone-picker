@@ -109,9 +109,9 @@ More than half of the 4B's misses are on the Home Screen: choosing an app from i
 
 **Second training, started 27 December 2026.** One 4B on both T4s, one pass through 44,200 examples:
 
-- 26,600 taps by real people in 749 real apps, from Google's [AndroidControl](https://github.com/google-research/google-research/tree/master/android_control) (Apache 2.0). `train/android.py` turns its item lists into ours. Android's own Settings and system screens are left out, buttons get their iPhone names, no app gives more than 100 taps, and scrolls that weren't needed are dropped.
+- 26,600 taps by real people in 749 real apps, from Google's [AndroidControl](https://github.com/google-research/google-research/tree/master/android_control) (Apache 2.0). `train/android.py` turns its item lists into ours. Android's own Settings and system screens are left out, buttons get their iPhone names, no app gives more than 100 taps, and scrolls that only looked around are dropped.
 - 17,600 iPhone examples from `world.txt`, now with real app names only and app notes on the Home Screens.
-- The test on real screens: 80 whole recordings (337 taps) in 46 apps that Google set aside. A person's way isn't always the only right one, so this score runs low. Compare models with it, don't read it as a success rate.
+- The test on real screens: 80 whole recordings (307 taps) in 46 apps that Google set aside. A person's way isn't always the only right one, so this score runs low. Compare models with it, don't read it as a success rate.
 - The rule for keeping the new model: better on the set-aside apps, and no worse on the iPhone sets (`real`, `top`).
 
 **What we do about it**

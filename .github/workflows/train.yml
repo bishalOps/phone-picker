@@ -6,7 +6,7 @@ name: Training
 #   [kaggle-look]   a one-minute job that reports what machine Kaggle gives us
 #   [kaggle-trial]  the whole job on Kaggle with six minutes of training
 #   [train]         the real thing: the 4B on both GPUs with taps from real recordings, about 11 hours
-#   [check-trained] score the trained models from the last job on the newest set, on GitHub's own computer
+#   [check-trained] score the trained 4B from the first training on the set-aside apps, on GitHub's own computers
 #   [android]       turn Google's AndroidControl recordings into practice and a test, kept on the branch `data`
 #   [android-trial] the same with a few recordings, only printed
 #   [peek]          how the jobs on Kaggle are doing
