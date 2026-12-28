@@ -62,7 +62,8 @@ jobs:
           COLLECT: ${{ contains(github.event.head_commit.message, '[collect]') && '--collect' || '' }}
           HOURS: ${{ contains(github.event.head_commit.message, '[train]') && '9.3' || '0.1' }}
         # Its own name, so the model from the first training (phone-picker-train) stays where it is.
-        run: python3 train/launch.py --name phone-picker-real --commit "$GITHUB_SHA" --hours 5.6 --limit 11.8 $COLLECT -- train 4b --cards 2 --real 30000 --rounds 6 --epochs 1 --hours "$HOURS"
+        # 3 means Kaggle is still busy when GitHub has to stop waiting. That is no failure.
+        run: python3 train/launch.py --name phone-picker-real --commit "$GITHUB_SHA" --hours 5.6 --limit 11.8 $COLLECT -- train 4b --cards 2 --real 30000 --rounds 6 --epochs 1 --hours "$HOURS" || [ $? = 3 ]
       - if: always()
         run: cat out/*.md >> "$GITHUB_STEP_SUMMARY" || true
       - name: Every score and wrong pick
