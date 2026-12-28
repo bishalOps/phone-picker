@@ -90,6 +90,21 @@ More than half of the 4B's misses are on the Home Screen: choosing an app from i
 - Practise more roundabout requests and more kinds of apps.
 - Decide on a sixth set.
 
+**Real apps only, 27 December 2026.** Two new sets, no invented names. `top`: 262 apps in 18 categories, one request each, on a Home Screen of about 30 real apps. Half of the categories come from the App Store's own charts, the rest from me. `real`: 71 tasks (162 taps) in 43 real apps. For nine of them I checked button names against help pages; the other screens are from what I know of the apps, not from a phone. Scores of the trained 4B, map and rules off:
+
+| | No app notes | With app notes |
+| --- | --- | --- |
+| Opening the right app, `top` | 246 of 262 (94%) | running |
+| Opening the right app, `real` | 41 of 49 (84%) | 48 of 49 (98%) |
+| Taps inside the apps, `real` | 97 of 113 (86%) | 95 of 113 (84%) |
+| All taps, `real` | 138 of 162 (85%) | 143 of 162 (88%) |
+| Whole tasks, `real` | 50 of 71 | 56 of 71 |
+
+- The notes (`picker/about.py`, about 430 apps) fix choosing the app. They aren't shown inside apps, so the difference there is noise: a tap or two between runs.
+- Apps the training never had do as well inside (30 of 35) as the ones it had (65 of 78).
+- The map hurts when it chooses the app: on `top` it stepped in 7 times and was wrong 7 times. It should leave the Home Screen to the model.
+- Left to fix: taps inside apps. Too early DONE, tapping a label or heading instead of the control, and menus behind a "More" button.
+
 **What we do about it**
 
 1. **Teach once** (built, `runner.py` and `routes.py`). The owner approves each step the first time, and the same request replays without the model after that.
