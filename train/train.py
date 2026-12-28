@@ -175,6 +175,8 @@ def main() -> None:
     learn = [x for x in model.parameters() if x.requires_grad]
     for x in learn:
         x.data = x.data.float()
+        if WORLD > 1:
+            dist.broadcast(x.data, 0)       # every card starts from the same numbers
     model.print_trainable_parameters()
     model.train()
 
@@ -193,8 +195,8 @@ def main() -> None:
             g["lr"] = rate
         for _ in range(group):
             if not queue:
-                queue = batches(train, size, rng)
-                queue = queue[RANK:len(queue) - len(queue) % WORLD:WORLD]
+                # Cut from one batch, so both cards read about as much and neither waits for the other.
+                queue = [part for b in batches(train, size * WORLD, rng) if (part := b[RANK::WORLD])]
             loss = learn_from(model, queue.pop(), group, pad, device, scaler)
             if loss is None:
                 bad += 1
@@ -226,8 +228,9 @@ def main() -> None:
     if RANK:
         dist.barrier()
         return
-    model = model.merge_and_unload()
     out = Path(o.out)
+    model.save_pretrained(out / "adapter")
+    model = model.merge_and_unload()
     model.save_pretrained(out, safe_serialization=True)
     tok.save_pretrained(out)
     (out / "how.json").write_text(json.dumps({"model": o.model, "examples": len(train), "steps": total, "minutes": round((time.time() - start) / 60), "held_right": after}))

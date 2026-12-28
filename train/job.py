@@ -2,6 +2,7 @@
 
     look                         report what the machine has
     train 2b 4b                  train these models side by side, one per GPU, then score each
+    train 4b --cards 2 --real 20000   one model on two GPUs, with that many taps from real recordings
     score 2b 4b --base           score the models as they come, for comparison
     check a.gguf --sets fifth    score a file that's already trained, no GPU needed
     --trial                      a few steps with a small model on a CPU, to test this file
@@ -11,8 +12,10 @@ Everything worth keeping ends up in /kaggle/working (or --out).
 from __future__ import annotations
 
 import argparse
+import gzip
 import json
 import os
+import random
 import shutil
 import subprocess
 import sys
@@ -146,7 +149,23 @@ def check_prompt(port: int) -> None:
 
 def sets() -> list[str]:
     """The newest set first: it's the one that decides."""
-    return [str(REPO / s) for s in ("fourth", "third", "fresh", "sample") if (REPO / s / "commands.json").exists()]
+    return [str(REPO / s) for s in ("real", "fifth", "fourth", "third", "fresh", "sample") if (REPO / s / "commands.json").exists()]
+
+
+def add_real(folder: Path, most: int) -> None:
+    """Mixes taps from real recordings (train/android.py, kept on the branch `data`) into the practice."""
+    sys.path.insert(0, str(REPO))
+    from picker.brain import SYSTEM_NAMES
+    run(["git", "-C", REPO, "fetch", "-q", "--depth", "1", "origin", "data"])
+    packed = subprocess.run(["git", "-C", str(REPO), "show", "FETCH_HEAD:android.jsonl.gz"], check=True, capture_output=True).stdout
+    rows = [json.loads(line) for line in gzip.decompress(packed).decode().splitlines()]
+    rng = random.Random(5)
+    rng.shuffle(rows)
+    ours = (folder / "train.jsonl").read_text(encoding="utf-8").splitlines()
+    say(f"{len(ours)} iPhone examples and {min(most, len(rows))} of {len(rows)} real taps")
+    lines = ours + [json.dumps({"system": SYSTEM_NAMES} | r, ensure_ascii=False) for r in rows[:most]]
+    rng.shuffle(lines)
+    (folder / "train.jsonl").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def download(repo: str) -> Path:
@@ -163,6 +182,8 @@ def main() -> int:
     p.add_argument("--code", default="both", help="for check: the map and rules, on, off or both")
     p.add_argument("--notes", default="off", help="for check: notes on what each app is for, on, off or both")
     p.add_argument("--rounds", type=int, default=3)
+    p.add_argument("--real", type=int, default=0, help="how many taps from real recordings to add")
+    p.add_argument("--cards", type=int, default=1, help="GPUs per model")
     p.add_argument("--epochs", type=float, default=2)
     p.add_argument("--hours", type=float, default=3)
     p.add_argument("--lr", type=float, default=1e-4)
@@ -188,15 +209,18 @@ def main() -> int:
         return 0
 
     run([sys.executable, REPO / "train/make.py", "--out", WORK / "data", "--rounds", "1" if o.trial else o.rounds])
+    if o.real:
+        add_real(WORK / "data", o.real)
     jobs = []
     for i, m in enumerate(o.models):
         log = open(out / f"train-{m}.log", "w")
-        cmd = [sys.executable, "-u", REPO / "train/train.py", "--model", MODELS[m], "--data", WORK / "data", "--out", WORK / f"tuned-{m}",
-               "--batch", BATCH[m], "--group", 16 // BATCH[m], "--epochs", o.epochs, "--hours", o.hours, "--lr", o.lr]
+        start = ["-m", "torch.distributed.run", "--nproc_per_node", o.cards] if o.cards > 1 else ["-u"]
+        cmd = [sys.executable, *start, REPO / "train/train.py", "--model", MODELS[m], "--data", WORK / "data", "--out", WORK / f"tuned-{m}",
+               "--batch", BATCH[m], "--group", 16 // BATCH[m] // o.cards, "--epochs", o.epochs, "--hours", o.hours, "--lr", o.lr]
         if o.trial:
             cmd = cmd[:-8] + ["--batch", 2, "--group", 1, "--steps", 6]
         say(f"Training {m}")
-        jobs.append((m, subprocess.Popen([str(c) for c in cmd], stdout=log, stderr=subprocess.STDOUT, env=os.environ | {"CUDA_VISIBLE_DEVICES": str(i), "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True", "TOKENIZERS_PARALLELISM": "false"})))
+        jobs.append((m, subprocess.Popen([str(c) for c in cmd], stdout=log, stderr=subprocess.STDOUT, env=os.environ | {"CUDA_VISIBLE_DEVICES": ",".join(str(i * o.cards + c) for c in range(o.cards)), "PYTHONUNBUFFERED": "1", "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True", "TOKENIZERS_PARALLELISM": "false"})))
     shown = {m: 0 for m, _ in jobs}
     while True:
         busy = [m for m, j in jobs if j.poll() is None]
@@ -218,6 +242,8 @@ def main() -> int:
             continue
         gguf = shrink(WORK / f"tuned-{m}", out / f"picker-{m}.gguf")
         shutil.copy(WORK / f"tuned-{m}" / "how.json", out / f"how-{m}.json")
+        if (WORK / f"tuned-{m}" / "adapter").exists():      # small, and lets a later job go on from here
+            shutil.copytree(WORK / f"tuned-{m}" / "adapter", out / f"adapter-{m}", dirs_exist_ok=True)
         shutil.rmtree(WORK / f"tuned-{m}")
         score(gguf, f"picker-{m}", out, PORT, ["--no-examples"], sets()[-1:] if o.trial else sets())
     if o.base:
