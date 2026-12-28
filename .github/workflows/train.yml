@@ -10,7 +10,7 @@ name: Training
 #   [android]       turn Google's AndroidControl recordings into practice and a test, kept on the branch `data`
 #   [android-trial] the same with a few recordings, only printed
 #   [peek]          how the jobs on Kaggle are doing
-#   [collect]       wait for the last training job and bring back its results, starting nothing
+#   [collect]       wait for the last training job and bring back its results, without starting anything
 on:
   workflow_dispatch:
   push:
