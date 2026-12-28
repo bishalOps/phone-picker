@@ -104,8 +104,15 @@ More than half of the 4B's misses are on the Home Screen: choosing an app from i
 - I wrote the notes and the requests, so 99% is on the kind side. Real people will ask odder things.
 - The notes (`picker/about.py`, about 430 apps) fix choosing the app. They aren't shown inside apps, so the difference there is noise: a tap or two between runs.
 - Apps the training never had do as well inside (30 of 35) as the ones it had (65 of 78).
-- The map hurts when it chooses the app: on `top` it stepped in 7 times and was wrong 7 times. It should leave the Home Screen to the model.
+- The map hurts when it chooses the app: on `top` it stepped in 7 times and was wrong 7 times. Over all sets it was wrong 12 times out of 31. Since then it leaves the Home Screen to the model.
 - Left to fix: taps inside apps. Too early DONE, tapping a label or heading instead of the control, and menus behind a "More" button.
+
+**Second training, started 27 December 2026.** One 4B on both T4s, one pass through 44,200 examples:
+
+- 26,600 taps by real people in 749 real apps, from Google's [AndroidControl](https://github.com/google-research/google-research/tree/master/android_control) (Apache 2.0). `train/android.py` turns its item lists into ours. Android's own Settings and system screens are left out, buttons get their iPhone names, no app gives more than 100 taps, and scrolls that weren't needed are dropped.
+- 17,600 iPhone examples from `world.txt`, now with real app names only and app notes on the Home Screens.
+- The test on real screens: 80 whole recordings (337 taps) in 46 apps that Google set aside. A person's way isn't always the only right one, so this score runs low. Compare models with it, don't read it as a success rate.
+- The rule for keeping the new model: better on the set-aside apps, and no worse on the iPhone sets (`real`, `top`).
 
 **What we do about it**
 
