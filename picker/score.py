@@ -99,7 +99,7 @@ def score(picker, folder: Path, on_step=lambda step: None, eyes: str = "names",
             options, notes = choices(elements), background(elements)
             right = [c for c in options if _matches(c, s["right"])]
             app = None if on_home(s["screen"]) else command["app"]
-            stops = stops_left(path, app, history)
+            stops = stops_left(path, app, history) if app else ()    # choosing the app is the model's job
             hint = path if stops else ()
             picked = follow(stops, options)
             by_code = picked is not None

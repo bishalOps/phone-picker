@@ -45,6 +45,10 @@ def _place(goal: str, options: list[Choice], app: str | None, routes: Routes) ->
     on_screen = [c.element.label for c in options if c.element is not None] if app is None else [app]
     mine = which_app(goal, on_screen, routes.apps)
     known = where(goal)
+    # No app on the Home Screen is named in the request. Guessing one from its words ("Get the footage
+    # off my action camera") was wrong 12 times out of 31, so the model reads the screen instead.
+    if mine is None and app is None:
+        return ()
     # "Stop News from sending notifications" names an app but belongs in Settings.
     if mine is None or (known and known[0] in (mine, "Settings")):
         return known
@@ -57,12 +61,13 @@ def run(goal: str, phone: Phone, picker, routes: Routes, confirm: Confirm, appro
     started_in = phone.look()[0]
     route = routes.get(goal, started_in)
     left = list(route or [])
-    path: tuple[str, ...] | None = None
+    path: tuple[str, ...] = ()
+    before = object()
     while len(out.steps) < MAX_STEPS:
         app, elements = phone.look()
         options = choices(elements)
-        if path is None or app is None:
-            path = _place(goal, options, app, routes)
+        if app != before:
+            path, before = _place(goal, options, app, routes), app
         stops = stops_left(path, app, history)
 
         picked, by = None, ""

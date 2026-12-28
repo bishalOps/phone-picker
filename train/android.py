@@ -16,10 +16,13 @@ import argparse
 import collections
 import gzip
 import json
+import pickle
 import re
+import resource
 import struct
 import sys
 import urllib.request
+import zlib
 from multiprocessing import Pool
 from pathlib import Path
 
@@ -400,6 +403,10 @@ def write_screen(items: list[Element]) -> str:
     return "".join(f'{e.kind} "{e.label}"' + (f' value="{e.value}"' if e.value else "") + f" @({max(0, e.x)},{max(0, e.y)}) {e.w}x{e.h}\n" for e in items)
 
 
+def steps_of(r: dict) -> list[dict]:
+    return pickle.loads(zlib.decompress(r["steps"]))    # our own bytes, packed a moment ago
+
+
 def shard(job: tuple) -> tuple[list, collections.Counter]:
     n, most = job
     count, out = collections.Counter(), []
@@ -413,9 +420,10 @@ def shard(job: tuple) -> tuple[list, collections.Counter]:
             except (KeyError, ValueError, IndexError) as e:
                 count[f"unreadable: {type(e).__name__}"] += 1
                 continue
-            if r:
+            if r:           # 15,000 recordings only fit in memory packed
+                r["count"], r["steps"] = len(r["steps"]), zlib.compress(pickle.dumps(r["steps"]), 1)
                 out.append(r)
-    print(f"shard {n}: {len(out)} recordings", flush=True)
+    print(f"shard {n}: {len(out)} recordings, {resource.getrusage(resource.RUSAGE_SELF).ru_maxrss // 1024} MB", flush=True)
     return out, count
 
 
@@ -435,7 +443,7 @@ def main() -> int:
     # Google set these apps aside: none of them is in the training recordings.
     aside = set(subs.get("app_unseen", [])) | set(subs.get("category_unseen", []))
     learn_ids = set(splits["train"])
-    with Pool(4) as pool:
+    with Pool(3, maxtasksperchild=1) as pool:       # a fresh start for each file gives its memory back
         parts = pool.map(shard, [(n, o.most) for n in o.shards], chunksize=1)
     count, everything = collections.Counter(), []
     for rs, c in parts:
@@ -450,7 +458,7 @@ def main() -> int:
     # The test: whole recordings from apps set aside, one per app first, in a fixed order.
     # "Read any article" has no one right answer, so it can't be a test.
     loose = re.compile(r"\b(any|anything|choice|random|some|suitable|favou?rite|few|best|nice|good|preferred|of your|as you|like to see)\b", re.I)
-    test = sorted((r for r in test if not loose.search(r["goal"]) and r["whole"] and 2 <= len(r["steps"]) <= 12 and len(r["goal"]) < 260), key=lambda r: (r["id"] * 2654435761) % 2**32)
+    test = sorted((r for r in test if not loose.search(r["goal"]) and r["whole"] and 2 <= r["count"] <= 12 and len(r["goal"]) < 260), key=lambda r: (r["id"] * 2654435761) % 2**32)
     once, twice, had, said = [], [], set(), set()
     for r in test:
         if r["goal"] in said:
@@ -464,7 +472,7 @@ def main() -> int:
     commands, icons = [], {}
     for k, r in enumerate(chosen):
         steps = []
-        for j, s in enumerate(r["steps"]):
+        for j, s in enumerate(steps_of(r)):
             name = f"a{k:03d}_{j:02d}"
             (folder / "screens" / f"{name}.txt").write_text(write_screen(s["items"]), encoding="utf-8")
             icons[name] = [e.label for e in s["items"] if e.kind == "Icon"]
@@ -474,7 +482,7 @@ def main() -> int:
     (folder / "icons.json").write_text(json.dumps(icons, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 
     # Every recording ends in DONE. Keep some of those: saying it too early is the mistake to unlearn.
-    rows = [x for r in learn for s in r["steps"] if (s["kind"] != "finished" or r["id"] % 5 < 2) and (x := to_example(r["goal"], s))]
+    rows = [x for r in learn for s in steps_of(r) if (s["kind"] != "finished" or r["id"] % 5 < 2) and (x := to_example(r["goal"], s))]
     with gzip.open(out / "android.jsonl.gz", "wt", encoding="utf-8") as f:
         for x in rows:
             f.write(json.dumps({k: v for k, v in x.items() if k != "system"}, ensure_ascii=False) + "\n")

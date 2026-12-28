@@ -3,24 +3,56 @@
     python3 train/train.py --model Qwen/Qwen3.5-2B --data train/data --out /tmp/tuned-2b
 
 LoRA: the model itself stays as it is and a small add-on learns. At the end the two are merged.
-Plain PyTorch, so it runs on a T4 (half precision) and, for a trial, on a CPU.
+Plain PyTorch, so it runs on a T4 (half precision) and, for a trial, on a CPU. With two cards, start
+it with torchrun: each card takes half of every step and they share what they learned.
 """
 from __future__ import annotations
 
 import argparse
 import json
 import math
+import os
 import random
 import time
+from datetime import timedelta
 from pathlib import Path
 
 import torch
+import torch.distributed as dist
 from peft import LoraConfig, get_peft_model
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
 
+RANK, WORLD = int(os.environ.get("RANK", 0)), int(os.environ.get("WORLD_SIZE", 1))
+
+
 def say(*words) -> None:
-    print(time.strftime("%H:%M:%S"), *words, flush=True)
+    if RANK == 0:
+        print(time.strftime("%H:%M:%S"), *words, flush=True)
+
+
+def together(values: list[float], device: str) -> list[float]:
+    """The sum over all cards."""
+    if WORLD == 1:
+        return values
+    x = torch.tensor(values, dtype=torch.float64 if device == "cpu" else torch.float32, device=device)
+    dist.all_reduce(x)
+    return x.tolist()
+
+
+def share_gradients(learn: list) -> None:
+    if WORLD == 1:
+        return
+    for x in learn:
+        if x.grad is None:
+            x.grad = torch.zeros_like(x)
+    flat = torch.cat([x.grad.flatten() for x in learn])
+    dist.all_reduce(flat)
+    flat /= WORLD
+    at = 0
+    for x in learn:
+        x.grad.copy_(flat[at:at + x.numel()].view_as(x))
+        at += x.numel()
 
 
 def load(file: Path) -> list[dict]:
@@ -83,7 +115,7 @@ def learn_from(model, items: list, group: float, pad: int, device: str, scaler) 
 def right_share(model, items: list, size: int, pad: int, device: str) -> float:
     """How often every word of the answer is the model's own first choice."""
     model.eval()
-    good = 0
+    good, total, items = 0, len(items), items[RANK::WORLD]
     for a in range(0, len(items), size):
         batch = collate(items[a:a + size], pad, device)
         labels = batch["labels"]
@@ -93,7 +125,7 @@ def right_share(model, items: list, size: int, pad: int, device: str) -> float:
         want = labels[:, -keep + 1:]
         good += int(((logits[:, :-1].argmax(-1) == want) | (want == -100)).all(1).sum())
     model.train()
-    return good / len(items)
+    return together([good], device)[0] / total
 
 
 def main() -> None:
@@ -115,6 +147,10 @@ def main() -> None:
     torch.manual_seed(o.seed)
     rng = random.Random(o.seed)
     device = "cuda" if torch.cuda.is_available() else "cpu"
+    if WORLD > 1:
+        if device == "cuda":
+            torch.cuda.set_device(int(os.environ["LOCAL_RANK"]))
+        dist.init_process_group("nccl" if device == "cuda" else "gloo", timeout=timedelta(hours=1))
     # A T4 only does 16-bit floats the old way. The model runs in those, while the add-on learns in 32.
     base = torch.float32 if device == "cpu" else torch.bfloat16 if torch.cuda.is_bf16_supported(including_emulation=False) else torch.float16
     if o.half:
@@ -145,7 +181,7 @@ def main() -> None:
     optim = torch.optim.AdamW(learn, lr=o.lr, weight_decay=0.01)
     scaler = torch.amp.GradScaler(device, enabled=base == torch.float16, init_scale=1024)
     size, group = o.batch, o.group
-    per_epoch = math.ceil(len(train) / size / group)
+    per_epoch = math.ceil(len(train) / size / group / WORLD)
     planned = o.steps or int(per_epoch * o.epochs)
     say(f"Before: {right_share(model, held, size, pad, device):.0%} right on apps kept out of training")
 
@@ -158,6 +194,7 @@ def main() -> None:
         for _ in range(group):
             if not queue:
                 queue = batches(train, size, rng)
+                queue = queue[RANK:len(queue) - len(queue) % WORLD:WORLD]
             loss = learn_from(model, queue.pop(), group, pad, device, scaler)
             if loss is None:
                 bad += 1
@@ -165,6 +202,7 @@ def main() -> None:
                     raise SystemExit("The numbers blew up more than 20 times. Stopping.")
                 continue
             recent.append(loss)
+        share_gradients(learn)
         scaler.unscale_(optim)
         torch.nn.utils.clip_grad_norm_(learn, 1.0)
         scaler.step(optim)
@@ -173,7 +211,8 @@ def main() -> None:
         step += 1
         took = time.time() - start
         if step == 30 and not o.steps:
-            fits = int(o.hours * 3600 / (took / step))
+            pace = together([took / step], device)[0] / WORLD
+            fits = int(o.hours * 3600 / pace)
             total = max(40, min(planned, fits))
             say(f"{took / step:.1f} s a step, so {total} steps ({total / per_epoch:.1f} times through) in about {total * took / step / 60:.0f} min")
         if step % 25 == 0 or step == total:
@@ -184,12 +223,17 @@ def main() -> None:
     after = right_share(model, held, size, pad, device)
     say(f"After: {after:.0%} right on apps kept out of training")
 
+    if RANK:
+        dist.barrier()
+        return
     model = model.merge_and_unload()
     out = Path(o.out)
     model.save_pretrained(out, safe_serialization=True)
     tok.save_pretrained(out)
     (out / "how.json").write_text(json.dumps({"model": o.model, "examples": len(train), "steps": total, "minutes": round((time.time() - start) / 60), "held_right": after}))
     say(f"Saved to {out}")
+    if WORLD > 1:
+        dist.barrier()
 
 
 if __name__ == "__main__":
