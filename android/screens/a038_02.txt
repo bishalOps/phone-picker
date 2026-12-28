@@ -1,0 +1,14 @@
+Icon "Back" @(27,87) 54x45
+Icon "Favorite" @(291,87) 42x45
+Icon "Share" @(334,87) 42x45
+Icon "More options" @(378,87) 46x45
+Button "Artwork by Hyun Double tap to view details." @(201,284) 355x347
+Button "Hyun, Yesterday" @(201,513) 402x71
+StaticText "(*0ᴗ0)ꕤ*.ﾟ" @(72,596) 98x28
+StaticText "922" @(55,624) 23x18
+StaticText "6" @(106,624) 7x18
+Button "Coloring" @(70,665) 94x34
+Button "Coloring page" @(201,759) 402x67
+Button "Comments" @(67,822) 134x57
+Button "Favorites" @(201,822) 134x57
+Button "Reposts" @(335,822) 134x57

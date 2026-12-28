@@ -1,0 +1,10 @@
+StaticText "Account" @(105,316) 70x22
+StaticText "dbwscratch.test.id9@gmail.com" @(126,375) 221x17
+Button "Subscribe" @(201,425) 402x51
+StaticText "SAVED FOR LATER" @(70,481) 109x13
+Button "Start saving stories. Tap the Saved for Later icon on a story to see it appear here., Saved for Late" @(201,524) 402x56
+Button "Account Settings" @(201,598) 402x51
+Button "Privacy Settings" @(201,649) 402x51
+Button "Log Out" @(201,701) 402x51
+Button "Theme" @(201,766) 402x51
+Button "Notifications" @(201,825) 402x51

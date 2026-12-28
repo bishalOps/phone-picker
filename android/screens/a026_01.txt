@@ -1,0 +1,18 @@
+NavigationBar "BARQUISIMETO" @(201,52) 276x57
+Button "Start Workout" @(201,109) 362x53
+StaticText "Rest 45 seconds" @(201,139) 362x23
+Button "Calf Raises, 12 reps" @(201,193) 402x66
+StaticText "Rest 45 seconds" @(201,247) 362x23
+StaticText "Cool-Down" @(169,321) 300x24
+Switch "Cool-Down" value="1" @(358,321) 46x45
+StaticText "2 rounds of the following" @(201,375) 362x24
+Button "Lying Hamstring Stretch, 30 sec (15 sec per leg)" @(201,430) 402x66
+Button "Lying Glute Stretch, 30 sec (15 sec per leg)" @(201,496) 402x66
+Button "Standing Quadriceps Stretch, 30 sec (15 sec per leg)" @(201,563) 402x66
+Button "Split Squat Stretch, 30 sec (15 sec per leg)" @(201,630) 402x66
+Button "Mark as Complete" @(123,734) 138x43
+Button "Send Feedback" @(278,734) 138x43
+Button "Library" @(152,815) 98x62
+Button "Challenges" @(250,815) 98x62
+Button "Profile" @(348,815) 98x62
+StaticText "Plan" @(53,833) 25x17

@@ -1,0 +1,27 @@
+Icon "Menu" @(27,76) 54x53
+Button "Menu" @(136,72) 273x45
+Button "Home" @(136,118) 273x46
+StaticText "Friday Afternoon Headlines" @(201,136) 402x57
+Button "World. This item has an expandable sublist. Sublist is collapsed" @(136,165) 273x46
+Button "Business. This item has an expandable sublist. Sublist is collapsed" @(136,211) 273x46
+Button "Markets. This item has an expandable sublist. Sublist is collapsed" @(136,258) 273x46
+Button "Sustainability. This item has an expandable sublist. Sublist is collapsed" @(136,304) 273x46
+Button "Legal. This item has an expandable sublist. Sublist is collapsed" @(136,351) 273x46
+Button "Maui fires: Hawaii death toll hits 55, recovery to take years, Picture, Maui's wildfires have killed" @(201,355) 402x380
+Button "Breakingviews" @(136,398) 273x46
+Button "Technology. This item has an expandable sublist. Sublist is collapsed" @(136,444) 273x46
+Button "Sports. This item has an expandable sublist. Sublist is collapsed" @(136,491) 273x46
+Button "Science" @(136,538) 273x46
+Button "•, Hawaii wildfires: How did the Maui blazes start and what we know about the damage to Lahaina" @(201,574) 362x31
+Button "Lifestyle" @(136,584) 273x46
+StaticText "an hour ago" @(160,623) 281x14
+Icon "Share" @(324,623) 47x46
+Icon "Save" @(371,623) 47x46
+Button "Saved" @(136,631) 273x46
+Button "Investigations" @(136,686) 273x64
+Button "Graphics" @(136,741) 273x45
+Button "Biden calls China a 'ticking time bomb' over economic troubles, Picture, U.S. President Joe Biden on" @(201,739) 362x116
+Button "Video" @(150,824) 100x53
+Button "Markets" @(251,824) 100x53
+Button "Profile" @(351,824) 100x53
+StaticText "News" @(50,837) 27x13

@@ -1,0 +1,12 @@
+Icon "Menu" @(27,76) 54x53
+StaticText "Friday Afternoon Headlines" @(201,136) 402x57
+Button "Maui fires: Hawaii death toll hits 55, recovery to take years, Picture, Maui's wildfires have killed" @(201,355) 402x380
+Button "•, Hawaii wildfires: How did the Maui blazes start and what we know about the damage to Lahaina" @(201,574) 362x31
+StaticText "an hour ago" @(160,623) 281x14
+Icon "Share" @(324,623) 47x46
+Icon "Save" @(371,623) 47x46
+Button "Biden calls China a 'ticking time bomb' over economic troubles, Picture, U.S. President Joe Biden on" @(201,739) 362x116
+Button "Video" @(150,824) 100x53
+Button "Markets" @(251,824) 100x53
+Button "Profile" @(351,824) 100x53
+StaticText "News" @(50,837) 27x13

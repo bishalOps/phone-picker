@@ -1,0 +1,11 @@
+Button "For you View All" @(201,365) 402x375
+Button "Alli van Gruen If I Were A Tidal Pool" @(125,390) 226x278
+Button "Kay Gasei Drum i : House of the Spirit" @(320,390) 163x278
+Button "All Artworks View All" @(201,675) 402x243
+Button "Joseph Romantini Lift US$1,850.00" @(97,711) 171x171
+Button "Marcus Troy Pieces of a man 005" @(262,711) 156x171
+Icon "Ron Jamieson Malika & Pico" @(371,711) 61x171
+Icon "Home Tab 1 of 4" value="Selected" @(50,824) 100x47
+Icon "Explore Tab 2 of 4" @(150,824) 100x47
+Icon "Feed Tab 3 of 4" @(251,824) 100x47
+Icon "Tab 4 of 4" @(351,824) 100x47

@@ -1,0 +1,18 @@
+StaticText "Israel-Hamas war" @(151,159) 235x21
+Button "Following" value="Selected" @(336,159) 102x28
+StaticText "Showing 16 of 474" @(159,216) 289x12
+Button "Sort & Filter" @(345,216) 83x30
+Button "Asia, 4 hours ago" @(201,287) 402x92
+Button "Six Thai hostages set to return after release by Hamas" @(255,289) 243x31
+Button "World, 10 hours ago" @(201,380) 402x92
+Button "Israel says ground forces operating across Gaza Strip" @(255,382) 243x31
+Button "World, 14 hours ago" @(201,472) 402x92
+Button "Israel, Hezbollah trade fire across Israel-Lebanon border for third day" @(255,474) 243x31
+Button "World, 16 hours ago" @(201,565) 402x92
+Button "ICC prosecutor urges Israel and Hamas to respect international law" @(255,567) 243x31
+Button "World, 19 hours ago" @(201,666) 402x109
+Button "Israeli medical experts declare some Gaza hostages dead in absentia" @(255,668) 243x48
+StaticText "Trending Topics" @(77,744) 126x17
+Button "Israel-Hamas war" @(87,784) 146x45
+Button "Billion-dollar money laundering case" @(149,829) 270x44
+Button "China" @(326,829) 67x44

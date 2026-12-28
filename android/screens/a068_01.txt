@@ -1,0 +1,21 @@
+Icon "Back" @(37,79) 43x42
+Icon "More options" @(362,79) 47x42
+Button "Pin from honestlywtf.com, Title: Art Colorful Feather Print Tapestry Wall Handing Decorative Tapestr" @(201,324) 402x562
+Icon "Button: Flashlight search" @(362,567) 78x76
+Icon "Avatar: Richard Rosa | Freelance Artist" @(35,640) 40x39
+StaticText "Richard Rosa | Freelance Artist" @(169,631) 219x17
+Button "Follow" @(351,641) 69x42
+StaticText "2.8k Followers" @(114,649) 109x17
+Button "Art Colorful Feather Print Tapestry Wall Handing Decorative Tapestry Bedspread | eBay" @(201,713) 370x71
+StaticText "Challenging society’s unrealistic expectations of a female’s body image, French artist Inés Longevia" @(201,775) 370x37
+Button "...more" @(40,804) 49x20
+Button "Comments" @(27,812) 43x42
+Button "Read it" @(160,812) 87x57
+Button "Comments, Share via" @(201,812) 402x76
+Button "Save" @(248,812) 72x57
+Button "Share via" @(374,812) 43x42
+Button "Comments, Share via" @(201,833) 402x35
+Button "Comments" @(27,841) 43x18
+Button "Read it" @(160,837) 87x26
+Button "Save" @(248,837) 72x26
+Button "Share via" @(374,841) 43x18

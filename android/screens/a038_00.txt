@@ -1,0 +1,24 @@
+Button "PENUP" @(58,95) 71x28
+Icon "Search" @(334,95) 42x61
+Icon "More options , New content available" @(378,95) 46x61
+Icon "Drawing" @(59,180) 68x108
+Icon "Photo drawing" @(154,180) 68x108
+Icon "Post images" @(247,180) 68x108
+Icon "Drafts" @(342,180) 68x108
+StaticText "Drawing" @(59,213) 58x28
+StaticText "Photo drawing" @(154,213) 58x28
+StaticText "Post images" @(247,213) 58x28
+StaticText "Drafts" @(342,213) 58x28
+Button "Latest coloring pages" @(201,261) 402x53
+Button "eggs, Coloring page Double tap to view details." @(93,357) 140x137
+Button "cats, Coloring page Double tap to view details." @(246,357) 140x137
+Icon "cupcake, Coloring page Double tap to view details." @(365,357) 73x137
+Button "Latest live drawings" @(201,481) 402x53
+Button "icecream, Live drawing Double tap to view details., 00:26" @(93,611) 140x206
+Button "cherryblossom, Live drawing Double tap to view details., 00:30" @(246,611) 140x206
+Button "man, Live drawing Double tap to view details." @(365,611) 73x206
+Button "Popular today" @(201,768) 402x49
+Button "Coloring" @(151,822) 97x57
+Button "Live drawing" @(249,822) 98x57
+Button "Challenges" @(348,822) 98x57
+StaticText "Home" @(53,834) 32x15

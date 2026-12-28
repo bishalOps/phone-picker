@@ -1,0 +1,30 @@
+Icon "Open Menu" @(23,77) 46x45
+Button "Support us now" @(163,77) 109x45
+Icon "Change text size" @(245,77) 46x45
+Icon "Share" @(292,77) 46x45
+Icon "Save for later" @(339,77) 46x45
+Icon "More options" @(382,76) 39x45
+Button "Today in Focus" @(66,121) 112x21
+StaticText "The Qur’an burnings in Sweden: who is fanning the flames?" @(201,216) 403x165
+TextField "00:00" @(150,317) 171x22
+TextField "23:33" @(306,317) 170x22
+Button "Play" @(32,330) 23x22
+Button "50" @(74,340) 17x15
+StaticText "Presented by" @(59,388) 97x20
+Button "Michael Safi" @(151,388) 90x20
+StaticText "with" @(216,388) 40x20
+Button "Miranda Bryant" @(293,388) 117x20
+StaticText "; produced by" @(183,398) 346x40
+Button "Eli Block" @(135,409) 66x20
+Button "Courtney Yusuf" @(234,409) 117x20
+StaticText "and" @(310,409) 36x20
+Button "Rudi Zygadlo" @(186,419) 352x41
+StaticText "; executive producer" @(144,430) 149x20
+Button "Phil Maynard" @(266,430) 99x20
+StaticText "Published:" @(40,449) 60x19
+StaticText "07:30 Thu August 10, 2023" @(87,449) 153x15
+StaticText "Audio" @(201,450) 403x802
+StaticText "The act of burning a holy book in Sweden is not of itself illegal. But a spate of burnings has resul" @(183,547) 346x115
+StaticText "If you want to publicly burn a holy book in Sweden, first you must apply for a permit. On payment of" @(201,676) 381x115
+StaticText "As Miranda Bryant in Stockholm tells Michael Safi, Sweden’s extremely liberal freedom of expression" @(201,798) 381x106
+Icon "The Qur’an burnings in Sweden: who is fanning the flames?" @(366,816) 54x53

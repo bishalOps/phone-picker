@@ -1,0 +1,12 @@
+NavigationBar "Search" @(201,85) 370x30
+Button "Find your thing" @(201,131) 370x45
+Button "Binge-worthy Netflix fan art" @(193,255) 355x172
+Button "Men's" @(201,410) 402x91
+Button "Women's" @(201,502) 402x91
+Button "Stickers" @(201,593) 402x91
+Button "Device Cases" @(201,685) 402x91
+Button "Wall Art" @(201,764) 402x65
+Icon "Explore" @(40,824) 80x53
+Icon "Favorites" @(201,824) 80x53
+Icon "Cart" @(281,824) 80x53
+Icon "Me" @(361,824) 80x53

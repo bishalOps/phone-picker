@@ -1,0 +1,22 @@
+Icon "Settings" @(331,76) 46x45
+Icon "Profile" @(378,76) 46x45
+Button "Wellness" @(201,149) 402x45
+Button "Fashion" @(201,196) 402x45
+Button "Business" @(201,243) 402x45
+Button "Travel" @(201,290) 402x45
+Button "Environment" @(201,337) 402x45
+Button "Science" @(201,384) 402x45
+Button "Media" @(201,431) 402x45
+Button "Obituaries" @(201,478) 402x45
+Button "Video" @(201,525) 402x45
+Button "Podcasts" @(201,572) 402x45
+Button "Podcasts" @(201,619) 402x45
+Button "Today in Focus" @(201,666) 402x45
+Button "Long Reads" @(201,713) 402x45
+Button "Football" @(201,760) 402x45
+Button "Politics Weekly America" @(201,790) 402x13
+Button "Home" @(40,824) 80x53
+Button "Live" @(120,824) 80x53
+Button "Discover" @(201,824) 80x53
+Button "Saved" @(281,824) 80x53
+StaticText "Menu" @(361,835) 31x17

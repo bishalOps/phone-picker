@@ -1,0 +1,13 @@
+Icon "Back" @(29,78) 43x42
+Button "Options" @(372,78) 43x42
+StaticText "DIY Crafts" @(99,774) 78x17
+Icon "Avatar: DIY Crafts" @(35,783) 40x39
+Button "Educational element" @(347,785) 109x114
+Button "Follow" @(351,785) 69x42
+StaticText "6.3k Followers" @(114,792) 109x17
+Button "Comments" @(29,812) 43x42
+Button "Visit" @(160,812) 70x57
+Button "Comments, Share via" @(201,812) 402x76
+Button "Save" @(240,812) 72x57
+Button "Share via" @(372,812) 43x42
+Button "Easy Rose Drawing: Step-by-Step Tutorial for Beginners" @(201,836) 370x29

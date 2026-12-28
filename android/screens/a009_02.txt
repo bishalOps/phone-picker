@@ -1,0 +1,37 @@
+Icon "Back" @(31,68) 62x38
+Button "Hindustan Times News" @(117,111) 166x22
+Icon "Get App" @(328,111) 82x28
+Icon "search" @(383,111) 30x24
+Button "Home" @(27,150) 38x16
+Button "Latest News" @(107,150) 77x16
+Button "Cricket" @(190,150) 45x16
+Button "Education" @(266,150) 62x16
+Button "India" @(336,150) 31x16
+Button "World" @(392,150) 37x16
+Button "Live Score" @(40,183) 80x28
+Button "Asia Cup 2023 Schedule" @(169,183) 165x28
+Button "Wimbledon 2023" @(318,183) 120x28
+Button "G20" @(405,183) 42x28
+Button "Home" @(27,219) 38x17
+StaticText "/" @(58,219) 7x17
+Button "Cities" @(89,219) 34x17
+StaticText "/" @(120,219) 6x17
+Button "Mumbai News" @(177,219) 88x17
+StaticText "/" @(233,219) 6x17
+StaticText "Thane: Crane girder launcher crashes on Samruddhi Expressway, 18 workers killed" @(316,219) 146x17
+StaticText "Thane: Crane girder launcher crashes on Samruddhi Expressway, 18 workers killed" @(201,261) 384x47
+StaticText "ByAnamika Gharat" @(66,308) 116x21
+StaticText "Aug 01, 2023 09:50 AM IST" @(91,351) 166x18
+Button "whatsapp" @(268,351) 24x24
+StaticText "According to Thane Disaster Response Force officials, the mishap took place when nine engineers and" @(201,422) 384x87
+StaticText "Thane: Crane girder launcher crashes on Samruddhi Expressway, 18 workers killed | Mumbai news - Hind" @(201,448) 403x721
+StaticText "Story continues below advertisement" @(201,473) 403x16
+Button "OPEN APP" @(356,575) 94x35
+StaticText "Advertisement" @(201,616) 329x269
+StaticText "Story saved in Following" @(201,766) 355x46
+StaticText "At least 18 labourers were killed after a crane girder launcher crashed on them on the Samruddhi Exp" @(201,778) 384x61
+Button "Full Coverage" @(88,828) 137x38
+Button "Full Coverage" @(201,824) 402x53
+Icon "Share" @(278,828) 46x45
+Icon "Remove from saved stories" @(325,828) 46x45
+Icon "More options" @(372,828) 46x45

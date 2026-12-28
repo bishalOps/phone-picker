@@ -1,0 +1,16 @@
+Button "Currency" @(72,186) 128x151
+Button "Length" @(201,186) 128x151
+Button "Area" @(329,186) 128x151
+Button "Weight / Mass" @(72,337) 128x151
+Button "Volume" @(201,337) 128x151
+Button "Temperature" @(329,337) 128x151
+Button "Time" @(72,489) 128x151
+Button "Speed" @(201,489) 128x151
+Button "Data Storage" @(329,489) 128x151
+Button "Angle" @(72,640) 128x151
+Button "Pressure" @(201,640) 128x151
+Button "Force" @(329,640) 128x151
+Button "Work" @(72,760) 128x86
+Button "Power" @(201,760) 128x86
+Button "Flow" @(329,760) 128x86
+Button "li1w26vf_qvhltv1_mnis01zlfbheekzq" @(201,827) 312x48

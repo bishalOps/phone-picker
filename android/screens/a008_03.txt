@@ -1,0 +1,6 @@
+Icon "Back" @(27,76) 54x53
+NavigationBar "Food" @(93,76) 45x25
+Button "Following" value="Selected" @(327,76) 117x38
+Button "Kali Muscle Drops to 188 Lbs After Eating Watermelon-Only Diet for 9 Days: “Solid Eating”, Bodybuild" @(201,302) 402x399
+Button "Share" @(56,477) 74x34
+Button "Wendy’s Baconator: Trust Us, It Looks Nothing Like The Ads, We purchased a Baconator from our local" @(201,676) 402x348

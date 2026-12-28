@@ -1,0 +1,21 @@
+Icon "Search" @(31,80) 46x61
+NavigationBar "News" @(235,79) 47x22
+Icon "Signed in as Cerebra Research dbwscratch.test.id9@gmail.com Account and settings." @(374,80) 54x45
+StaticText "Your briefing" @(113,129) 186x38
+Button "Currently fog in Delhi, temperature is 88 degrees fahrenheit" @(328,140) 107x47
+StaticText "Tuesday, 8 August" @(76,159) 112x19
+StaticText "Top stories" @(79,217) 119x33
+Icon "More top stories" @(373,217) 56x45
+Button "India Today, What Amit Shah said during Rajya Sabha debate on Delhi Services Bill, 4h" @(201,419) 402x331
+Icon "View Full Coverage for What Amit Shah said during Rajya Sabha debate on Delhi Services Bill" @(343,562) 35x34
+Icon "More options" @(384,562) 34x34
+Button "Hindustan Times, Rahul Gandhi to begin no-confidence motion debate against Modi govt today, 3h" @(201,659) 402x148
+Icon "View Full Coverage for Rahul Gandhi to begin no-confidence motion debate against Modi govt today" @(343,710) 35x34
+Icon "More options" @(384,710) 34x34
+StaticText "Local news" @(80,779) 120x33
+Icon "More local news" @(373,779) 56x45
+Button "For you" value="Selected" @(50,820) 100x61
+Button "Headlines" @(150,820) 100x61
+Button "Following" @(251,820) 100x61
+Button "Newsstand" @(351,820) 100x61
+Button "Bar & Bench - Indian Legal News" @(201,845) 402x57

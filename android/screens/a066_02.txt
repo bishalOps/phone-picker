@@ -1,0 +1,12 @@
+Icon "Open Menu" @(31,83) 46x45
+TextField "Paramedic news" @(223,83) 324x56
+Icon "Clear search" @(362,84) 46x45
+StaticText "Articles (30 results)" @(78,141) 141x22
+Button "Most relevant" @(329,141) 85x47
+Button "" @(387,141) 13x47
+Button "11w, Best UK universities for paramedic science – league table" @(201,195) 402x57
+Button "9w, Paramedic completes New Zealand rescue mission despite his helicopter crashing" @(201,253) 402x57
+Button "9w, Third of life-or-death 999 ambulance calls in England not attended by paramedic" @(201,311) 402x57
+Button "4d, No improved pay offer for NSW paramedics as industrial action looms" @(201,369) 402x57
+Button "27w, Black Flies review – Sean Penn paramedic drama tries to grapple the horror" @(201,428) 402x57
+Button "View all articles" @(201,481) 402x47

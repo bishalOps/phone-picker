@@ -1,0 +1,14 @@
+NavigationBar "Search" @(58,79) 86x41
+TextField "Text field" @(201,139) 378x45
+Button "Romanticism" @(103,270) 182x167
+Button "Art Nouveau" @(297,270) 182x167
+Button "Baroque" @(103,449) 182x167
+Button "Renaissance" @(297,449) 182x167
+Button "Ukiyo-e" @(103,628) 182x167
+Button "Academic art" @(297,628) 182x167
+Button "lnod5rzp_nshlou9_eapz58icrhyt1yna" @(201,773) 312x48
+Button "DailyArt" @(40,824) 80x53
+Button "Discover" @(120,824) 80x53
+Button "Favourites" @(281,824) 80x53
+Button "Settings" @(361,824) 80x53
+StaticText "Search" @(201,835) 32x11

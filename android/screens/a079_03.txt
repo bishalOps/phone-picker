@@ -1,0 +1,20 @@
+Button "Sergels Torg public square in Stockholm. Russia has targeted Sweden with a concerted online campaign" @(171,63) 312x28
+Button "The alliance bargaining on behalf of the studios asked for formal negotiations to restart." @(372,63) 58x28
+Button "MORE IN BUSINESS" @(84,117) 153x45
+Button "Saved for Later" @(201,174) 402x48
+Button "Recently Viewed" @(201,223) 402x48
+Button "Politics" @(201,272) 402x48
+Button "New York" @(201,321) 402x48
+Button "Sports" @(201,371) 402x48
+Button "The Upshot" @(201,420) 402x48
+Button "Education" @(201,469) 402x48
+Button "Technology" @(201,518) 402x48
+Button "DealBook" @(201,567) 402x48
+Button "Science" @(201,616) 402x48
+Button "Climate and Environment" @(201,666) 402x48
+Button "Health" @(201,715) 402x48
+Button "Well: Nutrition & Fitness" @(201,764) 402x48
+Button "Today" @(50,824) 100x53
+Button "For You" @(150,824) 100x53
+Button "Play, NEW" @(251,824) 100x53
+StaticText "Sections" @(351,834) 48x15

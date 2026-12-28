@@ -1,0 +1,6 @@
+Icon "Back" @(31,68) 62x38
+Button "Full Coverage" @(88,828) 137x38
+Button "Full Coverage" @(201,824) 402x53
+Icon "Share" @(278,828) 46x45
+Icon "Save for later" @(325,828) 46x45
+Icon "More options" @(372,828) 46x45

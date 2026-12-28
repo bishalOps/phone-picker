@@ -1,0 +1,32 @@
+NavigationBar "Moon" @(40,73) 50x25
+Icon "Change Time" @(292,73) 47x45
+Icon "Change Location" @(339,73) 47x45
+Icon "More options" @(382,73) 39x45
+Button "THU, Jul 20" @(200,126) 87x51
+Button "FRI, Jul 21" @(288,126) 87x51
+Button "SAT, Jul 22" @(367,126) 69x51
+StaticText "Waxing Crescent (5%)" @(200,179) 213x24
+StaticText "High cloud coverage for most of the night. Unlikely to see the sky as clearly." @(201,213) 402x36
+StaticText "7:36 am" @(76,461) 49x18
+StaticText "9:16 pm" @(159,461) 50x18
+StaticText "5:37 am" @(242,461) 49x18
+StaticText "7:19 pm" @(325,461) 50x18
+StaticText "More Information" @(201,505) 402x22
+StaticText "Distance" @(107,535) 56x19
+StaticText "4,05,895 km" @(283,535) 78x19
+StaticText "Moon Age" @(112,556) 66x19
+StaticText "2.1 days" @(296,556) 53x19
+StaticText "Altitude" @(103,577) 49x19
+StaticText "4.69°" @(306,577) 33x19
+StaticText "Azimuth" @(105,598) 53x19
+StaticText "71.76° E" @(296,598) 53x19
+StaticText "Moon Zodiac" @(121,619) 84x19
+StaticText "Leo" @(311,619) 23x19
+StaticText "Next Cycle" @(201,663) 402x22
+StaticText "100%" @(37,692) 29x36
+StaticText "50%" @(34,728) 22x36
+StaticText "0%" @(31,765) 15x36
+StaticText "First Q. Jul 26 3:39 am" @(106,797) 77x12
+StaticText "Full Aug 2 12:00 am" @(184,797) 77x12
+StaticText "Last Q. Aug 8 3:59 pm" @(261,797) 77x12
+StaticText "New Aug 16 3:11 pm" @(339,797) 77x12

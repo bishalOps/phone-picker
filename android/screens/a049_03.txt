@@ -1,0 +1,12 @@
+NavigationBar "From Unit" @(201,84) 362x45
+Button "Volume" @(41,130) 44x45
+Button "Time" @(99,130) 70x45
+StaticText "TEMPERATURE" @(201,129) 109x18
+Button "Force" @(304,130) 72x45
+Button "Energy" @(361,130) 42x45
+SearchField "Search" @(201,203) 321x45
+Button "Kelvin (K)" @(201,267) 325x51
+Button "Celsius (°C)" @(201,319) 325x51
+Button "Fahrenheit (°F)" @(201,371) 325x51
+Button "Rankine (°R)" @(201,422) 325x51
+Button "CANCEL" @(337,808) 90x45

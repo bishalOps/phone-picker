@@ -1,0 +1,7 @@
+StaticText "Expert Paper art & Professional Origami Designing steps" @(201,135) 382x48
+Button "Easy" @(123,233) 147x119
+Button "Medium" @(278,233) 147x119
+Button "Expert" @(123,360) 147x119
+Button "About us" @(278,360) 147x119
+Button "Share app" @(123,487) 147x119
+Button "Gifts and Offers" @(278,487) 147x119

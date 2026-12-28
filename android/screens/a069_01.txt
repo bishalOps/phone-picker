@@ -1,0 +1,11 @@
+SearchField "Search for ideas, mandala art" @(166,80) 283x20
+Icon "Clear" @(323,80) 15x15
+Button "Cancel" @(373,80) 42x18
+Button "Search mandala art" @(201,137) 402x53
+Button "Search mandala art lesson" @(201,191) 402x53
+Button "Search mandala art simple" @(201,244) 402x53
+Button "Search mandala art with quotes" @(201,298) 402x53
+Button "Search mandala art of durga maa" @(201,351) 402x53
+Button "Search mandala art therapy" @(201,405) 402x53
+Button "User profile for Karishma Srivastava | Mandala Artist, Karishma_Srivastava" @(201,459) 402x53
+Button "Search mandala art simple easy for beginners" @(201,512) 402x53

@@ -1,0 +1,15 @@
+Button "TV Channels" @(347,75) 101x51
+Button "Top News" @(46,124) 93x45
+StaticText "World" @(126,124) 38x18
+Button "U.S. Politics" @(213,124) 105x45
+Button "Business" @(309,124) 87x45
+Button "Health" @(377,124) 48x45
+StaticText "World" @(74,205) 86x40
+Button "At least 14 wounded in stabbing rampage and car ramming near Seoul, Gawon Bae, Duarte Mendonca, 2h a" @(201,411) 339x326
+Button "More actions" @(359,555) 23x22
+Button "Mexico’s president attacks ‘inhumane’ floating barriers deployed by Texas, Tara John, Florencia Truc" @(201,667) 370x122
+Button "More actions" @(374,717) 23x22
+Button "Tensions high on NATO’s border with Belarus after Wagner troops move closer" @(201,778) 370x37
+Button "Search" @(201,824) 134x53
+Button "Settings" @(335,824) 134x53
+StaticText "Home" @(66,836) 36x18

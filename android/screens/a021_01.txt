@@ -1,0 +1,16 @@
+NavigationBar "EXPLORE" @(201,75) 402x51
+Button "Search Flipboard" @(201,137) 382x53
+StaticText "FEATURED" @(50,196) 76x18
+Button "News" @(135,196) 70x45
+Button "Local" @(206,196) 72x45
+Button "Tech & Science" @(316,196) 147x45
+Icon "Sports" @(396,196) 11x45
+Button "United States (English)" @(77,425) 155x30
+Button "The Climate Exchange, By The Science Desk, Stories, By Atlas Obscura" @(201,524) 402x168
+Button "Fandemonium, Food, By Real Simple" @(201,693) 402x168
+Button "The Travel Exchange, 10 for Today" @(201,791) 402x27
+Button "home" @(40,828) 80x45
+Button "Following" @(120,828) 80x45
+Button "explore" @(201,828) 80x45
+Button "Notifications" @(281,828) 80x45
+Button "Profile" @(361,828) 80x45

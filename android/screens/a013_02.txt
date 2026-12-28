@@ -1,0 +1,12 @@
+Icon "Menu" @(27,76) 54x53
+NavigationBar "Science" @(102,76) 65x23
+Button "FOCUS" @(201,126) 402x38
+Button "Picture, Focus: The climate-friendly cows bred to belch less methane, A Canadian dairy farmer's calv" @(201,314) 362x336
+StaticText "5 hours ago" @(160,520) 281x14
+Icon "Share" @(324,520) 47x46
+Icon "Save" @(371,520) 47x46
+StaticText "ADVERTISEMENT" @(201,583) 343x14
+Button "Video" @(150,824) 100x53
+Button "Markets" @(251,824) 100x53
+Button "Profile" @(351,824) 100x53
+StaticText "News" @(50,837) 27x13

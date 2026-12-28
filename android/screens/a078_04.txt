@@ -1,0 +1,11 @@
+Icon "Back" @(30,77) 46x45
+Button "World" @(220,77) 334x32
+Button "Africa" @(56,147) 81x33
+Button "Add to home" @(321,148) 128x34
+Button "US voices fears for Niger’s ex-president, who is ‘running out of food’, Mohamed Bazoum has been held" @(201,370) 370x383
+Button "More than 40 feared dead after boat sinks in Mediterranean near Lampedusa, Four people rescued say v" @(201,687) 370x219
+Button "Home" @(40,824) 80x53
+Button "Live" @(120,824) 80x53
+Button "Discover" @(201,824) 80x53
+Button "Saved" @(281,824) 80x53
+StaticText "Menu" @(361,835) 31x17

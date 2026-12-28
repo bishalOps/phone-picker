@@ -1,0 +1,27 @@
+Icon "Back" @(27,76) 54x53
+NavigationBar "Manage notifications" @(175,76) 209x33
+StaticText "Select which interests to be notified about" @(132,126) 234x20
+StaticText "Breaking News" @(100,173) 102x25
+StaticText "DEFAULT" @(357,173) 58x23
+StaticText "News & Politics" @(101,230) 104x25
+Switch "News & Politics" value="1" @(363,230) 45x25
+StaticText "City alerts" @(83,287) 67x25
+Switch "City alerts" value="1" @(363,287) 45x25
+StaticText "Daily Brief" @(83,343) 69x25
+Switch "Daily Brief" value="1" @(363,343) 45x25
+StaticText "Market & Business" @(112,400) 126x25
+Switch "Market & Business" value="1" @(363,400) 45x25
+StaticText "Tech & Gadgets" @(102,457) 106x25
+Switch "Tech & Gadgets" value="1" @(363,457) 45x25
+StaticText "Sports & Cricket" @(103,514) 109x25
+Switch "Sports & Cricket" value="1" @(363,514) 45x25
+StaticText "Entertainment,TV & MissKyra" @(147,571) 197x25
+Switch "Entertainment,TV & MissKyra" value="1" @(363,571) 45x25
+StaticText "Life & Style" @(86,628) 74x25
+Switch "Life & Style" value="1" @(363,628) 45x25
+StaticText "Education" @(83,684) 68x25
+Switch "Education" value="0" @(363,684) 45x25
+StaticText "News Widget" @(94,741) 90x25
+Switch "News Widget" value="1" @(363,741) 45x25
+StaticText "Cricket Scorecard Widget" @(134,798) 170x25
+Switch "Cricket Scorecard Widget" value="1" @(363,798) 45x25

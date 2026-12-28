@@ -1,0 +1,10 @@
+Icon "Edit contact" @(244,79) 47x45
+Icon "Share" @(292,79) 47x45
+Icon "Delete" @(339,79) 47x45
+Icon "More options" @(382,79) 39x45
+StaticText "Clara" @(226,439) 351x44
+Icon "Toggle favorite" @(68,494) 116x45
+Icon "Call contact" @(204,501) 116x45
+Icon "Send SMS" @(333,501) 117x45
+Button "2111112222, Mobile" @(226,561) 351x44
+Button "dbwscratch.test.id4@gmail.com" @(197,605) 292x44

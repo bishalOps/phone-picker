@@ -1,0 +1,4 @@
+Icon "Back" @(19,72) 39x38
+NavigationBar "Stars" @(201,72) 45x25
+Button "Stars" @(201,119) 402x47
+Button "Star Clusters" @(201,167) 402x47

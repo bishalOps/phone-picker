@@ -1,0 +1,19 @@
+Button "Search" @(27,69) 49x48
+Button "Google Arts & Culture" @(177,69) 256x53
+Button "Chromecast" @(328,69) 47x48
+Button "Open account menu." @(375,69) 32x32
+StaticText "Artwork of the day" @(201,130) 356x32
+Button "'Bride's Toilet' by Amrita Sher-Gil From the National Gallery of Modern Art, New Delhi" @(201,296) 356x256
+Button "Share ''Bride's Toilet' by Amrita Sher-Gil'" @(367,388) 47x47
+StaticText "Google Arts & Culture" @(201,447) 403x808
+StaticText "'With the eternal significance of form and colour, I interpret India...' Amrita Sher-Gil" @(201,515) 356x92
+Button "Discover Amrita Sher-Gil" @(134,600) 179x33
+Button "Frida and Amrita" @(293,600) 126x33
+Button "National Gallery of Modern Art" @(201,640) 214x32
+StaticText "Spotlight: Nigerian collections" @(201,724) 356x31
+Icon "Camera" @(201,786) 54x53
+Button "Collection African Artists' Foundation Nigeria" @(201,807) 356x89
+Icon "Home" value="Selected" @(45,824) 80x53
+Icon "Explore" @(125,824) 80x53
+Icon "Favorites" @(276,824) 80x53
+Icon "Play" @(356,824) 80x53

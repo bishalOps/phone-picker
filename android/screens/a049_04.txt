@@ -1,0 +1,8 @@
+NavigationBar "To Unit" @(201,84) 362x45
+SearchField "Search" @(201,159) 321x45
+StaticText "TEMPERATURE" @(201,226) 294x42
+Button "Kelvin (K)" @(201,281) 325x51
+Button "Celsius (°C)" @(201,333) 325x51
+Button "Fahrenheit (°F)" @(201,385) 325x51
+Button "Rankine (°R)" @(201,437) 325x51
+Button "CANCEL" @(337,808) 90x45

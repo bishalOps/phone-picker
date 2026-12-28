@@ -1,0 +1,23 @@
+Icon "Telescope" @(331,79) 46x45
+Icon "Share" @(378,79) 46x45
+StaticText "10 JAN" @(201,119) 47x18
+Button "NOW" @(84,130) 85x39
+StaticText "11:21:56 AM" @(201,138) 71x15
+StaticText "Balsamic Moon" @(179,176) 123x22
+StaticText "2.2%" @(265,176) 38x22
+StaticText "Day" @(52,285) 20x15
+StaticText "Age" @(349,285) 22x15
+StaticText "28" @(53,304) 18x20
+StaticText "28.1" @(349,304) 33x20
+StaticText "Capricorn" @(201,409) 72x20
+StaticText "New Moon" @(112,455) 68x18
+StaticText "Full Moon" @(302,455) 62x18
+StaticText "11 Jan, 05:28 PM" @(133,474) 109x18
+StaticText "25 Jan, 11:25 PM" @(326,474) 109x18
+Button "Moon Affirmation, I build my dreams with determination and integrity" @(201,557) 370x85
+Button "Balsamic Moon Guide, Reflect on the lessons learned and prepare for the new cycle" @(201,710) 370x174
+Button "Astrology" @(120,824) 80x53
+Button "Calendar" @(201,824) 80x53
+Button "Insight" @(281,824) 80x53
+Button "More options" @(361,824) 80x53
+StaticText "Moon" @(40,837) 26x13

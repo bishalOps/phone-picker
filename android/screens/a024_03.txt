@@ -1,0 +1,39 @@
+Icon "TOI" @(27,82) 54x15
+SearchField "Search by topic, person, movie…" @(165,84) 206x40
+Button "10" @(341,82) 33x38
+Button "GET AN I-DAY COLLECTIBLE WORTH ₹999 WITH TOI+" @(201,106) 355x19
+Button "Top" value="Selected" @(20,130) 41x29
+Button "Live News" @(86,130) 91x29
+Button "IND vs WI" @(171,130) 78x29
+Button "Videos" @(240,130) 59x29
+Button "Photos" @(300,130) 61x29
+Button "Trending" @(347,130) 31x29
+StaticText "BEYOND ARTICLES" @(76,166) 105x18
+Button "Photos" @(169,210) 339x45
+Button "Videos" @(169,257) 339x45
+Button "Live Channel" @(169,303) 339x45
+Button "Importing tomatoes from Nepal part of steps to calm inflation: Sitharaman" @(201,316) 402x338
+Button "Briefs" @(169,349) 339x45
+Button "Visual Stories" @(169,395) 339x45
+Button "Podcasts" @(169,442) 339x45
+Button "Games" @(169,488) 339x45
+Button "AD |" @(35,511) 24x15
+Button "The Orchard, Central Park" @(162,511) 228x20
+Button "India" @(42,537) 38x19
+Button "Luxury Duplex Homes by Central Park, Sohna ₹3.75Cr Onwards*" @(142,554) 237x63
+Button "Politics" @(50,584) 54x19
+Button "VISIT NOW" @(51,596) 56x13
+Button "Entertainment (ETimes)" @(111,632) 176x19
+Button "'Asked mother to take him home': ‘Ragging’ claims life in Jadavpur University" @(201,672) 402x116
+Button "TOI Explainers" @(78,680) 109x19
+Button "Business" @(55,727) 63x19
+StaticText "original" @(164,765) 312x48
+Button "Why China is eyeing military bases around the world" @(201,763) 402x66
+Button "Saffola Lifestyle Score" @(105,775) 164x19
+Button "o" @(15,789) 14x13
+Button "Home" @(40,824) 80x53
+Button "Short takes" @(65,823) 83x19
+Button "Delhi" @(120,824) 80x53
+Button "TOI+" @(201,824) 80x53
+Button "ETimes" @(281,824) 80x53
+Button "Briefs" @(361,824) 80x53

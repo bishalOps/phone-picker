@@ -1,0 +1,21 @@
+SearchField "Search Flipboard, Fifa world cup" @(223,76) 356x53
+StaticText "ALL" @(35,133) 27x18
+Button "TOPICS" @(109,133) 78x45
+Button "MAGAZINES" @(205,133) 112x45
+Button "PROFILES" @(309,133) 95x45
+Button "SOCIAL" @(379,133) 45x45
+StaticText "TOP RESULT" @(201,179) 370x30
+Button "# FIFA WORLD CUP (MEN)" @(201,217) 402x45
+StaticText "TOPICS" @(201,263) 370x30
+Button "# FIFA WORLD CUP (MEN)" @(201,301) 402x45
+Button "# FIFA" @(201,347) 402x45
+Button "# INTERNATIONAL FOOTBALL" @(201,393) 402x45
+Button "# OCEANIA FOOTBALL CONFEDERATION" @(201,439) 402x45
+Button "# WOMEN'S SOCCER" @(201,485) 402x45
+StaticText "SOURCES" @(201,531) 370x30
+Button "# FIFA WOMEN'S WORLD CUP" @(201,569) 402x45
+Button "Cycle World" @(201,623) 402x61
+Button "Runner's World" @(201,684) 402x61
+StaticText "MAGAZINES" @(201,737) 370x30
+Button "2018 FIFA World Cup, By Fox Sports Australia, 9,538 viewers • 1,604 stories" @(201,787) 402x68
+Button "Women's World Cup" @(201,836) 402x29

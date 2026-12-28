@@ -1,0 +1,17 @@
+NavigationBar "Provide" @(49,76) 67x25
+Icon "More options" @(382,76) 39x45
+StaticText "Emergencies" @(201,127) 370x18
+Button "CALL THE EMERGENCY SERVICES" @(201,186) 370x45
+Button "Unconsciousness, Check for breathing" @(201,263) 402x73
+Button "Stroke, Do the FAST test" @(201,338) 402x73
+Button "Choking, Can the person answer?" @(201,413) 402x73
+Button "Chest discomfort, Call the emergency services" @(201,488) 402x73
+Button "Severe bleeding, Put pressure on the wound" @(201,563) 402x73
+Button "Poisoning" @(201,637) 402x72
+StaticText "Injuries" @(201,698) 370x18
+Button "Skin wounds" @(201,756) 402x72
+Button "Welcome tab. 1 of 5." @(40,824) 80x53
+Button "Provide tab. 2 of 5 selected." @(120,824) 80x53
+Button "Learn tab. 3 of 5." @(201,824) 80x53
+Button "General Info tab. 4 of 5." @(281,824) 80x53
+Button "Quizzes tab. 5 of 5." @(361,824) 80x53

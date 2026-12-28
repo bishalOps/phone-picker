@@ -1,0 +1,15 @@
+Icon "Back" @(27,76) 54x53
+NavigationBar "MotorTrend" @(201,76) 243x26
+Icon "Share" @(343,76) 39x38
+StaticText "MotorTrend" @(201,456) 370x22
+StaticText "September 2023" @(201,484) 370x18
+Button "Cars & Motorcycles" @(201,524) 370x38
+StaticText "Motor Trend is the world's automotive authority. Every issue of Motor Trend in... more" @(201,578) 339x37
+Button "SUBSCRIBE" @(201,636) 339x48
+StaticText "₹440.00" @(114,678) 58x18
+StaticText "/ 12 issues" @(180,678) 64x17
+StaticText "(₹36.67/issue)" @(260,678) 87x17
+Button "BUY ISSUE" @(201,727) 339x48
+StaticText "₹520.00" @(201,769) 58x18
+StaticText "In this issue" @(149,829) 299x26
+Button "View All" @(350,828) 102x45

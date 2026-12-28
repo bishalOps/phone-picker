@@ -1,0 +1,8 @@
+NavigationBar "Favorites" @(56,79) 81x25
+Button "Realism, 2 Items" @(101,198) 195x164
+Button "My Collection, No Item" @(300,198) 195x164
+Button "Artworks" @(40,812) 80x76
+Button "Artists" @(120,812) 80x76
+Button "Explore" @(201,812) 80x76
+Button "More options" @(361,812) 80x76
+StaticText "Favorites" @(281,831) 54x15

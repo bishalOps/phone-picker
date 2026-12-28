@@ -1,0 +1,5 @@
+Icon "Settings" @(30,77) 61x55
+Icon "Search" @(374,76) 55x54
+Button "IC2118, NEBULA IN ERIDANUS" @(180,792) 349x51
+Icon "Deselect" @(378,792) 46x51
+Button "IC 2118 also known as 'Witch Head Nebula', is an extremely faint reflection nebula believed to be an" @(203,846) 396x55

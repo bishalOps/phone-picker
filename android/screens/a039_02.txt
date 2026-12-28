@@ -1,0 +1,15 @@
+Icon "Go forward" @(169,77) 50x45
+Icon "Bookmark" @(219,77) 50x45
+Icon "Download page" @(270,77) 50x45
+Icon "View site information" @(320,77) 50x45
+Icon "Stop refreshing" @(371,77) 50x45
+Button "Like" @(270,123) 251x45
+Button "Comments…" @(270,169) 251x45
+Button "Flip" @(270,215) 251x45
+Button "Share" @(270,261) 251x45
+Button "Find in page" @(270,317) 251x45
+Button "Add to Home screen" @(270,363) 251x45
+Button "Desktop site" @(243,409) 197x45
+Button "Translate…" @(270,455) 251x45
+Button "Open in Chrome" @(270,501) 251x45
+StaticText "Running in Chrome" @(270,547) 251x38

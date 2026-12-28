@@ -1,0 +1,5 @@
+Icon "Back" @(19,72) 39x38
+NavigationBar "Messier Objects" @(200,72) 141x25
+Button "Crab Nebula, Nebula in Taurus" @(201,119) 402x47
+Button "M2, Star Cluster in Aquarius" @(201,167) 402x47
+Button "Pleiades, Star Cluster in Taurus" @(201,215) 402x47

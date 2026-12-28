@@ -1,0 +1,20 @@
+Icon "Back" @(30,77) 46x45
+Button "Podcasts" @(220,77) 334x32
+Button "Today in Focus" @(113,147) 196x33
+Button "Add to home" @(321,148) 128x34
+Button "Get notifications" @(80,182) 129x22
+Button "Today in Focus The Qur’an burnings in Sweden: who is fanning the flames?, 23:33" @(201,334) 370x257
+Icon "Press to play this podcast" @(56,346) 65x64
+Icon "This podcast is also available in the Spotify podcasts app" @(58,430) 46x45
+Icon "This podcast is also available in the Google podcasts app" @(146,430) 46x45
+Button "Podcasting" @(89,523) 148x33
+Button "Add to home" @(321,524) 128x34
+Button "Guardian Podcasts The very best of our audio journalism" @(104,641) 177x188
+Button "How to podcast Everything you need to know, 2" @(297,641) 177x188
+Button "Audio Long Reads" @(134,788) 236x17
+Button "Add to home" @(321,788) 128x17
+Button "Home" @(40,824) 80x53
+Button "Live" @(120,824) 80x53
+Button "Discover" @(201,824) 80x53
+Button "Saved" @(281,824) 80x53
+StaticText "Menu" @(361,835) 31x17

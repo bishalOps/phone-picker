@@ -1,0 +1,10 @@
+Button "account" @(374,76) 46x45
+Button "LIVE 6M AGO Destruction From Maui Fires Looks Like ‘a Bomb Went Off,’ Governor Says Gov. Josh Green" @(201,229) 365x216
+Button "9 or more more updates available" @(148,327) 19x14
+StaticText "The New York Times" @(201,451) 403x697
+Button "Gallery" @(201,583) 403x433
+Button "Tap To Unmute" @(201,583) 403x433
+Button "For You" @(150,824) 100x53
+Button "Play, NEW" @(251,824) 100x53
+Button "Sections" @(351,824) 100x53
+StaticText "Today" @(50,834) 33x15

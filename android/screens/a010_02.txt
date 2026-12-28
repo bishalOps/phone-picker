@@ -1,0 +1,8 @@
+StaticText "More like this" @(193,481) 322x28
+Button "Be the first one to rate!" @(303,642) 177x25
+Button "r, l, e" @(111,664) 159x307
+Button "MONTE CARLO, Yellow Solid Full Sleeves Turtle Neck Men Smart Fit Tracksuit, ₹2985" @(285,664) 159x307
+StaticText "MONTE CARLO" @(186,710) 343x13
+StaticText "Medium Blue Solid Full Sleeves Turtle Neck Men Regular Fit Tracksuit" @(186,734) 343x25
+StaticText "₹ 3695" @(34,766) 58x16
+Button "ADD TO BAG" @(241,817) 302x47

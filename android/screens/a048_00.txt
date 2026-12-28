@@ -1,0 +1,14 @@
+Button "Sign in" @(361,70) 80x41
+Button "Support us" @(56,99) 88x33
+Button "Support us, Already a supporter? Please sign in" @(74,122) 123x53
+Button "The Guardian" @(295,126) 195x62
+Button "Headlines" @(82,212) 133x33
+Button "Donald Trump Ex-president faces more charges in classified documents case as second aide named, Pros" @(201,494) 370x502
+Button "2020 election Trump lawyers meet special counsel as potential indictment looms" @(201,724) 370x43
+Button "Live Russia-Ukraine war: China’s economic support for Putin growing – US report; Russia says drone d" @(104,779) 177x36
+Button "Foreign policy US-Saudi talks amid reports of far-reaching diplomatic plan for Middle East" @(297,779) 177x36
+Button "Live" @(120,824) 80x53
+Button "Discover" @(201,824) 80x53
+Button "Saved" @(281,824) 80x53
+Button "Menu" @(361,824) 80x53
+StaticText "Home" @(40,835) 33x17

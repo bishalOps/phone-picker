@@ -1,0 +1,18 @@
+Icon "Search" @(31,80) 46x61
+NavigationBar "Headlines" @(201,80) 292x61
+Icon "Signed in as Cerebra Research dbwscratch.test.id4@gmail.com Account and settings." @(374,80) 54x45
+Button "Latest" @(43,133) 72x45
+Button "India" @(111,133) 63x45
+StaticText "World" @(179,133) 39x20
+Button "Business" @(258,133) 88x45
+Button "Technology" @(352,133) 98x45
+Button "NDTV, Imran Khan Ready To Spend Rest Of His Life In Prison, Says Lawyer, 2 hours ago" @(201,345) 402x323
+Icon "More options" @(384,489) 34x34
+Button "News18, Imran Khan Spokesman Says Jailed Ex-Pak PM in ‘Good Spirits’, 4 hours ago" @(182,569) 329x113
+Button "NDTV, What US Said On Former Pakistan PM Imran Khan's Arrest, 8 hours ago" @(379,569) 45x113
+Icon "More options" @(324,603) 14x28
+Button "Full Coverage of this story" @(201,657) 362x38
+Button "For you" @(50,820) 100x61
+Button "Headlines" value="Selected" @(150,820) 100x61
+Button "Following" @(251,820) 100x61
+Button "Newsstand" @(351,820) 100x61

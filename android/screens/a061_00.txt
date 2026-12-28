@@ -1,0 +1,11 @@
+Icon "Back" @(27,76) 23x45
+SearchField "Search magazines or articles" @(220,75) 347x34
+Button "Magazines (100)" @(100,126) 201x45
+StaticText "Articles (100)" @(301,126) 87x18
+Button "Article CIENCIA POLÍTICAMENTE INCORRECTA" @(201,296) 386x296
+Button "Article Politics" @(201,628) 386x337
+Button "Home" @(40,824) 80x53
+Button "Explore" @(120,824) 80x53
+Button "Library" @(201,824) 80x53
+Button "Profile" @(361,824) 80x53
+StaticText "Search" @(281,837) 38x15

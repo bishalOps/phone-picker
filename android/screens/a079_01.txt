@@ -1,0 +1,13 @@
+NavigationBar "Sections" @(207,76) 76x23
+Button "Search Articles" @(201,141) 370x46
+StaticText "Most Popular" @(64,188) 97x17
+Button "The Mark Hotel on the Upper East Side said it banned a teenager who tried to buy alcohol at its bar" @(153,341) 275x259
+Button "Fernando Villavicencio, who was killed on Wednesday night, speaking earlier that day at a campaign r" @(354,352) 95x279
+StaticText "Games" @(40,525) 50x17
+Button "Spelling Bee" @(171,589) 312x80
+Button "Wordle" @(171,685) 312x80
+Button "MORE IN GAMES" @(75,765) 135x45
+Button "Today" @(50,824) 100x53
+Button "For You" @(150,824) 100x53
+Button "Play, NEW" @(251,824) 100x53
+StaticText "Sections" @(351,834) 48x15

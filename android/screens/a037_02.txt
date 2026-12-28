@@ -1,0 +1,14 @@
+Icon "Back" @(27,76) 54x53
+NavigationBar "Alerts Settings" @(136,76) 131x25
+StaticText "Get push notifications for the news that matters most to you." @(201,124) 402x42
+StaticText "Latest" @(201,170) 402x49
+Switch "Breaking News, Major stories and latest updates" value="0" @(201,228) 402x67
+Switch "The 7 Briefing, Morning rundown of 7 essential stories" value="0" @(201,294) 402x65
+StaticText "Sections" @(201,352) 402x49
+Switch "Politics, White House, Congress and beyond" value="0" @(201,410) 402x67
+Switch "U.S., News of national interest" value="0" @(201,477) 402x67
+Switch "World, News with global reach" value="0" @(201,544) 402x67
+Switch "D.C. Region, News from D.C., Maryland, Virginia" value="0" @(201,611) 402x67
+Switch "Business, Wall Street, economy, media" value="0" @(201,678) 402x67
+Switch "Technology, Big Tech, privacy, gadgets" value="0" @(201,745) 402x67
+Switch "Health, Medical news and tips for living well" value="0" @(201,812) 402x67

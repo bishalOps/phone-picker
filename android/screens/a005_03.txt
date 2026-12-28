@@ -1,0 +1,20 @@
+Icon "Back" @(27,77) 54x53
+NavigationBar "Salvador Dali" @(116,77) 116x25
+StaticText "Nykaa Fashion" @(269,71) 140x28
+StaticText "Nykaa Fashion" @(93,84) 103x21
+StaticText "Installed" @(246,99) 52x17
+Button "Open" @(94,145) 153x53
+Button "Open" @(294,176) 190x44
+StaticText "BORN" @(103,264) 183x18
+StaticText "DIED" @(298,264) 183x18
+StaticText "May 11, 1904" @(103,286) 183x18
+StaticText "January 23, 1989" @(298,286) 183x18
+StaticText "GENDER" @(103,317) 183x18
+StaticText "PERIODS" @(298,317) 183x18
+StaticText "Male" @(103,339) 183x18
+StaticText "Early Years (1917-1927), Transitional Period (1927-1928), Surrealism Period (1929-1940), Classic Per" @(298,378) 183x95
+StaticText "SERIES" @(198,447) 372x18
+StaticText "Desert Trilogy, José Zorrilla y Moral 'Don Juan Tenorio', Isidore Ducasse 'Songs of Maldoror', 'Mino" @(198,527) 372x134
+StaticText "FAMOUS ARTWORKS" @(155,629) 287x18
+Button "View All" @(356,629) 90x45
+Button "Favorite" @(351,801) 54x53

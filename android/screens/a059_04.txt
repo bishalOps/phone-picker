@@ -1,0 +1,14 @@
+Button "CRAB NEBULA, NEBULA IN TAURUS" @(203,75) 396x51
+StaticText "Right Ascension" @(99,119) 179x18
+StaticText "05h 34m 30s" @(292,119) 179x18
+StaticText "Declination" @(99,144) 179x20
+StaticText "+22° 01' 00'" @(292,144) 179x20
+StaticText "Azimuth" @(99,169) 179x20
+StaticText "24°" @(292,169) 179x20
+StaticText "Elevation" @(99,195) 179x20
+StaticText "-35°" @(292,195) 179x20
+StaticText "Distance" @(99,220) 179x20
+StaticText "6,300 light-years" @(292,220) 179x20
+StaticText "Apparent Magnitude" @(99,246) 179x20
+StaticText "8.2" @(292,246) 179x20
+StaticText "The Crab Nebula (catalogue designations M1, NGC 1952, Taurus A) is a supernova remnant and pulsar wi" @(198,577) 387x593

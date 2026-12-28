@@ -1,0 +1,35 @@
+Icon "Open Menu" @(23,77) 46x45
+Button "Support us now" @(163,77) 109x45
+Icon "Change text size" @(245,77) 46x45
+Icon "Share" @(292,77) 46x45
+Icon "Save for later" @(339,77) 46x45
+Icon "More options" @(382,76) 39x45
+Button "Today in Focus" @(66,121) 112x21
+StaticText "How King Charles profits from the assets of dead citizens" @(201,198) 403x130
+TextField "00:00" @(150,282) 171x22
+TextField "29:26" @(306,282) 170x22
+Button "Play" @(32,295) 23x22
+Button "50" @(74,305) 17x17
+StaticText "Presented by" @(59,353) 97x20
+Button "Nosheen Iqbal" @(160,353) 107x20
+StaticText "with" @(233,353) 40x20
+Button "Maeve McClenaghan" @(156,364) 291x41
+StaticText "produced by" @(160,374) 96x20
+Button "Tom Glasser" @(253,374) 91x20
+Button "Lucy Hough" @(177,385) 334x41
+StaticText "and" @(78,396) 37x20
+Button "Rudi Zygadlo" @(145,396) 99x20
+StaticText "; executive producer" @(268,396) 149x20
+Button "Phil Maynard" @(190,406) 360x40
+StaticText "Published:" @(40,436) 60x19
+StaticText "08:30 Tue November 28, 2023" @(99,436) 177x15
+StaticText "Audio" @(201,450) 403x802
+StaticText "An archaic custom allows the king’s estate to absorb the assets of people in the north of England wh" @(183,534) 346x115
+Button "King’s estate to transfer £100m into ethical funds after bona vacantia revelations" @(175,614) 329x44
+StaticText "For most people in the UK, what happens to your assets when you die is a relatively simple process:" @(201,732) 381x161
+Icon "How King Charles profits from the assets of dead citizens" @(366,816) 54x53
+StaticText "As the Guardian’s investigations correspondent" @(185,835) 349x20
+StaticText "Maeve McClenaghan" @(89,850) 158x3
+StaticText "tells" @(185,850) 36x3
+StaticText "if a person dies in England and Wales with no will or next of kin" @(190,850) 359x3
+StaticText "Nosheen Iqbal" @(256,850) 107x3

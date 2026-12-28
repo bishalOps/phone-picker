@@ -1,0 +1,13 @@
+Button "10" @(362,76) 55x30
+Button "• ART MOVEMENTS •" @(201,80) 362x46
+Button "PREMIUM" @(351,122) 85x45
+Button "1. Famous Artworks" @(201,180) 362x152
+Button "2. Northern Renaissance" @(110,333) 181x152
+Button "3. Italian Renaissance" @(291,333) 181x152
+Button "4. Dutch Golden Age" @(110,485) 181x152
+Button "5. Baroque" @(291,485) 181x152
+Button "6. Rococo" @(110,638) 181x152
+Button "7. Neoclassicism" @(291,638) 181x152
+Button "Today" @(201,824) 134x53
+Button "Profile" @(335,824) 134x53
+StaticText "Learning" @(66,836) 53x18

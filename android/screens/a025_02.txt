@@ -1,0 +1,10 @@
+Icon "home, back" @(25,76) 29x28
+NavigationBar "Lifestyle" @(201,76) 50x17
+Button "Les Idees de ma Maison_Sept 2020" @(105,253) 173x301
+Button "Style at Home_September 2020 ENGLISH" @(297,253) 174x301
+Button "Miami Vibes October 2018" @(105,554) 173x301
+Button "American Flyers Pilot's Digest" @(297,554) 174x301
+Button "Home" @(50,803) 100x57
+Button "Search" @(150,803) 100x57
+Button "Account" @(251,803) 100x57
+Button "Settings" @(351,803) 100x57

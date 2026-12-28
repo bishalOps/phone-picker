@@ -1,0 +1,10 @@
+Icon "Close" @(42,141) 54x53
+Icon "Change profile picture." @(58,200) 54x49
+Button "Cerebra Research, dbwscratch.test.id9@gmail.com, Expand account list." @(201,200) 355x65
+Button "Manage your Google Account" @(199,256) 218x45
+Button "Notifications & shared" @(201,319) 355x46
+Button "My Activity" @(201,366) 355x46
+Button "News settings" @(201,413) 402x46
+Button "Help & feedback" @(201,460) 402x46
+Button "Privacy Policy" @(133,507) 99x45
+Button "Terms of Service" @(259,507) 116x45

@@ -1,0 +1,16 @@
+Icon "Back" @(27,73) 54x53
+Icon "Share" @(378,73) 46x45
+StaticText "ricolaa" @(201,260) 402x30
+StaticText "Magenta, Italy" @(201,297) 402x28
+StaticText "Illustrator, writer, character designer from Italy!" @(201,344) 339x49
+StaticText "Shop" @(42,421) 45x25
+StaticText "37 Results" @(52,443) 65x17
+Button "Category" @(115,491) 111x46
+Button "Price" @(214,491) 87x46
+Button "Artwork Medium" @(330,491) 143x46
+Button "Animals Tea Ceremony!, Poster, $20.10, $25.13" @(104,657) 177x256
+Button "Magic Ink, Sticker, From $1.35" @(297,657) 177x256
+Icon "Explore" @(40,824) 80x53
+Icon "Favorites" @(201,824) 80x53
+Icon "Cart" @(281,824) 80x53
+Icon "Me" @(361,824) 80x53

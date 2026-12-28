@@ -1,0 +1,15 @@
+Button "Headlines" @(82,62) 133x26
+StaticText "Live Israel-Hamas war live: 33 Palestinians freed after 11 Israeli hostages released; Gaza truce ext" @(201,187) 355x195
+StaticText "Israel releases 30 Palestinian children and three women; more Israeli hostages to be released" @(181,328) 316x39
+StaticText "" @(28,356) 10x17
+StaticText "An hour ago" @(345,355) 67x15
+StaticText "A Palestinian prisoner among supporters and relatives after being released" @(201,587) 370x98
+StaticText "More on this story" @(73,649) 116x25
+Button "Full report More Israeli hostages and Palestinians freed in ceasefire extension" @(201,691) 370x43
+Button "Gaza truce Aid agencies welcome extension but fear its end" @(201,741) 370x43
+Button "Gaza hospitals London surgeon says he saw ‘massacre unfold’" @(201,783) 370x27
+Button "Live" @(120,824) 80x53
+Button "Discover" @(201,824) 80x53
+Button "Saved" @(281,824) 80x53
+Button "Menu" @(361,824) 80x53
+StaticText "Home" @(40,835) 33x17

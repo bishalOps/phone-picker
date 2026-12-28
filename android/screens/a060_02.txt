@@ -1,0 +1,10 @@
+NavigationBar "Popular" @(58,80) 92x25
+Button "Pablo Picasso, Spanish, 1881 - 1973, 1170 artworks" @(101,246) 195x264
+Button "Claude Monet, French, 1840 - 1926, 1367 artworks" @(300,246) 195x264
+Button "Salvador Dali, Spanish, 1904 - 1989, 1178 artworks" @(101,514) 195x264
+Button "Zdzislaw Beksinski, Polish, 1929 - 2005, 708 artworks" @(300,514) 195x264
+Button "Artworks" @(40,812) 80x76
+Button "Explore" @(201,812) 80x76
+Button "Favorites" @(281,812) 80x76
+Button "More options" @(361,812) 80x76
+StaticText "Artists" @(120,831) 40x15

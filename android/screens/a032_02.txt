@@ -1,0 +1,8 @@
+Button "10" @(362,76) 55x30
+Button "Pointillism is a technique of painting in which small, distinct dots of color are applied in pattern" @(201,285) 378x104
+Button "Read More" @(62,325) 84x22
+Button "Georges SEURAT" @(201,356) 378x38
+StaticText "Do you want to unblock this topic? Complete all previous topics by 5% and 'Pointillism' will be avai" @(201,724) 370x56
+StaticText "or" @(201,770) 362x25
+Button "UPGRADE TO PREMIUM" @(201,810) 293x47
+Button "Paul SIGNAC" @(201,824) 378x38

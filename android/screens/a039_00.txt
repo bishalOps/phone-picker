@@ -1,0 +1,29 @@
+Icon "Back" @(27,76) 54x53
+Button "FOR YOU" @(53,71) 91x42
+Button "FOR YOU" @(201,76) 69x53
+Button "COMMUNITY" @(333,71) 135x42
+Icon "Edit Home" @(377,71) 48x42
+Icon "More options" @(382,76) 39x45
+Button "# WILDLIFE" value="Selected" @(47,284) 76x30
+Button "Trump Reportedly 'Irked' By 1 Word From Judge During Arraignment, HuffPost · 4h" @(201,308) 402x425
+StaticText "NBC News · 2h · Phil Helsel" @(95,422) 171x18
+Button "HuffPost · 4h" @(201,498) 402x45
+Icon "Flip into Magazine" @(380,498) 42x42
+Button "Family of man who died in bedbug-infested cell in Georgia jail reaches settlement with county, Assoc" @(100,662) 201x283
+Button "Pro-Trump lawyer charged in Michigan voting machine tampering case, Axios · 3h" @(301,662) 201x283
+Button "NBC News" @(94,713) 59x16
+Icon "More options" @(374,718) 39x49
+Button "flipped into Business" @(120,729) 111x16
+Button "Like, 3" @(50,774) 85x38
+Button "Write a comment…" @(166,774) 85x38
+Button "Flip into Magazine, 9" @(282,774) 85x38
+Button "Share" @(374,774) 46x38
+Button "Associated Press · 11h" @(100,781) 201x45
+Icon "Flip into Magazine" @(179,781) 42x42
+Button "Axios · 3h" @(301,781) 201x45
+Icon "Flip into Magazine" @(380,781) 42x42
+Button "home" @(40,828) 80x45
+Button "Following" @(120,828) 80x45
+Button "explore" @(201,828) 80x45
+Button "Notifications" @(281,828) 80x45
+Button "Profile" @(361,828) 80x45

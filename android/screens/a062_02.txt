@@ -1,0 +1,23 @@
+Icon "Settings" @(331,76) 46x45
+Icon "Profile" @(378,76) 46x45
+Button "Sports" @(201,117) 402x25
+Button "Soccer" @(201,154) 402x45
+Button "Tech" @(201,201) 402x45
+Button "Arts" @(201,248) 402x45
+Button "Fight for Democracy" @(201,295) 402x45
+Button "Lifestyle" @(201,342) 402x45
+Button "Fashion" @(201,389) 402x45
+Button "Business" @(201,436) 402x45
+Button "Travel" @(201,483) 402x45
+Button "Environment" @(201,530) 402x45
+Button "Science" @(201,577) 402x45
+Button "Media" @(201,624) 402x45
+Button "Obituaries" @(201,671) 402x45
+Button "Video" @(201,718) 402x45
+Button "Podcasts" @(201,765) 402x45
+Button "Support us" @(201,793) 402x8
+Button "Home" @(40,824) 80x53
+Button "Live" @(120,824) 80x53
+Button "Discover" @(201,824) 80x53
+Button "Saved" @(281,824) 80x53
+StaticText "Menu" @(361,835) 31x17

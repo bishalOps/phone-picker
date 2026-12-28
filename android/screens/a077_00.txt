@@ -1,0 +1,12 @@
+Icon "Menu" @(27,76) 54x53
+StaticText "Saturday Morning Headlines" @(201,136) 402x57
+Button "Exclusive: DeSantis' biggest donor says he won't give more money unless changes are made, Picture, H" @(201,380) 402x429
+Button "•, One diner stop at a time: DeSantis tests revamped 2024 strategy to beat Trump" @(201,624) 362x31
+StaticText "7 hours ago" @(160,672) 281x14
+Icon "Share" @(324,672) 47x46
+Icon "Save" @(371,672) 47x46
+Button "Ukrainian drone disables Russian warship near Russia's Novorossiysk port, Picture" @(201,763) 362x67
+Button "Video" @(150,824) 100x53
+Button "Markets" @(251,824) 100x53
+Button "Profile" @(351,824) 100x53
+StaticText "News" @(50,837) 27x13

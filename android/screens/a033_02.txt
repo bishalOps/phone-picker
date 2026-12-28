@@ -1,0 +1,24 @@
+Icon "Menu" @(27,76) 54x53
+Button "Magazines" @(147,76) 154x53
+Icon "Search" @(378,76) 47x45
+Icon "More options" @(132,112) 15x18
+Icon "More options" @(279,112) 15x18
+Button "Roopatara, INR 25.00" @(78,131) 146x56
+Button "Mahilaratnam Monthly, INR 30.00" @(224,131) 146x56
+Button "You & I Monthly Magazine, Free" @(350,131) 103x56
+StaticText "Lets build something new" @(101,189) 187x21
+Button "More options" @(370,198) 46x26
+StaticText "Best magazines on Architecture & Design" @(129,209) 242x17
+Button "Architectural Digest, INR 200.00" @(78,358) 146x270
+Button "Dossier 22, Free" @(224,358) 146x270
+Button "Realty Plus, Free" @(350,358) 103x270
+Icon "More options" @(132,432) 15x45
+Icon "More options" @(279,432) 15x45
+StaticText "Technology Magazines" @(92,524) 169x21
+Button "More options" @(370,526) 46x26
+Button "Informatics, Free" @(78,679) 146x270
+Button "THOUGHTPROCESS, Free" @(224,679) 146x270
+Button "Cable Quest Broadband, INR 35.00" @(350,679) 103x270
+Icon "More options" @(132,753) 15x45
+Icon "More options" @(279,753) 15x45
+StaticText "Languages" @(48,842) 81x16

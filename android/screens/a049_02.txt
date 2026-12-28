@@ -1,0 +1,19 @@
+NavigationBar "From Unit" @(201,84) 362x45
+Button "Time" @(44,130) 50x45
+Button "Temperature" @(136,130) 133x45
+Button "Force" @(239,130) 72x45
+Button "Energy" @(317,130) 83x45
+Button "Power" @(370,130) 23x45
+SearchField "Search" @(201,203) 321x45
+Button "Gram (g)" @(201,267) 325x51
+Button "Kilogram (kg)" @(201,319) 325x51
+Button "Metric Ton (t)" @(201,371) 325x51
+Button "Grain (gr)" @(201,422) 325x51
+Button "Ounce (US) (oz)" @(201,474) 325x51
+Button "Pound (lbs)" @(201,526) 325x51
+Button "Stone (st)" @(201,577) 325x51
+Button "Short ton (US) (t)" @(201,629) 325x51
+Button "Long ton (UK) (t)" @(201,681) 325x51
+Button "Troy ounce (oz t)" @(201,733) 325x51
+Button "Carat (ct)" @(201,766) 325x14
+Button "CANCEL" @(337,808) 90x45

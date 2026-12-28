@@ -1,0 +1,13 @@
+Icon "Back" @(27,76) 54x53
+NavigationBar "Technology Magazines" @(151,76) 162x20
+Button "All Languages" @(79,141) 150x38
+Button "All" @(219,141) 113x38
+Button "Popular" @(341,141) 113x38
+Button "Informatics, Free" @(100,330) 201x301
+Button "THOUGHTPROCESS, Free" @(301,330) 201x301
+Icon "More options" @(175,432) 29x45
+Icon "More options" @(376,432) 29x45
+Button "Cable Quest Broadband, INR 35.00" @(100,631) 201x301
+Button "The 10 Most Impactful Women in Technology 2021, Free" @(301,631) 201x301
+Icon "More options" @(175,733) 29x45
+Icon "More options" @(376,733) 29x45

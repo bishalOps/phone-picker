@@ -1,0 +1,6 @@
+Icon "Back" @(27,76) 54x53
+NavigationBar "In this issue" @(237,76) 314x26
+Button "Article Why the Mac, not Apple Vision Pro, was the real hero of WWDC" @(201,222) 370x207
+Button "Article Apple needs the M2 Ultra Mac Pro more than we do" @(201,445) 370x207
+Button "Article The new Apple silicon Mac Pro is both cheaper and more expensive" @(201,667) 370x207
+Button "Article Apple is already testing a faster 15-inch MacBook Air with an M3 chip" @(201,819) 370x64

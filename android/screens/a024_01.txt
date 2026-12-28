@@ -1,0 +1,13 @@
+Icon "Back" @(27,83) 54x53
+Button "10" @(375,83) 52x56
+StaticText "Cerebra Research" @(206,157) 177x26
+Button "Edit Profile >" @(150,180) 64x18
+Button "TOI+ Subscription, UPGRADE" @(201,279) 402x53
+Button "Saved Stories" @(201,332) 402x50
+Button "TimesPoints, 320" @(201,386) 402x55
+StaticText "PERSONALIZE" @(82,455) 78x18
+Button "Change Language, Change the news and all the app text, ENGLISH" @(201,517) 402x72
+Button "Choose Your Interests, Select topics that you like to read about" @(201,591) 402x73
+Button "Manage Home screen, Reorder top tabs and sections on Home tab" @(201,665) 402x72
+Button "Manage Bottom Navigation, Set default landing screen for Home" @(201,739) 402x72
+Button "Manage notifications, Select which interests to be notified about, ON" @(201,811) 402x70

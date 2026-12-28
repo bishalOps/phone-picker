@@ -1,0 +1,33 @@
+Button "PENUP" @(58,95) 71x28
+Icon "Search" @(334,95) 42x61
+Icon "More options , New content available" @(378,95) 46x61
+Icon "Drawing" @(59,148) 68x44
+Icon "Photo drawing" @(154,148) 68x44
+Icon "Post images" @(247,148) 68x44
+Icon "Drafts" @(342,148) 68x44
+Button "cherryblossom, Live drawing Double tap to view details., 00:30" @(246,205) 140x71
+Button "man, Live drawing Double tap to view details." @(365,205) 73x71
+Button "Popular today" @(201,297) 402x53
+Button "Artwork by Hyun Double tap to view details." @(93,427) 140x206
+Button "Artwork by ooi_52 Double tap to view details." @(246,427) 140x206
+Icon "Artwork by A123 Double tap to view details." @(365,427) 73x206
+Button "Hyun Double tap to view profile., Hyun" @(75,547) 103x21
+Icon "Add to favorites" @(145,547) 37x21
+Button "ooi_52 Double tap to view profile., ooi_52" @(227,547) 103x21
+Icon "Add to favorites" @(298,547) 37x21
+Button "A123 Double tap to view profile., A123" @(365,547) 73x21
+Button "Hot artists" @(201,625) 402x53
+Button "cheezestick Double tap to view profile." @(97,673) 147x42
+Button "Katerina78 Double tap to view profile." @(253,673) 141x42
+Button "lalayu_e_bom Double tap to view profile." @(368,673) 66x42
+Button "A123 Double tap to view profile." @(75,723) 104x42
+Button "Kwon Double tap to view profile." @(193,723) 106x42
+Button "ooi_52 Double tap to view profile." @(316,723) 113x42
+Icon "Hyun Double tap to view profile." @(393,723) 17x42
+Button "PATPONG Double tap to view profile." @(91,772) 136x41
+Button "sorom Double tap to view profile." @(227,772) 112x41
+Button "butat Double tap to view profile." @(348,772) 104x41
+Button "Coloring" @(151,822) 97x57
+Button "Live drawing" @(249,822) 98x57
+Button "Challenges" @(348,822) 98x57
+StaticText "Home" @(53,834) 32x15

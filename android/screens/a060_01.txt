@@ -1,0 +1,16 @@
+Icon "Back" @(23,83) 46x68
+SearchField "Search artwork, artist, genre, style, etc, literature" @(197,83) 300x68
+Icon "Clear text" @(374,83) 54x53
+Button "Search artwork, artist, genre, style, etc" @(201,91) 370x53
+Button "Sections, 0 new notifications" @(67,142) 134x45
+StaticText "Artworks" @(201,142) 57x18
+Button "Artists, 0 new notifications" @(335,142) 134x45
+Button "Forbidden literature (The use of the Word), Rene Magritte, 1936" @(101,270) 195x211
+Button "Art and Literature, William-Adolphe Bouguereau, 1867" @(300,381) 195x432
+Button "Literature Sausage, Dieter Roth, 1974" @(101,526) 195x292
+Button "The Literature of All Nations and All Ages; History, Character, and Incident" @(300,688) 195x172
+Button "Artworks" @(40,812) 80x76
+Button "Artists" @(120,812) 80x76
+Button "Favorites" @(281,812) 80x76
+Button "More options" @(361,812) 80x76
+StaticText "Explore" @(201,831) 43x15

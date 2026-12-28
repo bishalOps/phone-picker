@@ -1,0 +1,5 @@
+Button "account" @(374,76) 46x45
+Button "For You" @(150,824) 100x53
+Button "Play, NEW" @(251,824) 100x53
+Button "Sections" @(351,824) 100x53
+StaticText "Today" @(50,834) 33x15

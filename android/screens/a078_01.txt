@@ -1,0 +1,22 @@
+Icon "Settings" @(331,76) 46x45
+Icon "Profile" @(378,76) 46x45
+Button "Search" @(201,139) 370x45
+Button "Support us now" @(201,197) 402x45
+Button "US" @(201,243) 402x45
+Button "Politics" @(201,290) 402x45
+Button "World" @(201,337) 402x45
+Button "World" @(201,384) 402x45
+Button "UK" @(201,431) 402x45
+Button "Europe" @(201,478) 402x45
+Button "Americas" @(201,525) 402x45
+Button "Asia" @(201,572) 402x45
+Button "Middle East" @(201,619) 402x45
+Button "Africa" @(201,666) 402x45
+Button "Australia" @(201,713) 402x45
+Button "Development" @(201,760) 402x45
+Button "Opinion" @(201,791) 402x12
+Button "Home" @(40,824) 80x53
+Button "Live" @(120,824) 80x53
+Button "Discover" @(201,824) 80x53
+Button "Saved" @(281,824) 80x53
+StaticText "Menu" @(361,835) 31x17

@@ -1,0 +1,24 @@
+Icon "Back" @(27,69) 54x53
+SearchField "Search for anything on Etsy, Mandala string art" @(208,69) 292x34
+Icon "Save search" @(378,69) 46x45
+Button "Filter" @(58,127) 94x45
+Button "Under $50" @(162,127) 97x45
+Button "$50 to $200" @(265,127) 108x45
+Button "$200 to $250" @(361,127) 81x45
+Button "All categories" @(50,172) 100x45
+StaticText "1,623 items" @(356,172) 67x45
+Icon "Add Bright Mandala on black background to favorites" @(179,221) 43x42
+Icon "Add DIY Cactus Succulent String Art Kit to favorites" @(381,221) 40x42
+Button "Bright Mandala on black background, 4.8, (37), Free shipping" @(100,326) 201x253
+Button "DIY Cactus Succulent String Art Kit, 4.9, (2,523), $26.00" @(302,326) 198x253
+Icon "Add String Art Rainbow Mandala Pattern Wall Home Cafe decor DIY to favorites" @(179,478) 43x42
+Icon "Add String Wall Art, String Art Mandala, 3D String Wall Art, Handmade Home Decor, 3D Wall Hanging, G" @(381,478) 40x42
+Button "String Art Rainbow Mandala Pattern Wall Home Cafe decor DIY, 4.0, (19), $25.00" @(100,566) 201x219
+Button "String Wall Art, String Art Mandala, 3D String Wall Art, Handmade Home Decor, 3D Wall Hanging, Gift" @(302,566) 198x219
+Icon "Add String Wall Art, String Art Mandala, 3D String Wall Art, Handmade Home Decor, 3D Wall Hanging, G" @(179,701) 43x42
+Icon "Add Explosion to favorites" @(381,701) 40x42
+Button "Favorites tab" @(120,824) 80x53
+Button "Updates tab" @(201,824) 80x53
+Button "You tab" @(281,824) 80x53
+Button "Cart tab" @(361,824) 80x53
+StaticText "Home" @(40,836) 34x16

@@ -1,0 +1,19 @@
+Icon "Search" @(331,76) 46x45
+Icon "More options" @(378,76) 46x45
+StaticText "Top Stories" @(57,125) 80x20
+Button "Video" @(152,126) 75x45
+Button "My News" @(240,126) 99x45
+Button "Popular" @(335,126) 89x45
+Button "LIVE" @(391,126) 21x45
+Button "8 | WATCH" @(201,201) 386x104
+Button "Kyiv claims success as southern fighting intensifies, 11h" @(201,308) 386x93
+Button "Europe" @(305,342) 161x17
+Button "You've got Mali: MoD accidentally emails Russian ally, 2h" @(201,409) 386x93
+Button "UK Politics" @(301,443) 168x17
+Button "Google alert failed to warn people of Turkey quake, 12h" @(201,510) 386x93
+Button "Technology" @(305,544) 161x17
+Button "Singapore executes first woman in almost 20 years, 1h" @(201,611) 386x93
+Button "Asia" @(301,645) 168x17
+Button "Watch ‘epic’ moment three whales breach in unison, 00:15, 3h" @(201,713) 386x93
+Button "US & Canada" @(301,747) 168x17
+Button "Ukraine's Kharlan disqualified for handshake refusal, 6h" @(201,809) 386x83

@@ -1,0 +1,8 @@
+StaticText "Science" @(55,149) 71x25
+Button "See all" @(369,149) 64x20
+StaticText "Lifestyle" @(58,475) 76x25
+Button "See all" @(369,475) 64x20
+Button "Home" @(50,803) 100x57
+Button "Search" @(150,803) 100x57
+Button "Account" @(251,803) 100x57
+Button "Settings" @(351,803) 100x57

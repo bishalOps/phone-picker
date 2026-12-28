@@ -1,0 +1,17 @@
+TextField "Sculpture art" @(172,76) 305x45
+Button "Cancel" @(365,76) 56x45
+StaticText "Best results" @(58,131) 65x16
+Button "Artists & Makers" @(169,131) 124x45
+Button "Places" @(274,131) 70x45
+Button "Objects" @(356,131) 77x45
+StaticText "Objects" @(201,173) 370x26
+Button "Minerva teaches the art of sculpture to the people of Rhodes, RENÉ-ANTOINE HOUASSE" @(104,329) 177x239
+Button "Image restricted by copyright, no title colorful abstract glass art - sculpture in fusion technique," @(297,329) 177x239
+StaticText "Tours" @(201,510) 370x26
+Button "Art, ULSTER MUSEUM, 1h 15 mins" @(104,668) 177x243
+Button "Sculpture in the garden, WADDESDON MANOR" @(297,668) 177x243
+Button "Home" @(40,820) 80x61
+Button "Scan" @(201,820) 80x61
+Button "Shop" @(281,820) 80x61
+Button "Profile" @(361,820) 80x61
+StaticText "Explore" @(120,834) 80x13

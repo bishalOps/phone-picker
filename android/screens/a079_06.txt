@@ -1,0 +1,13 @@
+Icon "Back" @(27,76) 54x53
+Button "Sports" @(201,76) 402x53
+Icon "More options" @(384,76) 35x45
+StaticText "LARS BARON/GETTY IMAGES" @(77,384) 124x11
+StaticText "Spain Goes the Distance to Reach Its First Women’s World Cup Semifinal" @(201,465) 370x95
+StaticText "Salma Paralluelo’s goal in extra time delivered a victory over the Netherlands and a date with the J" @(201,549) 370x57
+StaticText "1h ago" @(36,605) 42x13
+Icon "section_save" @(313,605) 56x53
+Icon "section_share" @(363,605) 45x53
+Button "Is Japan the Best Team Left in the World Cup?, Champions in 2011, the team returned to the final in" @(201,739) 402x197
+Button "33 Comments" @(93,811) 71x13
+Icon "section_save" @(313,811) 56x53
+Icon "section_share" @(363,811) 45x53

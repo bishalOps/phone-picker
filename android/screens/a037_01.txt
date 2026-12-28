@@ -1,0 +1,10 @@
+Icon "Section menu" @(27,72) 54x45
+Icon "Search" @(378,72) 46x45
+StaticText "ALERTS" @(201,118) 47x16
+Icon "Customize" @(378,119) 46x45
+StaticText "You have no new alerts" @(201,170) 148x31
+Button "Top Stories" @(40,821) 80x59
+Button "Listen" @(120,821) 80x59
+Button "My Post" @(281,821) 80x59
+Button "Print Edition" @(361,821) 80x59
+StaticText "Alerts" @(201,838) 26x11

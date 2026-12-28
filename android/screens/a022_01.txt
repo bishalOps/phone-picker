@@ -1,0 +1,9 @@
+NavigationBar "Phases of the Moon" @(103,69) 176x25
+Icon "Invite" @(339,69) 46x45
+Icon "More options" @(382,69) 39x45
+Button "Thu, Jan 11, 2024" @(223,128) 139x23
+StaticText "7:06 AM" @(43,148) 46x20
+StaticText "5:28 PM" @(358,148) 46x20
+StaticText "New moon" @(200,717) 112x37
+StaticText "Illumination Distance Age Moon Sign" @(139,793) 81x114
+StaticText "0% 370,240.91 km 0.00 days Capricorn ♑" @(251,793) 103x114

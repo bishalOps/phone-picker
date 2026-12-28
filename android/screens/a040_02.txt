@@ -1,0 +1,5 @@
+Icon "Go Back Search" @(41,77) 43x42
+TextField "Find your thing, Ricolaa" @(201,77) 370x22
+Button "Show results for 'Ricolaa'" @(201,136) 402x56
+StaticText "Top Artists" @(201,197) 370x20
+Button "Artist, ricolaa" @(201,244) 402x49

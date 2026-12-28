@@ -1,0 +1,11 @@
+TextField "Magazines or publishers, french country" @(203,87) 279x41
+Button "Catalogs" @(100,149) 201x47
+Button "Publishers" @(301,149) 201x47
+Button "My French Country Home #18 - Nov/Dec 2021" @(105,324) 173x300
+Button "My French Country Home #20 - Mar/Apr 2022" @(297,324) 174x300
+Button "My French Country Home #21 - May/June 2022" @(105,624) 173x299
+Button "PRODUCT PREVIEW: My French Country Home #21 - May/June 2022" @(297,624) 174x299
+Button "Home" @(50,803) 100x57
+Button "Search" @(150,803) 100x57
+Button "Account" @(251,803) 100x57
+Button "Settings" @(351,803) 100x57

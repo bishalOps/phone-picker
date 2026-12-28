@@ -1,0 +1,15 @@
+Icon "Back" @(27,76) 54x53
+NavigationBar "Macworld" @(201,76) 243x26
+Icon "Share" @(343,76) 39x38
+StaticText "Macworld" @(201,456) 370x22
+StaticText "August 2023" @(201,484) 370x18
+Button "Tech & Gaming" @(201,524) 370x38
+StaticText "Apple Vision Pro. 15-inch MacBook Air review. Mac was the real hero of WWDC. Sc... more" @(201,578) 339x37
+Button "SUBSCRIBE" @(201,636) 339x48
+StaticText "₹1,150.00" @(113,678) 64x18
+StaticText "/ 12 issues" @(182,678) 64x17
+StaticText "(₹95.83/issue)" @(263,678) 89x17
+Button "BUY ISSUE" @(201,727) 339x48
+StaticText "₹620.00" @(201,769) 58x18
+StaticText "In this issue" @(149,829) 299x26
+Button "View All" @(350,828) 102x45

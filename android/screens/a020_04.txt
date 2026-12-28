@@ -1,0 +1,2 @@
+StaticText "Description" @(201,594) 370x17
+StaticText "Have you ever seen what 2,000 nails look like? This gorgeous piece consists of 2,000 nails, 12 threa" @(201,726) 370x217

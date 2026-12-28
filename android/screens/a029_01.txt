@@ -1,0 +1,32 @@
+Icon "project close button" @(372,78) 28x27
+SearchField "Search Behance, Street Art" @(151,86) 180x34
+Button "Cancel" @(343,85) 85x42
+Button "Project Module Image" @(201,187) 402x215
+Button "Project named Art street/ character design" @(104,217) 183x189
+Button "Project named Gripswing Festival - Visual Identity" @(297,217) 183x189
+StaticText "Mural “Tropical fantasy” in Lagos / Portugal. This painting I made during residency in" @(196,344) 327x32
+Button "LAC" @(267,352) 26x16
+StaticText "– Laboratório de Actividades Criativas for -" @(199,360) 338x32
+Button "ARTURb - Artistas Unidos em Residência" @(203,376) 335x33
+StaticText "23 exhibition/project. This two weeks we spend together working hard side by side with LAC family an" @(201,400) 337x48
+Button "Project named Mural 'Tropical Fantasy'" @(104,415) 183x189
+Button "Rita Ravasco" @(273,416) 81x16
+Button "Project named Emograms invasion / Budapest, 2023" @(297,415) 183x189
+Button "snik" @(336,416) 26x16
+Button "Nuno Viegas" @(79,432) 84x16
+Button "THE CAVER" @(163,432) 74x16
+StaticText ". Together we made really good exhibition inside of LAC and on the streets of Lagos town." @(203,449) 321x49
+StaticText "I’m very grateful to all LAC crew for making all this happened!" @(201,489) 342x33
+Button "Project named Commute #2" @(104,613) 183x189
+Button "Project named S." @(297,613) 183x189
+Button "Project Module Image" @(201,686) 402x294
+Button "Project named Urban Street Photography EP 4" @(104,760) 183x86
+Button "Projects" @(201,757) 156x57
+Button "Project named Street Banner Mockup" @(297,760) 183x86
+Icon "Show Search Options" @(348,762) 50x49
+Button "project appreciate button" @(361,811) 48x47
+Icon "Home" @(40,827) 80x46
+Icon "Notifications" @(201,827) 80x46
+Icon "Hire" @(281,827) 80x46
+Icon "Profile" @(361,827) 80x46
+Button "Project Module Image" @(201,869) 402x8

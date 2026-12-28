@@ -1,0 +1,17 @@
+Button "TV Channels" @(347,75) 101x51
+Button "Top News" @(46,124) 93x45
+StaticText "World" @(126,124) 38x18
+Button "U.S. Politics" @(213,124) 105x45
+Button "Business" @(309,124) 87x45
+Button "Health" @(377,124) 48x45
+StaticText "World" @(74,205) 86x40
+Button "Putin thanks North Korea for supporting Ukraine war as Pyongyang displays its nukes in parade, Gawon" @(201,425) 339x355
+Button "More actions" @(359,584) 23x22
+Button "Typhoon Doksuri lashes China’s Fujian province after leaving 39 dead in the Philippines, Kathleen Ma" @(201,698) 370x127
+Icon "close" @(354,703) 39x38
+Button "Alerts that matter to you, Choose your alerts now. Adjust any time in Settings., CUSTOMIZE NOW" @(201,728) 370x107
+Button "More actions" @(374,750) 23x22
+Button "Japanese city apologizes after advising pregnant women to cook, clean and give husbands massages" @(201,795) 370x3
+Button "Search" @(201,824) 134x53
+Button "Settings" @(335,824) 134x53
+StaticText "Home" @(66,836) 36x18

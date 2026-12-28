@@ -1,0 +1,7 @@
+StaticText "Russia shoots down two combat drones headed for capital: Moscow Mayor" @(201,135) 402x50
+StaticText "AFP" @(201,196) 386x55
+StaticText "Moscow, Aug 09, 2023 07:11 AM IST" @(114,233) 214x20
+StaticText "Updated: Aug 09, 2023 07:11 AM IST" @(114,256) 229x24
+StaticText "Rescuers work with heavy machinery, at the site of a building destroyed during a Russian missile str" @(201,565) 402x70
+StaticText "The strikes are at least the third attack on Moscow within a week" @(193,641) 358x40
+StaticText "Russian forces downed two combat drones headed for Moscow, the city's Mayor said on August 9, the la" @(203,725) 377x91

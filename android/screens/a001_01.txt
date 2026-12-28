@@ -1,0 +1,19 @@
+Button "Notification Icon, 11" @(369,76) 26x33
+Button "Home" @(35,126) 70x47
+Button "India" @(105,126) 70x47
+StaticText "World" @(175,126) 36x18
+Button "States" @(246,126) 70x47
+Button "Business" @(321,126) 79x47
+Button "Editorials & Opinion" @(381,126) 41x47
+Button "Russia shoots down two combat drones headed for capital: Moscow Mayor, 1 hr ago" @(201,198) 402x95
+Button "Pakistan's former PM Imran Khan appeals his conviction in graft case, seeks release from jail, 17 hr" @(201,294) 402x95
+Button "Man arrested in stabbing incident near British Museum in London, 13 hrs ago" @(201,390) 402x95
+Button "Russian missiles kill seven in Ukrainian city; Kyiv accuses Moscow of targeting rescue workers, 15 h" @(201,485) 402x95
+Button "cmladlibahna.mp.gov" @(201,654) 294x239
+Button "Become a Premium member now!, Enjoy member benefits and more…" @(201,779) 402x47
+Button "Subscribe" @(333,779) 58x25
+Button "Briefing" @(120,827) 80x47
+Button "Trending" @(201,827) 80x47
+Button "Premium" @(281,827) 80x47
+Button "My Account" @(361,827) 80x47
+StaticText "Home" @(40,842) 56x13

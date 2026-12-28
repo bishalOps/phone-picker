@@ -1,0 +1,9 @@
+Button "Palace of Versailles, VERSAILLES • CLOSED TODAY, Permanent collection" @(201,251) 370x343
+StaticText "You might also like" @(201,483) 370x26
+Button "Dispute between Minerva and Neptune over the Naming of the City of Athens, RENÉ-ANTOINE HOUASSE" @(104,639) 177x239
+Button "Apollo pursuing Daphne, RENÉ-ANTOINE HOUASSE" @(297,639) 177x239
+Button "Home" @(40,820) 80x61
+Button "Scan" @(201,820) 80x61
+Button "Shop" @(281,820) 80x61
+Button "Profile" @(361,820) 80x61
+StaticText "Explore" @(120,834) 80x13

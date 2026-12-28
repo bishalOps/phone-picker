@@ -1,0 +1,14 @@
+Button "More on this story, 2020 election Trump lawyers meet special counsel as potential indictment looms" @(201,119) 370x139
+Button "2020 election Trump lawyers meet special counsel as potential indictment looms" @(201,167) 370x43
+Button "Live Russia-Ukraine war: China’s economic support for Putin growing – US report; Russia says drone d" @(104,349) 177x289
+Button "Foreign policy US-Saudi talks amid reports of far-reaching diplomatic plan for Middle East, 8h ago" @(297,349) 177x289
+Button "Ticks Nearly half a million in US may have been affected by meat allergy after bite, 10h ago" @(161,595) 292x96
+Button "Capital punishment Singapore executes a woman for first time in almost two decades" @(353,595) 66x96
+Button "More from Headlines, Ticks Nearly half a million in US may have been affected by meat allergy after" @(201,628) 370x238
+Button "Ferry capsizes 26 people die in Philippines accident, 4h ago" @(161,699) 292x96
+Button "Music Randy Meisner, a founding member of the Eagles, dies aged 77" @(353,699) 66x96
+Button "Live" @(120,824) 80x53
+Button "Discover" @(201,824) 80x53
+Button "Saved" @(281,824) 80x53
+Button "Menu" @(361,824) 80x53
+StaticText "Home" @(40,835) 33x17

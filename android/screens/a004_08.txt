@@ -1,0 +1,14 @@
+Button "Close" @(23,87) 46x46
+Icon "Back" @(39,87) 46x45
+NavigationBar "Abstract" @(201,91) 356x39
+StaticText "Abstract artwork" @(201,143) 309x21
+StaticText "PRIVATE · 1 ITEM" @(214,217) 96x14
+Button "Delete" @(178,278) 48x46
+Button "Edit" @(225,278) 48x46
+StaticText "Favorites — Google Arts & Culture" @(201,450) 403x802
+Button "The Starry Night" @(201,485) 356x276
+StaticText "You may also like" @(201,663) 356x21
+Button "Zoom Into Van Gogh's 'The Starry Night' Related story" @(122,769) 150x147
+Button "Starry Night Uses same medium" @(278,769) 151x147
+Button "Landscape with wheat sheaves and rising moon By same artist" @(436,769) 151x147
+StaticText "Collection 'Abstract' has been created." @(201,785) 387x45

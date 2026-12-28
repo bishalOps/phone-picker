@@ -1,0 +1,14 @@
+Icon "open" @(27,76) 54x53
+NavigationBar "UN News" @(110,76) 81x25
+Icon "Look of list" @(331,76) 47x45
+Icon "On/Off notifications" @(378,76) 47x45
+StaticText "Latest News" @(66,125) 65x18
+Button "Live" @(201,126) 134x45
+Button "Bookmarks" @(335,126) 134x45
+Button "Colombia: Guterres welcomes start of ceasefire between Government and ELN, 3 Aug 2023" @(201,338) 402x379
+Button "Coronavirus global health emergency: Coverage from UN News" @(201,495) 402x65
+StaticText "Global Fight Against Terrorism: Mandate and Challenges | Security Council | United Nations" @(310,608) 135x113
+Button "Latest features" @(54,698) 80x18
+Button "" @(100,699) 11x13
+Button "UNRWA appeals for end to deadly clashes at Palestine refugee camp in Lebanon" @(201,770) 372x95
+Button "The eerie silence of starvation ‘is deafening, it never leaves you’: UN official" @(201,841) 372x18

@@ -1,0 +1,18 @@
+Icon "Back" @(23,80) 46x45
+Button "flower drawings" @(222,80) 325x36
+Icon "Filter" @(27,135) 39x42
+Button "Profiles" @(101,135) 101x42
+Button "Aesthetic" @(218,135) 124x42
+Button "Design" @(337,135) 106x42
+Button "Simple" @(398,135) 7x42
+Button "Pin from youtu.be, Title: How to Draw a Floral design drawing | Drawing Flowers easy" @(102,207) 189x70
+Button "Pin from mungfali.com, Title: #bon #coup #crauyon #dessiner #drawing Ideas Pencil Em 2021 6BD" @(299,275) 189x206
+Button "Pin from m.youtube.com, Title: Drawing illustration" @(102,381) 189x263
+Button "Pin from youtu.be, Title: Easy Rose Drawing: Step-by-Step Tutorial for Beginners" @(299,564) 189x356
+Button "Pin from www.youtube.com, Title: Art Zine Ideas" @(102,686) 189x329
+Button "Pin from www.youtube.com, Title: floral purple colour art ideas" @(299,800) 189x100
+Button "Home" @(75,828) 62x45
+Button "Search" value="Selected" @(138,828) 62x45
+Button "Create" @(201,828) 62x45
+Button "Notifications" @(263,828) 62x45
+Button "Saved" @(326,828) 62x45

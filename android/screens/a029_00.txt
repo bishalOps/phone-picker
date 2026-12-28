@@ -1,0 +1,16 @@
+SearchField "Search Behance, Street Art" @(151,86) 180x34
+Button "Cancel" @(343,85) 85x42
+Button "Project named Art street/ character design" @(104,217) 183x189
+Button "Project named Gripswing Festival - Visual Identity" @(297,217) 183x189
+Button "Project named Mural 'Tropical Fantasy'" @(104,415) 183x189
+Button "Project named Emograms invasion / Budapest, 2023" @(297,415) 183x189
+Button "Project named Commute #2" @(104,613) 183x189
+Button "Project named S." @(297,613) 183x189
+Button "Project named Urban Street Photography EP 4" @(104,760) 183x86
+Button "Projects" @(201,757) 156x57
+Button "Project named Street Banner Mockup" @(297,760) 183x86
+Icon "Show Search Options" @(348,762) 50x49
+Icon "Home" @(40,827) 80x46
+Icon "Notifications" @(201,827) 80x46
+Icon "Hire" @(281,827) 80x46
+Icon "Profile" @(361,827) 80x46

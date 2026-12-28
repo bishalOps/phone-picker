@@ -1,0 +1,12 @@
+Button "Search artwork, artist, genre, style, etc" @(201,91) 370x53
+StaticText "Artwork of the day" @(201,155) 378x20
+Button "The treachery of images (This is not a pipe), Rene Magritte" @(201,310) 378x265
+StaticText "'Artwork of the day' widget is available on Home Screen" @(170,462) 340x38
+StaticText "Popular Styles & Movements" @(201,504) 378x20
+Button "Impressionism" @(79,606) 135x160
+Button "Realism" @(221,606) 129x160
+Button "Artworks" @(40,812) 80x76
+Button "Artists" @(120,812) 80x76
+Button "Favorites" @(281,812) 80x76
+Button "More options" @(361,812) 80x76
+StaticText "Explore" @(201,831) 43x15

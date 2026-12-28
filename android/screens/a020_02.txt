@@ -1,0 +1,22 @@
+Icon "Back" @(25,69) 35x45
+Button "KriStringArt, 70 sales" @(201,67) 370x38
+Icon "Contact shop" @(288,69) 35x45
+Icon "Share" @(331,69) 35x45
+Icon "Remove String Art Rainbow Mandala Pattern Wall Home Cafe decor DIY from your favorites" @(374,69) 35x45
+Button "Ratings" @(38,108) 45x13
+Button "4.00, (19)" @(49,127) 67x15
+Button "Add to cart" @(201,173) 370x45
+Button "Buy it now" @(201,230) 370x45
+Switch "No item reviews just yet" value="1" @(201,302) 402x58
+StaticText "This item might be newly added—check out 19 reviews of other items from this shop." @(201,346) 370x28
+Switch "Shop ratings, 4.00, Overall shop rating (19 ratings)" value="1" @(201,422) 402x79
+Button "Item quality, 4.3, Shipping, 5.0" @(201,490) 370x56
+StaticText "Buyer photos from this shop" @(121,547) 212x40
+StaticText "Other item reviews from this shop" @(201,687) 370x40
+Button "Nina Frost, Nov 18, 2021, Rating: 5.0 out of 5, reviews, This gorgeous piece of art arrived at my ho" @(187,754) 342x86
+Button "robyn Dunlap, Rating: 5.0 out of 5, reviews, The art Kristina created is amazing. I was in a bind..." @(388,754) 27x86
+Button "Favorites tab" @(120,824) 80x53
+Button "Updates tab" @(201,824) 80x53
+Button "You tab" @(281,824) 80x53
+Button "Cart tab" @(361,824) 80x53
+StaticText "Home" @(40,836) 34x16

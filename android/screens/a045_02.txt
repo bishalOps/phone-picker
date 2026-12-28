@@ -1,0 +1,17 @@
+Icon "Back" @(31,80) 46x45
+SearchField "Search here, attractions near me" @(197,80) 284x45
+Icon "Clear search" @(370,80) 46x45
+StaticText "Places" @(35,133) 41x20
+Button "Guided Tours" @(124,133) 108x45
+Button "Sunset point, Tourist attraction in the Bandhwari, Haryana" @(201,191) 362x45
+Button "Shubkarman farm, Park in the Bandhwari, Haryana" @(201,248) 362x45
+Button "The Garden of Five Senses, Garden in New Delhi" @(201,306) 362x45
+Button "Gwal pahadi selfie point ग्वाल पहाड़ी सेल्फी प्वाइंट, Tourist attraction in Haryana" @(201,363) 362x45
+Button "Suraj Garh Farms, Tourist attraction in Haryana" @(201,421) 362x45
+Button "Gurugram, Tourist attraction in Haryana" @(201,478) 362x45
+Button "Aravalli Hills Delhi, Tourist attraction in New Delhi" @(201,536) 362x45
+Button "Dera village BUS STAND, Tourist attraction in New Delhi" @(201,593) 362x45
+Button "The Hobbits Precious, Tourist attraction in Haryana" @(201,651) 362x45
+Button "Kapoor’s mansion, Tourist attraction in Gurgaon, Haryana" @(201,709) 362x45
+Button "The Hobbits Precious, Tourist attraction in Haryana" @(201,766) 362x45
+Button "Jantar Mantar, Observatory in New Delhi" @(201,824) 362x45

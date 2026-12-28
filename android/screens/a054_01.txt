@@ -1,0 +1,7 @@
+Icon "Back" @(39,87) 46x45
+Button "Page header image: Sculpture, Equestrian statue of Marcus Aurelius" @(201,173) 403x247
+StaticText "Sculpture" @(201,353) 403x40
+Button "Add to Favorites" @(178,406) 48x46
+Button "Share 'Sculpture'" @(225,406) 48x46
+StaticText "Sculpture — Google Arts & Culture" @(201,450) 403x802
+StaticText "Sculpture is the branch of the visual arts that operates in three dimensions. It is one of the plast" @(201,653) 356x396

@@ -1,0 +1,15 @@
+Button "4. Dutch Golden Age" @(110,71) 181x43
+Button "5. Baroque" @(291,71) 181x43
+Button "10" @(362,76) 55x30
+Button "PREMIUM" @(351,122) 85x45
+Button "6. Rococo" @(110,169) 181x152
+Button "7. Neoclassicism" @(291,169) 181x152
+Button "8. Romanticism" @(110,321) 181x152
+Button "9. Realism" @(291,321) 181x152
+Button "10. Impressionism" @(110,474) 181x152
+Button "11. Post-Impressionists" @(291,474) 181x152
+Button "12. Peredvizhniki" @(110,626) 181x152
+Button "13. Pointillism" @(291,626) 181x152
+Button "Today" @(201,824) 134x53
+Button "Profile" @(335,824) 134x53
+StaticText "Learning" @(66,836) 53x18

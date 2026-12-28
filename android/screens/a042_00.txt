@@ -1,0 +1,12 @@
+NavigationBar "General Info" @(69,76) 108x25
+Icon "More options" @(382,76) 39x45
+StaticText "Correct assessment of an emergency" @(201,128) 370x20
+StaticText "Although accidents can be extremely different, you should always follow these 4 main steps in first" @(201,174) 370x70
+StaticText "The 4 main steps are:" @(201,254) 370x20
+Button "Make the area safe" @(201,321) 402x72
+Button "Assess the condition" @(201,592) 402x72
+Button "Welcome tab. 1 of 5." @(40,824) 80x53
+Button "Provide tab. 2 of 5." @(120,824) 80x53
+Button "Learn tab. 3 of 5." @(201,824) 80x53
+Button "General Info tab. 4 of 5 selected." @(281,824) 80x53
+Button "Quizzes tab. 5 of 5." @(361,824) 80x53

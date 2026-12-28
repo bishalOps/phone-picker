@@ -1,0 +1,12 @@
+Icon "Back" @(27,76) 54x53
+NavigationBar "Sportstar" @(103,76) 66x20
+Icon "Share with friends" @(378,76) 47x45
+StaticText "Sportstar" @(105,682) 195x21
+StaticText "Published on: Apr 03, 2021" @(95,707) 176x17
+Button "(3)" @(201,729) 386x19
+Button "Kasturi & Son Ltd" @(142,756) 270x17
+Button "Preview" @(336,756) 116x28
+Button "Single Issue INR 60.00" @(83,817) 75x66
+Button "3 months INR 670.0" @(161,817) 75x66
+Button "6 months INR 1190.0" @(240,817) 75x66
+Button "12 months INR 2370.0" @(318,817) 75x66

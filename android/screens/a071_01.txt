@@ -1,0 +1,11 @@
+Icon "Back" @(18,72) 37x45
+Icon "Search all objects…" @(379,72) 26x25
+Button "SEARCH" value="Selected" @(66,118) 133x45
+Button "FAVORITES" @(200,118) 133x45
+Button "SIGHTINGS" @(335,118) 133x45
+Button "Solar System" @(201,165) 402x47
+Button "Stars" @(201,213) 402x47
+Button "Constellations" @(201,261) 402x47
+Button "Brightest Satellites" @(201,309) 402x47
+Button "Nebulae & Galaxies" @(201,357) 402x47
+Button "Messier Objects" @(201,405) 402x47

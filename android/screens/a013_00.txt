@@ -1,0 +1,13 @@
+Icon "Menu" @(27,76) 54x53
+StaticText "Wednesday Morning Headlines" @(201,136) 402x57
+Button "China swings into deflation as recovery falters, Picture, China's consumer prices fell into deflatio" @(201,366) 402x402
+Button "•, Reaction to China inflation data" @(201,589) 362x16
+Button "•, Analysis: No decoupling, but West and China drift apart" @(201,613) 362x16
+StaticText "14 minutes ago" @(160,654) 281x14
+Icon "Share" @(324,654) 47x46
+Icon "Save" @(371,654) 47x46
+Button "US judge sets hearing on evidence in Trump's 2020 election case, Picture, A federal judge presiding" @(201,754) 362x85
+Button "Video" @(150,824) 100x53
+Button "Markets" @(251,824) 100x53
+Button "Profile" @(351,824) 100x53
+StaticText "News" @(50,837) 27x13

@@ -1,0 +1,9 @@
+Icon "Save" @(244,79) 47x45
+Icon "Share" @(292,79) 47x45
+Icon "Delete" @(339,79) 47x45
+Icon "More options" @(382,79) 39x45
+TextField "First name, Clara" @(218,106) 335x21
+TextField "Surname, Wagner" @(218,187) 335x51
+TextField "Number, 2111112222" @(218,256) 335x53
+TextField "Email, clarawagner98b@gmail.com" @(218,367) 335x53
+TextField "Address" @(218,477) 335x53

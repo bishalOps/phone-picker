@@ -1,0 +1,5 @@
+Switch "Notifications" value="1" @(201,184) 370x51
+Switch "Constellation Graphic" value="1" @(201,240) 370x51
+Button "Set Location" @(203,294) 397x51
+Button "Astrology System" @(203,345) 397x51
+Button "Language" @(203,397) 397x51

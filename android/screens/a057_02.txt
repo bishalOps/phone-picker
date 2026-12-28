@@ -1,0 +1,19 @@
+Button "Reply" @(82,57) 29x15
+Icon "React" @(117,56) 15x13
+Button "2 likes" @(146,56) 34x13
+Button "Comment by ֆʊƈɦǟռɖʀǟ" @(201,58) 402x17
+Button "Image from a comment" @(363,56) 60x13
+Icon "Back" @(29,78) 43x42
+Button "Add comment" @(227,103) 318x41
+Icon "Add photo comment" @(364,103) 23x22
+Button "See 15 more" @(201,154) 112x42
+StaticText "More to explore" @(201,216) 402x51
+Button "Pin from Gauri, Title: Freehand Mandala Drawing" @(299,430) 189x360
+Button "Pin from Amruthaarts, Title: Half Mandala✨" @(102,445) 189x391
+Button "Pin from gurpreetgillbrar | Mandala Artist, Title: Mini Mandala Pattern Therapy - Save to Refer Agai" @(299,734) 189x233
+Button "Pin from Alekhya" @(102,750) 189x201
+Icon "Home" @(75,828) 62x45
+Icon "Search" value="Selected" @(138,828) 62x45
+Icon "Create" @(201,828) 62x45
+Icon "Notifications" @(263,828) 62x45
+Icon "Saved" @(326,828) 62x45

@@ -1,0 +1,12 @@
+Icon "Menu" @(27,76) 54x53
+NavigationBar "Business" @(106,76) 72x23
+Button "Legal" @(201,126) 402x38
+Button "Picture, FTX's Bankman-Fried, seeking to avoid jail, due back in court, Sam Bankman-Fried, the indic" @(201,336) 362x380
+StaticText "2 minutes ago" @(160,563) 281x14
+Icon "Share" @(324,563) 47x46
+Icon "Save" @(371,563) 47x46
+StaticText "ADVERTISEMENT" @(201,627) 343x14
+Button "Video" @(150,824) 100x53
+Button "Markets" @(251,824) 100x53
+Button "Profile" @(351,824) 100x53
+StaticText "News" @(50,837) 27x13

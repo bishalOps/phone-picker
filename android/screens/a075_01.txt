@@ -1,0 +1,26 @@
+Icon "Go back, Go back to the previous screen" @(28,70) 17x17
+Button "Create Alert" @(318,70) 127x28
+NavigationBar "Medium" @(82,105) 125x25
+StaticText "Mixed Media" @(273,105) 218x25
+StaticText "Materials" @(82,140) 125x25
+StaticText "Mixed media on canvas." @(273,140) 218x25
+StaticText "Size" @(82,175) 125x25
+StaticText "171 × 130.5 cm" @(273,175) 218x25
+StaticText "Rarity" @(82,209) 125x25
+StaticText "Unique" @(273,209) 218x25
+StaticText "Condition" @(82,244) 125x25
+Button "Request a Report" @(273,246) 218x28
+StaticText "Signature" @(82,282) 125x25
+StaticText "Signed, dated and titled verso upper left: Daniel Richter 2015 'INSELN'." @(273,307) 218x75
+StaticText "Estimated value" @(201,435) 362x25
+StaticText "€90,000–€120,000" @(201,457) 362x19
+StaticText "Starting bid" @(201,499) 362x25
+StaticText "€72,000" @(48,521) 57x19
+StaticText "Lot live" @(201,562) 362x25
+StaticText "Nov 29, 10:30pm (+05:30)" @(201,585) 362x19
+StaticText "This auction has a buyer's premium." @(201,626) 362x25
+StaticText "Shipping, taxes, and additional fees may apply." @(201,670) 362x25
+StaticText "Starting bid" @(87,715) 134x30
+StaticText "€72,000" @(335,715) 95x30
+Button "Register to bid" @(201,768) 362x57
+StaticText "Identity verification required to bid. FAQ" @(201,824) 362x34

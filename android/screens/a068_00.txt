@@ -1,0 +1,18 @@
+Icon "Back" @(23,73) 46x45
+Button "Abstract paintings" @(222,73) 325x36
+Icon "Filter" @(27,129) 39x42
+Button "Profiles" @(101,129) 101x42
+Button "Acrylic" @(191,129) 70x42
+Button "Ideas" @(261,129) 61x42
+Button "Modern" @(335,129) 77x42
+Button "Easy" @(389,129) 24x42
+Button "Pin from honestlywtf.com, Title: Art Colorful Feather Print Tapestry Wall Handing Decorative Tapestr" @(102,315) 189x292
+Button "Pin from Artisbetter, Title: Texture Sea And Beach Minimalist Canvas Art Wave Wall Art Acrylic Beach" @(299,347) 189x356
+Button "Pin from Aanada, Title: جميلة انت" @(102,612) 189x286
+Button "Pin from www.pinterest.com, Title: Pinterest" @(299,692) 189x317
+Button "Pin from i.pinimg.com, Title: 💙" @(102,806) 189x88
+Button "Home" @(75,828) 62x45
+Button "Search" value="Selected" @(138,828) 62x45
+Button "Create" @(201,828) 62x45
+Button "Notifications" @(263,828) 62x45
+Button "Saved" @(326,828) 62x45

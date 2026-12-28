@@ -1,0 +1,4 @@
+Icon "Back" @(31,68) 62x38
+Icon "Share" @(278,828) 46x45
+Icon "Save for later" @(325,828) 46x45
+Icon "More options" @(372,828) 46x45

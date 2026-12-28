@@ -1,0 +1,10 @@
+Icon "Back" @(27,76) 54x53
+NavigationBar "Global MDA Journal" @(140,76) 139x20
+Icon "Share with friends" @(378,76) 47x45
+StaticText "Global MDA Journal" @(105,682) 195x21
+StaticText "Published on: Nov 30, 2017" @(95,707) 176x17
+Button "GH Media Business Pvt Ltd" @(142,756) 270x17
+Button "Read" @(336,756) 116x28
+StaticText "Free yearly subscription" @(142,799) 270x20
+Button "Subscribe" @(336,800) 116x28
+StaticText "In this issue" @(201,839) 386x21

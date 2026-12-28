@@ -1,0 +1,18 @@
+Icon "Search" @(31,80) 46x61
+NavigationBar "Headlines" @(201,80) 292x61
+Icon "Signed in as Cerebra Research dbwscratch.test.id4@gmail.com Account and settings." @(374,80) 54x45
+StaticText "Latest" @(43,133) 40x20
+Button "India" @(111,133) 63x45
+Button "World" @(179,133) 70x45
+Button "Business" @(258,133) 88x45
+Button "Technology" @(352,133) 98x45
+Button "Mint, No confidence motion in Parliament Live: Rahul Gandhi to open debate in Lok Sabha, PM Modi arr" @(201,369) 402x371
+Icon "More options" @(384,538) 34x34
+Button "NDTV, Rahul Gandhi To Begin No-Trust Debate Today, 5 Ministers On Centre's List, 18 minutes ago" @(182,617) 329x113
+Button "Times of India, Parliament Monsoon Session Live Updates: Rahul Gandhi likely to open no-confidence m" @(379,617) 45x113
+Icon "More options" @(324,651) 14x28
+Button "Full Coverage of this story" @(201,705) 362x38
+Button "For you" @(50,820) 100x61
+Button "Headlines" value="Selected" @(150,820) 100x61
+Button "Following" @(251,820) 100x61
+Button "Newsstand" @(351,820) 100x61

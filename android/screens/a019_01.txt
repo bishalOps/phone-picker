@@ -1,0 +1,9 @@
+StaticText "Ever wanted to reveal something below an opaque layer, but you don’t want to erase that layer? Layer" @(201,121) 363x144
+StaticText "•" @(56,234) 7x22
+StaticText "Select the layer you want to edit, open Layer Options and tap Mask." @(191,244) 251x42
+StaticText "•" @(56,275) 7x22
+StaticText "On the mask, drag out a black to white gradient. Masks use the color black to hide content and the c" @(197,327) 262x126
+StaticText "•" @(56,400) 7x21
+StaticText "Use the Mask to safely hide content without affecting your artwork!" @(196,410) 260x42
+StaticText "Let's Explore! Gradients" @(206,450) 412x802
+StaticText "The Result" @(201,538) 363x32

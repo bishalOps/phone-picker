@@ -1,0 +1,6 @@
+Icon "Back" @(27,76) 54x53
+NavigationBar "Health" @(100,76) 59x25
+Button "Following" value="Selected" @(327,76) 117x38
+Button "Scientists Discover a Genetic Variant That Seems to Limit HIV Infection, A tiny fraction of people a" @(201,294) 402x382
+Button "1" @(56,460) 74x34
+Button "An old antibiotic may get new life as an STI prevention pill, Washington (AFP) - The United States i" @(201,668) 402x365

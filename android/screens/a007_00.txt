@@ -1,0 +1,27 @@
+Icon "Menu" @(33,82) 54x53
+NavigationBar "Unit Converter" @(140,82) 128x25
+Icon "General Calculator" @(325,81) 47x45
+Icon "Option" @(372,81) 47x45
+StaticText "FROM UNIT" @(57,143) 71x46
+Button "m/h" value="Selected" @(107,235) 171x49
+TextField "1,500" @(294,235) 171x49
+StaticText "TO UNIT" @(47,328) 50x46
+Button "km/h" value="Selected" @(107,420) 171x49
+TextField "Text field" @(294,420) 171x49
+StaticText "* 1 m/h = 0.001 km/h" @(201,525) 358x16
+Button "7" @(51,588) 91x65
+Button "8" @(150,588) 91x65
+Button "9" @(250,588) 91x65
+Icon "Delete" @(350,588) 91x65
+Button "4" @(51,662) 91x65
+Button "5" @(150,662) 91x65
+Button "6" @(250,662) 91x65
+Icon "Swap" @(350,662) 91x65
+Button "1" @(51,736) 91x65
+Button "2" @(150,736) 91x65
+Button "3" @(250,736) 91x65
+Icon "Calculator" @(350,736) 91x65
+Button "0" @(51,810) 91x65
+Button "00" @(150,810) 91x65
+Button "." @(250,810) 91x65
+Button "C" @(350,810) 91x65

@@ -1,0 +1,8 @@
+Button "Close" @(23,76) 46x48
+NavigationBar "Select items" @(176,76) 258x21
+Button "Continue" @(348,76) 86x36
+Icon "Back" @(39,87) 46x45
+StaticText "All favorites" @(189,82) 357x50
+StaticText "1 Items" @(201,134) 381x31
+Button "The Starry Night" @(200,319) 380x294
+StaticText "Favorites — Google Arts & Culture" @(201,450) 403x802

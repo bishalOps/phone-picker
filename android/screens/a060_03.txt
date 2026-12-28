@@ -1,0 +1,17 @@
+Icon "Back" @(27,79) 54x53
+StaticText "Pablo Picasso" @(265,134) 249x25
+StaticText "Spanish" @(265,160) 249x18
+StaticText "1881 - 1973" @(265,182) 249x18
+StaticText "1170 ARTWORKS" @(265,205) 249x18
+Button "Wikipedia, More info on Wikipedia" @(201,260) 402x45
+StaticText "ORIGINAL NAME" @(198,303) 372x18
+StaticText "Pablo Diego José Francisco de Paula Juan Nepomuceno María de los Remedios Cipriano de la Santísima T" @(198,345) 372x57
+StaticText "BIOGRAPHY" @(50,395) 76x18
+Button "Pablo Picasso was the most dominant and influential artist of the 1st half of the 20th century. Asso" @(201,446) 402x76
+Button "Make Your Profile More Private" @(152,732) 262x22
+Button "When you lock your Facebook profile, only friends can see your photos and posts." @(189,765) 337x37
+Button "Facebook®" @(61,804) 81x18
+Button "Favorite" @(316,801) 124x53
+Button "Visit Site" @(322,804) 73x21
+StaticText "BORN" @(103,844) 183x12
+StaticText "DIED" @(298,844) 183x12

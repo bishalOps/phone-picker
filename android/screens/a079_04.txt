@@ -1,0 +1,13 @@
+Icon "Back" @(27,76) 54x53
+Button "Politics" @(201,76) 402x53
+Icon "More options" @(384,76) 35x45
+StaticText "DOUG MILLS/THE NEW YORK TIMES" @(92,384) 154x11
+StaticText "Trump Says He Won’t Sign Loyalty Pledge Required for G.O.P. Debate" @(201,465) 370x95
+StaticText "The Republican National Committee has demanded that 2024 contenders pledge to support the eventual n" @(201,549) 370x57
+StaticText "13h ago" @(40,605) 48x13
+Icon "section_save" @(313,605) 56x53
+Icon "section_share" @(363,605) 45x53
+Button "Special Counsel Proposes January Date for Trump’s Election Interference Trial, The former president’" @(201,746) 402x209
+Button "492 Comments" @(96,833) 77x13
+Icon "section_save" @(313,829) 56x44
+Icon "section_share" @(363,829) 45x44

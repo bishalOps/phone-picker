@@ -1,0 +1,7 @@
+TextField "1, Enter Units to Convert" @(109,152) 171x53
+StaticText "Inch, Enter Units to Convert" @(292,152) 171x53
+Button "Convert" @(201,216) 124x40
+Button "Lenskart" @(141,819) 55x17
+Button "INSTALL" @(301,826) 90x35
+Button "4.1" @(121,835) 15x13
+Button "FREE" @(161,835) 26x13

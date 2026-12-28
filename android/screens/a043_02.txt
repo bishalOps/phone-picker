@@ -1,0 +1,15 @@
+NavigationBar "Expert Paper art & Professional Origami Designing steps" @(183,73) 348x47
+Button "Dachshund" @(101,107) 193x21
+Button "Deinonychus" @(300,107) 193x21
+Button "Dragon 1" @(101,182) 193x117
+Button "Frilled Lizard" @(300,182) 193x117
+Button "Pink Bird" @(101,306) 193x117
+Button "Rose 1" @(300,306) 193x117
+Button "Purple Rose" @(101,429) 193x117
+Button "Rubik Unit" @(300,429) 193x117
+Button "Runt Pony" @(101,553) 193x117
+Button "Scorpion" @(300,553) 193x117
+Button "Snow Flakes 1" @(101,676) 193x117
+Button "Star Wars" @(300,676) 193x117
+Button "Teddy Bear" @(101,796) 193x109
+Button "Trimodule" @(300,796) 193x109

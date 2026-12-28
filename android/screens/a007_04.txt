@@ -1,0 +1,12 @@
+NavigationBar "To Unit" @(201,84) 362x45
+SearchField "Search" @(201,159) 321x45
+StaticText "TIME" @(201,226) 294x42
+Button "Millisecond (ms)" @(201,281) 325x51
+Button "Second (s)" @(201,333) 325x51
+Button "Minute (m)" @(201,385) 325x51
+Button "Hour (h)" @(201,437) 325x51
+Button "Day (d)" @(201,488) 325x51
+Button "Week" @(201,540) 325x51
+Button "Month" @(201,592) 325x51
+Button "Year" @(201,643) 325x51
+Button "CANCEL" @(337,808) 90x45

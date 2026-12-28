@@ -1,0 +1,19 @@
+Icon "Search" @(31,80) 46x61
+NavigationBar "News" @(235,79) 47x22
+Icon "Account and settings." @(374,80) 54x45
+StaticText "Your briefing" @(113,129) 186x38
+Button "Currently cloudy in Your local weather, temperature is 84 degrees fahrenheit" @(328,140) 107x47
+StaticText "Friday, 28 July" @(63,159) 88x19
+StaticText "Top stories" @(79,217) 119x33
+Icon "More top stories" @(373,217) 56x45
+Button "Bar & Bench - Indian Legal News, Manipur Video: Central government orders CBI Probe; requests Suprem" @(201,431) 402x355
+Icon "View Full Coverage for Manipur Video: Central government orders CBI Probe; requests Supreme Court to" @(343,586) 35x34
+Icon "More options" @(384,586) 34x34
+Button "India Today, Kharge reaches out to INDIA partners over no-confidence motion 'faux pas', 13h" @(201,683) 402x148
+Icon "View Full Coverage for Kharge reaches out to INDIA partners over no-confidence motion 'faux pas'" @(343,734) 35x34
+Icon "More options" @(384,734) 34x34
+Button "For you" value="Selected" @(50,820) 100x61
+Button "Headlines" @(150,820) 100x61
+Button "Mint, PM Modi inaugurates international airport near Rajkot city in Gujarat | Mint" @(201,815) 402x116
+Button "Following" @(251,820) 100x61
+Button "Newsstand" @(351,820) 100x61

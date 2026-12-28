@@ -1,0 +1,17 @@
+Icon "Search" @(331,76) 46x45
+Icon "More options" @(378,76) 46x45
+StaticText "Top Stories" @(57,125) 80x20
+Button "Video" @(152,126) 75x45
+Button "My News" @(240,126) 99x45
+Button "Popular" @(335,126) 89x45
+Button "LIVE" @(391,126) 21x45
+Button "5h" @(201,158) 386x19
+Button "US & Canada" @(301,156) 168x15
+StaticText "ADVERTISEMENT" @(347,191) 93x15
+Button "Hotel experiences that enrich your mind and body, Advertisement feature presented by, SEE MORE >" @(201,285) 386x172
+Button "Are arsonists behind Italy's devastating wildfires?, 53m" @(201,434) 386x93
+Button "Europe" @(307,468) 157x17
+Button "Videos of the day, Swipe through the latest news videos, 6 hours ago, 8 | WATCH" @(201,608) 386x237
+Button "Kyiv claims success as southern fighting intensifies, 11h" @(201,781) 386x93
+Button "Europe" @(305,815) 161x17
+Button "You've got Mali: MoD accidentally emails Russian ally" @(201,843) 386x15

@@ -1,0 +1,6 @@
+Button "Similar" @(48,646) 67x33
+Button "Be the first one to rate!" @(303,642) 177x25
+StaticText "MONTE CARLO" @(186,710) 343x13
+StaticText "Medium Blue Solid Full Sleeves Turtle Neck Men Regular Fit Tracksuit" @(186,734) 343x25
+StaticText "₹ 3695" @(34,766) 58x16
+Button "ADD TO BAG" @(241,817) 302x47

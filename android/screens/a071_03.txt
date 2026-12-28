@@ -1,0 +1,18 @@
+Icon "Back" @(19,72) 39x38
+NavigationBar "Stars" @(201,72) 45x25
+Button "1 Gem, Star in Gemini, above horizon" @(201,119) 402x47
+Button "109 Vir, Star in Virgo, above horizon" @(201,167) 402x47
+Button "11 Hya, Star in Hydra, above horizon" @(201,215) 402x47
+Button "24 Cap, Star in Capricornus" @(201,263) 402x47
+Button "41 Ari, Star in Aries" @(201,311) 402x47
+Button "Acamar, Star in Eridanus" @(201,359) 402x47
+Button "Achernar, Star in Eridanus" @(201,407) 402x47
+Button "Achird, Star in Cassiopeia, above horizon" @(201,455) 402x47
+Button "Acrab, Star in Scorpius, above horizon" @(201,503) 402x47
+Button "Acrux, Star in Crux" @(201,551) 402x47
+Button "Acubens, Star in Cancer, above horizon" @(201,599) 402x47
+Button "Adhara, Star in Canis Major" @(201,648) 402x47
+Button "ADS 2843 AB, Star in Perseus" @(201,696) 402x47
+Button "ADS 2888 AB, Star in Perseus, above horizon" @(201,744) 402x47
+Button "Ain, Star in Taurus" @(201,792) 402x47
+Button "Al Fawaris, Star in Cygnus, above horizon" @(201,833) 402x34

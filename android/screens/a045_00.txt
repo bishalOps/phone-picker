@@ -1,0 +1,11 @@
+Icon "Menu" @(27,76) 54x53
+Icon "Search" @(181,76) 47x45
+Icon "Voyager" @(229,76) 47x45
+Icon "I'm Feeling Lucky" @(276,76) 47x45
+Icon "Measure" @(323,76) 47x45
+Icon "Account and settings. Choose an account" @(374,76) 54x45
+Icon "Your location: tracking disabled" @(362,622) 46x45
+Icon "Street View disabled." @(362,676) 46x45
+Icon "3D" @(362,730) 46x45
+Icon "Map orientation: -33 degrees." @(362,784) 46x45
+Button "(28°36'20'N 77°22'30'E) 8.65 km" @(201,828) 402x45

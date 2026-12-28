@@ -1,0 +1,17 @@
+Button "Search" @(201,78) 402x57
+Button "Search for ideas" @(198,80) 309x36
+Icon "Lens, Camera Search" @(371,80) 19x19
+Icon "Inspiration called Cleaning Tips For Diwali" @(24,246) 48x393
+Button "Inspiration called Happy Dussehra" @(225,246) 353x393
+StaticText "Ideas from creators" @(201,499) 173x37
+Icon "Pin from Anjali Bisht, Title: Bollywood inspired festive fashion #DilkiDiwali" @(92,605) 100x175
+Icon "Pin from Ishita, Title: Coconut ladoos #dilkidiwali" @(201,605) 100x175
+Icon "Pin from www.instagram.com, Title: Sabudana Kheer | Sago Kheer | Healthy Dessert Recipe" @(309,605) 100x175
+StaticText "Popular on Pinterest" @(200,753) 199x29
+Button "Topic: Rangoli designs latest" @(102,811) 197x79
+Button "Topic: Dusshera creative ads" @(299,811) 197x79
+Icon "Home" @(75,828) 62x45
+Icon "Search" value="Selected" @(138,828) 62x45
+Icon "Create" @(201,828) 62x45
+Icon "Notifications" @(263,828) 62x45
+Icon "Saved" @(326,828) 62x45

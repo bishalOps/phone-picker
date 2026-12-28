@@ -1,0 +1,10 @@
+Button "Close" @(23,76) 46x48
+Button "Add more items to the collection of favorites." @(270,76) 48x48
+Button "Done" @(348,76) 86x36
+Icon "Back" @(39,87) 46x45
+TextField "Title, Abstract" @(201,104) 334x24
+TextField "Description, Abstract artwork" @(201,166) 334x24
+StaticText "18 / 800" @(201,185) 334x17
+Switch "Public - visible to anyone with the link" value="0" @(53,212) 38x20
+StaticText "Public - visible to anyone with the link" @(234,211) 242x17
+StaticText "Favorites — Google Arts & Culture" @(201,294) 403x489

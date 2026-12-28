@@ -1,0 +1,17 @@
+StaticText "Moon" @(201,256) 302x25
+StaticText "21 Jul 2023" @(200,296) 121x30
+StaticText "Waxing Crescent" @(201,323) 131x22
+StaticText "8:29 am" @(113,378) 71x25
+StaticText "9:45 pm" @(288,378) 71x25
+StaticText "75°" @(113,401) 20x18
+StaticText "282°" @(288,401) 28x18
+StaticText "Meridian passing" @(201,459) 133x22
+StaticText "Illumination" @(174,483) 272x20
+StaticText "11.8%" @(337,483) 53x25
+StaticText "Time" @(165,509) 254x20
+StaticText "3:10 pm" @(328,509) 71x25
+StaticText "Altitude" @(186,535) 296x20
+StaticText "74°" @(349,535) 29x25
+StaticText "Distance" @(153,560) 231x20
+StaticText "405728km" @(316,560) 94x25
+Button "OK" @(332,640) 62x51

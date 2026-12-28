@@ -1,0 +1,2 @@
+SearchField "Search Flipboard, Fifa world cup" @(223,76) 356x53
+Button "Fifa world cup" @(201,129) 402x38

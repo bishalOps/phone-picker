@@ -1,0 +1,18 @@
+Button "Wordle" @(171,71) 312x44
+Button "MORE IN GAMES" @(75,133) 135x45
+StaticText "Opinion" @(44,190) 56x17
+Button "Hey, America, Grow Up!" @(171,255) 312x80
+Button "In China, much construction has halted and many commercial buildings remain empty." @(372,255) 58x80
+Button "I Wanted to Capture the Fleeting Magic of a Summer at Camp in Photographs" @(171,350) 312x80
+Button "MORE IN OPINION" @(80,430) 144x45
+StaticText "World" @(37,487) 43x17
+Button "A Ukrainian police officer gathering information from a resident after a missile attack in Zaporizhz" @(171,552) 312x82
+Button "Amadou Adramane, second from right, one of the prominent figures in the military insurrection, was g" @(372,551) 58x80
+Button "A member of Doc´s UAV (Ukraine Volunteers Army) unit, launches a reconnaissance drone to monitor and" @(171,649) 312x80
+Button "Fernando Villavicencio, who was killed on Wednesday night, speaking earlier that day at a campaign r" @(372,647) 58x80
+Button "MORE IN WORLD" @(76,729) 136x45
+StaticText "U.S." @(30,786) 30x17
+Button "Today" @(50,824) 100x53
+Button "For You" @(150,824) 100x53
+Button "Play, NEW" @(251,824) 100x53
+StaticText "Sections" @(351,834) 48x15

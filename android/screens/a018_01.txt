@@ -1,0 +1,69 @@
+Icon "Moon" @(58,73) 77x30
+Icon "Sun" @(145,73) 77x30
+Icon "Moon Phase Calendar" @(232,73) 77x30
+Icon "Compass info" @(319,73) 77x30
+Icon "More options" @(382,73) 39x45
+Icon "Illumination" @(40,120) 70x30
+Icon "Moon info notification" @(120,120) 70x30
+Icon "Constellation" @(201,120) 70x30
+Icon "Day length" @(281,120) 70x30
+Icon "Zodiac" @(361,120) 70x30
+Button "⇦" @(26,156) 46x33
+StaticText "Jul 2023" @(200,156) 89x30
+Button "⇨" @(375,156) 46x33
+StaticText "Mon" @(28,183) 55x18
+StaticText "Tue" @(85,183) 55x18
+StaticText "Wed" @(143,183) 55x18
+StaticText "Thu" @(200,183) 55x18
+StaticText "Fri" @(257,183) 55x18
+StaticText "Sat" @(315,183) 55x18
+StaticText "Sun" @(373,183) 55x18
+Button "26, First Quarter, Moon" @(28,244) 57x66
+Button "27, 60%, Moon" @(85,244) 57x66
+Button "28, 71%, Moon" @(143,244) 57x66
+Button "29, 80%, Moon" @(201,244) 57x66
+Button "30, 88%, Moon" @(258,244) 57x66
+Button "1, 94%, Moon" @(315,244) 57x66
+Button "2, 98%, Moon" @(373,244) 57x66
+Button "3, Full Moon, Moon" @(28,328) 57x66
+Button "4, 99%, Moon" @(85,328) 57x66
+Button "5, 95%, Moon" @(143,328) 57x66
+Button "6, 89%, Moon" @(201,328) 57x66
+Button "7, 81%, Moon" @(258,328) 57x66
+Button "8, 71%, Moon" @(315,328) 57x66
+Button "9, 60%, Moon" @(373,328) 57x66
+Button "10, Last Quarter, Moon" @(28,412) 57x66
+Button "11, 38%, Moon" @(85,412) 57x66
+Button "12, 28%, Moon" @(143,412) 57x66
+Button "13, 20%, Moon" @(201,412) 57x66
+Button "14, 12%, Moon" @(258,412) 57x66
+Button "15, 6%, Moon" @(315,412) 57x66
+Button "16, 3%, Moon" @(373,412) 57x66
+Button "17, 1%, Moon" @(28,495) 57x66
+Button "18, New Moon, Moon" @(85,495) 57x66
+Button "19, 3%, Moon" @(143,495) 57x66
+Button "20, 6%, Moon" @(201,495) 57x66
+Button "21, 11%, Moon" @(258,495) 57x66
+Button "22, 18%, Moon" @(315,495) 57x66
+Button "23, 26%, Moon" @(373,495) 57x66
+Button "24, 34%, Moon" @(28,579) 57x66
+Button "25, 44%, Moon" @(85,579) 57x66
+Button "26, First Quarter, Moon" @(143,579) 57x66
+Button "27, 65%, Moon" @(201,579) 57x66
+Button "28, 76%, Moon" @(258,579) 57x66
+Button "29, 85%, Moon" @(315,579) 57x66
+Button "30, 92%, Moon" @(373,579) 57x66
+Button "31, 97%, Moon" @(28,663) 57x66
+Button "1, 99%, Moon" @(85,663) 57x66
+Button "2, Full Moon, Moon" @(143,663) 57x66
+Button "3, 96%, Moon" @(201,663) 57x66
+Button "4, 92%, Moon" @(258,663) 57x66
+Button "5, 84%, Moon" @(315,663) 57x66
+Button "6, 74%, Moon" @(373,663) 57x66
+StaticText "Teri Road, Gurgaon District" @(67,734) 134x29
+StaticText "28.43" @(201,734) 134x15
+StaticText "77.15" @(335,734) 134x15
+Button "HealthifyMe Weight Loss Coach" @(171,812) 202x19
+Button "INSTALL" @(346,818) 90x35
+Button "4.5" @(78,828) 15x14
+Button "FREE" @(117,828) 26x14

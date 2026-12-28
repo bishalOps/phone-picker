@@ -1,0 +1,4 @@
+NavigationBar "Snow Flakes 1" @(187,73) 348x22
+Icon "TODO" @(378,73) 34x33
+StaticText "Step 1:" @(45,125) 55x22
+StaticText "Step 2:" @(42,472) 55x22

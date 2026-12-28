@@ -1,0 +1,65 @@
+Icon "Moon" @(58,76) 71x45
+Icon "Sun" @(145,76) 77x30
+Icon "Moon Phase Calendar" @(232,76) 77x30
+Icon "Compass info" @(319,76) 77x30
+Icon "More options" @(382,76) 39x45
+Icon "Illumination" @(40,123) 70x30
+Icon "Moon info notification" @(120,123) 70x30
+Icon "Constellation" @(201,123) 70x30
+Icon "Day length" @(281,123) 70x30
+Icon "Zodiac" @(361,123) 70x30
+Button "⇦" @(26,159) 46x33
+StaticText "Jul 2023" @(200,159) 89x30
+Button "⇨" @(375,159) 46x33
+StaticText "Mon" @(28,186) 55x18
+StaticText "Tue" @(85,186) 55x18
+StaticText "Wed" @(143,186) 55x18
+StaticText "Thu" @(200,186) 55x18
+StaticText "Fri" @(257,186) 55x18
+StaticText "Sat" @(315,186) 55x18
+StaticText "Sun" @(373,186) 55x18
+Button "26, First Quarter, Moon" @(28,247) 57x66
+Button "27, 60%, Moon" @(85,247) 57x66
+Button "28, 71%, Moon" @(143,247) 57x66
+Button "29, 80%, Moon" @(201,247) 57x66
+Button "30, 88%, Moon" @(258,247) 57x66
+Button "1, 94%, Moon" @(315,247) 57x66
+Button "2, 98%, Moon" @(373,247) 57x66
+Button "3, Full Moon, Moon" @(28,331) 57x66
+Button "4, 99%, Moon" @(85,331) 57x66
+Button "5, 95%, Moon" @(143,331) 57x66
+Button "6, 89%, Moon" @(201,331) 57x66
+Button "7, 81%, Moon" @(258,331) 57x66
+Button "8, 71%, Moon" @(315,331) 57x66
+Button "9, 60%, Moon" @(373,331) 57x66
+Button "10, Last Quarter, Moon" @(28,414) 57x66
+Button "11, 38%, Moon" @(85,414) 57x66
+Button "12, 28%, Moon" @(143,414) 57x66
+Button "13, 20%, Moon" @(201,414) 57x66
+Button "14, 12%, Moon" @(258,414) 57x66
+Button "15, 6%, Moon" @(315,414) 57x66
+Button "16, 3%, Moon" @(373,414) 57x66
+Button "17, 1%, Moon" @(28,498) 57x66
+Button "18, New Moon, Moon" @(85,498) 57x66
+Button "19, 3%, Moon" @(143,498) 57x66
+Button "20, 6%, Moon" @(201,498) 57x66
+Button "21, 11%, Moon" @(258,498) 57x66
+Button "22, 18%, Moon" @(315,498) 57x66
+Button "23, 26%, Moon" @(373,498) 57x66
+Button "24, 34%, Moon" @(28,582) 57x66
+Button "25, 44%, Moon" @(85,582) 57x66
+Button "26, First Quarter, Moon" @(143,582) 57x66
+Button "27, 65%, Moon" @(201,582) 57x66
+Button "28, 76%, Moon" @(258,582) 57x66
+Button "29, 85%, Moon" @(315,582) 57x66
+Button "30, 92%, Moon" @(373,582) 57x66
+Button "31, 97%, Moon" @(28,666) 57x66
+Button "1, 99%, Moon" @(85,666) 57x66
+Button "2, Full Moon, Moon" @(143,666) 57x66
+Button "3, 96%, Moon" @(201,666) 57x66
+Button "4, 92%, Moon" @(258,666) 57x66
+Button "5, 84%, Moon" @(315,666) 57x66
+Button "6, 74%, Moon" @(373,666) 57x66
+StaticText "-" @(67,730) 134x15
+StaticText "0.00" @(201,730) 134x15
+StaticText "0.00" @(335,730) 134x15

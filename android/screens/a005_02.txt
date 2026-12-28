@@ -1,0 +1,18 @@
+Icon "Back" @(27,77) 54x53
+StaticText "Salvador Dali" @(265,131) 249x25
+StaticText "Spanish" @(265,157) 249x18
+StaticText "1904 - 1989" @(265,180) 249x18
+StaticText "1178 ARTWORKS" @(265,202) 249x18
+Button "Wikipedia, More info on Wikipedia" @(201,257) 402x45
+StaticText "ORIGINAL NAME" @(198,300) 372x18
+StaticText "Salvador Domingo Felipe Jacinto Dalí i Domènech, Marquis de Púbol" @(198,333) 372x37
+StaticText "BIOGRAPHY" @(50,373) 76x18
+Button "An author, artist and provocateur, Salvador Dalí was one of the most notable figures of the Surreali" @(201,424) 402x76
+StaticText "Nykaa Fashion" @(269,633) 140x28
+StaticText "Installed" @(246,660) 52x17
+Button "Open" @(294,737) 190x44
+Button "Favorite" @(316,801) 124x53
+StaticText "BORN" @(103,825) 183x18
+StaticText "DIED" @(298,825) 183x18
+StaticText "May 11, 1904" @(103,844) 183x12
+StaticText "January 23, 1989" @(298,844) 183x12

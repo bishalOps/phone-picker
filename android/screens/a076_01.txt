@@ -1,0 +1,5 @@
+Icon "Settings" @(30,77) 61x55
+Icon "Search" @(374,76) 55x54
+Button "SAGITTARIUS, CONSTELLATION" @(180,792) 349x51
+Icon "Deselect" @(378,792) 46x51
+Button "Sagittarius is a constellation of the zodiac, the one containing the galactic center." @(203,846) 396x55

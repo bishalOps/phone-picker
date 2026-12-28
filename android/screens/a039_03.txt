@@ -1,0 +1,38 @@
+Icon "Close" @(23,76) 46x53
+Icon "Connection is secure" @(60,76) 27x36
+NavigationBar "Trump Irked By 1 Word From Judge In Arraignment | HuffPost Latest News" @(217,68) 286x21
+Icon "More options" @(381,76) 40x53
+TextField "huffpost.com" @(112,86) 77x15
+Button "Open main menu" @(31,122) 25x22
+Button "Go to HuffPost News" @(201,121) 134x21
+Icon "Log In" @(372,121) 23x26
+StaticText "Advertisement" @(201,179) 313x49
+Button "POLITICS" @(94,238) 55x14
+Button "DONALD TRUMP" @(175,238) 96x14
+Button "KAITLAN COLLINS" @(283,238) 105x14
+Button "ARRAIGNMENT" @(201,256) 87x14
+StaticText "Trump Reportedly 'Irked' By 1 Word From Judge During Arraignment" @(201,331) 345x121
+StaticText "CNN's Kaitlan Collins said she was told the former president was 'particularly' bothered by this qui" @(201,433) 345x84
+StaticText "Trump Irked By 1 Word From Judge In Arraignment | HuffPost Latest News" @(201,454) 403x702
+StaticText "By" @(167,487) 24x16
+Icon "By Ed Mazza" @(212,487) 69x18
+StaticText "Published on August 3, 2023 11:29PM EDT" @(201,513) 162x16
+Icon "Share on facebook" @(152,568) 39x39
+Icon "Share on twitter" @(201,568) 40x39
+Icon "Email this article" @(249,568) 41x39
+Button "Open comments" @(299,568) 40x39
+Button "Unable to play media." @(201,711) 403x188
+Button "Previous (Shift + P)" @(88,728) 41x38
+Button "Pause (SPACE)" @(201,728) 40x38
+Button "Next (Shift + N)" @(313,728) 40x38
+StaticText "Bookmark saved" @(152,797) 102x18
+Icon "Edit folder" @(50,807) 70x68
+Button "Edit" @(359,806) 85x45
+StaticText "in Mobile bookmarks" @(165,816) 128x18
+Icon "Like" @(35,829) 39x42
+StaticText "31" @(78,829) 46x15
+Icon "Write a comment…" @(145,829) 39x42
+StaticText "11" @(188,829) 46x15
+Icon "Flip into Magazine" @(256,829) 39x42
+StaticText "15" @(299,829) 46x15
+Icon "Share" @(366,829) 39x42

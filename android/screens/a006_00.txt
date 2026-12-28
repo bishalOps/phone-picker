@@ -1,0 +1,11 @@
+Icon "Back" @(30,77) 46x45
+Button "Fashion" @(220,77) 334x32
+Button "Fashion" @(68,147) 105x33
+Button "Add to home" @(321,148) 128x34
+Button "‘Fear is not an option’ The tragedy and triumph of Diane von Fürstenberg" @(201,369) 402x381
+Button "Fast fashion Chinese fashion giant Shein has filed paperwork to float on US stock market – reports," @(201,686) 370x222
+Button "Home" @(40,824) 80x53
+Button "Live" @(120,824) 80x53
+Button "Discover" @(201,824) 80x53
+Button "Saved" @(281,824) 80x53
+StaticText "Menu" @(361,835) 31x17

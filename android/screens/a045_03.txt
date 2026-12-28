@@ -1,0 +1,9 @@
+Icon "Menu" @(27,76) 54x53
+Icon "Search" @(181,76) 47x45
+Icon "Voyager" @(229,76) 47x45
+Icon "I'm Feeling Lucky" @(276,76) 47x45
+Icon "Measure" @(323,76) 47x45
+Icon "Account and settings. Choose an account" @(374,76) 54x45
+Icon "Close card" @(49,539) 50x49
+Button "Sunset point" @(201,682) 354x336
+Icon "Fly here" @(335,769) 54x53

@@ -1,0 +1,17 @@
+Icon "Search" @(31,72) 46x45
+Icon "Signed in as Cerebra Research dbwscratch.test.id9@gmail.com, Opens account menu" @(370,72) 46x45
+Button "Highlights Highlights" @(64,141) 98x61
+Button "Visual arts Visual arts" @(172,141) 101x61
+Button "Crafts Crafts" @(268,141) 73x61
+Button "Fashion Fashion" @(354,141) 83x61
+Button "A Taste of China A Taste of China Discover stories of Chinese cuisine, history, and culture NEW THEM" @(201,286) 402x229
+Button "Collections Collections 3000+ cultural institutions from around the world" @(201,474) 355x100
+Button "Visual arts Visual arts" @(110,620) 173x64
+Button "Crafts Crafts" @(291,620) 173x64
+Button "Fashion Fashion" @(110,692) 173x65
+Button "Nature Nature" @(291,692) 173x65
+Button "Design Design" @(110,758) 173x50
+Button "Travel Travel" @(291,758) 173x50
+Button "Explore Tab 1 of 3" value="Selected" @(67,817) 134x67
+Button "Play Tab 2 of 3" @(201,817) 134x67
+Button "Inspire Tab 3 of 3" @(335,817) 134x67

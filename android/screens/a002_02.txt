@@ -1,0 +1,11 @@
+Icon "Save" @(244,79) 47x45
+Icon "Share" @(292,79) 47x45
+Icon "Delete" @(339,79) 47x45
+Icon "More options" @(382,79) 39x45
+Button "Change photo" @(201,269) 339x286
+Icon "Toggle favorite" @(62,382) 46x45
+Icon "Change photo" @(339,382) 46x45
+TextField "First name, Clara" @(218,503) 335x51
+TextField "Surname" @(218,599) 335x51
+TextField "Number, 2111112222" @(218,668) 335x53
+TextField "Email" @(218,779) 335x53

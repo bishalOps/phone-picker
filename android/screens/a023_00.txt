@@ -1,0 +1,16 @@
+Button "TV Channels" @(347,75) 101x51
+StaticText "Top News" @(46,124) 64x18
+Button "World" @(126,124) 67x45
+Button "U.S. Politics" @(213,124) 105x45
+Button "Business" @(309,124) 87x45
+Button "Health" @(377,124) 48x45
+Button "Takeaways from the new charges against Trump, aide and Mar-a-Lago worker in the classified documents" @(201,339) 339x324
+Button "More actions" @(359,490) 23x22
+Button "ANALYSIS, Stunning new Trump charges up the stakes of an already existential 2024 election" @(201,580) 339x93
+Button "Prosecutors in documents case argue against Trump team’s push to discuss classified information at h" @(201,704) 339x90
+Icon "close" @(354,703) 39x38
+Button "Alerts that matter to you, Choose your alerts now. Adjust any time in Settings., CUSTOMIZE NOW" @(201,728) 370x107
+Button "Trump employee said ‘the boss’ wanted server deleted, indictment says" @(201,789) 339x16
+Button "Search" @(201,824) 134x53
+Button "Settings" @(335,824) 134x53
+StaticText "Home" @(66,836) 36x18

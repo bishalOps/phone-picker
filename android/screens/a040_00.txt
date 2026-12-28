@@ -1,0 +1,18 @@
+StaticText "Artist Spotlights" @(201,143) 370x25
+Button "Artist, micklyn" @(49,228) 68x97
+Button "Artist, Sophie Corrigan" @(134,228) 68x97
+Button "Artist, Huebucket" @(218,228) 68x97
+Button "Artist, thepapercrane" @(302,228) 68x97
+Button "Artist, ndtank" @(377,228) 49x97
+StaticText "20% off sitewide" @(204,333) 347x20
+StaticText "Brand-new designs, brand-new you" @(204,360) 347x34
+Button "Shop now & save" @(100,400) 138x30
+Button "Picks for You, View All" @(201,475) 370x25
+Button "Rabbit flowers, by Gaia Marfurt" @(297,628) 177x234
+Button "Animals Tea Ceremony!, by ricolaa" @(104,645) 177x269
+Icon "Add favorite" @(366,707) 39x45
+Icon "Add favorite" @(173,742) 39x45
+Icon "Search" @(120,824) 80x53
+Icon "Favorites" @(201,824) 80x53
+Icon "Cart" @(281,824) 80x53
+Icon "Me" @(361,824) 80x53

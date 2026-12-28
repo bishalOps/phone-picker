@@ -1,0 +1,13 @@
+Icon "Back" @(27,76) 54x53
+NavigationBar "Sportstar" @(103,76) 66x20
+Icon "Search" @(378,76) 47x45
+Button "FILTER" @(99,136) 199x57
+Button "SORT BY Relevancy" @(302,136) 199x57
+StaticText "Related Search :" @(65,187) 115x20
+Button "sportstar" @(166,187) 80x28
+Button "sportstar" @(255,187) 83x28
+Button "sportstar FIFA" @(353,187) 97x28
+Button "Sportstar, Magazine, Published On:, Apr 03, 2021" @(201,299) 392x180
+Button "SEHAT-SIKHYA, Magazine, Published On:, Aug 04, 2023" @(201,484) 392x180
+Button "Chitralekha Gujarati, Magazine, Published On:, Aug 04, 2023" @(201,669) 392x180
+Button "Adbi Rang, Magazine, Published On:, Aug 03, 2023" @(201,807) 392x86

@@ -1,0 +1,18 @@
+Icon "Artifacts" @(63,68) 87x30
+Icon "Stories" @(153,68) 76x30
+Icon "Collections" @(251,68) 103x30
+Icon "Themes" @(346,68) 71x30
+Button "Created by Created by" @(71,120) 111x34
+Button "Art movement Art movement" @(200,120) 132x34
+Button "Medium Medium" @(320,120) 90x34
+Button "Place Place" @(379,120) 13x34
+Button "Thirty-Six Views of Mount Fuji: The Great Wave Off the Coast of Kanagawa Thirty-Six Views of Mount F" @(293,153) 169x2
+Button "American Gothic American Gothic The Art Institute of Chicago" @(108,235) 169x164
+Button "The Good Samaritan The Good Samaritan The Cleveland Museum of Art" @(293,252) 169x163
+Button "Wheatfield with crows Wheatfield with crows Van Gogh Museum" @(108,401) 169x138
+Button "The Kiss The Kiss Belvedere" @(293,462) 169x225
+Button "Girl (back) Girl (back) Kompakt" @(108,633) 169x295
+Button "Lady with an Ermine Lady with an Ermine The National Museum in Krakow" @(293,687) 169x193
+Button "Explore Tab 1 of 3" value="Selected" @(67,817) 134x67
+Button "Play Tab 2 of 3" @(201,817) 134x67
+Button "Inspire Tab 3 of 3" @(335,817) 134x67

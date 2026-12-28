@@ -1,0 +1,18 @@
+Icon "Search" @(31,80) 46x61
+NavigationBar "News" @(235,79) 47x22
+Icon "Signed in as Cerebra Research dbwscratch.test.id3@gmail.com Account and settings." @(374,80) 54x45
+Button "Top stories" @(201,140) 402x60
+Button "The Indian Express, Communal tension in Haryana: Mob attacks Gurgaon mosque, naib imam killed; curfe" @(201,348) 402x355
+Icon "View Full Coverage for Communal tension in Haryana: Mob attacks Gurgaon mosque, naib imam killed; cu" @(343,503) 35x34
+Icon "More options" @(384,503) 34x34
+Button "Hindustan Times, Thane: Crane girder launcher crashes on Samruddhi Expressway, 18 workers killed, 3h" @(201,600) 402x148
+Icon "View Full Coverage for Thane: Crane girder launcher crashes on Samruddhi Expressway, 18 workers kill" @(343,652) 35x34
+Icon "More options" @(384,652) 34x34
+Button "India Today, PM Modi in Pune today, to launch development projects, receive Lokmanya Tilak award, 4h" @(201,749) 402x148
+Icon "View Full Coverage for PM Modi in Pune today, to launch development projects, receive Lokmanya Tilak" @(343,800) 35x34
+Icon "More options" @(384,800) 34x34
+Button "For you" value="Selected" @(50,820) 100x61
+Button "Headlines" @(150,820) 100x61
+Button "Following" @(251,820) 100x61
+Button "Newsstand" @(351,820) 100x61
+Button "Bandhwari" @(201,853) 402x40

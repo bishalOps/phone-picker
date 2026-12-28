@@ -1,0 +1,3 @@
+StaticText "My Artworks" @(201,712) 378x20
+Button "Edit name" @(201,770) 402x46
+Button "Delete collection" @(201,816) 402x46

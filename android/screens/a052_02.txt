@@ -1,0 +1,14 @@
+Icon "Back" @(29,78) 43x42
+Icon "More options" @(372,78) 43x42
+Button "Send" @(200,366) 211x42
+StaticText "Watch again" @(222,431) 167x42
+Icon "Avatar: ATELIER MICO" @(35,784) 40x39
+StaticText "ATELIER MICO" @(114,775) 109x17
+Button "Follow" @(351,785) 69x42
+StaticText "8k Followers" @(107,793) 96x17
+Button "Comments" @(29,812) 43x42
+Button "Visit" @(160,812) 70x57
+Button "Comments, Share via" @(201,812) 402x76
+Button "Save" @(240,812) 72x57
+Button "Share via" @(372,812) 43x42
+Button "DIY 3D PAINTING - joint compound, canvas, wire mesh - YouTube" @(201,836) 370x28

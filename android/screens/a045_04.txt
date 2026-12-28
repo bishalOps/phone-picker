@@ -1,0 +1,5 @@
+Icon "Back" @(27,76) 54x53
+Button "Image of Sunset point" @(201,262) 402x525
+Icon "Fly here" @(359,526) 54x53
+StaticText "Sunset point" @(80,571) 121x30
+StaticText "Tourist attraction in the Bandhwari, Haryana" @(171,605) 303x20

@@ -1,0 +1,23 @@
+SearchField "Search" @(182,80) 162x30
+Icon "Sort by" @(303,80) 47x30
+Icon "Filter" @(350,80) 47x30
+Button "Booking.com" @(217,131) 81x19
+Button "Open" @(52,138) 80x36
+Button "Installed" @(132,138) 59x13
+Button "FREE" @(210,147) 25x13
+Button "4.7" @(250,147) 16x13
+Button "Andreas Wagner" @(201,198) 402x61
+Button "A C M R S" @(386,241) 31x147
+Button "Clara" @(201,259) 402x61
+Button "Clara Wagner 1" @(201,320) 402x61
+Button "Contacts+ Support" @(201,382) 402x61
+Button "MMM" @(201,443) 402x61
+Button "Monu" @(201,504) 402x61
+Button "Ritu" @(201,565) 402x61
+Button "Sonu" @(201,626) 402x61
+Button "SSS" @(201,687) 402x61
+Icon "Dialpad" @(201,745) 58x57
+Icon "Create new contact" @(359,747) 54x53
+Button "Favorites" @(201,820) 134x61
+Button "Groups" @(335,820) 134x61
+StaticText "Contacts" @(66,839) 39x22

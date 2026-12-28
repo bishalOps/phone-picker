@@ -1,0 +1,5 @@
+Icon "Settings" @(30,77) 61x55
+Icon "Search" @(374,76) 55x54
+Button "CRAB NEBULA, NEBULA IN TAURUS, ABOVE HORIZON" @(180,792) 349x51
+Icon "Deselect" @(378,792) 46x51
+Button "Crab Nebula is approximately 6,300 light-years from Earth." @(203,846) 396x55

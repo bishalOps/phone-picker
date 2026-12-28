@@ -1,0 +1,19 @@
+Icon "Back" @(27,79) 54x53
+Button "Full Screen" @(201,99) 402x198
+Button "privacy_small" @(321,140) 19x15
+Button "close_button" @(338,140) 16x15
+Button "Rs.…" @(128,221) 143x98
+Button "Rs.…" @(272,221) 142x98
+Button "privacy_small, close_button" @(201,252) 294x239
+Button "Rs.…" @(128,320) 143x98
+Button "Rs.…" @(272,320) 142x98
+StaticText "TAGS" @(29,393) 35x18
+Button "still life photography" @(89,426) 155x45
+StaticText "RELATED ARTWORKS" @(155,471) 287x18
+Button "View All" @(356,471) 90x45
+Button "Dead Leaf and Pod, Vincent van Gogh" @(143,619) 263x248
+Button "Still Life with Drawing Board, Pipe, Onions and Sealing-Wax, Vincent van Gogh" @(344,619) 115x248
+Icon "Mark as favorite" @(343,797) 54x53
+Icon "Set as wallpaper" @(27,824) 47x45
+Icon "Download Artwork" @(74,824) 46x45
+Icon "Share" @(121,824) 47x45

@@ -1,0 +1,7 @@
+Button "Filters" @(201,111) 370x30
+Button "Dave Bopp Untitled, #22-13" @(104,211) 177x144
+Button "Charles Dunn Pink Face" @(297,245) 177x214
+Button "Kristy Blackwell What’s Stopping You? US$1,300" @(104,403) 177x194
+Button "Juan Uribe Artist tears US$2,000" @(297,523) 177x295
+Button "Juan Uribe One slice of poetry with extra feelings US$2,000" @(104,681) 177x314
+Button "Alli van Gruen If I Were A Tidal Pool" @(297,772) 177x156

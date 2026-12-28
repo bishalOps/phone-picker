@@ -1,0 +1,17 @@
+Icon "Back" @(27,76) 54x53
+NavigationBar "Technology Magazines" @(151,76) 162x20
+Button "All Languages" @(79,141) 150x38
+Button "All" @(219,141) 113x38
+Button "Popular" @(341,141) 113x38
+Icon "More options" @(175,205) 29x45
+Icon "More options" @(376,205) 29x45
+Button "The 10 Most Influential Women in Technology 2021, Free" @(100,216) 201x73
+Button "The 10 Most Influential Women in Technology 2021, Free" @(301,216) 201x73
+Button "The 10 Most Influential Women in Technology 2020, Free" @(100,404) 201x301
+Button "The 10 Most Influential Women in Technology 2020, Free" @(301,404) 201x301
+Icon "More options" @(175,506) 29x45
+Icon "More options" @(376,506) 29x45
+Button "The 10 Most Influential Analytics Leaders of the Year, Free" @(100,703) 201x296
+Button "Global MDA Journal, Free" @(301,703) 201x296
+Icon "More options" @(175,807) 29x45
+Icon "More options" @(376,807) 29x45

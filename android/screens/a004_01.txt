@@ -1,0 +1,7 @@
+Icon "Back" @(39,87) 46x45
+StaticText "Your profile image" @(201,98) 53x52
+Button "Favorites" value="Selected" @(101,162) 203x46
+Button "Galleries" @(302,162) 201x46
+StaticText "Items1" @(213,243) 380x25
+Button "The Starry Night" @(110,331) 174x109
+StaticText "Your profile — Google Arts & Culture" @(201,450) 403x802

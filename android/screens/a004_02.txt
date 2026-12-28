@@ -1,0 +1,8 @@
+Icon "Back" @(39,87) 46x45
+StaticText "Your profile image" @(201,98) 53x52
+Button "Favorites" @(101,162) 203x46
+Button "Galleries" value="Selected" @(302,162) 201x46
+StaticText "Create a gallery" @(201,291) 309x28
+StaticText "Group your favorited artworks into galleries by artist, object, or whatever topic you choose" @(201,335) 309x40
+Button "Create gallery" @(103,384) 113x40
+StaticText "Your profile — Google Arts & Culture" @(201,450) 403x802

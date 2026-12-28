@@ -1,0 +1,27 @@
+Icon "open" @(27,76) 54x53
+NavigationBar "UNRWA appeals for end to deadly clashes at Palestine refugee camp in Lebanon" @(185,76) 229x25
+Icon "Share" @(331,76) 47x45
+Icon "Bookmarks" @(378,76) 47x45
+StaticText "Skip to main content" @(70,113) 144x19
+Button "More options" @(367,174) 47x50
+Icon "Photo image of United Nations" @(30,178) 49x48
+Button "United Nations - LIVE" @(202,179) 285x24
+Button "Home" @(109,209) 197x58
+StaticText "Site header" @(201,245) 403x285
+Button "UN News" @(81,268) 142x40
+StaticText "Global perspective Human stories" @(201,297) 381x15
+StaticText "Search" @(86,327) 1x2
+Button "Toggle navigation" @(32,346) 45x38
+SearchField "Search Search" @(210,345) 248x36
+Button "Search" @(362,345) 57x36
+Button "Advanced Search" @(341,375) 93x18
+StaticText "AUDIO AND SUBSCRIPTION" @(11,410) 2x1
+Button "AUDIO HUB" @(189,424) 102x26
+Button "SUBSCRIBE" @(315,424) 104x26
+StaticText "UNRWA appeals for end to deadly clashes at Palestine refugee camp in Lebanon | UN News" @(201,504) 403x802
+StaticText "UNRWA appeals for end to deadly clashes at Palestine refugee camp in Lebanon" @(201,521) 381x93
+Button "YouTube Video Player" @(201,526) 403x756
+Button "Play" @(201,526) 68x46
+StaticText "United Nations - LIVE - YouTube" @(201,526) 403x756
+StaticText "A market in Ein El Hilweh, the largest Palestinian refugee camp in Lebanon." @(201,707) 381x250
+StaticText "© UNRWA/Mohamad Eyadeh| A market in Ein El Hilweh, the largest Palestinian refugee camp in Lebanon." @(201,849) 381x35

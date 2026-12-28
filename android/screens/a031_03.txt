@@ -1,0 +1,26 @@
+Button "Back" @(27,76) 46x45
+NavigationBar "Notifications" @(127,76) 113x25
+StaticText "NOTIFICATIONS ENABLED" @(104,133) 177x15
+StaticText "Adjust your settings to be the first to know about big news, must-read stories and special offers fr" @(201,166) 370x33
+Button "Adjust Settings" @(201,221) 370x46
+StaticText "GET CAUGHT UP" @(71,300) 112x15
+StaticText "Breaking News" @(65,343) 99x17
+StaticText "Urgent and important stories." @(98,364) 165x15
+Switch "Breaking News, Urgent and important stories." value="1" @(363,358) 46x45
+StaticText "Morning Briefing" @(71,409) 111x17
+Switch "Morning Briefing, What you need to know to start your day." value="0" @(363,423) 46x45
+StaticText "What you need to know to start your day." @(130,429) 229x15
+StaticText "The Evening" @(56,474) 81x17
+StaticText "Catch up and wind down." @(85,494) 140x15
+Switch "The Evening, Catch up and wind down." value="0" @(363,488) 46x45
+StaticText "EDITORS' PICKS" @(71,566) 112x15
+StaticText "Top Stories" @(52,610) 73x17
+Switch "Top Stories, Special reports and editors' picks." value="0" @(363,624) 46x45
+StaticText "Special reports and editors' picks." @(110,631) 190x15
+StaticText "The Weekender" @(67,675) 103x17
+Switch "The Weekender, Times editors handpick stories for you to enjoy each weekend." value="0" @(363,690) 46x45
+StaticText "Times editors handpick stories for you to enjoy each weekend." @(169,705) 308x33
+StaticText "Covid Tracker" @(60,750) 89x17
+Switch "Covid Tracker, Regular updates on vaccinations, case counts and local policies." value="0" @(363,765) 46x45
+StaticText "Regular updates on vaccinations, case counts and local policies." @(169,780) 308x33
+StaticText "GO DEEPER" @(55,848) 80x5

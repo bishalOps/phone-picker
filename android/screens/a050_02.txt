@@ -1,0 +1,14 @@
+Icon "Back" @(27,79) 54x53
+NavigationBar "Settings" @(94,79) 78x30
+StaticText "Alerts" @(201,128) 402x35
+Button "Notifications" @(201,172) 402x53
+Switch "Daily briefing emails, Get your personalized daily briefing in your inbox" value="0" @(201,235) 402x73
+Switch "Product updates emails, Stay connected with the latest updates and features related to your Google N" value="0" @(201,317) 402x90
+StaticText "General" @(201,380) 402x35
+Button "Languages & regions of interest, English (India)" @(201,434) 402x73
+Button "Dark theme, System default" @(201,507) 402x73
+Switch "Mini cards" value="0" @(201,571) 402x53
+Button "Sources & topics you see less of" @(201,624) 402x53
+Button "Data Saver mode, Automatic" @(201,687) 402x73
+Button "Autoplay videos in the feed, Enabled" @(201,760) 402x73
+Button "Temperature units, Fahrenheit" @(201,833) 402x73

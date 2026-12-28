@@ -1,0 +1,12 @@
+Button "Back" @(27,69) 49x48
+Button "Google Arts & Culture" @(177,69) 256x53
+Button "Chromecast" @(328,69) 47x48
+Button "Open account menu." @(375,69) 32x32
+StaticText "Bride's Toilet - Amrita Sher-Gil — Google Arts & Culture" @(201,447) 403x808
+Button "Where next?" @(201,672) 211x39
+StaticText "Bride's Toilet" @(201,744) 356x20
+StaticText "Amrita Sher-Gil1937" @(201,762) 356x17
+Button "Details" @(201,778) 403x145
+Button "National Gallery of Modern Art National Gallery of Modern Art" @(272,815) 215x72
+Button "Add to Favorites" @(34,828) 49x46
+Button "Share 'Bride's Toilet'" @(81,828) 49x46

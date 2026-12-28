@@ -1,0 +1,17 @@
+StaticText "Moon" @(201,258) 302x25
+StaticText "Jul 1, 2023" @(201,298) 113x30
+StaticText "Waxing Gibbous" @(201,325) 125x22
+StaticText "9:44 PM" @(113,380) 72x25
+StaticText "9:14 AM" @(288,380) 73x25
+StaticText "116°" @(113,402) 28x18
+StaticText "246°" @(288,402) 28x18
+StaticText "Meridian passing" @(201,460) 133x22
+StaticText "Illumination" @(174,484) 272x20
+StaticText "92.2%" @(337,484) 53x25
+StaticText "Time" @(164,510) 252x20
+StaticText "3:21 AM" @(327,510) 73x25
+StaticText "Altitude" @(186,536) 296x20
+StaticText "66°" @(349,536) 29x25
+StaticText "Distance" @(153,562) 231x20
+StaticText "372622km" @(316,562) 94x25
+Button "OK" @(332,642) 62x51

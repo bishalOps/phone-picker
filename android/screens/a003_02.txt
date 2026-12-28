@@ -1,0 +1,37 @@
+Button "2023" @(101,237) 51x33
+Button "Fri, 21 Jul" @(156,265) 145x38
+Icon "Previous month" @(97,333) 46x45
+Icon "Next month" @(304,333) 46x45
+Button "1" @(302,414) 34x38
+Button "2" @(97,452) 34x38
+Button "3" @(131,452) 34x38
+Button "4" @(165,452) 34x38
+Button "5" @(199,452) 34x38
+Button "6" @(234,452) 34x38
+Button "7" @(268,452) 34x38
+Button "8" @(302,452) 34x38
+Button "9" @(97,491) 34x38
+Button "10" @(131,491) 34x38
+Button "11" @(165,491) 34x38
+Button "12" @(199,491) 34x38
+Button "13" @(234,491) 34x38
+Button "14" @(268,491) 34x38
+Button "15" @(302,491) 34x38
+Button "16" @(97,529) 34x38
+Button "17" @(131,529) 34x38
+Button "18" @(165,529) 34x38
+Button "19" @(199,529) 34x38
+Button "20" @(234,529) 34x38
+Button "21" value="Selected" @(268,529) 34x38
+Button "22" @(302,529) 34x38
+Button "23" @(97,567) 34x38
+Button "24" @(131,567) 34x38
+Button "25" @(165,567) 34x38
+Button "26" @(199,567) 34x38
+Button "27" @(234,567) 34x38
+Button "28" @(268,567) 34x38
+Button "29" @(302,567) 34x38
+Button "30" @(97,605) 34x38
+Button "31" @(131,605) 34x38
+Button "CANCEL" @(229,654) 75x51
+Button "OK" @(298,654) 62x51

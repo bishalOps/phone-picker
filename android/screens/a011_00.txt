@@ -1,0 +1,18 @@
+SearchField "Search artists, artworks, galleries, etc, Urban art" @(175,94) 254x45
+Icon "Clear input button" @(311,94) 17x17
+Button "Cancel" @(356,93) 51x19
+Button "Top" @(50,151) 62x28
+Button "Artworks" value="Selected" @(139,151) 95x28
+Button "Artist" @(234,151) 74x28
+Button "Gallery" @(323,151) 83x28
+Button "Article" @(388,151) 27x28
+Button "Sort & Filter" @(67,199) 95x19
+Button "Henrique Oliveira, Untitled, 2015, McClain Gallery, US$20,000" @(105,347) 171x206
+Button "Henrique Oliveira, Untitled, 2015, McClain Gallery, US$20,000" @(296,345) 171x204
+Button "Trevor Young, Great Bend, 2016, Addison/Ripley Fine Art, US$9,800" @(105,562) 171x184
+Button "Henrique Oliveira, Untitled, 2015, McClain Gallery, US$20,500" @(296,591) 171x247
+Icon "home bottom tab" @(48,826) 76x49
+Icon "search bottom tab" value="Selected" @(124,826) 76x49
+Icon "inbox bottom tab" @(201,826) 76x49
+Icon "sell bottom tab" @(277,826) 76x49
+Button "profile bottom tab" @(353,826) 76x49

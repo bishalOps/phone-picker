@@ -1,0 +1,9 @@
+Icon "Back" @(27,69) 54x53
+NavigationBar "Paleolithic art, an introduction" @(188,69) 236x24
+StaticText "Replica of the painting from the Chauvet cave (Anthropos museum, Brno)" @(200,161) 2x130
+StaticText "Humans make art. We do this for many reasons and with whatever technologies are available to us. Ext" @(201,278) 372x362
+StaticText "The oldest representational art" @(201,501) 372x25
+StaticText "The oldest known representational imagery comes from the Aurignacian culture of the Upper Paleolithi" @(201,674) 372x262
+Button "Home" @(67,827) 134x46
+Button "Explore" value="Selected" @(201,827) 134x46
+Button "Bookmarks" @(335,827) 134x46

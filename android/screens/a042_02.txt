@@ -1,0 +1,8 @@
+Icon "Navigate back to the main screen" @(27,76) 54x53
+NavigationBar "FABL Chest discomfort" @(172,76) 203x25
+Button "Help the ill person into the most comfortable position." @(201,275) 402x75
+Button "Ask him if he is taking medication and has taken it according to prescription." @(201,351) 402x75
+Button "Check for consciousness" @(228,673) 316x45
+Button "Keep checking consciousness and breathing." @(201,682) 402x190
+Button "Check for breathing" @(228,727) 316x45
+Button "Stay with him until medical help is available." @(201,814) 402x72

@@ -1,0 +1,10 @@
+Icon "Back" @(31,80) 46x45
+SearchField "Search here, attractions near me" @(197,80) 284x45
+Icon "Clear search" @(370,80) 46x45
+Button "Data Layers" @(119,445) 99x45
+Button "Guided Tours" @(223,445) 108x45
+Button "attractions near Memphis, TN, USA" @(201,491) 362x45
+Button "Sunset point, Tourist attraction in the Bandhwari, Haryana" @(201,503) 362x45
+Button "attractions near Mecca Saudi Arabia" @(201,549) 362x45
+Button "Places, attractions near Memphis, TN, USA, attractions near Mecca Saudi Arabia" @(201,636) 402x428
+Button "Places, Sunset point, Tourist attraction in the Bandhwari, Haryana" @(201,636) 402x428

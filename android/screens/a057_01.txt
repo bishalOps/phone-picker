@@ -1,0 +1,22 @@
+Icon "Back" @(29,78) 43x42
+Icon "More options" @(372,78) 43x42
+Button "Pin from m.youtube.com, Title: Mandala easy design" @(201,295) 402x491
+Icon "Button: Flashlight search" @(362,502) 78x76
+StaticText "Rachanatmak chitrakriya" @(149,567) 179x17
+Icon "Avatar: Rachanatmak chitrakriya" @(35,576) 40x39
+Button "Follow" @(351,577) 69x42
+StaticText "80 Followers" @(108,585) 97x17
+Button "Mandala easy design" @(201,626) 370x25
+Button "#mandala #mandalaart" @(201,657) 370x20
+Button "Comments" @(29,706) 43x42
+Button "Visit" @(160,706) 70x57
+Button "Comments, Share via" @(201,706) 402x76
+Button "Save" @(240,706) 72x57
+Button "Share via" @(372,706) 43x42
+StaticText "16 comments" @(63,778) 127x36
+Button "61" @(312,778) 53x20
+Icon "Add comment reaction" @(372,777) 43x42
+Button "Avatar: ֆʊƈɦǟռɖʀǟ" @(37,840) 44x21
+Button "ֆʊƈɦǟռɖʀǟ Here is mine🙃" @(196,846) 257x9
+Button "Comment by ֆʊƈɦǟռɖʀǟ" @(201,840) 402x21
+Button "Image from a comment" @(363,840) 60x21

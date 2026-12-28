@@ -1,0 +1,22 @@
+Icon "Settings" @(331,76) 46x45
+Icon "Profile" @(378,76) 46x45
+Button "Media" @(201,120) 402x31
+Button "Obituaries" @(201,160) 402x45
+Button "Video" @(201,207) 402x45
+Button "Podcasts" @(201,254) 402x45
+Button "Podcasts" @(201,301) 402x45
+Button "Today in Focus" @(201,348) 402x45
+Button "Long Reads" @(201,395) 402x45
+Button "Football" @(201,442) 402x45
+Button "Politics Weekly America" @(201,489) 402x45
+Button "Politics Weekly UK" @(201,536) 402x45
+Button "Weekend" @(201,583) 402x45
+Button "Books" @(201,630) 402x45
+Button "Tech" @(201,677) 402x45
+Button "Science" @(201,724) 402x45
+Button "The story" @(201,771) 402x45
+Button "Home" @(40,824) 80x53
+Button "Live" @(120,824) 80x53
+Button "Discover" @(201,824) 80x53
+Button "Saved" @(281,824) 80x53
+StaticText "Menu" @(361,835) 31x17

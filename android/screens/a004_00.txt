@@ -1,0 +1,18 @@
+Icon "Search" @(31,72) 46x45
+Icon "Signed in as Janedbw Persona-test personatestjanedbw@gmail.com, Opens account menu" @(370,72) 46x45
+Button "Highlights Highlights" @(64,141) 98x61
+Button "Visual arts Visual arts" @(172,141) 101x61
+Button "Crafts Crafts" @(268,141) 73x61
+Button "Fashion Fashion" @(354,141) 83x61
+Button "Science Science" @(110,192) 173x41
+Button "Natural history Natural history" @(291,192) 173x41
+Button "Our world Our world" @(110,253) 173x65
+Button "Themes Themes 300+ themes curated by experts" @(201,399) 355x100
+Button "Color Explorer Color Explorer Find art based on your favorite color" @(201,507) 355x100
+Button "Street View Street View Tour famous landmarks" @(201,615) 355x100
+Button "Favorites Favorites" @(110,721) 173x64
+Button "Nearby Nearby" @(291,721) 173x64
+Button "Get a weekly dose of culture Get a weekly dose of culture Sign up for our newsletter" @(201,780) 355x7
+Button "Explore Tab 1 of 3" value="Selected" @(67,817) 134x67
+Button "Play Tab 2 of 3" @(201,817) 134x67
+Button "Inspire Tab 3 of 3" @(335,817) 134x67

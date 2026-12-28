@@ -1,0 +1,9 @@
+Button "Search" @(174,67) 318x34
+SearchField "Search, Paleolithic art" @(176,67) 275x26
+Button "Dismiss" @(321,68) 15x15
+Button "Filter" @(367,66) 36x19
+Button "Exercise, Paleolithic life, The origin of humans and early human societies" @(201,147) 402x86
+Button "Article, Paleolithic technology, culture, and art, The origin of humans and early human societies" @(201,243) 402x104
+Button "Article, Paleolithic societies, The origin of humans and early human societies" @(201,338) 402x86
+Button "Article, Paleolithic art, an introduction, Paleolithic, Mesolithic and Neolithic" @(201,422) 402x82
+Button "15:19, Organizing paleolithic societies, The origin of humans and early human societies" @(201,507) 402x86

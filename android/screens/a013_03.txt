@@ -1,0 +1,10 @@
+Icon "Back" @(27,76) 54x53
+NavigationBar "Science" @(102,76) 65x23
+Icon "Share" @(324,76) 47x45
+Icon "Save" @(375,76) 53x46
+StaticText "August 9, 2023, 05:09 AM • 4 minutes read" @(128,117) 225x14
+Button "Environment" @(201,149) 402x33
+StaticText "Focus: The climate-friendly cows bred to belch less methane" @(201,197) 402x61
+StaticText "By Rod Nickel" @(201,243) 370x14
+Button "Climate-friendly cows are being bred to belch less methane" @(201,368) 402x221
+StaticText "When Canadian dairy farmer Ben Loewith's calves are born next spring, they will be among the first i" @(201,660) 402x361

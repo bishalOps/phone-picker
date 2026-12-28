@@ -1,0 +1,14 @@
+Icon "Back" @(31,68) 62x38
+StaticText "File photo of Congress chief Mallikarjun Kharge." @(201,203) 384x30
+Button "By Mausami Singh" @(82,297) 148x21
+StaticText ": The members of the newly formed INDIA (Indian National Developmental Inclusive Alliance) coalition" @(197,418) 378x261
+StaticText "Kharge reaches out to INDIA partners over no-confidence motion 'faux pas' - India Today" @(201,448) 403x721
+StaticText "However, on Wednesday, the unity hit a snag over the no-confidence motion against the Centre that wa" @(201,611) 384x82
+StaticText "Advertisement" @(201,742) 329x134
+Button "Close this ad" @(389,744) 28x27
+StaticText "Advertisement" @(201,785) 313x48
+Button "Full Coverage" @(88,828) 137x38
+Button "Full Coverage" @(201,824) 402x53
+Icon "Share" @(278,828) 46x45
+Icon "Save for later" @(325,828) 46x45
+Icon "More options" @(372,828) 46x45

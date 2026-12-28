@@ -1,0 +1,12 @@
+Icon "Back" @(27,79) 54x53
+NavigationBar "Notifications" @(116,79) 123x30
+StaticText "Notifications" @(201,142) 370x18
+Switch "Get notifications" value="1" @(201,186) 402x53
+Button "Number of notifications, Standard, Low" @(201,261) 402x97
+Switch "Breaking news, Major events and developments happening now" value="0" @(201,347) 402x73
+Switch "Headlines, Top news stories in your region" value="0" @(201,420) 402x73
+Switch "Featured content, Topics, events, and interests picked by Google News staff" value="0" @(201,502) 402x90
+Switch "Daily briefing, Get notified when your daily briefing is ready" value="0" @(201,583) 402x73
+Switch "For you, Stories about topics you follow and other interests" value="0" @(201,665) 402x90
+Switch "Daily top story, Get a notification of the top news story each day" value="0" @(201,747) 402x73
+Switch "Sharing, See when someone shares a story with you" value="0" @(201,820) 402x73

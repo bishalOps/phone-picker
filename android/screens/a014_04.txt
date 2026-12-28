@@ -1,0 +1,5 @@
+NavigationBar "BY JASON SNELL" @(201,0) 367x15
+Button "00ternus-ma_0212" @(201,113) 403x195
+StaticText "I get it. You’re excited and/or angry about the $3,500 headset Apple might sell you next year if you" @(201,442) 367x431
+StaticText "You are reading a preview of Macworld - August 2023" @(201,719) 317x39
+Button "Go to Magazine" @(201,783) 193x48

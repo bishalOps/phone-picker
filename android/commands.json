@@ -1,0 +1,3667 @@
+[
+ {
+  "app": "by.olion.Moon",
+  "package": "by.olion.Moon",
+  "say": "I want to get notifications about the moon phases from this app, so turn on the notification about the moon phases in the MoonX app.",
+  "steps": [
+   {
+    "screen": "a000_00",
+    "right": [
+     "More options"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a000_01",
+    "right": [
+     "App Settings"
+    ],
+    "history": [
+     "tapped More options"
+    ]
+   },
+   {
+    "screen": "a000_02",
+    "right": [
+     "Notifications"
+    ],
+    "history": [
+     "tapped More options",
+     "tapped App Settings"
+    ]
+   },
+   {
+    "screen": "a000_03",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped More options",
+     "tapped App Settings",
+     "tapped Notifications"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "The Hindu",
+  "package": "com.mobstac.thehindu",
+  "say": "In The Hindu news app, View the news in the World category and open the first article",
+  "steps": [
+   {
+    "screen": "a001_00",
+    "right": [
+     "World"
+    ],
+    "history": [
+     "tapped The Hindu"
+    ]
+   },
+   {
+    "screen": "a001_01",
+    "right": [
+     "Russia shoots down two combat drones headed for capital: Moscow Mayor, 1 hr ago"
+    ],
+    "history": [
+     "tapped The Hindu",
+     "tapped World"
+    ]
+   },
+   {
+    "screen": "a001_02",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped The Hindu",
+     "tapped World",
+     "tapped Russia shoots down two combat drones headed for capital: Moscow Mayor, 1 hr ago"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.bekism.contacts.pro",
+  "package": "com.bekism.contacts.pro",
+  "say": "I forgot to add many details about my wife like surname and email id while saving her contact in my contact list, so edit this contact and mention full name Clara Wagner, add email id clarawagner98b@gmail.com in the Contacts app.",
+  "steps": [
+   {
+    "screen": "a002_00",
+    "right": [
+     "Clara"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a002_01",
+    "right": [
+     "Edit contact"
+    ],
+    "history": [
+     "tapped Clara"
+    ]
+   },
+   {
+    "screen": "a002_02",
+    "right": [
+     "Surname"
+    ],
+    "history": [
+     "tapped Clara",
+     "tapped Edit contact"
+    ]
+   },
+   {
+    "screen": "a002_03",
+    "right": [
+     "SCROLL"
+    ],
+    "history": [
+     "tapped Clara",
+     "tapped Edit contact",
+     "tapped Surname",
+     "typed Wagner"
+    ]
+   },
+   {
+    "screen": "a002_04",
+    "right": [
+     "Email"
+    ],
+    "history": [
+     "tapped Clara",
+     "tapped Edit contact",
+     "tapped Surname",
+     "typed Wagner",
+     "scroll"
+    ]
+   },
+   {
+    "screen": "a002_05",
+    "right": [
+     "Save"
+    ],
+    "history": [
+     "tapped Clara",
+     "tapped Edit contact",
+     "tapped Surname",
+     "typed Wagner",
+     "scroll",
+     "tapped Email",
+     "typed clarawagner98b@gmail.com"
+    ]
+   },
+   {
+    "screen": "a002_06",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Clara",
+     "tapped Edit contact",
+     "tapped Surname",
+     "typed Wagner",
+     "scroll",
+     "tapped Email",
+     "typed clarawagner98b@gmail.com",
+     "tapped Save"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "My Moon Phase",
+  "package": "com.jrustonapps.mymoonphase",
+  "say": "Open the My Moon Phase App ,Select the date 21 july on calendar and view the moon phase for that date",
+  "steps": [
+   {
+    "screen": "a003_00",
+    "right": [
+     "Change Time"
+    ],
+    "history": [
+     "tapped My Moon Phase"
+    ]
+   },
+   {
+    "screen": "a003_01",
+    "right": [
+     "21"
+    ],
+    "history": [
+     "tapped My Moon Phase",
+     "tapped Change Time"
+    ]
+   },
+   {
+    "screen": "a003_02",
+    "right": [
+     "OK"
+    ],
+    "history": [
+     "tapped My Moon Phase",
+     "tapped Change Time",
+     "tapped 21"
+    ]
+   },
+   {
+    "screen": "a003_03",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped My Moon Phase",
+     "tapped Change Time",
+     "tapped 21",
+     "tapped OK"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.google.android.apps.cultural",
+  "package": "com.google.android.apps.cultural",
+  "say": "create an art with title Abstract and description Abstract artwork in the Art & Culture app",
+  "steps": [
+   {
+    "screen": "a004_00",
+    "right": [
+     "Favorites Favorites"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a004_01",
+    "right": [
+     "Galleries"
+    ],
+    "history": [
+     "tapped Favorites Favorites"
+    ]
+   },
+   {
+    "screen": "a004_02",
+    "right": [
+     "Create gallery"
+    ],
+    "history": [
+     "tapped Favorites Favorites",
+     "tapped Galleries"
+    ]
+   },
+   {
+    "screen": "a004_03",
+    "right": [
+     "The Starry Night"
+    ],
+    "history": [
+     "tapped Favorites Favorites",
+     "tapped Galleries",
+     "tapped Create gallery"
+    ]
+   },
+   {
+    "screen": "a004_04",
+    "right": [
+     "Continue"
+    ],
+    "history": [
+     "tapped Favorites Favorites",
+     "tapped Galleries",
+     "tapped Create gallery",
+     "tapped The Starry Night"
+    ]
+   },
+   {
+    "screen": "a004_05",
+    "right": [
+     "Title"
+    ],
+    "history": [
+     "tapped Favorites Favorites",
+     "tapped Galleries",
+     "tapped Create gallery",
+     "tapped The Starry Night",
+     "tapped Continue"
+    ]
+   },
+   {
+    "screen": "a004_06",
+    "right": [
+     "Description"
+    ],
+    "history": [
+     "tapped Favorites Favorites",
+     "tapped Galleries",
+     "tapped Create gallery",
+     "tapped The Starry Night",
+     "tapped Continue",
+     "tapped Title",
+     "typed Abstract"
+    ]
+   },
+   {
+    "screen": "a004_07",
+    "right": [
+     "Done"
+    ],
+    "history": [
+     "tapped Galleries",
+     "tapped Create gallery",
+     "tapped The Starry Night",
+     "tapped Continue",
+     "tapped Title",
+     "typed Abstract",
+     "tapped Description",
+     "typed Abstract artwork"
+    ]
+   },
+   {
+    "screen": "a004_08",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Create gallery",
+     "tapped The Starry Night",
+     "tapped Continue",
+     "tapped Title",
+     "typed Abstract",
+     "tapped Description",
+     "typed Abstract artwork",
+     "tapped Done"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Artier",
+  "package": "com.vipulasri.artier",
+  "say": "Open the Artier app and search for art by Salvador Dali.",
+  "steps": [
+   {
+    "screen": "a005_00",
+    "right": [
+     "Artists"
+    ],
+    "history": [
+     "tapped Artier"
+    ]
+   },
+   {
+    "screen": "a005_01",
+    "right": [
+     "Salvador Dali, Spanish, 1904 - 1989, 1178 artworks"
+    ],
+    "history": [
+     "tapped Artier",
+     "tapped Artists"
+    ]
+   },
+   {
+    "screen": "a005_02",
+    "right": [
+     "SCROLL"
+    ],
+    "history": [
+     "tapped Artier",
+     "tapped Artists",
+     "tapped Salvador Dali, Spanish, 1904 - 1989, 1178 artworks"
+    ]
+   },
+   {
+    "screen": "a005_03",
+    "right": [
+     "View All"
+    ],
+    "history": [
+     "tapped Artier",
+     "tapped Artists",
+     "tapped Salvador Dali, Spanish, 1904 - 1989, 1178 artworks",
+     "scroll"
+    ]
+   },
+   {
+    "screen": "a005_04",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Artier",
+     "tapped Artists",
+     "tapped Salvador Dali, Spanish, 1904 - 1989, 1178 artworks",
+     "scroll",
+     "tapped View All"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.guardian",
+  "package": "com.guardian",
+  "say": "Using the New York Times app, I would like to listen to news podcasts while I'm on the road.",
+  "steps": [
+   {
+    "screen": "a006_00",
+    "right": [
+     "Back"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a006_01",
+    "right": [
+     "SCROLL"
+    ],
+    "history": [
+     "tapped Back"
+    ]
+   },
+   {
+    "screen": "a006_02",
+    "right": [
+     "Podcasts"
+    ],
+    "history": [
+     "tapped Back",
+     "scroll"
+    ]
+   },
+   {
+    "screen": "a006_03",
+    "right": [
+     "Podcasts"
+    ],
+    "history": [
+     "tapped Back",
+     "scroll",
+     "tapped Podcasts"
+    ]
+   },
+   {
+    "screen": "a006_04",
+    "right": [
+     "Today in Focus How King Charles profits from the assets of dead citizens, 8h ago"
+    ],
+    "history": [
+     "tapped Back",
+     "scroll",
+     "tapped Podcasts",
+     "tapped Podcasts"
+    ]
+   },
+   {
+    "screen": "a006_05",
+    "right": [
+     "Play"
+    ],
+    "history": [
+     "tapped Back",
+     "scroll",
+     "tapped Podcasts",
+     "tapped Podcasts",
+     "tapped Today in Focus How King Charles profits from the assets of dead citizens, 8h ago"
+    ]
+   },
+   {
+    "screen": "a006_06",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Back",
+     "scroll",
+     "tapped Podcasts",
+     "tapped Podcasts",
+     "tapped Today in Focus How King Charles profits from the assets of dead citizens, 8h ago",
+     "tapped Play"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.tohsoft.calculator",
+  "package": "com.tohsoft.calculator",
+  "say": "In the Calculator Unit Converter app and convert 4500 seconds into Hour units under the Time tab",
+  "steps": [
+   {
+    "screen": "a007_00",
+    "right": [
+     "C"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a007_01",
+    "right": [
+     "m/h"
+    ],
+    "history": [
+     "tapped C"
+    ]
+   },
+   {
+    "screen": "a007_02",
+    "right": [
+     "Time"
+    ],
+    "history": [
+     "tapped C",
+     "tapped m/h"
+    ]
+   },
+   {
+    "screen": "a007_03",
+    "right": [
+     "Second (s)"
+    ],
+    "history": [
+     "tapped C",
+     "tapped m/h",
+     "tapped Time"
+    ]
+   },
+   {
+    "screen": "a007_04",
+    "right": [
+     "Hour (h)"
+    ],
+    "history": [
+     "tapped C",
+     "tapped m/h",
+     "tapped Time",
+     "tapped Second (s)"
+    ]
+   },
+   {
+    "screen": "a007_05",
+    "right": [
+     "4"
+    ],
+    "history": [
+     "tapped C",
+     "tapped m/h",
+     "tapped Time",
+     "tapped Second (s)",
+     "tapped Hour (h)"
+    ]
+   },
+   {
+    "screen": "a007_06",
+    "right": [
+     "5"
+    ],
+    "history": [
+     "tapped C",
+     "tapped m/h",
+     "tapped Time",
+     "tapped Second (s)",
+     "tapped Hour (h)",
+     "tapped 4"
+    ]
+   },
+   {
+    "screen": "a007_07",
+    "right": [
+     "00"
+    ],
+    "history": [
+     "tapped C",
+     "tapped m/h",
+     "tapped Time",
+     "tapped Second (s)",
+     "tapped Hour (h)",
+     "tapped 4",
+     "tapped 5"
+    ]
+   },
+   {
+    "screen": "a007_08",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped C",
+     "tapped m/h",
+     "tapped Time",
+     "tapped Second (s)",
+     "tapped Hour (h)",
+     "tapped 4",
+     "tapped 5",
+     "tapped 00"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "jp.gocro.smartnews.android",
+  "package": "jp.gocro.smartnews.android",
+  "say": "In the Smartnews App ,show the first news result from the health category and first news result from the food category",
+  "steps": [
+   {
+    "screen": "a008_00",
+    "right": [
+     "Health"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a008_01",
+    "right": [
+     "Back"
+    ],
+    "history": [
+     "tapped Health"
+    ]
+   },
+   {
+    "screen": "a008_02",
+    "right": [
+     "Food"
+    ],
+    "history": [
+     "tapped Health",
+     "tapped Back"
+    ]
+   },
+   {
+    "screen": "a008_03",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Health",
+     "tapped Back",
+     "tapped Food"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Google News",
+  "package": "com.google.android.apps.magazines",
+  "say": "In the Google News app , save the Article of Thane crane girder launcher crashes on samruddhi .",
+  "steps": [
+   {
+    "screen": "a009_00",
+    "right": [
+     "Hindustan Times, Thane: Crane girder launcher crashes on Samruddhi Expressway, 18 workers killed, 3h"
+    ],
+    "history": [
+     "tapped Google News"
+    ]
+   },
+   {
+    "screen": "a009_01",
+    "right": [
+     "Save for later"
+    ],
+    "history": [
+     "tapped Google News",
+     "tapped Hindustan Times, Thane: Crane girder launcher crashes on Samruddhi Expressway, 18 workers killed, 3h"
+    ]
+   },
+   {
+    "screen": "a009_02",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Google News",
+     "tapped Hindustan Times, Thane: Crane girder launcher crashes on Samruddhi Expressway, 18 workers killed, 3h",
+     "tapped Save for later"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.pantaloons",
+  "package": "com.pantaloons",
+  "say": "Compare the price of the Monte Carlo medium blue solid full-sleeve turtleneck men's tracksuit with other tracksuits.",
+  "steps": [
+   {
+    "screen": "a010_00",
+    "right": [
+     "r, l, e"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a010_01",
+    "right": [
+     "Similar"
+    ],
+    "history": [
+     "tapped r, l, e"
+    ]
+   },
+   {
+    "screen": "a010_02",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped r, l, e",
+     "tapped Similar"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "net.artsy.app",
+  "package": "net.artsy.app",
+  "say": "I want to view the Trevor Young Great Bend artwork on the Artsy app because I want to learn more about urban art.",
+  "steps": [
+   {
+    "screen": "a011_00",
+    "right": [
+     "Trevor Young, Great Bend, 2016, Addison/Ripley Fine Art, US$9,800"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a011_01",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Trevor Young, Great Bend, 2016, Addison/Ripley Fine Art, US$9,800"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.pinterest",
+  "package": "com.pinterest",
+  "say": "Show me the details of the fish sculpture made from bottles on the Pinterest app.",
+  "steps": [
+   {
+    "screen": "a012_00",
+    "right": [
+     "Pin from www.feeldesain.com, Title: The Big Fishes – Plastic Bottles Installation | Rio de Janeiro –"
+    ],
+    "history": [
+     "scroll"
+    ]
+   },
+   {
+    "screen": "a012_01",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "scroll",
+     "tapped Pin from www.feeldesain.com, Title: The Big Fishes – Plastic Bottles Installation | Rio de Janeiro –"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Reuters",
+  "package": "com.thomsonreuters.reuters",
+  "say": "In the Reuters news app, View the news in the Science category and open the first article",
+  "steps": [
+   {
+    "screen": "a013_00",
+    "right": [
+     "Menu"
+    ],
+    "history": [
+     "tapped Reuters"
+    ]
+   },
+   {
+    "screen": "a013_01",
+    "right": [
+     "Science"
+    ],
+    "history": [
+     "tapped Reuters",
+     "tapped Menu"
+    ]
+   },
+   {
+    "screen": "a013_02",
+    "right": [
+     "Picture, Focus: The climate-friendly cows bred to belch less methane, A Canadian dairy farmer's calv"
+    ],
+    "history": [
+     "tapped Reuters",
+     "tapped Menu",
+     "tapped Science"
+    ]
+   },
+   {
+    "screen": "a013_03",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Reuters",
+     "tapped Menu",
+     "tapped Science",
+     "tapped Picture, Focus: The climate-friendly cows bred to belch less methane, A Canadian dairy farmer's calv"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "ZINIO",
+  "package": "com.zinio.mobile.android.reader",
+  "say": "Open the Zinio app, go to the tech and gaming section, and read Macworld magazine.",
+  "steps": [
+   {
+    "screen": "a014_00",
+    "right": [
+     "Tech & Gaming"
+    ],
+    "history": [
+     "tapped ZINIO"
+    ]
+   },
+   {
+    "screen": "a014_01",
+    "right": [
+     "Macworld, August 2023"
+    ],
+    "history": [
+     "tapped ZINIO",
+     "tapped Tech & Gaming"
+    ]
+   },
+   {
+    "screen": "a014_02",
+    "right": [
+     "View All"
+    ],
+    "history": [
+     "tapped ZINIO",
+     "tapped Tech & Gaming",
+     "tapped Macworld, August 2023"
+    ]
+   },
+   {
+    "screen": "a014_03",
+    "right": [
+     "Article Why the Mac, not Apple Vision Pro, was the real hero of WWDC"
+    ],
+    "history": [
+     "tapped ZINIO",
+     "tapped Tech & Gaming",
+     "tapped Macworld, August 2023",
+     "tapped View All"
+    ]
+   },
+   {
+    "screen": "a014_04",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped ZINIO",
+     "tapped Tech & Gaming",
+     "tapped Macworld, August 2023",
+     "tapped View All",
+     "tapped Article Why the Mac, not Apple Vision Pro, was the real hero of WWDC"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "BBC News",
+  "package": "bbc.mobile.news.ww",
+  "say": "In the BBC news app , read the news article on Google alert failed on Turkey quake .",
+  "steps": [
+   {
+    "screen": "a015_00",
+    "right": [
+     "SCROLL"
+    ],
+    "history": [
+     "tapped BBC News"
+    ]
+   },
+   {
+    "screen": "a015_01",
+    "right": [
+     "SCROLL"
+    ],
+    "history": [
+     "tapped BBC News",
+     "scroll"
+    ]
+   },
+   {
+    "screen": "a015_02",
+    "right": [
+     "Google alert failed to warn people of Turkey quake, 12h"
+    ],
+    "history": [
+     "tapped BBC News",
+     "scroll",
+     "scroll"
+    ]
+   },
+   {
+    "screen": "a015_03",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped BBC News",
+     "scroll",
+     "scroll",
+     "tapped Google alert failed to warn people of Turkey quake, 12h"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "UN News",
+  "package": "org.un.mobile.news",
+  "say": "In the UN News app , save the Article titled as UNRWA appeals for end to deadly clashes at palestine .",
+  "steps": [
+   {
+    "screen": "a016_00",
+    "right": [
+     "UNRWA appeals for end to deadly clashes at Palestine refugee camp in Lebanon"
+    ],
+    "history": [
+     "tapped UN News"
+    ]
+   },
+   {
+    "screen": "a016_01",
+    "right": [
+     "Bookmarks"
+    ],
+    "history": [
+     "tapped UN News",
+     "tapped UNRWA appeals for end to deadly clashes at Palestine refugee camp in Lebanon"
+    ]
+   },
+   {
+    "screen": "a016_02",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped UN News",
+     "tapped UNRWA appeals for end to deadly clashes at Palestine refugee camp in Lebanon",
+     "tapped Bookmarks"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.t11.skyviewfree",
+  "package": "com.t11.skyviewfree",
+  "say": "I want to know about the N HYA star in the Hydra constellation on the SkyView app.",
+  "steps": [
+   {
+    "screen": "a017_00",
+    "right": [
+     "Ν HYA, STAR IN HYDRA"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a017_01",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Ν HYA, STAR IN HYDRA"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.probadosoft.moonphasecalendar",
+  "package": "com.probadosoft.moonphasecalendar",
+  "say": "In Moon Phase Calendar App ,Select the date 21 July on the calendar and view the moon phase for that date",
+  "steps": [
+   {
+    "screen": "a018_00",
+    "right": [
+     "Moon Phase Calendar"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a018_01",
+    "right": [
+     "21, 11%, Moon"
+    ],
+    "history": [
+     "tapped Moon Phase Calendar"
+    ]
+   },
+   {
+    "screen": "a018_02",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Moon Phase Calendar",
+     "tapped 21, 11%, Moon"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Infinite Painter",
+  "package": "com.brakefield.painter",
+  "say": "Open the infinite painter app and click on the Gradients to learn about gradient techniques to make digital art .",
+  "steps": [
+   {
+    "screen": "a019_00",
+    "right": [
+     "Let's Explore!, Gradients"
+    ],
+    "history": [
+     "tapped Infinite Painter"
+    ]
+   },
+   {
+    "screen": "a019_01",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Infinite Painter",
+     "tapped Let's Explore!, Gradients"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.etsy.android",
+  "package": "com.etsy.android",
+  "say": "On the Etsy app, learn about Mandala string art.",
+  "steps": [
+   {
+    "screen": "a020_00",
+    "right": [
+     "String Art Rainbow Mandala Pattern Wall Home Cafe decor DIY, 4.0, (19), $25.00"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a020_01",
+    "right": [
+     "SCROLL"
+    ],
+    "history": [
+     "tapped String Art Rainbow Mandala Pattern Wall Home Cafe decor DIY, 4.0, (19), $25.00"
+    ]
+   },
+   {
+    "screen": "a020_02",
+    "right": [
+     "SCROLL"
+    ],
+    "history": [
+     "tapped String Art Rainbow Mandala Pattern Wall Home Cafe decor DIY, 4.0, (19), $25.00",
+     "scroll"
+    ]
+   },
+   {
+    "screen": "a020_03",
+    "right": [
+     "Read item description"
+    ],
+    "history": [
+     "tapped String Art Rainbow Mandala Pattern Wall Home Cafe decor DIY, 4.0, (19), $25.00",
+     "scroll",
+     "scroll",
+     "scroll"
+    ]
+   },
+   {
+    "screen": "a020_04",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped String Art Rainbow Mandala Pattern Wall Home Cafe decor DIY, 4.0, (19), $25.00",
+     "scroll",
+     "scroll",
+     "scroll",
+     "tapped Read item description"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Flipboard",
+  "package": "flipboard.app",
+  "say": "Open the Flipboard App search for fifa world cup in the search bar",
+  "steps": [
+   {
+    "screen": "a021_00",
+    "right": [
+     "explore"
+    ],
+    "history": [
+     "tapped Flipboard"
+    ]
+   },
+   {
+    "screen": "a021_01",
+    "right": [
+     "Search Flipboard"
+    ],
+    "history": [
+     "tapped Flipboard",
+     "tapped explore"
+    ]
+   },
+   {
+    "screen": "a021_02",
+    "right": [
+     "Fifa world cup"
+    ],
+    "history": [
+     "tapped Flipboard",
+     "tapped explore",
+     "tapped Search Flipboard",
+     "typed Fifa world cup"
+    ]
+   },
+   {
+    "screen": "a021_03",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Flipboard",
+     "tapped explore",
+     "tapped Search Flipboard",
+     "typed Fifa world cup",
+     "tapped Fifa world cup"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.universetoday.moon.free",
+  "package": "com.universetoday.moon.free",
+  "say": "I want to learn about the New Moon and the Full Moon in the Phases of the Moon app.",
+  "steps": [
+   {
+    "screen": "a022_00",
+    "right": [
+     "11, ♑"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a022_01",
+    "right": [
+     "Thu, Jan 11, 2024"
+    ],
+    "history": [
+     "tapped 11, ♑"
+    ]
+   },
+   {
+    "screen": "a022_02",
+    "right": [
+     "25, ♋"
+    ],
+    "history": [
+     "tapped 11, ♑",
+     "tapped Thu, Jan 11, 2024"
+    ]
+   },
+   {
+    "screen": "a022_03",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped 11, ♑",
+     "tapped Thu, Jan 11, 2024",
+     "tapped 25, ♋"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "CNN",
+  "package": "com.cnn.mobile.android.phone",
+  "say": "In the CNN News app , read the news article Typhoon Doksuri lashes China article in World category .",
+  "steps": [
+   {
+    "screen": "a023_00",
+    "right": [
+     "World"
+    ],
+    "history": [
+     "tapped CNN"
+    ]
+   },
+   {
+    "screen": "a023_01",
+    "right": [
+     "Alerts that matter to you, Choose your alerts now. Adjust any time in Settings., CUSTOMIZE NOW"
+    ],
+    "history": [
+     "tapped CNN",
+     "tapped World"
+    ]
+   },
+   {
+    "screen": "a023_02",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped CNN",
+     "tapped World",
+     "tapped Alerts that matter to you, Choose your alerts now. Adjust any time in Settings., CUSTOMIZE NOW"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.toi.reader.activities",
+  "package": "com.toi.reader.activities",
+  "say": "View the news articles in the Business category on The TOI News app.",
+  "steps": [
+   {
+    "screen": "a024_00",
+    "right": [
+     "Back"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a024_01",
+    "right": [
+     "Back"
+    ],
+    "history": [
+     "tapped Back"
+    ]
+   },
+   {
+    "screen": "a024_02",
+    "right": [
+     "TOI"
+    ],
+    "history": [
+     "tapped Back",
+     "tapped Back"
+    ]
+   },
+   {
+    "screen": "a024_03",
+    "right": [
+     "'Asked mother to take him home': ‘Ragging’ claims life in Jadavpur University"
+    ],
+    "history": [
+     "tapped Back",
+     "tapped Back",
+     "tapped TOI"
+    ]
+   },
+   {
+    "screen": "a024_04",
+    "right": [
+     "Featured"
+    ],
+    "history": [
+     "tapped Back",
+     "tapped Back",
+     "tapped TOI",
+     "tapped 'Asked mother to take him home': ‘Ragging’ claims life in Jadavpur University"
+    ]
+   },
+   {
+    "screen": "a024_05",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Back",
+     "tapped Back",
+     "tapped TOI",
+     "tapped 'Asked mother to take him home': ‘Ragging’ claims life in Jadavpur University",
+     "tapped Featured"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.flipsnackapp",
+  "package": "com.flipsnackapp",
+  "say": "In the Flipsnack magazine app, select the Lifestyle category.",
+  "steps": [
+   {
+    "screen": "a025_00",
+    "right": [
+     "Home"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a025_01",
+    "right": [
+     "See all"
+    ],
+    "history": [
+     "tapped Home",
+     "scroll",
+     "scroll"
+    ]
+   },
+   {
+    "screen": "a025_02",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Home",
+     "scroll",
+     "scroll",
+     "tapped See all"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.bendingspoons.thirtydayfitness",
+  "package": "com.bendingspoons.thirtydayfitness",
+  "say": "Show me the today workout plan",
+  "steps": [
+   {
+    "screen": "a026_00",
+    "right": [
+     "BARQUISIMETO, 10 min, Lower Body"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a026_01",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped BARQUISIMETO, 10 min, Lower Body"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.moiseum.dailyart2",
+  "package": "com.moiseum.dailyart2",
+  "say": "I' want to search for Romanticism art in the daily art app since I am curious to learn more about Romanticism art",
+  "steps": [
+   {
+    "screen": "a027_00",
+    "right": [
+     "Romanticism"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a027_01",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Romanticism"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Khan Academy",
+  "package": "org.khanacademy.android",
+  "say": "I overheard this term in an art museum: 'paleolithic art.' Since then, I have been curious to know more about it. Learn about this art in the Khan Academy app.",
+  "steps": [
+   {
+    "screen": "a028_00",
+    "right": [
+     "Search"
+    ],
+    "history": [
+     "tapped Khan Academy"
+    ]
+   },
+   {
+    "screen": "a028_01",
+    "right": [
+     "Article, Paleolithic art, an introduction, Paleolithic, Mesolithic and Neolithic"
+    ],
+    "history": [
+     "tapped Khan Academy",
+     "tapped Search",
+     "typed Paleolithic art"
+    ]
+   },
+   {
+    "screen": "a028_02",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Khan Academy",
+     "tapped Search",
+     "typed Paleolithic art",
+     "tapped Article, Paleolithic art, an introduction, Paleolithic, Mesolithic and Neolithic"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.behance.behance",
+  "package": "com.behance.behance",
+  "say": "I want to learn about the Tropical Fantasy art and who made this in the Behance app",
+  "steps": [
+   {
+    "screen": "a029_00",
+    "right": [
+     "Project named Mural 'Tropical Fantasy'"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a029_01",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Project named Mural 'Tropical Fantasy'"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.peggy.mobile",
+  "package": "com.peggy.mobile",
+  "say": "Look at other people's artworks on the Peggy app.",
+  "steps": [
+   {
+    "screen": "a030_00",
+    "right": [
+     "Marcus Troy Pieces of a man 005"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a030_01",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Marcus Troy Pieces of a man 005"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.nytimes.android",
+  "package": "com.nytimes.android",
+  "say": "In the New york times App turn on the notification alert for breaking news",
+  "steps": [
+   {
+    "screen": "a031_00",
+    "right": [
+     "account"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a031_01",
+    "right": [
+     "Notifications"
+    ],
+    "history": [
+     "tapped account"
+    ]
+   },
+   {
+    "screen": "a031_02",
+    "right": [
+     "Breaking News, Urgent and important stories."
+    ],
+    "history": [
+     "tapped account",
+     "tapped Notifications"
+    ]
+   },
+   {
+    "screen": "a031_03",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped account",
+     "tapped Notifications",
+     "tapped Breaking News, Urgent and important stories."
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Artly",
+  "package": "com.pavelkozemirov.guesstheartist",
+  "say": "In the artly app, learn art pointillism techniques",
+  "steps": [
+   {
+    "screen": "a032_00",
+    "right": [
+     "SCROLL"
+    ],
+    "history": [
+     "tapped Artly"
+    ]
+   },
+   {
+    "screen": "a032_01",
+    "right": [
+     "13. Pointillism"
+    ],
+    "history": [
+     "tapped Artly",
+     "scroll"
+    ]
+   },
+   {
+    "screen": "a032_02",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Artly",
+     "scroll",
+     "tapped 13. Pointillism"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.readwhere.app",
+  "package": "com.readwhere.app",
+  "say": "Go to Technology Magazines category and open Global MDA Journal magazine",
+  "steps": [
+   {
+    "screen": "a033_00",
+    "right": [
+     "Back"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a033_01",
+    "right": [
+     "Back"
+    ],
+    "history": [
+     "tapped Back"
+    ]
+   },
+   {
+    "screen": "a033_02",
+    "right": [
+     "More options"
+    ],
+    "history": [
+     "tapped Back",
+     "tapped Back"
+    ]
+   },
+   {
+    "screen": "a033_03",
+    "right": [
+     "SCROLL"
+    ],
+    "history": [
+     "tapped Back",
+     "tapped Back",
+     "tapped More options"
+    ]
+   },
+   {
+    "screen": "a033_04",
+    "right": [
+     "Global MDA Journal, Free"
+    ],
+    "history": [
+     "tapped Back",
+     "tapped Back",
+     "tapped More options",
+     "scroll"
+    ]
+   },
+   {
+    "screen": "a033_05",
+    "right": [
+     "Read"
+    ],
+    "history": [
+     "tapped Back",
+     "tapped Back",
+     "tapped More options",
+     "scroll",
+     "tapped Global MDA Journal, Free"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.foxnews.android",
+  "package": "com.foxnews.android",
+  "say": "I would like to save the news and its updates on the Hamas and Israel war, as reported by the Fox news app.",
+  "steps": [
+   {
+    "screen": "a034_00",
+    "right": [
+     "Menu Options"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a034_01",
+    "right": [
+     "Save"
+    ],
+    "history": [
+     "tapped Menu Options"
+    ]
+   },
+   {
+    "screen": "a034_02",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Menu Options",
+     "tapped Save"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.usatoday.android.news",
+  "package": "com.usatoday.android.news",
+  "say": "I would like to save the news and its updates on the Hamas and Israel war, as reported by the USA Today app.",
+  "steps": [
+   {
+    "screen": "a035_00",
+    "right": [
+     "Unchecked. Save Checkbox"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a035_01",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Unchecked. Save Checkbox"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.mobgen.smartify",
+  "package": "com.mobgen.smartify",
+  "say": "In the Smartify Art & Culture app, I want to view Minerva teaches the art of Sculpture because I want to learn more about sculpture art.",
+  "steps": [
+   {
+    "screen": "a036_00",
+    "right": [
+     "Minerva teaches the art of sculpture to the people of Rhodes, RENÉ-ANTOINE HOUASSE"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a036_01",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Minerva teaches the art of sculpture to the people of Rhodes, RENÉ-ANTOINE HOUASSE"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.washingtonpost.android",
+  "package": "com.washingtonpost.android",
+  "say": "I will set up a news alert related to politics to keep myself informed on the Washington post app.",
+  "steps": [
+   {
+    "screen": "a037_00",
+    "right": [
+     "Alerts, New notification"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a037_01",
+    "right": [
+     "Customize"
+    ],
+    "history": [
+     "tapped Alerts, New notification"
+    ]
+   },
+   {
+    "screen": "a037_02",
+    "right": [
+     "Politics, White House, Congress and beyond"
+    ],
+    "history": [
+     "tapped Alerts, New notification",
+     "tapped Customize"
+    ]
+   },
+   {
+    "screen": "a037_03",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Alerts, New notification",
+     "tapped Customize",
+     "tapped Politics, White House, Congress and beyond"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "PENUP",
+  "package": "com.sec.penup",
+  "say": "In the PENUP app, See the art by Hayun to get inspiration",
+  "steps": [
+   {
+    "screen": "a038_00",
+    "right": [
+     "SCROLL"
+    ],
+    "history": [
+     "tapped PENUP"
+    ]
+   },
+   {
+    "screen": "a038_01",
+    "right": [
+     "Artwork by Hyun Double tap to view details."
+    ],
+    "history": [
+     "tapped PENUP",
+     "scroll"
+    ]
+   },
+   {
+    "screen": "a038_02",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped PENUP",
+     "scroll",
+     "tapped Artwork by Hyun Double tap to view details."
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Flipboard",
+  "package": "com.android.chrome",
+  "say": "Open the Flipboard News app and Save the article Trump Reportedly 'Irked' By 1 Word From Judge During Arraignment to bookmarks.",
+  "steps": [
+   {
+    "screen": "a039_00",
+    "right": [
+     "Trump Reportedly 'Irked' By 1 Word From Judge During Arraignment, HuffPost · 4h"
+    ],
+    "history": [
+     "tapped Flipboard"
+    ]
+   },
+   {
+    "screen": "a039_01",
+    "right": [
+     "More options"
+    ],
+    "history": [
+     "tapped Flipboard",
+     "tapped Trump Reportedly 'Irked' By 1 Word From Judge During Arraignment, HuffPost · 4h"
+    ]
+   },
+   {
+    "screen": "a039_02",
+    "right": [
+     "Bookmark"
+    ],
+    "history": [
+     "tapped Flipboard",
+     "tapped Trump Reportedly 'Irked' By 1 Word From Judge During Arraignment, HuffPost · 4h",
+     "tapped More options"
+    ]
+   },
+   {
+    "screen": "a039_03",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Flipboard",
+     "tapped Trump Reportedly 'Irked' By 1 Word From Judge During Arraignment, HuffPost · 4h",
+     "tapped More options",
+     "tapped Bookmark"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Redbubble",
+  "package": "com.redbubble",
+  "say": "Open the Redbubble app and search for art by Ricolaa.",
+  "steps": [
+   {
+    "screen": "a040_00",
+    "right": [
+     "Search"
+    ],
+    "history": [
+     "tapped Redbubble"
+    ]
+   },
+   {
+    "screen": "a040_01",
+    "right": [
+     "Find your thing"
+    ],
+    "history": [
+     "tapped Redbubble",
+     "tapped Search"
+    ]
+   },
+   {
+    "screen": "a040_02",
+    "right": [
+     "Artist, ricolaa"
+    ],
+    "history": [
+     "tapped Redbubble",
+     "tapped Search",
+     "tapped Find your thing",
+     "typed Ricolaa"
+    ]
+   },
+   {
+    "screen": "a040_03",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Redbubble",
+     "tapped Search",
+     "tapped Find your thing",
+     "typed Ricolaa",
+     "tapped Artist, ricolaa"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.channelnewsasia",
+  "package": "com.channelnewsasia",
+  "say": "To stay informed about news, I would like to subscribe to Israel Hamas War News.",
+  "steps": [
+   {
+    "screen": "a041_00",
+    "right": [
+     "Follow"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a041_01",
+    "right": [
+     "Follow"
+    ],
+    "history": [
+     "tapped Follow"
+    ]
+   },
+   {
+    "screen": "a041_02",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Follow",
+     "tapped Follow"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.cube.gdpc.fa",
+  "package": "com.cube.gdpc.fa",
+  "say": "Open the FirstAid app and select the chest discomfort emergency services.",
+  "steps": [
+   {
+    "screen": "a042_00",
+    "right": [
+     "Provide tab. 2 of 5."
+    ],
+    "history": []
+   },
+   {
+    "screen": "a042_01",
+    "right": [
+     "Chest discomfort, Call the emergency services"
+    ],
+    "history": [
+     "tapped Provide tab. 2 of 5."
+    ]
+   },
+   {
+    "screen": "a042_02",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Provide tab. 2 of 5.",
+     "tapped Chest discomfort, Call the emergency services"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.SendGroupSMS.PaperArtOrigamiExpert",
+  "package": "com.SendGroupSMS.PaperArtOrigamiExpert",
+  "say": "In the Expert Paper art app, find inspiration.",
+  "steps": [
+   {
+    "screen": "a043_00",
+    "right": [
+     "Expert"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a043_01",
+    "right": [
+     "SCROLL"
+    ],
+    "history": [
+     "tapped Expert"
+    ]
+   },
+   {
+    "screen": "a043_02",
+    "right": [
+     "Snow Flakes 1"
+    ],
+    "history": [
+     "tapped Expert",
+     "scroll"
+    ]
+   },
+   {
+    "screen": "a043_03",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Expert",
+     "scroll",
+     "tapped Snow Flakes 1"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Unit Converter",
+  "package": "com.zgsinfotach.unitconverter",
+  "say": "Convert the 1 inch unit into all other length units in length section .",
+  "steps": [
+   {
+    "screen": "a044_00",
+    "right": [
+     "Length"
+    ],
+    "history": [
+     "tapped Unit Converter"
+    ]
+   },
+   {
+    "screen": "a044_01",
+    "right": [
+     "Convert"
+    ],
+    "history": [
+     "tapped Unit Converter",
+     "tapped Length"
+    ]
+   },
+   {
+    "screen": "a044_02",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Unit Converter",
+     "tapped Length",
+     "tapped Convert"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Earth",
+  "package": "com.google.earth",
+  "say": "Open the Google Earth app and search for attractions point and view the Sunset point",
+  "steps": [
+   {
+    "screen": "a045_00",
+    "right": [
+     "Search"
+    ],
+    "history": [
+     "tapped Earth"
+    ]
+   },
+   {
+    "screen": "a045_01",
+    "right": [
+     "Places, attractions near Memphis, TN, USA, attractions near Mecca Saudi Arabia"
+    ],
+    "history": [
+     "tapped Earth",
+     "tapped Search",
+     "typed attractions near me"
+    ]
+   },
+   {
+    "screen": "a045_02",
+    "right": [
+     "Sunset point, Tourist attraction in the Bandhwari, Haryana"
+    ],
+    "history": [
+     "tapped Earth",
+     "tapped Search",
+     "typed attractions near me",
+     "tapped Places, attractions near Memphis, TN, USA, attractions near Mecca Saudi Arabia"
+    ]
+   },
+   {
+    "screen": "a045_03",
+    "right": [
+     "Sunset point"
+    ],
+    "history": [
+     "tapped Earth",
+     "tapped Search",
+     "typed attractions near me",
+     "tapped Places, attractions near Memphis, TN, USA, attractions near Mecca Saudi Arabia",
+     "tapped Sunset point, Tourist attraction in the Bandhwari, Haryana"
+    ]
+   },
+   {
+    "screen": "a045_04",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Earth",
+     "tapped Search",
+     "typed attractions near me",
+     "tapped Places, attractions near Memphis, TN, USA, attractions near Mecca Saudi Arabia",
+     "tapped Sunset point, Tourist attraction in the Bandhwari, Haryana",
+     "tapped Sunset point"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Guardian",
+  "package": "com.guardian",
+  "say": "In the 'The Guardian' news app , read the news article on the Phillipines accident .",
+  "steps": [
+   {
+    "screen": "a046_00",
+    "right": [
+     "SCROLL"
+    ],
+    "history": [
+     "tapped Guardian"
+    ]
+   },
+   {
+    "screen": "a046_01",
+    "right": [
+     "Ferry capsizes 26 people die in Philippines accident, 4h ago"
+    ],
+    "history": [
+     "tapped Guardian",
+     "scroll"
+    ]
+   },
+   {
+    "screen": "a046_02",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Guardian",
+     "scroll",
+     "tapped Ferry capsizes 26 people die in Philippines accident, 4h ago"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Artier",
+  "package": "com.vipulasri.artier",
+  "say": "I have an intense appreciation for fine art, so I would want to search for fine art in the Artier app.",
+  "steps": [
+   {
+    "screen": "a047_00",
+    "right": [
+     "Explore"
+    ],
+    "history": [
+     "tapped Artier"
+    ]
+   },
+   {
+    "screen": "a047_01",
+    "right": [
+     "Search artwork, artist, genre, style, etc"
+    ],
+    "history": [
+     "tapped Artier",
+     "tapped Explore"
+    ]
+   },
+   {
+    "screen": "a047_02",
+    "right": [
+     "Artworks, 17 new notifications"
+    ],
+    "history": [
+     "tapped Artier",
+     "tapped Explore",
+     "tapped Search artwork, artist, genre, style, etc",
+     "typed Fine Art"
+    ]
+   },
+   {
+    "screen": "a047_03",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Artier",
+     "tapped Explore",
+     "tapped Search artwork, artist, genre, style, etc",
+     "typed Fine Art",
+     "tapped Artworks, 17 new notifications"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Guardian",
+  "package": "com.guardian",
+  "say": "Open The Guardian news app and read the news article about Donald Trump Ex-president faces more charges in classified documents case",
+  "steps": [
+   {
+    "screen": "a048_00",
+    "right": [
+     "Donald Trump Ex-president faces more charges in classified documents case as second aide named, Pros"
+    ],
+    "history": [
+     "tapped Guardian"
+    ]
+   },
+   {
+    "screen": "a048_01",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Guardian",
+     "tapped Donald Trump Ex-president faces more charges in classified documents case as second aide named, Pros"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.tohsoft.calculator",
+  "package": "com.tohsoft.calculator",
+  "say": "In the Calculator Unit Converter app and convert 150 Celsius into kelvin units under the Temperature tab",
+  "steps": [
+   {
+    "screen": "a049_00",
+    "right": [
+     "C"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a049_01",
+    "right": [
+     "Gram"
+    ],
+    "history": [
+     "tapped C"
+    ]
+   },
+   {
+    "screen": "a049_02",
+    "right": [
+     "Temperature"
+    ],
+    "history": [
+     "tapped C",
+     "tapped Gram"
+    ]
+   },
+   {
+    "screen": "a049_03",
+    "right": [
+     "Celsius (°C)"
+    ],
+    "history": [
+     "tapped C",
+     "tapped Gram",
+     "tapped Temperature"
+    ]
+   },
+   {
+    "screen": "a049_04",
+    "right": [
+     "Kelvin (K)"
+    ],
+    "history": [
+     "tapped C",
+     "tapped Gram",
+     "tapped Temperature",
+     "tapped Celsius (°C)"
+    ]
+   },
+   {
+    "screen": "a049_05",
+    "right": [
+     "1"
+    ],
+    "history": [
+     "tapped C",
+     "tapped Gram",
+     "tapped Temperature",
+     "tapped Celsius (°C)",
+     "tapped Kelvin (K)"
+    ]
+   },
+   {
+    "screen": "a049_06",
+    "right": [
+     "5"
+    ],
+    "history": [
+     "tapped C",
+     "tapped Gram",
+     "tapped Temperature",
+     "tapped Celsius (°C)",
+     "tapped Kelvin (K)",
+     "tapped 1"
+    ]
+   },
+   {
+    "screen": "a049_07",
+    "right": [
+     "0"
+    ],
+    "history": [
+     "tapped C",
+     "tapped Gram",
+     "tapped Temperature",
+     "tapped Celsius (°C)",
+     "tapped Kelvin (K)",
+     "tapped 1",
+     "tapped 5"
+    ]
+   },
+   {
+    "screen": "a049_08",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped C",
+     "tapped Gram",
+     "tapped Temperature",
+     "tapped Celsius (°C)",
+     "tapped Kelvin (K)",
+     "tapped 1",
+     "tapped 5",
+     "tapped 0"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.google.android.apps.magazines",
+  "package": "com.google.android.apps.magazines",
+  "say": "In the Google News App ,turn on notification alerts of Breaking news,Headlines,featured content",
+  "steps": [
+   {
+    "screen": "a050_00",
+    "right": [
+     "Signed in as Cerebra Research dbwscratch.test.id9@gmail.com Account and settings."
+    ],
+    "history": []
+   },
+   {
+    "screen": "a050_01",
+    "right": [
+     "News settings"
+    ],
+    "history": [
+     "tapped Signed in as Cerebra Research dbwscratch.test.id9@gmail.com Account and settings."
+    ]
+   },
+   {
+    "screen": "a050_02",
+    "right": [
+     "Notifications"
+    ],
+    "history": [
+     "tapped Signed in as Cerebra Research dbwscratch.test.id9@gmail.com Account and settings.",
+     "tapped News settings"
+    ]
+   },
+   {
+    "screen": "a050_03",
+    "right": [
+     "Get notifications"
+    ],
+    "history": [
+     "tapped Signed in as Cerebra Research dbwscratch.test.id9@gmail.com Account and settings.",
+     "tapped News settings",
+     "tapped Notifications"
+    ]
+   },
+   {
+    "screen": "a050_04",
+    "right": [
+     "Breaking news, Major events and developments happening now"
+    ],
+    "history": [
+     "tapped Signed in as Cerebra Research dbwscratch.test.id9@gmail.com Account and settings.",
+     "tapped News settings",
+     "tapped Notifications",
+     "tapped Get notifications"
+    ]
+   },
+   {
+    "screen": "a050_05",
+    "right": [
+     "Headlines, Top news stories in your region"
+    ],
+    "history": [
+     "tapped Signed in as Cerebra Research dbwscratch.test.id9@gmail.com Account and settings.",
+     "tapped News settings",
+     "tapped Notifications",
+     "tapped Get notifications",
+     "tapped Breaking news, Major events and developments happening now"
+    ]
+   },
+   {
+    "screen": "a050_06",
+    "right": [
+     "Featured content, Topics, events, and interests picked by Google News staff"
+    ],
+    "history": [
+     "tapped Signed in as Cerebra Research dbwscratch.test.id9@gmail.com Account and settings.",
+     "tapped News settings",
+     "tapped Notifications",
+     "tapped Get notifications",
+     "tapped Breaking news, Major events and developments happening now",
+     "tapped Headlines, Top news stories in your region"
+    ]
+   },
+   {
+    "screen": "a050_07",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Signed in as Cerebra Research dbwscratch.test.id9@gmail.com Account and settings.",
+     "tapped News settings",
+     "tapped Notifications",
+     "tapped Get notifications",
+     "tapped Breaking news, Major events and developments happening now",
+     "tapped Headlines, Top news stories in your region",
+     "tapped Featured content, Topics, events, and interests picked by Google News staff"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Google News",
+  "package": "com.google.android.apps.magazines",
+  "say": "Open the Google News app and read the news article about Kharge reaches out to INDIA",
+  "steps": [
+   {
+    "screen": "a051_00",
+    "right": [
+     "India Today, Kharge reaches out to INDIA partners over no-confidence motion 'faux pas', 13h"
+    ],
+    "history": [
+     "tapped Google News"
+    ]
+   },
+   {
+    "screen": "a051_01",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Google News",
+     "tapped India Today, Kharge reaches out to INDIA partners over no-confidence motion 'faux pas', 13h"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.pinterest",
+  "package": "com.pinterest",
+  "say": "I'd want to watch a video about creating sculpture art for learning purposes.",
+  "steps": [
+   {
+    "screen": "a052_00",
+    "right": [
+     "SCROLL"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a052_01",
+    "right": [
+     "Video pin from youtu.be:, Title: DIY 3D PAINTING - joint compound, canvas, wire mesh - YouTube"
+    ],
+    "history": [
+     "scroll"
+    ]
+   },
+   {
+    "screen": "a052_02",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "scroll",
+     "tapped Video pin from youtu.be:, Title: DIY 3D PAINTING - joint compound, canvas, wire mesh - YouTube"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.thomsonreuters.reuters",
+  "package": "com.thomsonreuters.reuters",
+  "say": "In the Reuters App ,show the news in the world category and Business category",
+  "steps": [
+   {
+    "screen": "a053_00",
+    "right": [
+     "Menu"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a053_01",
+    "right": [
+     "World. This item has an expandable sublist. Sublist is collapsed"
+    ],
+    "history": [
+     "tapped Menu"
+    ]
+   },
+   {
+    "screen": "a053_02",
+    "right": [
+     "World"
+    ],
+    "history": [
+     "tapped Menu",
+     "tapped World. This item has an expandable sublist. Sublist is collapsed"
+    ]
+   },
+   {
+    "screen": "a053_03",
+    "right": [
+     "Menu"
+    ],
+    "history": [
+     "tapped Menu",
+     "tapped World. This item has an expandable sublist. Sublist is collapsed",
+     "tapped World"
+    ]
+   },
+   {
+    "screen": "a053_04",
+    "right": [
+     "Business. This item has an expandable sublist. Sublist is collapsed"
+    ],
+    "history": [
+     "tapped Menu",
+     "tapped World. This item has an expandable sublist. Sublist is collapsed",
+     "tapped World",
+     "tapped Menu"
+    ]
+   },
+   {
+    "screen": "a053_05",
+    "right": [
+     "Business"
+    ],
+    "history": [
+     "tapped Menu",
+     "tapped World. This item has an expandable sublist. Sublist is collapsed",
+     "tapped World",
+     "tapped Menu",
+     "tapped Business. This item has an expandable sublist. Sublist is collapsed"
+    ]
+   },
+   {
+    "screen": "a053_06",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Menu",
+     "tapped World. This item has an expandable sublist. Sublist is collapsed",
+     "tapped World",
+     "tapped Menu",
+     "tapped Business. This item has an expandable sublist. Sublist is collapsed",
+     "tapped Business"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.google.android.apps.cultural",
+  "package": "com.google.android.apps.cultural",
+  "say": "I'd like to understand more about sculpting art and read about it.",
+  "steps": [
+   {
+    "screen": "a054_00",
+    "right": [
+     "Read more"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a054_01",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Read more"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.pinterest",
+  "package": "com.pinterest",
+  "say": "In the pinterest app, I would like to watch video of rose flower drawing.",
+  "steps": [
+   {
+    "screen": "a055_00",
+    "right": [
+     "Pin from youtu.be, Title: Easy Rose Drawing: Step-by-Step Tutorial for Beginners"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a055_01",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Pin from youtu.be, Title: Easy Rose Drawing: Step-by-Step Tutorial for Beginners"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.t11.skyviewfree",
+  "package": "com.t11.skyviewfree",
+  "say": "I want to learn about Crab Nebula on the Sky View app.",
+  "steps": [
+   {
+    "screen": "a056_00",
+    "right": [
+     "Search"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a056_01",
+    "right": [
+     "Messier Objects"
+    ],
+    "history": [
+     "tapped Search"
+    ]
+   },
+   {
+    "screen": "a056_02",
+    "right": [
+     "Crab Nebula, Nebula in Taurus"
+    ],
+    "history": [
+     "tapped Search",
+     "tapped Messier Objects"
+    ]
+   },
+   {
+    "screen": "a056_03",
+    "right": [
+     "CRAB NEBULA, NEBULA IN TAURUS"
+    ],
+    "history": [
+     "tapped Search",
+     "tapped Messier Objects",
+     "tapped Crab Nebula, Nebula in Taurus"
+    ]
+   },
+   {
+    "screen": "a056_04",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Search",
+     "tapped Messier Objects",
+     "tapped Crab Nebula, Nebula in Taurus",
+     "tapped CRAB NEBULA, NEBULA IN TAURUS"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.pinterest",
+  "package": "com.pinterest",
+  "say": "In the pinterest app, I would like to watch the video for mandala easy design art .",
+  "steps": [
+   {
+    "screen": "a057_00",
+    "right": [
+     "Pin from m.youtube.com, Title: Mandala easy design"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a057_01",
+    "right": [
+     "SCROLL"
+    ],
+    "history": [
+     "tapped Pin from m.youtube.com, Title: Mandala easy design"
+    ]
+   },
+   {
+    "screen": "a057_02",
+    "right": [
+     "Pin from Amruthaarts, Title: Half Mandala✨"
+    ],
+    "history": [
+     "tapped Pin from m.youtube.com, Title: Mandala easy design",
+     "scroll"
+    ]
+   },
+   {
+    "screen": "a057_03",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Pin from m.youtube.com, Title: Mandala easy design",
+     "scroll",
+     "tapped Pin from Amruthaarts, Title: Half Mandala✨"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Google News",
+  "package": "com.google.android.apps.magazines",
+  "say": "In the Google news app, view the news in the World category and open the first article.",
+  "steps": [
+   {
+    "screen": "a058_00",
+    "right": [
+     "Headlines"
+    ],
+    "history": [
+     "tapped Google News"
+    ]
+   },
+   {
+    "screen": "a058_01",
+    "right": [
+     "World"
+    ],
+    "history": [
+     "tapped Google News",
+     "tapped Headlines"
+    ]
+   },
+   {
+    "screen": "a058_02",
+    "right": [
+     "NDTV, Imran Khan Ready To Spend Rest Of His Life In Prison, Says Lawyer, 2 hours ago"
+    ],
+    "history": [
+     "tapped Google News",
+     "tapped Headlines",
+     "tapped World"
+    ]
+   },
+   {
+    "screen": "a058_03",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Google News",
+     "tapped Headlines",
+     "tapped World",
+     "tapped NDTV, Imran Khan Ready To Spend Rest Of His Life In Prison, Says Lawyer, 2 hours ago"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.t11.skyviewfree",
+  "package": "com.t11.skyviewfree",
+  "say": "I want to learn about astronomical objects so on the SkyView Free app view the information related to Crab Nebula.",
+  "steps": [
+   {
+    "screen": "a059_00",
+    "right": [
+     "Search"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a059_01",
+    "right": [
+     "Messier Objects"
+    ],
+    "history": [
+     "tapped Search"
+    ]
+   },
+   {
+    "screen": "a059_02",
+    "right": [
+     "Crab Nebula, Nebula in Taurus"
+    ],
+    "history": [
+     "tapped Search",
+     "tapped Messier Objects"
+    ]
+   },
+   {
+    "screen": "a059_03",
+    "right": [
+     "CRAB NEBULA, NEBULA IN TAURUS"
+    ],
+    "history": [
+     "tapped Search",
+     "tapped Messier Objects",
+     "tapped Crab Nebula, Nebula in Taurus"
+    ]
+   },
+   {
+    "screen": "a059_04",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Search",
+     "tapped Messier Objects",
+     "tapped Crab Nebula, Nebula in Taurus",
+     "tapped CRAB NEBULA, NEBULA IN TAURUS"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.vipulasri.artier",
+  "package": "com.vipulasri.artier",
+  "say": "Pablo Picasso is the artist whose work inspired me, so look for him in the Artier app.",
+  "steps": [
+   {
+    "screen": "a060_00",
+    "right": [
+     "Back"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a060_01",
+    "right": [
+     "Artists"
+    ],
+    "history": [
+     "tapped Back"
+    ]
+   },
+   {
+    "screen": "a060_02",
+    "right": [
+     "Pablo Picasso, Spanish, 1881 - 1973, 1170 artworks"
+    ],
+    "history": [
+     "tapped Back",
+     "tapped Artists"
+    ]
+   },
+   {
+    "screen": "a060_03",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Back",
+     "tapped Artists",
+     "tapped Pablo Picasso, Spanish, 1881 - 1973, 1170 artworks"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.zinio.mobile.android.reader",
+  "package": "com.zinio.mobile.android.reader",
+  "say": "Open Cars & Motorcycles categories and open MotorTrend magazine",
+  "steps": [
+   {
+    "screen": "a061_00",
+    "right": [
+     "Back"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a061_01",
+    "right": [
+     "Cars & Motorcycles"
+    ],
+    "history": [
+     "tapped Back"
+    ]
+   },
+   {
+    "screen": "a061_02",
+    "right": [
+     "MotorTrend, September 2023"
+    ],
+    "history": [
+     "tapped Back",
+     "tapped Cars & Motorcycles"
+    ]
+   },
+   {
+    "screen": "a061_03",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Back",
+     "tapped Cars & Motorcycles",
+     "tapped MotorTrend, September 2023"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.guardian",
+  "package": "com.guardian",
+  "say": "In the Guardian App ,go to the podcasts category and listen to the first podcast",
+  "steps": [
+   {
+    "screen": "a062_00",
+    "right": [
+     "Menu"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a062_01",
+    "right": [
+     "SCROLL"
+    ],
+    "history": [
+     "tapped Menu"
+    ]
+   },
+   {
+    "screen": "a062_02",
+    "right": [
+     "Podcasts"
+    ],
+    "history": [
+     "tapped Menu",
+     "scroll"
+    ]
+   },
+   {
+    "screen": "a062_03",
+    "right": [
+     "Podcasts"
+    ],
+    "history": [
+     "tapped Menu",
+     "scroll",
+     "tapped Podcasts",
+     "scroll"
+    ]
+   },
+   {
+    "screen": "a062_04",
+    "right": [
+     "Today in Focus The Qur’an burnings in Sweden: who is fanning the flames?, 23:33"
+    ],
+    "history": [
+     "tapped Menu",
+     "scroll",
+     "tapped Podcasts",
+     "scroll",
+     "tapped Podcasts"
+    ]
+   },
+   {
+    "screen": "a062_05",
+    "right": [
+     "Play"
+    ],
+    "history": [
+     "tapped Menu",
+     "scroll",
+     "tapped Podcasts",
+     "scroll",
+     "tapped Podcasts",
+     "tapped Today in Focus The Qur’an burnings in Sweden: who is fanning the flames?, 23:33"
+    ]
+   },
+   {
+    "screen": "a062_06",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Menu",
+     "scroll",
+     "tapped Podcasts",
+     "scroll",
+     "tapped Podcasts",
+     "tapped Today in Focus The Qur’an burnings in Sweden: who is fanning the flames?, 23:33",
+     "tapped Play"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.t11.skyviewfree",
+  "package": "com.t11.skyviewfree",
+  "say": "Learn about the crab nebula in the messier astronomical objects.",
+  "steps": [
+   {
+    "screen": "a063_00",
+    "right": [
+     "Search"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a063_01",
+    "right": [
+     "Messier Objects"
+    ],
+    "history": [
+     "tapped Search"
+    ]
+   },
+   {
+    "screen": "a063_02",
+    "right": [
+     "Crab Nebula, Nebula in Taurus, above horizon"
+    ],
+    "history": [
+     "tapped Search",
+     "tapped Messier Objects"
+    ]
+   },
+   {
+    "screen": "a063_03",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Search",
+     "tapped Messier Objects",
+     "tapped Crab Nebula, Nebula in Taurus, above horizon"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Google News",
+  "package": "com.google.android.apps.magazines",
+  "say": "In the Google news app , turn ON the news alert notification for the google news app.",
+  "steps": [
+   {
+    "screen": "a064_00",
+    "right": [
+     "Get notifications"
+    ],
+    "history": [
+     "tapped Google News"
+    ]
+   },
+   {
+    "screen": "a064_01",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Google News",
+     "tapped Get notifications"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.probadosoft.moonphasecalendar",
+  "package": "com.probadosoft.moonphasecalendar",
+  "say": "Select the date of July 1, 2023, and view the display.",
+  "steps": [
+   {
+    "screen": "a065_00",
+    "right": [
+     "Moon Phase Calendar"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a065_01",
+    "right": [
+     "1, 94%, Moon"
+    ],
+    "history": [
+     "tapped Moon Phase Calendar"
+    ]
+   },
+   {
+    "screen": "a065_02",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Moon Phase Calendar",
+     "tapped 1, 94%, Moon"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.guardian",
+  "package": "com.guardian",
+  "say": "To stay informed about the paramedical profession, I would like to search for news related to paramedics on the Guardian app.",
+  "steps": [
+   {
+    "screen": "a066_00",
+    "right": [
+     "Menu"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a066_01",
+    "right": [
+     "Search"
+    ],
+    "history": [
+     "tapped Menu"
+    ]
+   },
+   {
+    "screen": "a066_02",
+    "right": [
+     "View all articles"
+    ],
+    "history": [
+     "tapped Menu",
+     "tapped Search",
+     "typed Paramedic news"
+    ]
+   },
+   {
+    "screen": "a066_03",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Menu",
+     "tapped Search",
+     "typed Paramedic news",
+     "tapped View all articles"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Arts & Culture",
+  "package": "com.google.android.apps.cultural",
+  "say": "In the Art & Culture app, I would like to look for visual arts because I have been very passionate about visual art.",
+  "steps": [
+   {
+    "screen": "a067_00",
+    "right": [
+     "Visual arts Visual arts"
+    ],
+    "history": [
+     "tapped Arts & Culture"
+    ]
+   },
+   {
+    "screen": "a067_01",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Arts & Culture",
+     "tapped Visual arts Visual arts"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.pinterest",
+  "package": "com.pinterest",
+  "say": "On the Pinterest app, select a painting from the suggestions and learn about it.",
+  "steps": [
+   {
+    "screen": "a068_00",
+    "right": [
+     "Pin from honestlywtf.com, Title: Art Colorful Feather Print Tapestry Wall Handing Decorative Tapestr"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a068_01",
+    "right": [
+     "Read it"
+    ],
+    "history": [
+     "tapped Pin from honestlywtf.com, Title: Art Colorful Feather Print Tapestry Wall Handing Decorative Tapestr"
+    ]
+   },
+   {
+    "screen": "a068_02",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Pin from honestlywtf.com, Title: Art Colorful Feather Print Tapestry Wall Handing Decorative Tapestr",
+     "tapped Read it"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.pinterest",
+  "package": "com.pinterest",
+  "say": "I'd want to search for mandala art in the Pinterest app since my mother is obsessed with mandala art .",
+  "steps": [
+   {
+    "screen": "a069_00",
+    "right": [
+     "Search for ideas"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a069_01",
+    "right": [
+     "Search mandala art"
+    ],
+    "history": [
+     "tapped Search for ideas",
+     "typed mandala art"
+    ]
+   },
+   {
+    "screen": "a069_02",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Search for ideas",
+     "typed mandala art",
+     "tapped Search mandala art"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.vipulasri.artier",
+  "package": "com.vipulasri.artier",
+  "say": "I want to create an art collection gallery with the title Realism",
+  "steps": [
+   {
+    "screen": "a070_00",
+    "right": [
+     "Back"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a070_01",
+    "right": [
+     "Favorites"
+    ],
+    "history": [
+     "tapped Back"
+    ]
+   },
+   {
+    "screen": "a070_02",
+    "right": [
+     "My Artworks, 2 Items"
+    ],
+    "history": [
+     "tapped Back",
+     "tapped Favorites"
+    ]
+   },
+   {
+    "screen": "a070_03",
+    "right": [
+     "Edit name"
+    ],
+    "history": [
+     "tapped Back",
+     "tapped Favorites",
+     "tapped My Artworks, 2 Items"
+    ]
+   },
+   {
+    "screen": "a070_04",
+    "right": [
+     "Update"
+    ],
+    "history": [
+     "tapped Back",
+     "tapped Favorites",
+     "tapped My Artworks, 2 Items",
+     "tapped Edit name",
+     "typed Realism"
+    ]
+   },
+   {
+    "screen": "a070_05",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Back",
+     "tapped Favorites",
+     "tapped My Artworks, 2 Items",
+     "tapped Edit name",
+     "typed Realism",
+     "tapped Update"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "SkyView Free",
+  "package": "com.t11.skyviewfree",
+  "say": "I decided to identify the stars on my city space area, so identify the Achernar star in the SkyView Free app.",
+  "steps": [
+   {
+    "screen": "a071_00",
+    "right": [
+     "Search"
+    ],
+    "history": [
+     "tapped SkyView Free"
+    ]
+   },
+   {
+    "screen": "a071_01",
+    "right": [
+     "Stars"
+    ],
+    "history": [
+     "tapped SkyView Free",
+     "tapped Search"
+    ]
+   },
+   {
+    "screen": "a071_02",
+    "right": [
+     "Stars"
+    ],
+    "history": [
+     "tapped SkyView Free",
+     "tapped Search",
+     "tapped Stars"
+    ]
+   },
+   {
+    "screen": "a071_03",
+    "right": [
+     "Achernar, Star in Eridanus"
+    ],
+    "history": [
+     "tapped SkyView Free",
+     "tapped Search",
+     "tapped Stars",
+     "tapped Stars"
+    ]
+   },
+   {
+    "screen": "a071_04",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped SkyView Free",
+     "tapped Search",
+     "tapped Stars",
+     "tapped Stars",
+     "tapped Achernar, Star in Eridanus"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.google.android.apps.cultural",
+  "package": "com.google.android.apps.cultural",
+  "say": "Look at other people's Artworks on the Art & Culture App.",
+  "steps": [
+   {
+    "screen": "a072_00",
+    "right": [
+     "'Bride's Toilet' by Amrita Sher-Gil From the National Gallery of Modern Art, New Delhi"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a072_01",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped 'Bride's Toilet' by Amrita Sher-Gil From the National Gallery of Modern Art, New Delhi"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "CNN",
+  "package": "com.cnn.mobile.android.phone",
+  "say": "In the CNN News app , save the first Article on Mexico President from the world category .",
+  "steps": [
+   {
+    "screen": "a073_00",
+    "right": [
+     "Mexico’s president attacks ‘inhumane’ floating barriers deployed by Texas, Tara John, Florencia Truc"
+    ],
+    "history": [
+     "tapped CNN"
+    ]
+   },
+   {
+    "screen": "a073_01",
+    "right": [
+     "Bookmark"
+    ],
+    "history": [
+     "tapped CNN",
+     "tapped Mexico’s president attacks ‘inhumane’ floating barriers deployed by Texas, Tara John, Florencia Truc"
+    ]
+   },
+   {
+    "screen": "a073_02",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped CNN",
+     "tapped Mexico’s president attacks ‘inhumane’ floating barriers deployed by Texas, Tara John, Florencia Truc",
+     "tapped Bookmark"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.vipulasri.artier",
+  "package": "com.vipulasri.artier",
+  "say": "I want to learn more about fine art, thus I want to Learn The fine idea by Rene Magritte artwork on the Artier app.",
+  "steps": [
+   {
+    "screen": "a074_00",
+    "right": [
+     "The fine idea, Rene Magritte, 1964"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a074_01",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped The fine idea, Rene Magritte, 1964"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "net.artsy.app",
+  "package": "net.artsy.app",
+  "say": "I want to learn more about the Daniel Richter's Inseln artwork.",
+  "steps": [
+   {
+    "screen": "a075_00",
+    "right": [
+     "Daniel Richter, Inseln, 2015, Van Ham, €72,000 (Starting bid)"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a075_01",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Daniel Richter, Inseln, 2015, Van Ham, €72,000 (Starting bid)"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.t11.skyviewfree",
+  "package": "com.t11.skyviewfree",
+  "say": "Read about the Sagittarius constellation.",
+  "steps": [
+   {
+    "screen": "a076_00",
+    "right": [
+     "SAGITTARIUS, CONSTELLATION"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a076_01",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped SAGITTARIUS, CONSTELLATION"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "Reuters",
+  "package": "com.thomsonreuters.reuters",
+  "say": "Open the Reuters News app and Save the article Ukrainian drone disables Russian warship near Russia's Novorossiysk port",
+  "steps": [
+   {
+    "screen": "a077_00",
+    "right": [
+     "Ukrainian drone disables Russian warship near Russia's Novorossiysk port, Picture"
+    ],
+    "history": [
+     "tapped Reuters"
+    ]
+   },
+   {
+    "screen": "a077_01",
+    "right": [
+     "Save"
+    ],
+    "history": [
+     "tapped Reuters",
+     "tapped Ukrainian drone disables Russian warship near Russia's Novorossiysk port, Picture"
+    ]
+   },
+   {
+    "screen": "a077_02",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Reuters",
+     "tapped Ukrainian drone disables Russian warship near Russia's Novorossiysk port, Picture",
+     "tapped Save"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.guardian",
+  "package": "com.guardian",
+  "say": "In the Guardian App show the first news result from politics news category and first news result from world category",
+  "steps": [
+   {
+    "screen": "a078_00",
+    "right": [
+     "Menu"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a078_01",
+    "right": [
+     "Politics"
+    ],
+    "history": [
+     "tapped Menu"
+    ]
+   },
+   {
+    "screen": "a078_02",
+    "right": [
+     "Back"
+    ],
+    "history": [
+     "tapped Menu",
+     "tapped Politics"
+    ]
+   },
+   {
+    "screen": "a078_03",
+    "right": [
+     "World"
+    ],
+    "history": [
+     "tapped Menu",
+     "tapped Politics",
+     "tapped Back"
+    ]
+   },
+   {
+    "screen": "a078_04",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Menu",
+     "tapped Politics",
+     "tapped Back",
+     "tapped World"
+    ]
+   }
+  ]
+ },
+ {
+  "app": "com.nytimes.android",
+  "package": "com.nytimes.android",
+  "say": "In the New York Times App, show the news in the politics category and sports category",
+  "steps": [
+   {
+    "screen": "a079_00",
+    "right": [
+     "Sections"
+    ],
+    "history": []
+   },
+   {
+    "screen": "a079_01",
+    "right": [
+     "SCROLL"
+    ],
+    "history": [
+     "tapped Sections"
+    ]
+   },
+   {
+    "screen": "a079_02",
+    "right": [
+     "SCROLL"
+    ],
+    "history": [
+     "tapped Sections",
+     "scroll"
+    ]
+   },
+   {
+    "screen": "a079_03",
+    "right": [
+     "Politics"
+    ],
+    "history": [
+     "tapped Sections",
+     "scroll",
+     "scroll",
+     "scroll"
+    ]
+   },
+   {
+    "screen": "a079_04",
+    "right": [
+     "Back"
+    ],
+    "history": [
+     "tapped Sections",
+     "scroll",
+     "scroll",
+     "scroll",
+     "tapped Politics"
+    ]
+   },
+   {
+    "screen": "a079_05",
+    "right": [
+     "Sports"
+    ],
+    "history": [
+     "tapped Sections",
+     "scroll",
+     "scroll",
+     "scroll",
+     "tapped Politics",
+     "tapped Back"
+    ]
+   },
+   {
+    "screen": "a079_06",
+    "right": [
+     "DONE"
+    ],
+    "history": [
+     "tapped Sections",
+     "scroll",
+     "scroll",
+     "scroll",
+     "tapped Politics",
+     "tapped Back",
+     "tapped Sports"
+    ]
+   }
+  ]
+ }
+]

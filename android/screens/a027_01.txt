@@ -1,0 +1,16 @@
+StaticText "Romanticism" @(158,52) 293x41
+NavigationBar "Romanticism" @(105,57) 77x18
+StaticText "1st half of 19th century" @(132,90) 150x19
+StaticText "Info" @(26,202) 28x30
+Button "Masterpieces" @(111,204) 94x41
+Button "Artists" @(205,204) 47x41
+StaticText "Other groups of artists expressed feelings that verged on the mystical, many largely abandoning clas" @(201,430) 378x362
+StaticText "Spotted an error? Feedback on this translation!" @(201,648) 378x16
+Button "Google Translate" @(201,694) 378x45
+Button "Ad Choice Icon" @(347,759) 19x20
+Button "Sponsored Ad worison Artist Black Charcoal Pencils Set - 3 Pieces Soft Medium and Hard Drawing Penci" @(201,773) 312x47
+Button "DailyArt" @(40,824) 80x53
+Button "Discover" @(120,824) 80x53
+Button "Favourites" @(281,824) 80x53
+Button "Settings" @(361,824) 80x53
+StaticText "Search" @(201,835) 32x11

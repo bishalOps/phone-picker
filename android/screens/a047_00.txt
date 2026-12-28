@@ -1,0 +1,6 @@
+NavigationBar "Featured" @(62,80) 101x25
+Button "Artists" @(120,812) 80x76
+Button "Explore" @(201,812) 80x76
+Button "Favorites" @(281,812) 80x76
+Button "More options" @(361,812) 80x76
+StaticText "Artworks" @(40,831) 53x15

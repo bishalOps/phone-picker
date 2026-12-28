@@ -1,0 +1,13 @@
+NavigationBar "Expert Paper art & Professional Origami Designing steps" @(183,73) 348x47
+Button "Angel" @(101,160) 193x117
+Button "Basket" @(300,160) 193x117
+Button "Bear" @(101,283) 193x117
+Button "Bracelet" @(300,283) 193x117
+Button "Camel" @(101,406) 193x117
+Button "Crane" @(300,406) 193x117
+Button "Dachshund" @(101,530) 193x117
+Button "Deinonychus" @(300,530) 193x117
+Button "Dragon 1" @(101,653) 193x117
+Button "Frilled Lizard" @(300,653) 193x117
+Button "Pink Bird" @(101,777) 193x117
+Button "Rose 1" @(300,777) 193x117

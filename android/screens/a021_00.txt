@@ -1,0 +1,31 @@
+Icon "Back" @(27,76) 54x53
+Button "FOR YOU" @(53,71) 91x42
+Button "TECHNOLOGY" @(182,71) 141x42
+Button "FOR YOU" @(201,76) 69x53
+Button "POLITICS" @(312,71) 94x42
+Icon "Edit Home" @(377,71) 48x42
+Icon "More options" @(382,76) 39x45
+Button "BUSINESS" @(386,71) 30x42
+Button "# U.S. POLITICS" value="Selected" @(58,299) 97x30
+Button "Trump Tells Supporters He’ll Defy Any Protective Order Issued in Jan. 6 Case, truthout.org · 9h" @(201,308) 402x425
+StaticText "POLITICO · 10h" @(60,407) 101x18
+Button "truthout.org · 9h" @(201,498) 402x45
+Icon "Flip into Magazine" @(380,498) 42x42
+Button "Disney announces price hike for Disney+ and Hulu, crackdown on password sharing - 9to5Mac, 9to5Mac ·" @(100,662) 201x283
+Button "Biden mocks Lauren Boebert for opposing a bill her voters now love — and then he rubs it in (video)," @(301,662) 201x283
+Button "POLITICO" @(93,713) 57x16
+Icon "More options" @(374,718) 39x49
+Button "flipped into Videos" @(115,729) 100x16
+Button "Like, 97" @(50,774) 85x38
+Button "Write a comment…, 23" @(166,774) 85x38
+Button "Flip into Magazine, 22" @(282,774) 85x38
+Button "Share" @(374,774) 46x38
+Button "9to5Mac · 8h" @(100,781) 201x45
+Icon "Flip into Magazine" @(179,781) 42x42
+Button "boingboing.net · 8h" @(301,781) 201x45
+Icon "Flip into Magazine" @(380,781) 42x42
+Button "home" @(40,828) 80x45
+Button "Following" @(120,828) 80x45
+Button "explore" @(201,828) 80x45
+Button "Notifications" @(281,828) 80x45
+Button "Profile" @(361,828) 80x45

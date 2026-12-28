@@ -1,0 +1,6 @@
+TextField "Surname, Wagner" @(218,89) 335x51
+TextField "Number, 2111112222" @(218,158) 335x53
+TextField "Email" @(218,269) 335x53
+TextField "Address" @(218,380) 335x53
+Button "Unknown" @(182,478) 262x44
+Button "Birthday" @(349,478) 73x44

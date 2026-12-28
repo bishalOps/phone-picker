@@ -1,0 +1,12 @@
+Icon "Back" @(39,87) 46x45
+Button "Page header image: Sculpture, Equestrian statue of Marcus Aurelius" @(201,173) 403x247
+StaticText "Sculpture" @(201,353) 403x40
+Button "Add to Favorites" @(178,406) 48x46
+Button "Share 'Sculpture'" @(225,406) 48x46
+StaticText "Sculpture — Google Arts & Culture" @(201,450) 403x802
+StaticText "Sculpture is the branch of the visual arts that operates in three dimensions. It is one of the plast" @(201,484) 356x58
+Button "Read more" @(66,538) 86x35
+StaticText "138 stories" @(152,625) 304x39
+Button "View All" @(353,623) 52x20
+Button "STORY II Salon of Abstract Art Asociación Española de Pintores y Escultores" @(118,755) 190x192
+Button "STORY 51 Queen Sofia Prize for Painting and Sculpture Asociación Española de Pintores y Escultores" @(315,755) 191x192

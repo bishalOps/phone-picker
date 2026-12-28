@@ -1,0 +1,8 @@
+Icon "Back" @(23,83) 46x68
+SearchField "Search artwork, artist, genre, style, etc, Fine Art" @(197,83) 300x68
+Icon "Clear text" @(374,83) 54x53
+Button "Search artwork, artist, genre, style, etc" @(201,91) 370x53
+StaticText "Sections" @(67,142) 54x18
+Button "Artworks, 17 new notifications" @(201,142) 134x45
+Button "Artists, 0 new notifications" @(335,142) 134x45
+Button "Kraków Society of Friends of Fine Arts (TPSP), School or Group" @(201,218) 402x99

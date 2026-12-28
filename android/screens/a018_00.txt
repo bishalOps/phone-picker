@@ -1,0 +1,40 @@
+Icon "Moon" @(58,73) 77x30
+Icon "Sun" @(145,73) 77x30
+Icon "Moon Phase Calendar" @(232,73) 77x30
+Icon "Compass info" @(319,73) 77x30
+Icon "More options" @(382,73) 39x45
+StaticText "20 Jul 2023, 12:37 pm" @(201,127) 229x30
+StaticText "Waxing Crescent" @(201,180) 131x22
+StaticText "7:35 am" @(66,186) 71x25
+StaticText "9:15 pm" @(335,186) 71x25
+StaticText "69°" @(67,208) 20x18
+StaticText "288°" @(334,208) 28x18
+StaticText "Next Full Moon" @(335,466) 91x18
+StaticText "Age" @(66,483) 24x18
+StaticText "12.5 days" @(335,486) 67x20
+StaticText "6%" @(200,496) 25x25
+StaticText "2.5 days" @(67,506) 73x25
+StaticText "Next New Moon" @(335,506) 97x18
+StaticText "27.1 days" @(335,525) 67x20
+StaticText "Next Phases of the Moon" @(201,573) 197x22
+StaticText "26 Jul 2023" @(123,598) 71x18
+StaticText "2 Aug 2023" @(324,598) 69x18
+StaticText "3:37 am" @(123,616) 49x18
+StaticText "12:02 am" @(324,616) 57x18
+StaticText "8 Aug 2023" @(123,644) 69x18
+StaticText "16 Aug 2023" @(324,644) 77x18
+StaticText "3:58 pm" @(123,662) 49x18
+StaticText "3:08 pm" @(324,662) 49x18
+StaticText "Meridian passing" @(201,713) 133x22
+StaticText "Illumination" @(67,735) 81x20
+StaticText "Time" @(201,735) 34x20
+StaticText "Altitude" @(335,735) 53x20
+StaticText "6.2%" @(66,758) 42x25
+StaticText "2:28 pm" @(201,758) 71x25
+StaticText "79°" @(335,758) 29x25
+Button "Facebook" @(37,820) 38x38
+Button "Facebook" @(89,811) 48x14
+StaticText "Facebook" @(160,811) 191x14
+Button "DOWNLOAD" @(332,820) 123x30
+Button "Discover Something New" @(156,826) 183x20
+StaticText "Facebook" @(160,827) 191x18

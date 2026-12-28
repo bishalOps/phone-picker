@@ -1,0 +1,16 @@
+NavigationBar "From Unit" @(201,84) 362x45
+Button "Area" @(50,130) 61x45
+Button "Volume" @(123,130) 85x45
+StaticText "TIME" @(201,129) 37x18
+Button "Temperature" @(303,130) 133x45
+Icon "Force" @(376,130) 12x45
+SearchField "Search" @(201,203) 321x45
+Button "Millisecond (ms)" @(201,267) 325x51
+Button "Second (s)" @(201,319) 325x51
+Button "Minute (m)" @(201,371) 325x51
+Button "Hour (h)" @(201,422) 325x51
+Button "Day (d)" @(201,474) 325x51
+Button "Week" @(201,526) 325x51
+Button "Month" @(201,577) 325x51
+Button "Year" @(201,629) 325x51
+Button "CANCEL" @(337,808) 90x45

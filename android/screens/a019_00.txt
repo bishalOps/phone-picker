@@ -1,0 +1,13 @@
+Icon "Home" @(27,76) 39x38
+NavigationBar "Discover" @(53,76) 76x38
+Icon "Tools" @(296,76) 39x38
+Icon "Layers" @(335,76) 39x38
+Icon "Options" @(374,76) 39x38
+Button "Learn the Basics, Reference Manual" @(201,266) 386x212
+Button "What's New, Infinite Painter 7" @(201,494) 386x212
+Button "Let's Explore!, Gradients" @(201,722) 386x212
+Icon "Undo" @(27,824) 39x38
+Icon "Redo" @(78,824) 39x38
+Icon "Paint" @(103,824) 39x38
+Icon "Blend" @(142,824) 39x38
+Icon "Erase" @(181,824) 39x38

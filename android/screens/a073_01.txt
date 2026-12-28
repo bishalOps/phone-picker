@@ -1,0 +1,12 @@
+Icon "Back" @(29,75) 58x51
+Icon "Share" @(336,75) 27x26
+Icon "Bookmark" @(380,75) 27x26
+StaticText "Mexico’s president attacks ‘inhumane’ floating barriers deployed by Texas" @(201,184) 339x89
+StaticText "By Tara John, Florencia Trucco and Karol Suarez, CNN" @(264,264) 212x36
+StaticText "Updated 2:59 AM GMT+05:30, Fri Aug 4, 2023" @(264,304) 212x36
+StaticText "Luis Antonio Rojas/Bloomberg/Getty Images" @(261,569) 218x13
+StaticText "Mexico's President Andres Manuel López Obrador says the floating barrier violates Mexico's 'sovereig" @(201,609) 339x57
+StaticText "(CNN) — Mexico’s President Andres Manuel López Obrador has condemned Texas’s anti-migrant buoys, cal" @(201,729) 339x136
+Button "Search" @(201,824) 134x53
+Button "Settings" @(335,824) 134x53
+StaticText "Home" @(66,836) 36x18

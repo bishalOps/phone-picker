@@ -1,0 +1,5 @@
+Button "Change photo" @(201,171) 339x286
+Icon "Toggle favorite" @(62,284) 46x45
+Icon "Change photo" @(339,284) 46x45
+TextField "First name, Clara" @(218,405) 335x51
+TextField "Surname, Wagner" @(218,501) 335x51

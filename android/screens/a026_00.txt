@@ -1,0 +1,19 @@
+NavigationBar "Intro week" @(178,75) 321x49
+StaticText "OCTOBER" @(201,119) 402x17
+Button "SUN, 15" @(64,165) 45x59
+Button "MON, 16" @(109,165) 45x59
+Button "TUE, 17" @(155,165) 45x59
+Button "WED, 18" @(201,165) 45x59
+Button "THU, 19" @(246,165) 45x59
+Button "FRI, 20" value="Selected" @(292,165) 45x59
+Button "SAT, 21" @(337,165) 45x59
+StaticText "Tue 17" @(50,241) 61x32
+StaticText "Today" @(117,241) 57x32
+Button "BARQUISIMETO, 10 min, Lower Body" @(201,334) 362x134
+StaticText "Fri 20" @(201,428) 362x25
+Button "SIEM REAP, 7 min, Upper Body" @(201,517) 362x134
+Button "Send Feedback" @(201,639) 141x45
+Button "Library" @(152,815) 98x62
+Button "Challenges" @(250,815) 98x62
+Button "Profile" @(348,815) 98x62
+StaticText "Plan" @(53,833) 25x17

@@ -1,0 +1,8 @@
+NavigationBar "The ferry was supposed to carry a maximum of 42 passengers and crewmembers but was overloaded, Corne" @(201,81) 381x64
+StaticText "Asked how many people were on the boat, Cornelio said it was unclear if there were more than the 66" @(201,174) 381x98
+StaticText "A video released by the coast guard showed rescuers on a local government boat pulling a body out of" @(201,294) 381x122
+StaticText "Typhoon Doksuri blew away on Thursday after battering the northern Philippines and whipping up seaso" @(201,415) 381x98
+StaticText "Philippines: 26 people killed after overloaded ferry capsizes amid Typhoon Doksuri winds" @(201,450) 403x802
+StaticText "The typhoon has so far toppled trees and cut power to hundreds of thousands of homes in southern Tai" @(201,561) 381x172
+StaticText "The sinking on Thursday brought the death toll from a week of stormy weather across the main island" @(201,743) 381x171
+StaticText "Sea travel was suspended in many ports during Doksuri’s onslaught from Tuesday to Wednesday, strandi" @(201,845) 381x12

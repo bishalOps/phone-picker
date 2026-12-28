@@ -1,0 +1,5 @@
+Icon "Settings" @(30,77) 61x55
+Icon "Search" @(374,76) 55x54
+Button "CRAB NEBULA, NEBULA IN TAURUS" @(180,792) 349x51
+Icon "Deselect" @(378,792) 46x51
+Button "The sky location for Crab Nebula is: RA 05h 34m 30s, DEC +22° 01' 00'." @(203,846) 396x55

@@ -1,0 +1,12 @@
+NavigationBar "Trump faces more charges in classified documents case as second aide named" @(201,53) 403x7
+StaticText "Prosecutors bring additional charges against former president as Mar-a-Lago worker Carlos De Oliveir" @(201,89) 381x68
+Button "Hugo Lowell" @(60,160) 100x21
+StaticText "and" @(127,160) 36x21
+Button "Maanvi Singh" @(199,160) 109x21
+StaticText "Thu 27 Jul 2023 20.56 EDT" @(93,182) 167x17
+StaticText "Federal prosecutors on Thursday expanded the indictment against Donald Trump for retaining national" @(201,296) 381x172
+StaticText "Trump faces more charges in classified documents case as second aide named" @(201,450) 403x802
+Button "Related article Trump lawyers meet special counsel as potential indictment looms Read more" @(80,527) 114x231
+StaticText "The new charges – filed by the special counsel Jack Smith in Florida – were outlined in a supersedin" @(201,540) 381x293
+Button "Read more" @(80,625) 113x24
+StaticText "Trump’s legal exposure in the classified documents case grew after he was accused of attempting to d" @(201,774) 381x154

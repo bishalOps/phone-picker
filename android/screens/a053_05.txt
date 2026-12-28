@@ -1,0 +1,36 @@
+Button "Middle East" @(136,60) 273x21
+Icon "Menu" @(27,76) 54x53
+NavigationBar "World" @(95,76) 50x23
+Button "United Kingdom" @(136,89) 273x37
+Button "United States" @(136,126) 273x37
+Button "Africa" @(201,126) 402x38
+Button "Reuters Next" @(136,163) 273x37
+Button "Business. This item has an expandable sublist. Sublist is expanded" @(136,205) 273x46
+Button "Business" @(136,247) 273x37
+Button "Aerospace & Defense" @(136,284) 273x37
+Button "Autos & Transportation" @(136,321) 273x37
+Button "Picture, West African bloc prepares standby force for possible Niger intervention, West African nati" @(201,325) 362x358
+Button "Energy" @(136,358) 273x37
+Button "Environment" @(136,395) 273x37
+Button "Finance" @(136,432) 273x37
+Button "Healthcare & Pharmaceuticals" @(136,469) 273x37
+Button "Media & Telecom" @(136,507) 273x37
+Button "Retail & Consumer" @(136,544) 273x37
+StaticText "26 minutes ago" @(160,542) 281x14
+Icon "Share" @(324,542) 47x46
+Icon "Save" @(371,542) 47x46
+Button "Charged" @(136,581) 273x37
+StaticText "ADVERTISEMENT" @(201,605) 343x14
+Button "Future of Health" @(136,618) 273x37
+Button "Future of Money" @(136,655) 273x37
+Button "Take Five" @(136,692) 273x37
+StaticText "Country Delight" @(266,718) 121x24
+Button "Reuters Impact" @(136,729) 273x37
+StaticText "4.0" @(215,749) 19x16
+Button "World at Work" @(136,767) 273x37
+Button "Markets. This item has an expandable sublist. Sublist is collapsed" @(136,791) 273x12
+Button "Video" @(150,824) 100x53
+Button "Markets" @(251,824) 100x53
+Button "Install" @(269,830) 128x40
+Button "Profile" @(351,824) 100x53
+StaticText "News" @(50,837) 27x13

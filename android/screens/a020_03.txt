@@ -1,0 +1,26 @@
+Icon "Back" @(25,69) 35x45
+Icon "Contact shop" @(288,69) 35x45
+Icon "Share" @(331,69) 35x45
+Icon "Remove String Art Rainbow Mandala Pattern Wall Home Cafe decor DIY from your favorites" @(374,69) 35x45
+Button "Nina Frost, Nov 18, 2021, Rating: 5.0 out of 5, reviews, This gorgeous piece of art arrived at my ho" @(187,146) 342x234
+Button "robyn Dunlap, Rating: 5.0 out of 5, reviews, The art Kristina created is amazing. I was in a bind..." @(388,146) 27x234
+Switch "Item details" value="1" @(201,320) 402x58
+StaticText "Instant Digital Download: 3 JPG included" @(215,367) 341x13
+StaticText "Handmade item" @(215,403) 341x13
+StaticText "Materials: wood, nails, threads, acrylic primer, acrylic paint, acrylic lacquer" @(215,442) 341x28
+Button "Read item description" @(82,495) 165x45
+Switch "Shop policies" value="0" @(201,570) 402x58
+Button "Kristina, Owner of KriStringArt" @(201,663) 370x127
+Button "Follow shop" @(106,704) 181x45
+Button "Message seller" @(295,704) 181x45
+Button "More items from this shop" @(201,757) 402x21
+Button "Add to cart" @(201,759) 370x45
+Button "Mandala String Art Sacred geometry Wall Home decor 3D string art" @(99,784) 199x25
+Icon "Add Mandala String Art Sacred geometry Wall Home decor 3D string art to favorites" @(177,784) 43x25
+Button "String Art Rainbow Mandala Wall Home Cafe decor" @(302,784) 198x25
+Icon "Add String Art Rainbow Mandala Wall Home Cafe decor to favorites" @(380,784) 43x25
+Button "Favorites tab" @(120,824) 80x53
+Button "Updates tab" @(201,824) 80x53
+Button "You tab" @(281,824) 80x53
+Button "Cart tab" @(361,824) 80x53
+StaticText "Home" @(40,836) 34x16

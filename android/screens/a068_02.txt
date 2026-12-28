@@ -1,0 +1,24 @@
+NavigationBar "Inés Longevial - Honestly WTF" @(182,61) 216x21
+Icon "Close" @(23,69) 46x53
+Icon "Connection is secure" @(60,69) 27x36
+Icon "Share" @(337,69) 46x53
+Icon "More options" @(381,69) 40x53
+TextField "honestlywtf.com" @(121,79) 93x15
+Button "" @(22,125) 17x19
+Button "honestlywtf" @(113,124) 148x15
+Button " WTF SHOP" @(332,125) 111x26
+StaticText "Skip to content" @(22,212) 49x48
+StaticText "" @(96,236) 10x10
+StaticText "FEBRUARY 27, 2018" @(150,235) 88x13
+Button "16 COMMENTS" @(269,235) 84x13
+StaticText "BY" @(202,258) 14x13
+Button "ERICA" @(224,258) 30x13
+StaticText "Inés Longevial" @(201,331) 246x107
+StaticText "Challenging society’s unrealistic expectations of a female’s body image, French artist" @(182,425) 325x45
+Button "Inés Longevial" @(297,437) 99x22
+StaticText "Inés Longevial - Honestly WTF" @(201,449) 403x705
+StaticText "has developed a distinct way in which her subjects are painted. By focusing on the power of a woman’" @(196,494) 354x136
+Button "art" @(268,552) 21x22
+StaticText ". I can’t help but examine each piece at length, while uncovering the subtleties that make her work" @(200,586) 361x91
+Button "Send" @(56,826) 81x34
+Button "Save" @(150,826) 74x34

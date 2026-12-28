@@ -1,0 +1,11 @@
+Icon "Back" @(29,78) 43x42
+Button "Options" @(372,78) 43x42
+StaticText "Amruthaarts" @(107,774) 96x17
+Icon "Avatar: Amruthaarts" @(35,783) 40x39
+Button "Follow" @(351,785) 69x42
+StaticText "16k Followers" @(112,792) 104x17
+Button "Comments" @(29,812) 43x42
+Button "Comments, Share via" @(201,812) 402x76
+Button "Save" @(201,812) 72x57
+Button "Share via" @(372,812) 43x42
+Button "Half Mandala✨" @(201,834) 370x25

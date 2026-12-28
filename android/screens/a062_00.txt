@@ -1,0 +1,12 @@
+Button "Sign in" @(361,70) 80x41
+Button "Support us" @(56,99) 88x33
+Button "Support us, Already a supporter? Please sign in" @(74,122) 123x53
+Button "The Guardian" @(295,126) 195x62
+Button "More on this story, Explainer Who’s targeted and what does it mean for the 2024 US election?" @(201,312) 370x256
+Button "Explainer Who’s targeted and what does it mean for the 2024 US election?" @(201,418) 370x43
+Button "Donald Trump Ex-president requests to review classified documents at Mar-a-Lago ahead of trial, Trum" @(201,626) 370x341
+Button "Live" @(120,824) 80x53
+Button "Discover" @(201,824) 80x53
+Button "Saved" @(281,824) 80x53
+Button "Menu" @(361,824) 80x53
+StaticText "Home" @(40,835) 33x17

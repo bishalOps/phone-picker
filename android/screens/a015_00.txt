@@ -1,0 +1,15 @@
+Icon "Search" @(331,76) 46x45
+Icon "More options" @(378,76) 46x45
+StaticText "Top Stories" @(57,125) 80x20
+Button "Video" @(152,126) 75x45
+Button "My News" @(240,126) 99x45
+Button "Popular" @(335,126) 89x45
+Button "LIVE" @(391,126) 21x45
+Button "Niger coup supporters set fire to ruling party HQ, 11 mins ago" @(201,300) 386x302
+Button "Africa" @(250,434) 287x33
+StaticText "ADVERTISEMENT" @(310,474) 93x15
+Button "Advertisement" @(201,506) 312x48
+Button "Trump accused of asking employee to delete footage, 5h" @(201,593) 386x93
+Button "US & Canada" @(301,627) 168x17
+StaticText "ADVERTISEMENT" @(347,663) 93x15
+Button "Hotel experiences that enrich your mind and body, Advertisement feature presented by, SEE MORE >" @(201,757) 386x172

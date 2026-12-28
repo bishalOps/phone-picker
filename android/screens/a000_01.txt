@@ -1,0 +1,14 @@
+NavigationBar "More options" @(38,79) 46x25
+Button "Birth Data, Create an account or Sign In into existing one to fill out Birth Data and receive person" @(201,309) 370x366
+Button "FILL BIRTH DATA" @(201,448) 253x49
+Button "App Settings" @(201,533) 402x51
+Button "Account Settings" @(201,584) 402x51
+Button "Subscription" @(201,636) 402x51
+Button "Leave a Review" @(201,687) 402x51
+Button "Support and Information" @(201,738) 402x51
+Button "Share MoonX App" @(201,780) 402x33
+Button "Moon" @(40,824) 80x53
+Button "Astrology" @(120,824) 80x53
+Button "Calendar" @(201,824) 80x53
+Button "Insight" @(281,824) 80x53
+StaticText "More options" @(361,837) 24x13

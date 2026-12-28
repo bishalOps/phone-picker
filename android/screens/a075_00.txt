@@ -1,0 +1,13 @@
+NavigationBar "Daniel Richter" @(201,73) 99x19
+Button "Artworks" @(67,120) 134x46
+Button "Auction Results" @(201,120) 134x46
+Button "About" @(335,120) 134x46
+Button "Daniel Richter, Dienstag, 2003, Rago/Wright/LAMA, $2,400 (Starting bid)" @(105,236) 171x247
+Button "Daniel Richter, WAW - (wie es war), 1998, Van Ham, €120,000 (Starting bid)" @(296,256) 171x286
+Button "Daniel Richter, Inseln, 2015, Van Ham, €72,000 (Starting bid)" @(105,530) 171x300
+Button "Daniel Richter, Untitled (Fuck The Police), 2022, Van Ham, €24,000 (Starting bid)" @(296,529) 171x219
+Icon "home bottom tab" @(48,826) 76x49
+Icon "search bottom tab" @(124,826) 76x49
+Icon "inbox bottom tab" @(201,826) 76x49
+Icon "sell bottom tab" @(277,826) 76x49
+Button "profile bottom tab" @(353,826) 76x49

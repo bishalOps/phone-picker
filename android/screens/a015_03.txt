@@ -1,0 +1,13 @@
+NavigationBar "He says that he has not spoken to anyone who got a warning." @(201,59) 370x20
+StaticText "'If Google's system had worked, perhaps it could have been very beneficial,' he says." @(201,105) 370x41
+StaticText "'But the system not working in an important earthquake such as this one begs the question: if this i" @(201,191) 370x99
+StaticText "In a statement given to the BBC by Google after the interview, Mr Berman said: 'During a devastating" @(201,325) 370x138
+StaticText "Additional reporting by Alp Akis" @(201,421) 370x22
+StaticText "Related stories" @(201,460) 370x25
+Button "Why was the earthquake so deadly?, 10 Feb" @(201,533) 370x89
+Button "Science & Environment" @(310,565) 135x17
+Button "California tests earthquake alerts, 01:57, 28 Mar 19" @(201,638) 370x89
+Button "US & Canada" @(320,670) 115x17
+StaticText "Related topics" @(201,712) 370x25
+Button "Technology" @(201,763) 370x46
+StaticText "Copyright © 2023 BBC" @(200,826) 137x49

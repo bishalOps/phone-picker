@@ -1,0 +1,16 @@
+Button "Storefront banner Top 40 at 40% OFF!" @(201,201) 402x196
+Button "Home & Garden" @(55,388) 93x132
+Button "Tech & Gaming" @(149,388) 93x132
+Button "Food & Wine" @(243,388) 93x132
+Button "Cars & Motorcycles" @(337,388) 93x132
+Button "Men's Lifestyle" @(393,388) 17x132
+StaticText "Recommended" @(149,491) 299x26
+Button "View All" @(350,491) 102x48
+Button "Issue MacLife August 2023" @(98,662) 148x270
+Button "Issue PCWorld July 2023" @(270,662) 148x270
+Button "Issue AppleMagazine #612" @(385,662) 33x270
+Button "Explore" @(120,824) 80x53
+Button "Library" @(201,824) 80x53
+Button "Search" @(281,824) 80x53
+Button "Profile" @(361,824) 80x53
+StaticText "Home" @(40,837) 33x15

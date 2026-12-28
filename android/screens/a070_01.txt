@@ -1,0 +1,13 @@
+Icon "Back" @(23,83) 46x68
+SearchField "Search artwork, artist, genre, style, etc, Realism" @(197,83) 300x68
+Icon "Clear text" @(374,83) 54x53
+Button "Search artwork, artist, genre, style, etc" @(201,91) 370x53
+Button "Sections, 10 new notifications" @(67,142) 134x45
+StaticText "Artworks" @(201,142) 57x18
+Button "Artists, 0 new notifications" @(335,142) 134x45
+Button "Realism, Fernando García Ponce, 1952" @(101,267) 195x196
+Button "Artworks" @(40,812) 80x76
+Button "Artists" @(120,812) 80x76
+Button "Favorites" @(281,812) 80x76
+Button "More options" @(361,812) 80x76
+StaticText "Explore" @(201,831) 43x15

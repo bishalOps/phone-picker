@@ -1,0 +1,15 @@
+Icon "Back" @(27,76) 54x53
+NavigationBar "Home" @(95,76) 50x23
+Icon "Share" @(324,76) 47x45
+Icon "Save" @(375,76) 53x46
+StaticText "August 4, 2023, 07:40 PM • 5 minutes read" @(126,117) 222x14
+Button "Europe" @(201,149) 402x33
+StaticText "Ukrainian drone disables Russian warship near Russia's Novorossiysk port" @(201,197) 402x61
+StaticText "By Tom Balmforth" @(201,243) 370x14
+Button "Russian warship damaged after Ukraine attacks naval base" @(201,368) 402x221
+StaticText "Summary" @(48,503) 65x18
+StaticText "Russia accuses Ukraine of naval drone attack on port" @(180,529) 313x16
+StaticText "Says it has destroyed two Ukrainian sea drones" @(163,553) 280x16
+StaticText "Russian warship was damaged in the attack, two sources say" @(203,577) 359x16
+StaticText "Ship movements at port briefly suspended before resuming" @(199,602) 352x16
+StaticText "A Russian warship was seriously damaged in an overnight Ukrainian naval drone attack on Russia's Bla" @(201,730) 402x240

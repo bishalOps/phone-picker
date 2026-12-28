@@ -1,0 +1,4 @@
+StaticText "Edit Collection" @(201,216) 287x30
+TextField "Collection name, Realism" @(201,287) 287x53
+Button "Cancel" @(235,373) 66x45
+Button "Update" @(310,373) 68x45

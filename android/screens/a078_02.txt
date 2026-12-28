@@ -1,0 +1,11 @@
+Icon "Back" @(30,77) 46x45
+Button "Politics" @(220,77) 334x32
+Button "US politics" @(84,147) 138x33
+Button "Add to home" @(321,148) 128x34
+Button "Biden’s China investment ban: who’s targeted and what does it mean for the 2024 US election?, New me" @(201,378) 370x398
+Button "Trump investigation: special counsel Jack Smith obtained search warrant for Twitter account – as it" @(201,695) 370x204
+Button "Home" @(40,824) 80x53
+Button "Live" @(120,824) 80x53
+Button "Discover" @(201,824) 80x53
+Button "Saved" @(281,824) 80x53
+StaticText "Menu" @(361,835) 31x17

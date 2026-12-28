@@ -1,0 +1,20 @@
+Icon "Back" @(25,69) 35x45
+Icon "Contact shop" @(288,69) 35x45
+Icon "Share" @(331,69) 35x45
+Icon "Remove String Art Rainbow Mandala Pattern Wall Home Cafe decor DIY from your favorites" @(374,69) 35x45
+StaticText "Instant Download" @(84,109) 152x26
+Button "Product picture 1 of 11" @(201,244) 402x403
+Button "Find similar items" @(308,419) 162x45
+StaticText "IN STOCK" @(201,484) 370x13
+StaticText "$25.00" @(49,510) 67x22
+Button "String Art Rainbow Mandala Pattern Wall Home Cafe decor DIY" @(201,544) 370x13
+Button "KriStringArt, 70 sales" @(201,578) 370x38
+Button "Ratings" @(38,619) 45x13
+Button "4.00, (19)" @(49,638) 67x15
+Button "Add to cart" @(201,683) 370x45
+Button "Buy it now" @(201,741) 370x45
+Button "Favorites tab" @(120,824) 80x53
+Button "Updates tab" @(201,824) 80x53
+Button "You tab" @(281,824) 80x53
+Button "Cart tab" @(361,824) 80x53
+StaticText "Home" @(40,836) 34x16

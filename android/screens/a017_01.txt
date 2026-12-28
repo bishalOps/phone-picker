@@ -1,0 +1,21 @@
+Button "Ν HYA, STAR IN HYDRA" @(203,75) 396x51
+Icon "Favorite celestial object, currently not selected" @(380,132) 42x43
+StaticText "Classification" @(99,441) 179x20
+StaticText "High Proper-motion Star" @(292,441) 179x20
+StaticText "Observed Location" @(99,466) 179x20
+StaticText "Hydra Constellation" @(292,466) 179x20
+StaticText "Right Ascension" @(99,492) 179x20
+StaticText "10h 49m 38s" @(292,492) 179x20
+StaticText "Declination" @(99,517) 179x20
+StaticText "-17° 48' 28'" @(292,517) 179x20
+StaticText "Azimuth" @(99,543) 179x20
+StaticText "46°" @(292,543) 179x20
+StaticText "Elevation" @(99,568) 179x20
+StaticText "-72°" @(292,568) 179x20
+StaticText "Distance" @(99,594) 179x20
+StaticText "144 light-years" @(292,594) 179x20
+StaticText "Apparent Magnitude" @(99,619) 179x20
+StaticText "3.1" @(292,619) 179x20
+StaticText "Alternate Names" @(99,671) 179x20
+StaticText "* nu. Hya HD 93813 HIP 52943 SAO 156256" @(292,671) 179x74
+StaticText "Located in the constellation Hydra, ν Hya has the following classification: High Proper-motion Star." @(198,762) 387x57

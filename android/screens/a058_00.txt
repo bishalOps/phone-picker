@@ -1,0 +1,19 @@
+Icon "Search" @(31,80) 46x61
+NavigationBar "News" @(235,79) 47x22
+Icon "Signed in as Cerebra Research dbwscratch.test.id4@gmail.com Account and settings." @(374,80) 54x45
+StaticText "Your briefing" @(113,129) 186x38
+Button "Currently fog in Bandhwari, temperature is 87 degrees fahrenheit" @(328,140) 106x47
+StaticText "Tuesday, 8 August" @(76,159) 112x19
+StaticText "Top stories" @(79,217) 119x33
+Icon "More top stories" @(373,217) 56x45
+Button "The Indian Express, NCT Bill clears Rajya Sabha: Black day, bid to snatch governance through chor da" @(201,431) 402x355
+Icon "View Full Coverage for NCT Bill clears Rajya Sabha: Black day, bid to snatch governance through chor" @(343,586) 35x34
+Icon "More options" @(384,586) 34x34
+Button "Hindustan Times, Rahul Gandhi to begin no-confidence motion debate against Modi govt today, 2h" @(201,683) 402x148
+Icon "View Full Coverage for Rahul Gandhi to begin no-confidence motion debate against Modi govt today" @(343,734) 35x34
+Icon "More options" @(384,734) 34x34
+Button "For you" value="Selected" @(50,820) 100x61
+Button "Headlines" @(150,820) 100x61
+Button "NDTV, 'No Signature Needed': AAP Sources After Raghav Chadha Accused Of Forgery" @(201,815) 402x116
+Button "Following" @(251,820) 100x61
+Button "Newsstand" @(351,820) 100x61

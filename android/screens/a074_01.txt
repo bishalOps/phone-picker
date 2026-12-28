@@ -1,0 +1,13 @@
+Icon "Back" @(27,79) 54x53
+Button "Full Screen" @(201,99) 402x198
+StaticText "Zomato" @(318,235) 143x24
+StaticText "4.3" @(254,270) 16x13
+Button "Install" @(201,399) 323x36
+StaticText "RELATED ARTWORKS" @(155,471) 287x18
+Button "View All" @(356,471) 90x45
+Button "The Focus Tombs, Paul Delvaux" @(99,619) 176x248
+Button "Bond of Union, M.C. Escher" @(300,619) 202x248
+Icon "Mark as favorite" @(343,797) 54x53
+Icon "Set as wallpaper" @(27,824) 47x45
+Icon "Download Artwork" @(74,824) 46x45
+Icon "Share" @(121,824) 47x45

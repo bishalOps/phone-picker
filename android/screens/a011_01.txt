@@ -1,0 +1,21 @@
+Icon "Back" @(28,70) 17x17
+Button "Create Alert" @(318,70) 127x28
+Button "Image with Loading State" @(201,254) 402x247
+Button "Save artwork" @(158,409) 67x25
+Button "Share" @(244,409) 64x25
+StaticText "Trevor Young" @(201,475) 362x30
+StaticText "Great Bend, 2016" @(117,506) 195x30
+StaticText "Medium" @(82,572) 125x25
+StaticText "Painting" @(273,572) 218x25
+StaticText "Materials" @(82,606) 125x25
+StaticText "Oil on canvas" @(273,606) 218x25
+StaticText "Size" @(82,641) 125x25
+StaticText "96.5 × 152.4 × 6.4 cm" @(273,641) 218x25
+StaticText "Rarity" @(82,676) 125x25
+StaticText "Unique" @(273,676) 218x25
+StaticText "Certificate of Authenticity" @(82,711) 125x25
+StaticText "Included" @(273,711) 218x25
+StaticText "US$9,800" @(201,749) 362x30
+StaticText "excl. Shipping and Taxes" @(201,774) 362x19
+Button "Make an Offer" @(107,817) 176x47
+Button "Purchase" @(294,817) 176x47

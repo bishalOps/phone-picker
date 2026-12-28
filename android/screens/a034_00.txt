@@ -1,0 +1,13 @@
+Icon "Back" @(27,76) 54x53
+Icon "Text Size" @(309,76) 36x24
+Icon "Share" @(347,76) 19x19
+Icon "Menu Options" @(376,76) 39x38
+StaticText "HOUSE OF REPRESENTATIVES 5 hours ago" @(201,142) 370x18
+StaticText "'Squad' votes on Israel's right to exist, condemning Hamas reveal division in far-left group" @(201,197) 370x92
+StaticText "'Squad' members largely voted for the two resolutions in contrast to their response to Hamas' Oct. 7" @(201,272) 370x42
+Icon "Author image" @(120,313) 23x22
+StaticText "By Brandon Gillespie | Fox News" @(216,313) 152x14
+Button "Embedded video thumbnail, Play icon" @(201,458) 402x221
+StaticText "Alarming report shows antisemitism soaring in US medicine" @(201,596) 402x38
+StaticText "Do No Harm board chair Dr. Stanley Goldfarb joins 'America's Newsroom' to discuss his organization's" @(201,667) 402x88
+StaticText "The House of Representatives' Tuesday votes on reaffirming Israel's right to exist and condemning th" @(201,795) 402x111

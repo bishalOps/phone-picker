@@ -1,0 +1,17 @@
+Icon "Notifications" @(378,76) 47x45
+Button "Top News" @(26,148) 52x68
+Button "India Hook" @(83,148) 54x68
+Button "Health" @(142,148) 54x68
+Button "Movies" @(201,148) 54x68
+Button "Food" @(260,148) 54x68
+Button "Science" @(319,148) 54x68
+Button "Nature" @(376,148) 51x68
+StaticText "August 11, 2023" @(201,217) 346x15
+StaticText "Welcome to SmartNews" @(201,244) 346x30
+StaticText "Start reading and watch your feed evolve. We’ll be working 24/7 to find content you love." @(201,279) 346x30
+Button "Europeans slam American woman in Paris for saying it’s ‘weird’ how French people butter sandwiches," @(201,505) 402x382
+Button "3" @(56,671) 74x34
+Button "Because you follow Business" @(201,746) 402x101
+Button "Search" @(201,824) 134x53
+Button "Profile" @(335,824) 134x53
+StaticText "For You" @(66,837) 41x15

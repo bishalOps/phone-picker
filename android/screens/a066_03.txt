@@ -1,0 +1,23 @@
+Icon "Open Menu" @(23,73) 46x45
+Icon "Open Menu" @(31,83) 46x45
+TextField "Paramedic news" @(223,83) 324x56
+Icon "Clear search" @(362,84) 46x45
+StaticText "50+ articles" @(50,128) 84x19
+Button "Most relevant" @(329,128) 85x47
+Button "" @(387,128) 13x47
+StaticText "Articles (30 results)" @(78,141) 141x22
+Button "Most relevant" @(329,141) 85x47
+Button "" @(387,141) 13x47
+Button "11w, Best UK universities for paramedic science – league table" @(201,181) 402x57
+Button "11w, Best UK universities for paramedic science – league table" @(201,195) 402x57
+Button "9w, Paramedic completes New Zealand rescue mission despite his helicopter crashing" @(201,239) 402x57
+Button "9w, Paramedic completes New Zealand rescue mission despite his helicopter crashing" @(201,253) 402x57
+Button "9w, Third of life-or-death 999 ambulance calls in England not attended by paramedic" @(201,297) 402x57
+Button "9w, Third of life-or-death 999 ambulance calls in England not attended by paramedic" @(201,311) 402x57
+Button "4d, No improved pay offer for NSW paramedics as industrial action looms" @(201,355) 402x57
+Button "4d, No improved pay offer for NSW paramedics as industrial action looms" @(201,369) 402x57
+Button "27w, Black Flies review – Sean Penn paramedic drama tries to grapple the horror" @(201,414) 402x57
+Button "27w, Black Flies review – Sean Penn paramedic drama tries to grapple the horror" @(201,428) 402x57
+Button "21w, A hero twice over: US paramedic saves lives of two people in one family" @(201,472) 402x57
+Button "View all articles" @(201,481) 402x47
+Button "32w, NSW minister calls frontline workers ‘heroes’ after paramedic killing – as it happened" @(201,530) 402x57

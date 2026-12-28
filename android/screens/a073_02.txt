@@ -1,0 +1,3 @@
+StaticText "Your story is Saved" @(200,463) 172x26
+StaticText "When you're ready to read this (or any) saved story, just tap on Saved Stories in the 'Settings' tab" @(201,514) 310x56
+Button "CLOSE" @(71,583) 67x51

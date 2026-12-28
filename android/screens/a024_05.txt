@@ -1,0 +1,7 @@
+Button "Ola's loss widens to Rs 1,522cr in fiscal 2022" @(201,117) 402x116
+Button "AD |" @(35,201) 24x15
+Button "Aakash Education" @(162,201) 228x20
+Button "Get Upto 100% Scholarship on NEET, JEE & Foundation Courses. Register for Free." @(142,244) 237x63
+Button "NCLT gives nod to Zee-Sony merger" @(201,362) 402x116
+Button "Bittrex to pay $24 million to settle with US securities regulator" @(201,589) 402x338
+Button "Ola’s losses widen to Rs 1,522 crore in FY22; EV arm Ola Electric’s losses rise manifold" @(201,804) 402x92

@@ -1,0 +1,31 @@
+Icon "Menu" @(27,76) 54x53
+NavigationBar "World" @(95,76) 50x23
+Button "Menu" @(136,72) 273x45
+Button "Home" @(136,118) 273x46
+Button "Africa" @(201,126) 402x38
+Button "World. This item has an expandable sublist. Sublist is expanded" @(136,165) 273x46
+Button "World" @(136,207) 273x37
+Button "Africa" @(136,244) 273x37
+Button "Americas" @(136,281) 273x37
+Button "Asia Pacific" @(136,318) 273x37
+Button "Picture, West African bloc prepares standby force for possible Niger intervention, West African nati" @(201,325) 362x358
+Button "China" @(136,355) 273x37
+Button "Europe" @(136,392) 273x37
+Button "India" @(136,429) 273x37
+Button "Middle East" @(136,467) 273x37
+Button "United Kingdom" @(136,504) 273x37
+Button "United States" @(136,541) 273x37
+StaticText "26 minutes ago" @(160,542) 281x14
+Icon "Share" @(324,542) 47x46
+Icon "Save" @(371,542) 47x46
+Button "Reuters Next" @(136,578) 273x37
+StaticText "ADVERTISEMENT" @(201,605) 343x14
+Button "Business. This item has an expandable sublist. Sublist is collapsed" @(136,620) 273x46
+Button "Markets. This item has an expandable sublist. Sublist is collapsed" @(136,666) 273x46
+Button "Sustainability. This item has an expandable sublist. Sublist is collapsed" @(136,713) 273x46
+Button "Legal. This item has an expandable sublist. Sublist is collapsed" @(136,760) 273x46
+Button "Breakingviews" @(136,790) 273x14
+Button "Video" @(150,824) 100x53
+Button "Markets" @(251,824) 100x53
+Button "Profile" @(351,824) 100x53
+StaticText "News" @(50,837) 27x13

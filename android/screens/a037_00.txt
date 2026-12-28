@@ -1,0 +1,14 @@
+Icon "Section menu" @(27,72) 54x45
+Icon "Search" @(378,72) 46x45
+Button "LATEST PODCAST EPISODES" @(201,153) 370x68
+Button "Audio item art, The oil executive leading this year’s climate summit, Listen" @(153,349) 231x292
+Button "Audio item art, How a strike transformed the auto industry, Listen" @(341,349) 120x292
+Icon "Utility menu dots" @(238,467) 61x55
+Button "LATEST FROM THE POST, Stay up-to-date with our most recent coverage" @(201,595) 370x93
+Button "Audio item art, Beyoncé runs the world" @(153,754) 231x193
+Button "Audio item art, Long-haired rats invade Australian coastal towns: ‘Quite destructive’" @(341,754) 120x193
+Button "Top Stories" @(40,821) 80x59
+Button "Alerts, New notification" @(201,821) 80x59
+Button "My Post" @(281,821) 80x59
+Button "Print Edition" @(361,821) 80x59
+StaticText "Listen" @(120,838) 27x11

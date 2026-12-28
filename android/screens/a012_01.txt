@@ -1,0 +1,22 @@
+Icon "Back" @(29,78) 43x42
+Button "Pin from www.feeldesain.com, Title: The Big Fishes – Plastic Bottles Installation | Rio de Janeiro –" @(201,215) 402x332
+Icon "Button: Flashlight search" @(362,343) 78x76
+StaticText "max" @(79,408) 38x17
+Icon "Avatar: max" @(35,417) 40x39
+StaticText "34k Followers" @(112,425) 104x17
+Button "Follow" @(351,418) 69x42
+Button "The Big Fishes – Plastic Bottles Installation | Rio de Janeiro – Feel Desain | your daily dose of cr" @(201,490) 370x71
+Button "A fish sculpture constructed from discarded plastic bottles rises out of the sand at Botafogo beach" @(201,579) 370x92
+Button "Comments" @(29,663) 43x42
+Button "Visit" @(160,663) 70x57
+Button "Comments, Share via" @(201,663) 402x76
+Button "Save" @(240,663) 73x57
+Button "Share via" @(372,663) 43x42
+StaticText "1 comment" @(55,735) 110x36
+Button "1" @(325,735) 27x20
+Icon "Add comment reaction" @(372,735) 43x42
+Button "Avatar: Huluga uday" @(37,797) 44x43
+Button "Huluga Wow" @(227,797) 318x20
+Button "Comment by Huluga" @(201,807) 402x63
+Button "Reply" @(82,827) 29x19
+Icon "React" @(117,827) 15x14

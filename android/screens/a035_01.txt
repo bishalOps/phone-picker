@@ -1,0 +1,15 @@
+Icon "Back" @(27,76) 54x53
+Button "Subscribe" @(213,76) 95x37
+Icon "Article Text Size" @(284,76) 46x45
+Icon "Share" @(331,76) 46x45
+Icon "Checked. Save Checkbox" @(378,76) 46x45
+StaticText "LIVE" @(200,115) 59x25
+StaticText "12 more hostages held by Hamas are freed in Gaza, Israel says: Live updates" @(201,176) 402x96
+StaticText "John Bacon, Joey Garrison and Jorge L. Ortiz, USA TODAY Updated 4h ago" @(201,242) 402x36
+Button "Israeli-Palestinian Conflict" @(136,291) 273x37
+Switch "Add Topic" value="0" @(325,291) 103x22
+Button "Video with Israel, Hamas extend pause in fighting, Netanyahu 'welcomes' more hostage releases length" @(201,424) 352x194
+StaticText "Play | 0:23" @(85,503) 74x16
+StaticText "Israel, Hamas extend pause in fighting, Netanyahu 'welcomes' more hostage releases" @(201,566) 303x58
+StaticText "Prime Minister Benjamin Netanyahu 'welcomes' the additional release of hostages as Israel and Hamas" @(201,618) 303x46
+Icon "adprefs" @(338,703) 19x14

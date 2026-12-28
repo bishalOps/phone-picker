@@ -1,0 +1,20 @@
+NavigationBar "From Unit" @(201,84) 362x45
+Button "Length" @(36,130) 33x45
+Button "Mass" @(88,130) 70x45
+Button "Area" @(159,130) 70x45
+Button "Volume" @(236,130) 85x45
+Button "Time" @(314,130) 70x45
+Button "Temperature" @(366,130) 32x45
+SearchField "Search" @(201,203) 321x45
+Button "m/h" @(201,267) 325x51
+Button "km/s" @(201,319) 325x51
+Button "km/h" @(201,371) 325x51
+Button "in/s" @(201,422) 325x51
+Button "in/h" @(201,474) 325x51
+Button "ft/s" @(201,526) 325x51
+Button "ft/h" @(201,577) 325x51
+Button "mi/s" @(201,629) 325x51
+Button "mi/h" @(201,681) 325x51
+Button "Knot (kn)" @(201,733) 325x51
+Button "Mach (Mach)" @(201,766) 325x14
+Button "CANCEL" @(337,808) 90x45

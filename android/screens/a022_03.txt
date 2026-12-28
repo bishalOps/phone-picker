@@ -1,0 +1,9 @@
+NavigationBar "Phases of the Moon" @(103,69) 176x25
+Icon "Invite" @(339,69) 46x45
+Icon "More options" @(382,69) 39x45
+Button "Thu, Jan 25, 2024" @(223,128) 139x23
+StaticText "5:30 PM" @(43,148) 46x20
+StaticText "7:40 AM" @(358,148) 46x20
+StaticText "Full moon" @(201,714) 103x37
+StaticText "Illumination Distance Age Moon Sign" @(138,790) 81x114
+StaticText "100% 400,742.82 km 14.76 days Cn. ♋→Le. ♌" @(251,792) 105x117

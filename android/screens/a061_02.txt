@@ -1,0 +1,6 @@
+Icon "Back" @(27,76) 54x53
+NavigationBar "Cars & Motorcycles" @(201,76) 243x26
+Button "MotorTrend, September 2023" @(100,278) 185x335
+Button "Overland Journal, Fall 2023" @(301,278) 185x335
+Button "Car and Driver, July/August 2023" @(100,629) 185x335
+Button "Hot Rod, September 2023" @(301,629) 185x335

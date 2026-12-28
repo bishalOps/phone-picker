@@ -1,0 +1,16 @@
+Button "Search" @(174,67) 318x34
+SearchField "Search" @(186,67) 294x26
+Button "Filter" @(367,66) 36x19
+StaticText "Browse Khan Academy" @(95,123) 160x19
+Button "Surprise me!" @(339,123) 94x19
+Button "Math" @(201,189) 402x76
+Button "Science" @(201,266) 402x76
+Button "Economics" @(201,343) 402x76
+Button "Arts and humanities" @(201,420) 402x76
+Button "Computing" @(201,496) 402x76
+Button "Test prep" @(201,573) 402x76
+Button "Partner content" @(201,650) 402x76
+Button "Life skills" @(201,727) 402x76
+Button "Home" @(67,827) 134x46
+Button "Explore" value="Selected" @(201,827) 134x46
+Button "Bookmarks" @(335,827) 134x46
