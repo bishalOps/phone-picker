@@ -1,0 +1,191 @@
+[
+ {
+  "name": "caltrack-001",
+  "say": "Log today's breakfast in CalTrack — search the food database for 'oatmeal', add a serving, and give me the calories and macros.",
+  "apps": [
+   "caltrack"
+  ]
+ },
+ {
+  "name": "cinephile-001",
+  "say": "Search for 'The Godfather' in Cinephile and add it to my Wishlist. What's the year and rating?",
+  "apps": [
+   "cinephile"
+  ]
+ },
+ {
+  "name": "cityride-001",
+  "say": "Request a CityRideX ride in CityRide from Home (410 Brannan St) to Oracle Park. What's the estimated fare and ETA?",
+  "apps": [
+   "cityride"
+  ]
+ },
+ {
+  "name": "clock-001",
+  "say": "Set a new alarm for 6:45 AM labeled 'Gym' in the Clock app and confirm it's set.",
+  "apps": [
+   "clock"
+  ]
+ },
+ {
+  "name": "clouddocs-004",
+  "say": "Search my documents in CloudDocs for 'launch plan', open 'Mobile Launch Plan', and add a note about Q2 planning. Confirm the edit was saved.",
+  "apps": [
+   "clouddocs"
+  ]
+ },
+ {
+  "name": "clouddrive-001",
+  "say": "Open the Product Strategy folder in CloudDrive, find the most recently modified file, and star it. What's the file name and last modified date?",
+  "apps": [
+   "clouddrive"
+  ]
+ },
+ {
+  "name": "cloudsheets-003",
+  "say": "Open the '2026 Open House Volunteers' spreadsheet in CloudSheets and update a volunteer's assignment status to 'Pending'. Which volunteer did you update and what's their new status?",
+  "apps": [
+   "cloudsheets"
+  ]
+ },
+ {
+  "name": "cloudslides-002",
+  "say": "Open the '[Draft] Autonomous Agents' presentation in CloudSlides and edit slide 2 to add a bullet about 'safety' to the agenda list. What's the updated agenda?",
+  "apps": [
+   "cloudslides"
+  ]
+ },
+ {
+  "name": "dinespot-001",
+  "say": "Search for restaurants in San Francisco with the 'Outdoor Seating' tag on DineSpot and make a reservation at Harborline Seafood. Confirm the reservation and give me the date, time, and party size.",
+  "apps": [
+   "dinespot"
+  ]
+ },
+ {
+  "name": "freshcart-001",
+  "say": "Order salmon and avocados from Natural Foods Market on FreshCart. Confirm the items were added to my cart and give me the total.",
+  "apps": [
+   "freshcart"
+  ]
+ },
+ {
+  "name": "lockedin-003",
+  "say": "Search lockedin for a platform engineer and send them a message saying I admire their experience and would like to connect. Who did you message?",
+  "apps": [
+   "lockedin"
+  ]
+ },
+ {
+  "name": "lockedin-004",
+  "say": "I received an InMail from Rachel Torres at Netflix about a Platform Engineering Lead role. Open LockedIn and read the full InMail, then compose a professional reply expressing interest with at least 3 specific questions about the team, tech stack, or role scope. Navigate to Jobs, find the Platform Engineering Lead posting at Netflix, and save it. Finally, tap 'Follow' on Netflix from the job detail to follow the company. What are the role details (comp range, location, team size), what questions did you ask Rachel, and confirm the job was saved and Netflix was followed.",
+  "apps": [
+   "lockedin"
+  ]
+ },
+ {
+  "name": "mail-002",
+  "say": "Filter my Inbox in Mail to show only the Transactions category, then archive a QuickBite receipt. Confirm it was archived.",
+  "apps": [
+   "mail"
+  ]
+ },
+ {
+  "name": "megamart-001",
+  "say": "Search for 'PS5 Controller' on MegaMart and add one to my cart. What's the product name and price?",
+  "apps": [
+   "megamart"
+  ]
+ },
+ {
+  "name": "mybank-003",
+  "say": "Send $50 via Zelle to Maya Patel in MyBank and confirm the payment was sent.",
+  "apps": [
+   "mybank"
+  ]
+ },
+ {
+  "name": "notes-001",
+  "say": "Open the Work folder in Notes, find the 'Team Standup Notes' note, and add a new bullet point about a bug fix completed today. Confirm the note was updated.",
+  "apps": [
+   "notes"
+  ]
+ },
+ {
+  "name": "quickbite-001",
+  "say": "Order a chicken bowl from Chipotle on QuickBite for delivery to 410 Brannan St and confirm the order was placed.",
+  "apps": [
+   "quickbite"
+  ]
+ },
+ {
+  "name": "quickchat-003",
+  "say": "Search my QuickChat for 'Brooklyn Half' and find the conversation where someone asked about my registration. Reply to that thread confirming I'm registered and ask about the race day meetup plan. Who was the conversation with, and confirm the reply was sent.",
+  "apps": [
+   "quickchat"
+  ]
+ },
+ {
+  "name": "scorezone-003",
+  "say": "Read a top headline article from the ScoreZone home feed, then check the Scores tab to see if the team mentioned in the article has a game scheduled today. What's the headline, the team name, and do they have a game today?",
+  "apps": [
+   "scorezone"
+  ]
+ },
+ {
+  "name": "skytrip-002",
+  "say": "Search for flights from SFO to JFK for the next few days on SkyTrip and compare prices. What are the cheapest and most expensive options with their times and prices?",
+  "apps": [
+   "skytrip"
+  ]
+ },
+ {
+  "name": "splitpay-001",
+  "say": "Send $32.50 to Maya Patel on SplitPay for 'dinner split' from my SplitPay balance and confirm the payment was sent.",
+  "apps": [
+   "splitpay"
+  ]
+ },
+ {
+  "name": "stayfinder-001",
+  "say": "Pull up my upcoming Catalina Island trip (dates shown in StayFinder) on StayFinder and check the listing details. What's the listing name, price per night, number of beds, and number of baths?",
+  "apps": [
+   "stayfinder"
+  ]
+ },
+ {
+  "name": "tasterank-001",
+  "say": "Search for 'Tartine Manufactory' in TasteRank, check out its score and cuisine details, and add it to my 'Want to Try' list. What's the TasteRank score and cuisine type?",
+  "apps": [
+   "tasterank"
+  ]
+ },
+ {
+  "name": "teamchat-003",
+  "say": "Check my DMs in TeamChat, find the most recent unread direct message, and send a reply. Who was it from, and confirm the reply was sent.",
+  "apps": [
+   "teamchat"
+  ]
+ },
+ {
+  "name": "ticketbox-004",
+  "say": "Find the Ali Wong show at Great American Music Hall on TicketBox and check ticket prices and venue details. What's the show date, venue name, and price range?",
+  "apps": [
+   "ticketbox"
+  ]
+ },
+ {
+  "name": "trailblaze-004",
+  "say": "Browse my recent activities on TrailBlaze and give kudos to a friend's workout. What's the friend's name and activity type?",
+  "apps": [
+   "trailblaze"
+  ]
+ },
+ {
+  "name": "weather-004",
+  "say": "Check the 7-day forecast in the Weather app for both San Francisco and Dallas. Which city will be warmer this weekend? Give me the weekend high temperatures for both.",
+  "apps": [
+   "weather"
+  ]
+ }
+]

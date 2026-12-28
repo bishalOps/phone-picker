@@ -3,6 +3,8 @@ name: iPhone apps
 # Real iPhone apps, in Apple's simulator on GitHub's own Macs. The apps come from iOSWorld
 # (github.com/ljang0/iosworld, Apache 2.0). They are for testing only: nothing here is trained on.
 #   [ios-look]   build the apps, open each once and write down what its first screen says
+#   [ios-run]    let our trained model do iOSWorld's one-app tasks (ios/iosworld.json) by itself
+#   [ios-short]  the same with short requests of the kind our app is for (ios/short.json)
 on:
   push:
     branches: [main]
@@ -17,11 +19,7 @@ env:
 jobs:
   look:
     if: contains(github.event.head_commit.message, '[ios-look]')
-    strategy:
-      fail-fast: false
-      matrix:
-        mac: [macos-26, macos-26-intel]
-    runs-on: ${{ matrix.mac }}
+    runs-on: macos-26
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v5
@@ -31,16 +29,19 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: apps.tgz
-          key: apps-${{ matrix.mac }}-${{ env.WORLD }}-${{ hashFiles('ios/build.sh') }}
-      - name: Build the apps
+          key: apps-macos-26-${{ env.WORLD }}-${{ hashFiles('ios/build.sh') }}
+          restore-keys: apps-macos-26-${{ env.WORLD }}-
+      - name: Build the apps that aren't there yet
         if: steps.cache.outputs.cache-hit != 'true'
         run: |
           xcodebuild -version; xcrun simctl list runtimes | grep iOS; sysctl -n hw.ncpu hw.memsize; df -h / | tail -1
           mkdir world && cd world && git init -q && git remote add origin https://github.com/ljang0/iosworld.git
           git fetch -q --depth 1 origin "$WORLD" && git checkout -q FETCH_HEAD && cd ..
+          [[ -f apps.tgz ]] && tar xzf apps.tgz
           bash ios/build.sh world apps
-          rm -rf apps/logs && tar czf apps.tgz apps && ls -la apps.tgz && rm -rf apps world
+          rm -rf apps/logs apps.tgz && tar czf apps.tgz apps && ls -la apps.tgz && rm -rf apps world
       - if: steps.cache.outputs.cache-hit != 'true'
+        continue-on-error: true
         uses: actions/cache/save@v4
         with:
           path: apps.tgz
@@ -49,13 +50,87 @@ jobs:
       - if: always()
         uses: actions/upload-artifact@v5
         with:
-          name: look-${{ matrix.mac }}
+          name: look
+          path: out
+
+  # The model comes from our own Kaggle account. The job that has the key runs none of the apps' code.
+  model:
+    if: contains(github.event.head_commit.message, '[ios-run]') || contains(github.event.head_commit.message, '[ios-short]')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install -q kaggle==2.2.6
+      - env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: python3 train/launch.py --name phone-picker-real --commit x --collect --out got --keep '.*picker-4b\.gguf$' > /dev/null; ls -la got
+      - uses: actions/upload-artifact@v5
+        with:
+          name: model
+          path: got/picker-4b.gguf
+          retention-days: 2
+          compression-level: 0
+
+  run:
+    needs: model
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3]
+    runs-on: macos-26
+    timeout-minutes: 240
+    env:
+      TASKS: ${{ contains(github.event.head_commit.message, '[ios-short]') && 'short' || 'iosworld' }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - id: cache
+        uses: actions/cache/restore@v4
+        with:
+          path: apps.tgz
+          key: apps-macos-26-${{ env.WORLD }}-${{ hashFiles('ios/build.sh') }}
+          restore-keys: apps-macos-26-${{ env.WORLD }}-
+      - name: Build the apps that aren't there yet
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          xcodebuild -version; xcrun simctl list runtimes | grep iOS; sysctl -n hw.ncpu hw.memsize; df -h / | tail -1
+          mkdir world && cd world && git init -q && git remote add origin https://github.com/ljang0/iosworld.git
+          git fetch -q --depth 1 origin "$WORLD" && git checkout -q FETCH_HEAD && cd ..
+          [[ -f apps.tgz ]] && tar xzf apps.tgz
+          bash ios/build.sh world apps
+          rm -rf apps/logs apps.tgz && tar czf apps.tgz apps && ls -la apps.tgz && rm -rf apps world
+      - if: steps.cache.outputs.cache-hit != 'true'
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: apps.tgz
+          key: ${{ steps.cache.outputs.cache-primary-key }}
+      - uses: actions/download-artifact@v5
+        with:
+          name: model
+      - name: Start the model
+        run: |
+          tar xzf apps.tgz && rm apps.tgz
+          v=b13368; arch=$([[ $(uname -m) == arm64 ]] && echo arm64 || echo x64); mkdir llama
+          curl -fsSL "https://github.com/ggml-org/llama.cpp/releases/download/$v/llama-$v-bin-macos-$arch.tar.gz" | tar xz -C llama \
+            || { brew install -q llama.cpp && ln -sf "$(brew --prefix)/bin/llama-server" llama/llama-server; }
+          server=$(find llama -name llama-server | head -1); "$server" --version
+          nohup "$server" -m picker-4b.gguf --port 8080 -c 8192 -np 1 -ngl 0 --jinja --chat-template-kwargs '{"enable_thinking": false}' > server.log 2>&1 &
+          curl -fsS --retry 60 --retry-all-errors --retry-delay 2 http://127.0.0.1:8080/health
+      - name: Do the tasks
+        run: python3 -u ios/run.py apps "ios/$TASKS.json" out --part ${{ matrix.part }}/4
+      - if: always()
+        run: grep -E "tokens per second|prompt eval" server.log | tail -4; cp server.log out/server-${{ matrix.part }}.log || true
+      - if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: ${{ env.TASKS }}-${{ matrix.part }}
           path: out
 
   # Only this job may write to the repository, and it runs none of the apps' code.
   keep:
-    if: always() && contains(github.event.head_commit.message, '[ios-look]')
-    needs: look
+    if: always() && contains(github.event.head_commit.message, '[ios-')
+    needs: [look, run]
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -63,7 +138,9 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/download-artifact@v5
         with:
-          path: got
+          path: /tmp/got
+          pattern: "[!m]*"
       - run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -q --orphan ios-data && git rm -rqf . && git add -f got && git commit -q -m "First screens of the iOSWorld apps (Apache 2.0, github.com/ljang0/iosworld)" && git push -qf origin ios-data
+          git fetch -q --depth 1 origin ios-data && git checkout -qB ios-data FETCH_HEAD || { git checkout -q --orphan ios-data && git rm -rqf .; }
+          mkdir -p got && cp -R /tmp/got/. got/ && git add -f got && git commit -q -m "Screens of the iOSWorld apps (Apache 2.0, github.com/ljang0/iosworld)" && git push -q origin ios-data

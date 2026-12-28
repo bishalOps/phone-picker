@@ -34,15 +34,27 @@ def sh(*cmd, check: bool = True, timeout: float = 300) -> str:
     return r.stdout
 
 
+def texts(node: dict) -> list[dict]:
+    """Every piece of text inside a node, in reading order."""
+    out = [k for k in walk_all(node) if k is not node and k.get("type") not in ("Image", "Other") and (k.get("label") or "").strip()]
+    return sorted(out, key=lambda k: (round(k["rect"]["y"] / 12), k["rect"]["x"]))
+
+
 def words(node: dict) -> list[str]:
-    """Every piece of text inside a node, top to bottom."""
-    out = []
-    for k in node.get("children") or []:
-        said = (k.get("label") or "").strip()
-        if said and k.get("type") not in ("Image", "Other"):
-            out.append(said)
-        out += [w for w in words(k) if w not in out]
-    return out
+    return list(dict.fromkeys(k["label"].strip() for k in texts(node)))
+
+
+# Pictures that their makers never named. iOS then reads out the name of the drawing.
+DRAWN = {"drag": "Menu", "gearshape": "Settings", "gear": "Settings", "ellipsis": "More", "compose": "Compose", "magnifyingglass": "Search",
+         "person": "Profile", "person.circle": "Profile", "person.crop.circle": "Profile", "plus": "Add", "xmark": "Close", "chevron.left": "Back",
+         "bell": "Notifications", "heart": "Favorite", "star": "Star", "trash": "Delete", "square.and.pencil": "Edit", "square.and.arrow.up": "Share",
+         "paperplane": "Send", "paperplane.fill": "Send", "arrow.up": "Send", "arrow.up.circle.fill": "Send", "calendar": "Calendar", "house": "Home",
+         "cart": "Cart", "bookmark": "Save", "line.3.horizontal": "Menu", "archivebox": "Archive", "checkmark": "Done", "pencil": "Edit"}
+
+
+def drawn(name: str) -> str:
+    low = name.strip().lower()
+    return DRAWN.get(low) or DRAWN.get(low.removesuffix(".fill")) or pretty(name)
 
 
 def items(tree: dict, width: int, height: int) -> tuple[list[Element], list[str], bool]:
@@ -99,14 +111,20 @@ def items(tree: dict, width: int, height: int) -> tuple[list[Element], list[str]
                 name = said if said and said != shown else ""
                 add(n, kind, ", ".join(x for x in (name, shown) if x) or "Text field")
                 return
-            label = said or ", ".join(parts)
+            label = drawn(said) if said and not parts else said or ", ".join(parts)
+            # A shelf of things side by side can come as one big row without a name.
+            if kind == "Cell" and not said and len(parts) >= 6 and len({round(k["rect"]["x"] / 40) for k in texts(n)}) >= 4 and n["rect"]["width"] > width * 0.8:
+                for k in texts(n):
+                    if seen(k):
+                        add(k, "StaticText", k["label"])
+                return
             if kind in ("Switch", "Toggle"):
                 if inside:              # iOS nests the switch in a switch of the same name
                     return
                 add(n, "Switch", label or "Switch", value if value in ("0", "1") else "")
                 return
             if not label:
-                label = pretty(n.get("rawIdentifier") or n.get("name") or "")
+                label = drawn(n.get("rawIdentifier") or n.get("name") or "")
             if label:
                 add(n, kind, label)
                 if not parts and n["rect"]["width"] <= 64 and n["rect"]["height"] <= 64 and kind in ("Button", "Icon") and label not in WRITTEN:
@@ -191,6 +209,9 @@ class Sim:
         if fresh:
             sh("xcrun", "simctl", "terminate", self.udid, bundle, check=False)
         self.call("POST", f"/session/{self.session}/wda/apps/launch", {"bundleId": bundle, "shouldWaitForQuiescence": False})
+        end = time.time() + 40
+        while self.app() != bundle and time.time() < end:
+            time.sleep(1)
         time.sleep(1.5)
 
     def home(self) -> None:
