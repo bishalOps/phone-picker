@@ -111,7 +111,7 @@ def items(tree: dict, width: int, height: int) -> tuple[list[Element], list[str]
                 name = said if said and said != shown else ""
                 add(n, kind, ", ".join(x for x in (name, shown) if x) or "Text field")
                 return
-            label = drawn(said) if said and not parts else said or ", ".join(parts)
+            label = drawn(said) if said and not parts and kind != "Icon" else said or ", ".join(parts)
             # A shelf of things side by side can come as one big row without a name.
             if kind == "Cell" and not said and len(parts) >= 6 and len({round(k["rect"]["x"] / 40) for k in texts(n)}) >= 4 and n["rect"]["width"] > width * 0.8:
                 for k in texts(n):
@@ -147,7 +147,17 @@ def items(tree: dict, width: int, height: int) -> tuple[list[Element], list[str]
             kept.append(e)
         elif twin.kind in ("StaticText", "NavigationBar") and e.kind not in ("StaticText", "NavigationBar"):
             kept[kept.index(twin)] = e
+    # The word above a box to type in is not a second thing to tap.
+    fields = {e.label for e in kept if e.kind in FIELDS}
+    kept = [e for e in kept if e.kind != "StaticText" or e.label not in fields]
     return kept, list(dict.fromkeys(icons)), keyboard
+
+
+def elsewhere(tree: dict, here: list[Element]) -> list[Element]:
+    """The apps on the other Home Screen pages. Our app learns them once, by paging through."""
+    shown = {e.label for e in here}
+    names = [(n.get("label") or "").strip() for n in walk_all(tree) if n.get("type") == "Icon"]
+    return [Element("Icon", n, x=-1, y=-1) for n in dict.fromkeys(names) if n and n not in shown and "WebDriverAgent" not in n]
 
 
 def walk_all(n: dict):
@@ -157,8 +167,8 @@ def walk_all(n: dict):
 
 
 def pretty(name: str) -> str:
-    """"cart.badge.plus" and "tab_home" are names from the code, never shown to anyone."""
-    return "" if re.search(r"[._]|[a-z][A-Z]", name) else name
+    """"cart.badge.plus" and "tab_home" are names from the code, never shown to anyone. "TeamChat" is."""
+    return "" if re.search(r"^\w+([._]\w+)+$", name) else name
 
 
 def write(elements: list[Element]) -> str:
@@ -201,7 +211,7 @@ class Sim:
         got = self.call("POST", "/session", {"capabilities": {"alwaysMatch": {}}})
         self.session = got["sessionId"]
         self.call("POST", f"/session/{self.session}/appium/settings",
-                  {"settings": {"snapshotMaxDepth": 62, "waitForIdleTimeout": 3, "animationCoolOffTimeout": 1}})
+                  {"settings": {"snapshotMaxDepth": 62, "waitForIdleTimeout": 1, "animationCoolOffTimeout": 1}})
         size = self.call("GET", f"/session/{self.session}/window/size")
         self.width, self.height = int(size["width"]), int(size["height"])
 
@@ -235,6 +245,20 @@ class Sim:
         self.call("POST", f"/session/{self.session}/wda/dragfromtoforduration",
                   {"fromX": self.width / 2, "fromY": self.height * 0.72, "toX": self.width / 2, "toY": self.height * 0.28, "duration": 0.1})
         time.sleep(1)
+
+    def page(self) -> None:
+        """The next page of the Home Screen."""
+        self.call("POST", f"/session/{self.session}/wda/dragfromtoforduration", {
+            "fromX": self.width * 0.85, "fromY": self.height * 0.45, "toX": self.width * 0.15, "toY": self.height * 0.45, "duration": 0.1})
+        time.sleep(1.2)
+
+    def open_icon(self, name: str) -> None:
+        for _ in range(4):
+            hit = next((e for e in self.look() if e.kind == "Icon" and e.label == name and e.w < 120), None)
+            if hit:
+                return self.tap(hit.x, hit.y)
+            self.page()
+        raise RuntimeError(f"{name} isn't on any page")
 
     def type(self, text: str) -> None:
         self.call("POST", f"/session/{self.session}/wda/keys", {"value": list(text)})

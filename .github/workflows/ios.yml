@@ -79,7 +79,7 @@ jobs:
     runs-on: macos-26
     timeout-minutes: 240
     env:
-      TASKS: ${{ contains(github.event.head_commit.message, '[ios-short]') && 'short' || 'iosworld' }}
+      TASKS: ${{ contains(github.event.head_commit.message, '[ios-short]') && 'short' || '' }} ${{ contains(github.event.head_commit.message, '[ios-run]') && 'iosworld' || '' }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -118,13 +118,13 @@ jobs:
           nohup "$server" -m picker-4b.gguf --port 8080 -c 8192 -np 1 -ngl 0 --jinja --chat-template-kwargs '{"enable_thinking": false}' > server.log 2>&1 &
           curl -fsS --retry 60 --retry-all-errors --retry-delay 2 http://127.0.0.1:8080/health
       - name: Do the tasks
-        run: python3 -u ios/run.py apps "ios/$TASKS.json" out --part ${{ matrix.part }}/4
+        run: for t in $TASKS; do python3 -u ios/run.py apps "ios/$t.json" out --part ${{ matrix.part }}/4; done
       - if: always()
         run: grep -E "tokens per second|prompt eval" server.log | tail -4; cp server.log out/server-${{ matrix.part }}.log || true
       - if: always()
         uses: actions/upload-artifact@v5
         with:
-          name: ${{ env.TASKS }}-${{ matrix.part }}
+          name: run-${{ matrix.part }}
           path: out
 
   # Only this job may write to the repository, and it runs none of the apps' code.

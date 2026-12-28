@@ -14,7 +14,7 @@ import time
 import traceback
 from pathlib import Path
 
-from sim import BOARD, Sim, boot, bundle_of, sh, write
+from sim import BOARD, Sim, boot, bundle_of, elsewhere, sh, write
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from picker.about import notes_for                              # noqa: E402
@@ -23,6 +23,8 @@ from picker.eyes import see                                     # noqa: E402
 from picker.guard import needs_approval                         # noqa: E402
 from picker.screen import background, choices                   # noqa: E402
 
+APPLE = [f"com.apple.{x}" for x in ("Preferences", "reminders", "mobilecal", "mobileslideshow", "mobilesafari", "MobileSMS", "Maps", "news",
+                                    "DocumentsApp", "Health", "Passbook", "MobileAddressBook", "shortcuts", "Fitness")]
 TYPIST = """You type on an iPhone for its owner. You get the owner's request, the steps already taken, and the field that is open. Reply with only the text to type into that field, nothing else. Use the owner's own words where the request gives them."""
 
 
@@ -51,7 +53,10 @@ def one(sim: Sim, model: LocalModel, task: dict, out: Path, most: int) -> dict:
     for n in range(1, most + 1):
         elements = sim.look()
         app = sim.app()
-        home = app == BOARD
+        home = app == BOARD and any(e.kind == "Icon" for e in elements)
+        if home:                    # every installed app, whichever page it's on, and each once
+            elements = list({e.label: e for e in elements + elsewhere(sim.tree, elements) if e.kind == "Icon"}.values())
+            sim.icons = [e.label for e in elements]
         (out / f"{n:02}.txt").write_text(write(elements))
         sim.picture(out / f"{n:02}.png")
         seen = see(elements, "fixed", sim.icons)
@@ -72,18 +77,18 @@ def one(sim: Sim, model: LocalModel, task: dict, out: Path, most: int) -> dict:
             ended = "stuck"
             break
         if pick.action == "scroll":
-            if home:
-                sim.call("POST", f"/session/{sim.session}/wda/dragfromtoforduration", {
-                    "fromX": sim.width * 0.85, "fromY": sim.height * 0.4, "toX": sim.width * 0.15, "toY": sim.height * 0.4, "duration": 0.1})
-                time.sleep(1)
-            else:
-                sim.scroll()
+            sim.page() if home else sim.scroll()
             history.append("scroll")
             continue
         held = needs_approval(pick.element, seen)
         if held:
             step["held"] = held
-        sim.tap(pick.element.x, pick.element.y)
+            print(f"     held for a yes: {held}", flush=True)
+        if home:
+            sim.home()              # back to the first page
+            sim.open_icon(pick.element.label or pick.element.real)
+        else:
+            sim.tap(pick.element.x, pick.element.y)
         history.append(f"tapped {pick.element.label or pick.element.real}")
         original = next((e for e in elements if (e.x, e.y) == (pick.element.x, pick.element.y)), None)
         if home:
@@ -125,14 +130,16 @@ def main() -> None:
             sh("xcrun", "simctl", "privacy", sim.udid, "grant", "all", bundles[a.stem], check=False)
     o.out.mkdir(parents=True, exist_ok=True)
     results = []
+    kind = o.tasks.stem
     for task in tasks:
         print(f"\n## {task['name']}: {task['say']}", flush=True)
         try:
-            for a in task["apps"]:      # the app as it came: a fresh copy, with its own example data
-                sh("xcrun", "simctl", "uninstall", sim.udid, bundles[a], check=False)
-                sh("xcrun", "simctl", "install", sim.udid, o.apps / f"{a}.app")
-                sh("xcrun", "simctl", "privacy", sim.udid, "grant", "all", bundles[a], check=False)
-            r = one(sim, model, task, o.out / task["name"], o.most)
+            if any(a not in bundles for a in task["apps"]):
+                raise RuntimeError("this app didn't build")
+            # Every app starts from its first screen, as after a night's charge.
+            for b in {*bundles.values(), *APPLE}:
+                sh("xcrun", "simctl", "terminate", sim.udid, b, check=False)
+            r = one(sim, model, task, o.out / kind / task["name"], o.most)
         except Exception as e:      # noqa: BLE001
             traceback.print_exc()
             r = {"name": task["name"], "say": task["say"], "ended": f"broke: {type(e).__name__} {e}"[:300], "steps": []}
@@ -142,7 +149,7 @@ def main() -> None:
                 sim.start(o.apps / "wda.app")
         print(f"  -> {r['ended']} after {len(r['steps'])} steps", flush=True)
         results.append(r)
-        (o.out / f"results-{part}.json").write_text(json.dumps(results, indent=1, ensure_ascii=False))
+        (o.out / f"{kind}-{part}.json").write_text(json.dumps(results, indent=1, ensure_ascii=False))
 
 
 if __name__ == "__main__":
