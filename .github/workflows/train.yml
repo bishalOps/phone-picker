@@ -94,8 +94,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        set: [top, real]
-        notes: ["off", "on"]
+        set: [android]
+        notes: ["off"]
     steps:
       - uses: actions/checkout@v5
       - run: pip install -q kaggle==2.2.6
@@ -105,6 +105,9 @@ jobs:
         run: |
           python3 train/launch.py --name phone-picker-train --commit x --collect --out got --keep '.*picker-4b\.gguf$' > /dev/null
           ls -la got
+      - name: Get the real recordings
+        if: matrix.set == 'android'
+        run: git fetch -q --depth 1 origin data && git archive FETCH_HEAD android | tar x
       - name: Score it on commands it never saw
         run: python3 -u train/job.py check got/picker-4b.gguf --sets ${{ matrix.set }} --notes ${{ matrix.notes }} --code ${{ matrix.set == 'real' && 'both' || 'off' }} --out out
       - if: always()

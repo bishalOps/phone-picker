@@ -175,6 +175,14 @@ def box(b) -> tuple[int, int, int, int]:
     return tuple(out)
 
 
+def iphone(label: str) -> str:
+    """The words an iPhone would show: no Android names for buttons, no notes for screen readers."""
+    label = re.sub(r"^(Image|Button|Icon), |, (Tab|Button|Image|Icon|Link|Heading)(?=$|,)|, ?double tap to .*$|, (Tab )?\d+ of \d+$", "", label, flags=re.I).strip(" ,")
+    if re.search(r"\bnavigate (up|back)$|^back( button)?$|^go back$", label, re.I):
+        return "Back"
+    return RENAME.get(label.lower(), label)
+
+
 def clean(s: str) -> str:
     s = re.sub(r"[\u200b-\u200f\u202a-\u202e\u2060\ufeff\ufffc]", "", s)
     return " ".join(s.replace('"', "'").split())
@@ -235,13 +243,21 @@ def shown(b, width: int, height: int) -> tuple[list[tuple[Element, tuple]], str]
             switch = switch or s
         return words, switch
 
+    def beside(n: Node) -> str:
+        """A switch with no words of its own: what's written next to it, on the same row."""
+        middle = (n.box[1] + n.box[3]) / 2
+        near = [m for m in nodes if m.text and not m.checkable and seen(m) and abs((m.box[1] + m.box[3]) / 2 - middle) < 0.032 * height
+                and (m.box[2] <= n.box[0] + 8 or m.box[0] >= n.box[2] - 8)]
+        near.sort(key=lambda m: m.box[1])
+        return ", ".join(dict.fromkeys(m.text for m in near[:3]))
+
     out: list[tuple[Element, tuple]] = []
 
     def add(kind: str, label: str, n: Node, value: str = "") -> None:
-        label = RENAME.get(label.lower(), label)[:100].strip()
-        if not label:
-            return
+        label = iphone(label)[:100].strip()
         a, b_, c, d = n.box
+        if not label or (b_ + d) / 2 > height:
+            return
         x, y = (a + c) / 2 * 402 / width, (b_ + d) / 2 * 874 / height
         out.append((Element(kind, label, value=value, x=int(x), y=int(y), w=int((c - a) * 402 / width), h=int((d - b_) * 874 / height)), n.box))
 
@@ -265,9 +281,7 @@ def shown(b, width: int, height: int) -> tuple[list[tuple[Element, tuple]], str]
             add("SearchField" if "search" in label.lower() else "TextField", label if not n.text or n.text == label else f"{label}, {n.text}", n)
             continue
         if n.checkable:
-            label = n.said or ", ".join(words)
-            if not label and n.up is not None:
-                label = ", ".join(inside(n.up)[0]) or n.up.said
+            label = n.said if len(n.said) > 2 and n.said.lower() not in ("on", "off") else ", ".join(words) or beside(n)
             if n.cls in ("RadioButton", "CheckedTextView", "Chip"):
                 add("Button", label, n, "Selected" if n.checked else "")
             elif n.id not in done_switch:
@@ -434,7 +448,9 @@ def main() -> int:
     print(json.dumps(dict(count.most_common()), indent=1))
 
     # The test: whole recordings from apps set aside, one per app first, in a fixed order.
-    test = sorted((r for r in test if r["whole"] and 2 <= len(r["steps"]) <= 12 and len(r["goal"]) < 260), key=lambda r: (r["id"] * 2654435761) % 2**32)
+    # "Read any article" has no one right answer, so it can't be a test.
+    loose = re.compile(r"\b(any|anything|choice|random|some|suitable|favou?rite|few|best|nice|good|preferred|of your|as you|like to see)\b", re.I)
+    test = sorted((r for r in test if not loose.search(r["goal"]) and r["whole"] and 2 <= len(r["steps"]) <= 12 and len(r["goal"]) < 260), key=lambda r: (r["id"] * 2654435761) % 2**32)
     once, twice, had, said = [], [], set(), set()
     for r in test:
         if r["goal"] in said:
@@ -457,7 +473,8 @@ def main() -> int:
     (folder / "commands.json").write_text(json.dumps(commands, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     (folder / "icons.json").write_text(json.dumps(icons, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 
-    rows = [x for r in learn for s in r["steps"] if (x := to_example(r["goal"], s))]
+    # Every recording ends in DONE. Keep some of those: saying it too early is the mistake to unlearn.
+    rows = [x for r in learn for s in r["steps"] if (s["kind"] != "finished" or r["id"] % 5 < 2) and (x := to_example(r["goal"], s))]
     with gzip.open(out / "android.jsonl.gz", "wt", encoding="utf-8") as f:
         for x in rows:
             f.write(json.dumps({k: v for k, v in x.items() if k != "system"}, ensure_ascii=False) + "\n")
