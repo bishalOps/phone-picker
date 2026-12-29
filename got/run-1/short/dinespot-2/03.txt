@@ -1,0 +1,17 @@
+StaticText "DineSpot Regulars" @(162,108) 260x36
+StaticText "Your progress to Gold" @(151,346) 271x33
+StaticText "4 of 6 completed bookings" @(120,408) 209x21
+Button "Book a table" @(84,455) 139x45
+Button "Learn more" @(230,455) 93x21
+StaticText "Go for Gold status" @(142,516) 252x37
+StaticText "Priority notify" @(138,562) 141x27
+StaticText "Be the first to know when tables open up." @(195,600) 254x41
+StaticText "6 months of CityRide One for free" @(202,661) 268x53
+StaticText "Enjoy member-only savings on CityRide, CityRide Eats, and more." @(227,713) 318x42
+StaticText "Rewards from points" @(96,791) 160x72
+StaticText "480 points" @(341,791) 89x22
+Button "Home" @(62,822) 74x54
+Button "Search" @(125,822) 75x54
+Button "Rewards" @(190,822) 76x54
+Button "Reservations" @(265,822) 97x54
+Button "Updates" @(340,822) 74x54

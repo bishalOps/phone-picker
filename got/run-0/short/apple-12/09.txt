@@ -1,0 +1,13 @@
+Button "Diciembre" @(81,84) 132x44
+Button "Lista" @(252,84) 42x36
+Button "Buscar" @(308,84) 41x36
+Button "Agregar" @(363,84) 38x36
+Cell "Kate Bell cumple 49 años, todo el día" @(201,232) 402x45
+Cell "David Taylor cumple 29 años, todo el día" @(201,336) 402x46
+Cell "John Appleseed cumple 47 años, todo el día" @(201,439) 402x45
+Cell "Anna Haro cumple 42 años, todo el día" @(201,543) 402x45
+Cell "Kate Bell cumple 50 años, todo el día" @(201,647) 402x46
+Cell "David Taylor cumple 30 años, todo el día" @(201,750) 402x45
+Button "Hoy" @(60,822) 54x38
+Button "Calendarios" @(280,822) 58x38
+Button "Entrada" @(345,822) 47x38

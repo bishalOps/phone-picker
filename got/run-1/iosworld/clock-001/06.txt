@@ -1,0 +1,9 @@
+Button "Cancel" @(59,100) 78x36
+StaticText "Add Alarm" @(201,100) 84x22
+Button "Save" @(350,100) 63x36
+StaticText "Label" @(36,388) 33x16
+TextField "Gym" @(201,425) 362x45
+StaticText "Repeat" @(41,475) 44x17
+Button "Never" @(201,513) 362x45
+Button "Emoji" @(42,840) 69x70
+Button "Dictate" @(359,840) 69x70

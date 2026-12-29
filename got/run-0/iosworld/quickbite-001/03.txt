@@ -1,0 +1,10 @@
+Button "Back" @(38,84) 44x44
+StaticText "Bowls" @(201,84) 48x22
+Button "Sort" @(353,84) 58x36
+Cell "$0 delivery, 4.6 ★, Chipotle Mexican Grill, 15-25 min · Mexican · 2.1 mi, $0.00 delivery fee on $12+" @(201,275) 402x249
+Cell "4.7 ★, Sweetgreen, 20-30 min · Healthy · 2.5 mi, $0.99 delivery fee" @(201,524) 402x250
+Cell "$0 delivery, 4.5 ★, Jamba, 15-25 min · Drinks · 1.5 mi, $0.00 delivery fee" @(201,773) 402x250
+Button "home" @(74,822) 98x54
+Button "Browse" @(158,822) 99x54
+Button "Orders" @(243,822) 99x54
+Button "Account" @(328,822) 98x54

@@ -1,0 +1,4 @@
+StaticText "Would you like to use Spanish (US) as your primary language?" @(201,363) 260x43
+Button "Use Spanish (US)" @(201,429) 288x48
+Button "Use English (US)" @(201,485) 288x48
+Button "Cancel" @(201,541) 288x48

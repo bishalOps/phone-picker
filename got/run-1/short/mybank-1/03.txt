@@ -1,0 +1,10 @@
+Button "Sheet Grabber" @(201,422) 74x25
+Button "Done" @(58,451) 62x35
+StaticText "Account detail" @(133,505) 221x40
+StaticText "Savings (...1032)" @(148,586) 213x33
+StaticText "Savings progress and transfers" @(156,626) 228x20
+StaticText "$4,920.50" @(139,672) 194x47
+StaticText "Available to transfer" @(114,718) 145x21
+StaticText "$4,920.50" @(319,718) 81x21
+Button "Add a deposit" @(201,762) 318x42
+StaticText "Recent activity" @(116,850) 148x27

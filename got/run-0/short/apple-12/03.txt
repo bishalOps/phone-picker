@@ -1,0 +1,5 @@
+StaticText "¿Permitir a Calendario utilizar tu ubicación?" @(201,321) 260x43
+StaticText "Tu ubicación se utiliza para notificar la hora a la que debes salir, mejorar las búsquedas de ubicación y sugerir ubicaciones de eventos fut" @(201,388) 260x79
+Button "Permitir una vez" @(201,472) 288x48
+Button "Permitir al usar la app" @(201,528) 288x48
+Button "No permitir" @(201,584) 288x48

@@ -1,0 +1,4 @@
+StaticText "¿Activar sincronización de iCloud?" @(201,349) 260x43
+StaticText "Para disfrutar las funciones más recientes de Recordatorios, activa la sincronización de dicha app con tu cuenta de Apple en Configuración." @(201,416) 260x79
+Button "Ir a Configuración" @(201,500) 288x48
+Button "Ahora no" @(201,556) 288x48

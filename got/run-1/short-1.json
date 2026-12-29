@@ -1,0 +1,1268 @@
+[
+ {
+  "name": "caltrack-2",
+  "say": "Add a food to lunch in CalTrack",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "CalTrack (icon)",
+    "seconds": 68.2
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.caltrack",
+    "home": false,
+    "items": 35,
+    "pick": "Add (icon)",
+    "seconds": 41.1
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.caltrack",
+    "home": false,
+    "items": 10,
+    "pick": "Search foods (text)",
+    "seconds": 37.7,
+    "typed": "chicken"
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.caltrack",
+    "home": false,
+    "items": 9,
+    "pick": "Chicken breast, 4 oz, P 31g C 0g F 3.6g, 165 cal (text)",
+    "seconds": 38.3
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.caltrack",
+    "home": false,
+    "items": 15,
+    "pick": "Add Food (text)",
+    "seconds": 29.8
+   },
+   {
+    "n": 6,
+    "app": "com.iosworld.benchmark.caltrack",
+    "home": false,
+    "items": 9,
+    "pick": "DONE: the request is already finished",
+    "seconds": 25.8
+   }
+  ],
+  "history": [
+   "tapped CalTrack",
+   "tapped Add",
+   "tapped Search foods",
+   "typed chicken",
+   "tapped Chicken breast, 4 oz, P 31g C 0g F 3.6g, 165 cal",
+   "tapped Add Food"
+  ]
+ },
+ {
+  "name": "cityride-1",
+  "say": "Show my past rides in CityRide",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 44,
+    "pick": "CityRide (icon)",
+    "seconds": 59.1
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.cityride",
+    "home": false,
+    "items": 21,
+    "pick": "Activity (text)",
+    "seconds": 32.3
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.cityride",
+    "home": false,
+    "items": 32,
+    "pick": "DONE: the request is already finished",
+    "seconds": 84.0
+   }
+  ],
+  "history": [
+   "tapped CityRide",
+   "tapped Activity"
+  ]
+ },
+ {
+  "name": "clock-1",
+  "say": "Show my alarms in Clock",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 44,
+    "pick": "Clock (icon)",
+    "seconds": 30.3
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 11,
+    "pick": "Alarm (text)",
+    "seconds": 19.7
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 15,
+    "pick": "DONE: the request is already finished",
+    "seconds": 28.6
+   }
+  ],
+  "history": [
+   "tapped Clock",
+   "tapped Alarm"
+  ]
+ },
+ {
+  "name": "clouddocs-1",
+  "say": "Open the Feature Spec Draft in CloudDocs",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 44,
+    "pick": "CloudDocs (icon)",
+    "seconds": 37.7
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.clouddocs",
+    "home": false,
+    "items": 13,
+    "pick": "Feature Spec Draft (text)",
+    "seconds": 43.7
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.clouddocs",
+    "home": false,
+    "items": 13,
+    "pick": "DONE: the request is already finished",
+    "seconds": 18.3
+   }
+  ],
+  "history": [
+   "tapped CloudDocs",
+   "tapped Feature Spec Draft"
+  ]
+ },
+ {
+  "name": "clouddrive-2",
+  "say": "Open the Research folder in CloudDrive",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 44,
+    "pick": "CloudDrive (icon)",
+    "seconds": 35.8
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.clouddrive",
+    "home": false,
+    "items": 43,
+    "pick": "Research (text)",
+    "seconds": 57.1
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.clouddrive",
+    "home": false,
+    "items": 16,
+    "pick": "DONE: the request is already finished",
+    "seconds": 17.8
+   }
+  ],
+  "history": [
+   "tapped CloudDrive",
+   "tapped Research"
+  ]
+ },
+ {
+  "name": "cloudslides-1",
+  "say": "Open the All Hands Storyline in CloudSlides",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 44,
+    "pick": "CloudSlides (icon)",
+    "seconds": 27.4
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.cloudslides",
+    "home": false,
+    "items": 22,
+    "pick": "All Hands Storyline (text)",
+    "seconds": 28.8
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.cloudslides",
+    "home": false,
+    "items": 22,
+    "pick": "DONE: the request is already finished",
+    "seconds": 25.0
+   }
+  ],
+  "history": [
+   "tapped CloudSlides",
+   "tapped All Hands Storyline"
+  ]
+ },
+ {
+  "name": "dinespot-2",
+  "say": "How many points do I have in DineSpot?",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 44,
+    "pick": "DineSpot (icon)",
+    "seconds": 26.6
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.dinespot",
+    "home": false,
+    "items": 24,
+    "pick": "Rewards (text)",
+    "seconds": 34.8
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.dinespot",
+    "home": false,
+    "items": 17,
+    "pick": "DONE: the request is already finished",
+    "seconds": 28.0
+   }
+  ],
+  "history": [
+   "tapped DineSpot",
+   "tapped Rewards"
+  ]
+ },
+ {
+  "name": "freshcart-2",
+  "say": "Show my past orders in FreshCart",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 44,
+    "pick": "FreshCart (icon)",
+    "seconds": 73.4
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.freshcart",
+    "home": false,
+    "items": 37,
+    "pick": "Orders (text)",
+    "seconds": 38.7
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.freshcart",
+    "home": false,
+    "items": 12,
+    "pick": "DONE: the request is already finished",
+    "seconds": 23.1
+   }
+  ],
+  "history": [
+   "tapped FreshCart",
+   "tapped Orders"
+  ]
+ },
+ {
+  "name": "lockedin-2",
+  "say": "Check my LockedIn notifications",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 44,
+    "pick": "LockedIn (icon)",
+    "seconds": 68.5
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.lockedin",
+    "home": false,
+    "items": 44,
+    "pick": "DONE: the request is already finished",
+    "seconds": 70.0
+   }
+  ],
+  "history": [
+   "tapped LockedIn"
+  ]
+ },
+ {
+  "name": "mail-2",
+  "say": "Start a new email in Mail",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 44,
+    "pick": "Mail (icon)",
+    "seconds": 43.4
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 35,
+    "pick": "Compose (icon)",
+    "seconds": 38.6
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 13,
+    "pick": "DONE: the request is already finished",
+    "seconds": 21.3
+   }
+  ],
+  "history": [
+   "tapped Mail",
+   "tapped Compose"
+  ]
+ },
+ {
+  "name": "mybank-1",
+  "say": "Show my savings account in MyBank",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 44,
+    "pick": "MyBank (icon)",
+    "seconds": 48.8
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.mybank",
+    "home": false,
+    "items": 20,
+    "pick": "SAVINGS (...1032), $4,920.50, Available balance (text)",
+    "seconds": 52.8
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.mybank",
+    "home": false,
+    "items": 10,
+    "pick": "DONE: the request is already finished",
+    "seconds": 34.3
+   }
+  ],
+  "history": [
+   "tapped MyBank",
+   "tapped SAVINGS (...1032), $4,920.50, Available balance"
+  ]
+ },
+ {
+  "name": "notes-1",
+  "say": "Open my Recipes folder in Notes",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 44,
+    "pick": "Notes (icon)",
+    "seconds": 56.6
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.notes",
+    "home": false,
+    "items": 12,
+    "pick": "Recipes, 2 (text)",
+    "seconds": 17.4
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.notes",
+    "home": false,
+    "items": 7,
+    "pick": "DONE: the request is already finished",
+    "seconds": 21.6
+   }
+  ],
+  "history": [
+   "tapped Notes",
+   "tapped Recipes, 2"
+  ]
+ },
+ {
+  "name": "quickbite-1",
+  "say": "Show my orders in QuickBite",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 44,
+    "pick": "QuickBite (icon)",
+    "seconds": 24.1
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.quickbite",
+    "home": false,
+    "items": 30,
+    "pick": "Orders (text)",
+    "seconds": 99.9
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.quickbite",
+    "home": false,
+    "items": 6,
+    "pick": "Orders (text)",
+    "seconds": 11.8
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.quickbite",
+    "home": false,
+    "items": 12,
+    "pick": "DONE: the request is already finished",
+    "seconds": 32.2
+   }
+  ],
+  "history": [
+   "tapped QuickBite",
+   "tapped Orders",
+   "tapped Orders"
+  ]
+ },
+ {
+  "name": "quickchat-1",
+  "say": "Start a new chat in QuickChat",
+  "ended": "broke: RuntimeError this app didn't build",
+  "steps": []
+ },
+ {
+  "name": "skytrip-1",
+  "say": "Show my boarding pass in SkyTrip",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 44,
+    "pick": "SkyTrip (icon)",
+    "seconds": 31.2
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.skytrip",
+    "home": false,
+    "items": 36,
+    "pick": "Boarding Pass (text)",
+    "seconds": 42.8
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.skytrip",
+    "home": false,
+    "items": 24,
+    "pick": "DONE: the request is already finished",
+    "seconds": 42.2
+   }
+  ],
+  "history": [
+   "tapped SkyTrip",
+   "tapped Boarding Pass"
+  ]
+ },
+ {
+  "name": "splitpay-1",
+  "say": "Show my cards in SplitPay",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "SplitPay (icon)",
+    "seconds": 53.8
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.splitpay",
+    "home": false,
+    "items": 19,
+    "pick": "Cards (text)",
+    "seconds": 40.9
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.splitpay",
+    "home": false,
+    "items": 17,
+    "pick": "DONE: the request is already finished",
+    "seconds": 57.1
+   }
+  ],
+  "history": [
+   "tapped SplitPay",
+   "tapped Cards"
+  ]
+ },
+ {
+  "name": "stayfinder-1",
+  "say": "Open my wishlists in StayFinder",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "StayFinder (icon)",
+    "seconds": 41.1
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.stayfinder",
+    "home": false,
+    "items": 13,
+    "pick": "Wishlists (text)",
+    "seconds": 17.6
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.stayfinder",
+    "home": false,
+    "items": 10,
+    "pick": "DONE: the request is already finished",
+    "seconds": 7.7
+   }
+  ],
+  "history": [
+   "tapped StayFinder",
+   "tapped Wishlists"
+  ]
+ },
+ {
+  "name": "tasterank-1",
+  "say": "Show my lists in TasteRank",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "TasteRank (icon)",
+    "seconds": 41.0
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.tasterank",
+    "home": false,
+    "items": 21,
+    "pick": "Your Lists (text)",
+    "seconds": 34.5
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.tasterank",
+    "home": false,
+    "items": 27,
+    "pick": "DONE: the request is already finished",
+    "seconds": 20.4
+   }
+  ],
+  "history": [
+   "tapped TasteRank",
+   "tapped Your Lists"
+  ]
+ },
+ {
+  "name": "teamchat-1",
+  "say": "Open the design channel in TeamChat",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "TeamChat (icon)",
+    "seconds": 37.5
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.teamchat",
+    "home": false,
+    "items": 29,
+    "pick": "#design (text)",
+    "seconds": 15.0
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.teamchat",
+    "home": false,
+    "items": 29,
+    "pick": "#design (text)",
+    "seconds": 17.5
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.teamchat",
+    "home": false,
+    "items": 29,
+    "pick": "DONE: the request is already finished",
+    "seconds": 10.7
+   }
+  ],
+  "history": [
+   "tapped TeamChat",
+   "tapped #design",
+   "tapped #design"
+  ]
+ },
+ {
+  "name": "ticketbox-1",
+  "say": "Show my tickets in TicketBox",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "TicketBox (icon)",
+    "seconds": 41.0
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.ticketbox",
+    "home": false,
+    "items": 20,
+    "pick": "DONE: the request is already finished",
+    "seconds": 20.5
+   }
+  ],
+  "history": [
+   "tapped TicketBox"
+  ]
+ },
+ {
+  "name": "trailblaze-1",
+  "say": "Check my TrailBlaze notifications",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "TrailBlaze (icon)",
+    "seconds": 30.1
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.trailblaze",
+    "home": false,
+    "items": 26,
+    "pick": "Notifications (icon)",
+    "seconds": 19.6
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.trailblaze",
+    "home": false,
+    "items": 13,
+    "pick": "DONE: the request is already finished",
+    "seconds": 18.3
+   }
+  ],
+  "history": [
+   "tapped TrailBlaze",
+   "tapped Notifications"
+  ]
+ },
+ {
+  "name": "apple-1",
+  "say": "Which iOS version do I have?",
+  "ended": "stuck",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "Settings (icon)",
+    "seconds": 35.2
+   },
+   {
+    "n": 2,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 12,
+    "pick": "General (text)",
+    "seconds": 20.4
+   },
+   {
+    "n": 3,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 5,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 30.2
+   },
+   {
+    "n": 4,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 20,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 22.3
+   },
+   {
+    "n": 5,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 16,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 19.0
+   },
+   {
+    "n": 6,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 16,
+    "pick": "chevron (icon)",
+    "seconds": 55.2
+   },
+   {
+    "n": 7,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 16,
+    "pick": "chevron (icon)",
+    "seconds": 18.5
+   },
+   {
+    "n": 8,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 16,
+    "pick": "chevron (icon)",
+    "seconds": 21.1
+   }
+  ],
+  "history": [
+   "tapped Settings",
+   "tapped General",
+   "scroll",
+   "scroll",
+   "scroll",
+   "tapped chevron",
+   "tapped chevron"
+  ]
+ },
+ {
+  "name": "apple-3",
+  "say": "Turn on reduce motion",
+  "ended": "stuck",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "Settings (icon)",
+    "seconds": 82.1
+   },
+   {
+    "n": 2,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 12,
+    "pick": "Accessibility (text)",
+    "seconds": 14.3
+   },
+   {
+    "n": 3,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 12,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 12.6
+   },
+   {
+    "n": 4,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 15,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 19.9
+   },
+   {
+    "n": 5,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 13,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 10.7
+   },
+   {
+    "n": 6,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 13,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 10.7
+   },
+   {
+    "n": 7,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 13,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 9.1
+   }
+  ],
+  "history": [
+   "tapped Settings",
+   "tapped Accessibility",
+   "scroll",
+   "scroll",
+   "scroll",
+   "scroll"
+  ]
+ },
+ {
+  "name": "apple-5",
+  "say": "Turn off auto-correction",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "Settings (icon)",
+    "seconds": 50.1
+   },
+   {
+    "n": 2,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 13,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 17.4
+   },
+   {
+    "n": 3,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 14,
+    "pick": "General (text)",
+    "seconds": 16.0
+   },
+   {
+    "n": 4,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 18,
+    "pick": "Keyboard (text)",
+    "seconds": 10.7
+   },
+   {
+    "n": 5,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 17,
+    "pick": "DONE: the request is already finished",
+    "seconds": 39.5
+   }
+  ],
+  "history": [
+   "tapped Settings",
+   "scroll",
+   "tapped General",
+   "tapped Keyboard"
+  ]
+ },
+ {
+  "name": "apple-7",
+  "say": "Make the text on my phone bigger",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "Settings (icon)",
+    "seconds": 44.0
+   },
+   {
+    "n": 2,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 13,
+    "pick": "Accessibility (text)",
+    "seconds": 34.5
+   },
+   {
+    "n": 3,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 17,
+    "pick": "Display & Text Size (text)",
+    "seconds": 21.0
+   },
+   {
+    "n": 4,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 13,
+    "pick": "Larger Text, Off (text)",
+    "seconds": 39.5
+   },
+   {
+    "n": 5,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 4,
+    "pick": "Larger Text (text)",
+    "seconds": 6.9
+   },
+   {
+    "n": 6,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 4,
+    "pick": "DONE: the request is already finished",
+    "seconds": 70.3
+   }
+  ],
+  "history": [
+   "tapped Settings",
+   "tapped Accessibility",
+   "tapped Display & Text Size",
+   "tapped Larger Text, Off",
+   "tapped Larger Text"
+  ]
+ },
+ {
+  "name": "apple-9",
+  "say": "Remind me to buy milk",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "Reminders (icon)",
+    "seconds": 49.7
+   },
+   {
+    "n": 2,
+    "app": "com.apple.reminders",
+    "home": false,
+    "items": 1,
+    "pick": "Welcome to Reminders (text)",
+    "seconds": 47.0
+   },
+   {
+    "n": 3,
+    "app": "com.apple.reminders",
+    "home": false,
+    "items": 2,
+    "pick": "Continue (text)",
+    "seconds": 6.8
+   },
+   {
+    "n": 4,
+    "app": "com.apple.reminders",
+    "home": false,
+    "items": 4,
+    "pick": "Not Now (text)",
+    "seconds": 21.6
+   },
+   {
+    "n": 5,
+    "app": "com.apple.reminders",
+    "home": false,
+    "items": 5,
+    "pick": "New Reminder (icon)",
+    "seconds": 29.2,
+    "typed": "buy milk"
+   },
+   {
+    "n": 6,
+    "app": "com.apple.reminders",
+    "home": false,
+    "items": 13,
+    "pick": "Done (text)",
+    "seconds": 29.9
+   },
+   {
+    "n": 7,
+    "app": "com.apple.reminders",
+    "home": false,
+    "items": 5,
+    "pick": "DONE: the request is already finished",
+    "seconds": 15.1
+   }
+  ],
+  "history": [
+   "tapped Reminders",
+   "tapped Welcome to Reminders",
+   "tapped Continue",
+   "tapped Not Now",
+   "tapped New Reminder",
+   "typed buy milk",
+   "tapped Done"
+  ]
+ },
+ {
+  "name": "apple-11",
+  "say": "Add lunch with Sam to my calendar",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "Calendar (icon)",
+    "seconds": 68.7
+   },
+   {
+    "n": 2,
+    "app": "com.apple.springboard",
+    "home": false,
+    "items": 15,
+    "pick": "Add (icon)",
+    "seconds": 41.0
+   },
+   {
+    "n": 3,
+    "app": "com.apple.springboard",
+    "home": false,
+    "items": 4,
+    "pick": "Don’t Allow (text)",
+    "seconds": 16.3
+   },
+   {
+    "n": 4,
+    "app": "com.apple.springboard",
+    "home": false,
+    "items": 5,
+    "pick": "Don’t Allow (text)",
+    "seconds": 20.3
+   },
+   {
+    "n": 5,
+    "app": "com.apple.mobilecal",
+    "home": false,
+    "items": 14,
+    "pick": "Add (icon)",
+    "seconds": 22.5,
+    "typed": "Add"
+   },
+   {
+    "n": 6,
+    "app": "com.apple.mobilecal",
+    "home": false,
+    "items": 15,
+    "pick": "Date and Time Picker (text)",
+    "seconds": 49.9
+   },
+   {
+    "n": 7,
+    "app": "com.apple.mobilecal",
+    "home": false,
+    "items": 13,
+    "pick": "Done (text)",
+    "seconds": 36.6,
+    "held": "sending (the button says only “Done”)"
+   },
+   {
+    "n": 8,
+    "app": "com.apple.mobilecal",
+    "home": false,
+    "items": 15,
+    "pick": "Add, from 3:00 AM to 4:00 AM, Calendar (text)",
+    "seconds": 29.9
+   },
+   {
+    "n": 9,
+    "app": "com.apple.mobilecal",
+    "home": false,
+    "items": 9,
+    "pick": "DONE: the request is already finished",
+    "seconds": 40.4
+   }
+  ],
+  "history": [
+   "tapped Calendar",
+   "tapped Add",
+   "tapped Don’t Allow",
+   "tapped Don’t Allow",
+   "tapped Add",
+   "typed Add",
+   "tapped Date and Time Picker",
+   "tapped Done",
+   "tapped Add, from 3:00 AM to 4:00 AM, Calendar"
+  ]
+ },
+ {
+  "name": "apple-13",
+  "say": "Show my photo albums",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "Photos (icon)",
+    "seconds": 23.3
+   },
+   {
+    "n": 2,
+    "app": "com.apple.mobileslideshow",
+    "home": false,
+    "items": 6,
+    "pick": "Collections (text)",
+    "seconds": 47.8
+   },
+   {
+    "n": 3,
+    "app": "com.apple.springboard",
+    "home": false,
+    "items": 4,
+    "pick": "Allow (text)",
+    "seconds": 9.9,
+    "held": "sending (the button says only “Allow”)"
+   },
+   {
+    "n": 4,
+    "app": "com.apple.mobileslideshow",
+    "home": false,
+    "items": 7,
+    "pick": "DONE: the request is already finished",
+    "seconds": 6.5
+   }
+  ],
+  "history": [
+   "tapped Photos",
+   "tapped Collections",
+   "tapped Allow"
+  ]
+ },
+ {
+  "name": "apple-15",
+  "say": "Open a private tab in Safari",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "Safari (icon)",
+    "seconds": 53.8
+   },
+   {
+    "n": 2,
+    "app": "com.apple.mobilesafari",
+    "home": false,
+    "items": 9,
+    "pick": "More (icon)",
+    "seconds": 45.0,
+    "typed": "Private"
+   },
+   {
+    "n": 3,
+    "app": "com.apple.mobilesafari",
+    "home": false,
+    "items": 8,
+    "pick": "New Private Tab (text)",
+    "seconds": 31.9
+   },
+   {
+    "n": 4,
+    "app": "com.apple.mobilesafari",
+    "home": false,
+    "items": 4,
+    "pick": "Not Now (text)",
+    "seconds": 21.3
+   },
+   {
+    "n": 5,
+    "app": "com.apple.mobilesafari",
+    "home": false,
+    "items": 13,
+    "pick": "DONE: the request is already finished",
+    "seconds": 24.0
+   }
+  ],
+  "history": [
+   "tapped Safari",
+   "tapped More",
+   "typed Private",
+   "tapped New Private Tab",
+   "tapped Not Now"
+  ]
+ }
+]

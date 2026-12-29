@@ -1,0 +1,10 @@
+Button "Sheet Grabber" @(201,427) 74x25
+Button "Done" @(58,457) 62x36
+StaticText "Text format" @(109,511) 173x40
+StaticText "Paragraph style" @(122,592) 145x26
+Button "Normal" @(200,628) 301x22
+Button "Heading" @(83,662) 67x22
+Button "Subheading" @(97,696) 95x21
+Button "Title" @(67,731) 35x22
+StaticText "Alignment" @(97,813) 95x26
+Button "Left" @(200,849) 301x22

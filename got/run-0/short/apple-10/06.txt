@@ -1,0 +1,8 @@
+Button "Mostrar información de la lista" @(269,103) 250x62
+Button "Seleccionar recordatorios" @(269,165) 250x62
+Button "Ordenar por, Manual" @(269,226) 250x60
+Button "Mostrar terminados" @(269,277) 250x42
+Button "Imprimir" @(269,319) 250x42
+Button "Eliminar lista" @(269,361) 250x42
+Button "Teclado siguiente" @(42,840) 69x70
+Button "Dictar" @(359,840) 69x70

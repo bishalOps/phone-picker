@@ -1,0 +1,13 @@
+Button "Diciembre" @(81,83) 132x45
+Button "Varios días" @(250,84) 46x36
+Button "Buscar" @(308,84) 41x36
+Button "Agregar" @(363,84) 38x36
+Button "domingo, 27 de diciembre" @(28,155) 59x44
+Button "lunes, 28 de diciembre" @(86,155) 58x44
+Button "miércoles, 30 de diciembre" @(200,155) 59x44
+Button "jueves, 31 de diciembre" @(258,155) 58x44
+Button "viernes, 1 de enero" @(315,155) 58x44
+Button "sábado, 2 de enero" @(372,155) 59x44
+Button "Hoy" @(60,822) 54x38
+Button "Calendarios" @(280,822) 58x38
+Button "Entrada" @(345,822) 47x38

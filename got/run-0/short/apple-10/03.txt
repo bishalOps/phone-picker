@@ -1,0 +1,2 @@
+StaticText "Te damos la bienvenida a Recordatorios" @(201,168) 326x56
+Button "Continuar" @(201,810) 326x52

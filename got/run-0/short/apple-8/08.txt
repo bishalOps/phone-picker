@@ -1,0 +1,8 @@
+Button "Apps" @(38,84) 44x44
+StaticText "Apps predeterminadas" @(201,84) 178x22
+Cell "Apps predeterminadas, Administra tus apps predeterminadas para el iPhone, por ejemplo, puedes seleccionar las apps que prefieras usar para a" @(201,273) 370x244
+Button "Correo electrónico, Ninguna" @(201,455) 370x53
+Button "Llamadas, Ninguna" @(201,507) 370x53
+Button "Mapas, Mapas" @(201,594) 370x53
+Button "Navegador, Safari" @(201,646) 370x53
+Button "Traducción, Ninguna" @(201,698) 370x53

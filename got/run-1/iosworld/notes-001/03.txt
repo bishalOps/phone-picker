@@ -1,0 +1,10 @@
+Button "Folders" @(38,84) 44x44
+Button "More" @(364,84) 30x36
+StaticText "Work" @(57,140) 84x42
+Cell "Pinned" @(201,188) 370x41
+Button "Team Standup Notes, 9:35 AM, ·, December 27 Standup" @(201,246) 370x76
+Cell "Notes" @(201,320) 370x39
+Button "Q1 2026 Goals, Tuesday, ·, Engineering Goals:" @(201,377) 370x76
+Button "Project Alpha - Kickoff, Tuesday, ·, Meeting with Sarah & design team" @(201,452) 370x76
+StaticText "3 Notes" @(201,822) 34x31
+Button "Compose" @(350,822) 30x36

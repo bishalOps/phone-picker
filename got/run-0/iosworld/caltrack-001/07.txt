@@ -1,0 +1,15 @@
+Button "Search Food" @(38,100) 44x44
+Button "Cancel" @(114,100) 77x36
+StaticText "Oatmeal" @(83,156) 134x42
+Cell "Serving Size" @(201,204) 370x41
+Cell "Food, Oatmeal, Food" @(201,250) 370x53
+Cell "Serving, 1 cup cooked, Serving" @(201,302) 370x53
+TextField "1.0" @(201,354) 338x23
+Cell "Nutrition" @(201,418) 370x41
+Cell "Calories, 150" @(201,464) 370x53
+Cell "Protein, 5 g" @(201,516) 370x53
+Cell "Carbs, 27 g" @(201,568) 370x53
+Cell "Fat, 3 g" @(201,620) 370x53
+Cell "Fiber, 4 g" @(201,672) 370x53
+Cell "Sodium, 0 mg" @(201,724) 370x53
+Button "Add Food" @(201,811) 370x53

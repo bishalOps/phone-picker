@@ -1,0 +1,28 @@
+StaticText "Book" @(40,88) 48x24
+Button "Notifications" @(376,88) 18x20
+Button "Round Trip" @(116,164) 73x17
+Button "One-Way" @(285,169) 169x27
+StaticText "From" @(94,214) 28x14
+TextField "ATL" @(209,233) 258x23
+Button "Sort" @(342,254) 32x33
+StaticText "To" @(86,271) 13x14
+TextField "LAX" @(209,291) 258x22
+StaticText "Depart" @(87,343) 37x14
+DatePicker "Date Picker" @(126,368) 114x35
+Stepper "1 Passenger" @(212,437) 291x33
+StaticText "Cabin" @(50,486) 37x15
+Button "Basic Economy" @(93,516) 122x32
+Button "Main Cabin" @(212,516) 100x32
+Button "Comfort+" @(313,516) 88x32
+Switch "Nonstop Only" value="0" @(201,559) 338x29
+Switch "Shop with Miles" value="0" @(201,601) 338x29
+Button "Search" @(201,653) 338x49
+Button "Sort, Lowest Price" @(97,735) 162x51
+Button "Filters" @(222,735) 71x38
+StaticText "RESULTS" @(47,788) 63x15
+StaticText "0 flights" @(360,788) 51x16
+Button "Home" @(64,822) 79x54
+Button "Book" @(132,822) 79x54
+Button "My Trips" @(201,822) 80x54
+Button "SkyMiles" @(269,822) 79x54
+Button "More" @(337,822) 79x54

@@ -1,0 +1,12 @@
+StaticText "Settings" @(82,140) 133x42
+Button "Apple Account, Sign in to access your iCloud data, the App Store, Apple services, and more." @(201,213) 370x91
+Button "General" @(201,319) 370x53
+Button "Accessibility" @(201,371) 370x53
+Button "Action Button" @(201,423) 370x53
+Button "Apple Intelligence & Siri" @(201,475) 370x53
+Button "Camera" @(201,527) 370x53
+Button "Home Screen & App Library" @(201,579) 370x53
+Button "Search" @(201,631) 370x53
+Button "StandBy" @(201,683) 370x53
+Button "Screen Time" @(201,770) 370x53
+SearchField "Search" @(200,822) 337x38

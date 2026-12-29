@@ -1,3 +1,0 @@
-Button "Mailboxes" @(71,84) 104x36
-Button "gearshape" @(270,84) 37x36
-Button "Select" @(345,84) 74x36

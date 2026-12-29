@@ -1,0 +1,9 @@
+Button "Back" @(27,149) 15x26
+Button "Message" @(264,149) 32x26
+Button "Sparkle" @(319,146) 28x33
+Button "More" @(369,149) 30x10
+StaticText "Mobile launch plan Priorities - Verify onboarding flows across every app - Align default signed-in user profiles - Tighten image handling fo" @(201,762) 282x1070
+Button "Edit" @(346,638) 56x56
+Button "Message" @(151,756) 30x26
+Button "Sparkle" @(251,756) 25x30
+Button "Text Formatting" @(351,756) 31x20

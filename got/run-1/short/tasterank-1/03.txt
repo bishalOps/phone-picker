@@ -1,0 +1,27 @@
+StaticText "MY LISTS" @(201,81) 72x18
+Button "Share" @(328,81) 32x32
+Button "More" @(370,81) 32x32
+StaticText "Restaurants" @(93,120) 155x32
+Button "Been" @(36,164) 40x31
+Button "Want to Try" @(115,159) 88x20
+Button "Recs" @(193,159) 38x20
+Button "Guides" @(254,159) 54x20
+Button "More" @(323,159) 55x20
+Button "Filter" @(38,214) 47x33
+Button "City" @(106,214) 78x40
+Button "Reserve" @(192,214) 85x40
+Button "Open now" @(290,214) 98x40
+Button "Cuisine" @(394,214) 101x40
+Button "Score" @(54,265) 73x20
+Button "Search" @(370,264) 32x33
+Button "1., Haemok Haeundae, $$$ | Korean, Seafood, Haeundae, Busan, 5,647 mi • Closed • Opens 11:00 AM, 10.0" @(201,361) 371x107
+Button "2., Pujol, $$$$ | Mexican, Tasting Menu, Roma Norte, Mexico City, 1,888 mi • Open • Closes 10:00 PM, 9.9" @(201,481) 371x106
+Button "3., Den, $$$$ | Japanese, Kaiseki, Shibuya, Tokyo, 5,351 mi • Closed • Opens 6:00 PM, 9.9" @(201,601) 371x106
+Button "4., Holbox, $$ | Mexican, Seafood, Historic South Central, Los Angeles, 382 mi • Closed • Opens 11:00 AM, 9.9" @(201,720) 371x107
+Button "5., Gaggan Anand, $$$$ | Progressive Indian, Silom, Bangkok, 8,265 mi • Closed • Opens 6:00 PM, 9.8" @(201,840) 371x106
+Button "View Map" @(315,801) 134x46
+Button "Feed" @(49,815) 25x41
+Button "Your Lists" @(131,819) 51x34
+Button "Add" @(201,810) 52x52
+Button "Leaderboard" @(270,815) 62x42
+Button "JA, Profile" @(353,813) 32x45

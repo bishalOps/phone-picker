@@ -1,0 +1,8 @@
+Button "New Tab" @(243,407) 250x42
+Button "New Private Tab" @(243,449) 250x42
+Button "Bookmarks" @(184,519) 117x77
+Button "All Tabs" @(301,519) 117x77
+Button "Emoji" @(42,840) 69x70
+Button "Dictate" @(359,840) 69x70
+StaticText "Speed up your typing by sliding your finger across the letters to compose a word." @(201,787) 320x47
+Button "Continue" @(201,829) 224x21

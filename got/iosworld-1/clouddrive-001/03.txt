@@ -1,8 +1,0 @@
-Button "Browse" @(38,84) 44x44
-StaticText "On My iPhone" @(201,84) 110x22
-Button "More" @(364,84) 36x36
-SearchField "Search" @(201,139) 370x44
-StaticText "On My iPhone is Empty" @(201,519) 234x27
-Button "Recents" @(115,822) 94x54
-Button "Shared" @(201,822) 94x54
-Button "Browse" @(287,822) 94x54

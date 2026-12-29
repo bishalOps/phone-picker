@@ -1,0 +1,5 @@
+Button "Settings" @(38,84) 44x44
+StaticText "Siri" @(201,84) 26x22
+Cell "BETA, Apple Intelligence & Siri, A personal intelligence system integrated deeply into your iPhone, apps, and Siri. Learn more…" @(201,234) 362x202
+Link "Learn more…" @(86,308) 100x21
+Cell "Language" @(201,415) 362x53

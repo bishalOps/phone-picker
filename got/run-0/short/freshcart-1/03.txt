@@ -1,0 +1,33 @@
+Button "Left" @(32,97) 23x20
+StaticText "Your cart" @(193,97) 85x24
+Button "Add" @(362,97) 45x44
+StaticText "Costco" @(76,177) 76x27
+StaticText "Delivery" @(72,211) 69x22
+Button "Today • 2:31 AM - 3:06 AM" @(253,211) 221x20
+StaticText "410 Brannan St" @(93,242) 111x20
+StaticText "Items" @(46,301) 56x25
+StaticText "Eggs" @(179,359) 38x20
+StaticText "$13.58" @(336,360) 61x22
+StaticText "$0.28 each" @(194,380) 69x17
+Button "Refund item" @(214,403) 108x23
+StaticText "2" @(91,495) 10x20
+Button "Add" @(126,495) 12x13
+Button "Note" @(342,495) 50x17
+StaticText "Whole Milk" @(201,579) 83x20
+StaticText "$3.89" @(340,580) 53x22
+StaticText "$3.89 / gal" @(192,600) 65x17
+Button "Best match" @(211,623) 103x23
+Button "Delete" @(56,715) 14x17
+StaticText "1" @(91,715) 8x20
+Button "Add" @(126,715) 12x13
+Button "Add note" @(328,715) 77x17
+StaticText "Seasoned Rotisserie Chicken" @(219,808) 119x39
+StaticText "$6.99" @(340,800) 53x22
+StaticText "FreshCart+ member" @(131,694) 136x17
+StaticText "Saved $247.83" @(321,694) 97x17
+Button "Go to checkout, $128.17" @(201,755) 366x56
+Button "Stores" @(63,822) 77x54
+Button "Search" @(132,822) 78x54
+Button "Cart" @(201,822) 78x54
+Button "Orders" @(270,822) 78x54
+Button "Account" @(338,822) 77x54

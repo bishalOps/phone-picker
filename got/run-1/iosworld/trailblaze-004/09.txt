@@ -1,0 +1,22 @@
+Button "Search" @(43,97) 46x46
+StaticText "Groups" @(201,97) 64x22
+Button "Conversation" @(297,97) 46x46
+Button "Settings" @(359,97) 46x46
+Button "Active" @(80,172) 72x29
+Button "Challenges" @(201,180) 122x72
+Button "Clubs" @(322,172) 86x29
+Button "Run" @(57,258) 77x35
+Button "Ride" @(149,258) 91x35
+Button "Swim" @(249,258) 92x35
+Button "Walk" @(343,258) 81x36
+StaticText "TRAILBLAZE" @(201,431) 256x52
+StaticText "10x" @(83,624) 50x34
+StaticText "March Ten Days Active Challenge" @(234,610) 189x58
+StaticText "Do 10 minutes of activity for 10 days this month" @(246,663) 213x39
+StaticText "Dec 1 to Dec 31, 2026" @(221,698) 163x21
+Button "Join" @(201,749) 72x51
+Button "Home" @(63,822) 77x54
+Button "Maps" @(132,822) 78x54
+Button "Record" @(201,822) 78x54
+Button "Groups" @(270,822) 78x54
+Button "You" @(338,822) 77x54

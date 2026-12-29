@@ -1,0 +1,22 @@
+Button "Back" @(38,84) 44x44
+StaticText "Order details" @(201,84) 104x22
+StaticText "Natural Foods Market" @(138,188) 77x72
+StaticText "Out for delivery" @(310,197) 112x27
+StaticText "Order WFM-2079" @(159,235) 118x18
+StaticText "Delivery" @(85,278) 56x18
+StaticText "Today • 2:36 AM - 3:11 AM" @(215,278) 172x18
+StaticText "410 Brannan St" @(104,309) 100x18
+StaticText "Call box 12B — leave on the bench by the elevator if no answer" @(195,345) 318x32
+StaticText "Your shopper is on the way" @(201,510) 192x19
+StaticText "410 Brannan St" @(113,582) 102x18
+StaticText "Tracking" @(75,659) 78x23
+StaticText "Order placed" @(108,693) 93x19
+StaticText "Your order was placed." @(131,714) 139x16
+StaticText "Mon, Mar 16 • 11:05 AM" @(124,732) 125x15
+StaticText "Shopper assigned" @(126,762) 129x19
+StaticText "Priya M. was assigned to shop your order." @(188,783) 252x16
+Button "Stores" @(63,822) 77x54
+Button "Search" @(132,822) 78x54
+Button "Cart" @(201,822) 78x54
+Button "Orders" @(270,822) 78x54
+Button "Account" @(338,822) 77x54

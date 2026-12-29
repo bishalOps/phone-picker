@@ -1,0 +1,14 @@
+StaticText "Private Browsing" @(201,113) 310x34
+TextView "Safari is designed with privacy in mind by preventing tracking by default. Private Browsing adds additional privacy protections for all your" @(201,199) 310x141
+StaticText "Favorites" @(77,342) 123x27
+Cell "Apple" @(52,413) 72x95
+Cell "Bing" @(151,413) 73x95
+Cell "Google" @(250,413) 73x95
+Cell "Yahoo" @(350,413) 72x95
+StaticText "Privacy Report" @(91,503) 151x27
+Cell "0 blocked trackers, Safari has not blocked any connections yet in Private Browsing." @(201,565) 370x79
+Button "Edit" @(201,659) 72x35
+Button "Back" @(58,816) 48x48
+TextField "Address, Search or enter website" @(202,816) 133x21
+Button "Voice Search" @(290,816) 18x22
+Button "More" @(344,816) 48x48

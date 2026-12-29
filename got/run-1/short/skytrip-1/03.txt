@@ -1,0 +1,24 @@
+StaticText "My Wallet" @(62,84) 92x24
+Button "Notifications" @(376,84) 18x20
+Button "SKYMILES" @(77,114) 65x16
+Button "MY WALLET" @(201,119) 124x26
+Button "PROFILE" @(324,114) 55x16
+StaticText "BOARDING PASSES" @(82,154) 132x15
+Button "SFO, JFK, DL1358, Seat, 12A, Group, Main 1, Board, 6:55 AM, Dec 31, 2026 7:30 AM" @(201,227) 370x114
+StaticText "SAVED TRIPS" @(62,306) 92x15
+Button "SFO, JFK, DL1358, H7K2QX" @(201,350) 370x59
+Button "SFO, SEA, DL1352, J9M4TL" @(201,417) 370x59
+Button "SFO, ORD, DL1357, P4L8WN" @(201,483) 370x59
+Button "SFO, HNL, DL1350, C3N7BR" @(201,549) 370x59
+Button "SFO, LHR, DL1358, X6R9JV" @(201,616) 370x59
+StaticText "TRAVEL CREDITS" @(75,668) 119x15
+StaticText "$247.50" @(73,712) 87x27
+StaticText "Expires Dec 31, 2026" @(312,722) 120x15
+StaticText "eCredit" @(53,738) 46x16
+StaticText "From canceled flight DL 1847 ATL-SFO on Jan 15, 2026" @(203,762) 313x15
+Button "Use Credit" @(201,798) 342x38
+Button "Home" @(64,822) 79x54
+Button "Book" @(132,822) 79x54
+Button "My Trips" @(201,822) 80x54
+Button "SkyMiles" @(269,822) 79x54
+Button "More" @(337,822) 79x54

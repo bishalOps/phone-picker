@@ -1,0 +1,26 @@
+StaticText "You" @(201,87) 34x22
+Button "Add" @(325,87) 35x34
+Button "Settings" @(369,87) 35x34
+Button "Progress" @(108,137) 185x31
+Button "Activities" @(293,132) 73x20
+StaticText "Instant Workouts" @(87,179) 141x18
+Button "See all" @(363,179) 47x18
+Button "30m, Foundation Strength, Build a strong foundation with bodyweight exercises." @(201,253) 371x109
+Button "Run" @(53,345) 77x35
+StaticText "This week" @(75,411) 87x23
+StaticText "Distance" @(57,443) 51x15
+StaticText "Time" @(164,443) 29x15
+StaticText "Elev Gain" @(295,443) 54x15
+StaticText "11.1 mi" @(58,462) 53x21
+StaticText "1:31:06" @(180,462) 61x21
+StaticText "643 ft" @(293,462) 51x21
+StaticText "Past 12 weeks" @(79,495) 94x18
+StaticText "OCT" @(85,707) 27x16
+StaticText "NOV" @(201,707) 28x16
+StaticText "DEC" @(316,707) 26x16
+StaticText "Personal Records" @(107,779) 151x22
+Button "Home" @(63,822) 77x54
+Button "Maps" @(132,822) 78x54
+Button "Record" @(201,822) 78x54
+Button "Groups" @(270,822) 78x54
+Button "You" @(338,822) 77x54

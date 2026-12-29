@@ -1,0 +1,16 @@
+Button "All Inboxes" @(38,84) 44x44
+StaticText "QuickBite" @(93,140) 156x42
+StaticText "Your Chipotle order receipt" @(201,205) 362x34
+StaticText "Q" @(58,276) 36x20
+StaticText "QuickBite" @(129,263) 74x20
+StaticText "to me" @(129,283) 74x16
+StaticText "Dec 28, 2026 at 3:54 AM" @(290,261) 152x17
+StaticText "Hi Jordan, here's your receipt. Chipotle Mexican Grill Burrito Bowl, Chips & Guac Subtotal: $19.75 Delivery Fee: $0.00 Service Fee: $2.76 Ti" @(201,413) 326x204
+StaticText "Attachment" @(80,574) 89x20
+StaticText "1 image" @(342,574) 48x17
+StaticText "QuickBite Receipt" @(113,740) 130x16
+StaticText "dd-chipotle-1d.png" @(113,756) 130x14
+Button "reply" @(40,816) 38x38
+Button "forward" @(147,816) 39x38
+Button "archive" @(254,816) 39x38
+Button "Delete" @(362,816) 38x38

@@ -1,0 +1,21 @@
+Button "Close" @(38,110) 24x36
+StaticText "New Message" @(201,110) 112x22
+TextField "Search connections..." @(213,171) 321x22
+StaticText "Blair Morgan" @(121,226) 91x19
+StaticText "Engineering Manager at Meridian Technologies" @(218,247) 284x16
+StaticText "Devon Hart" @(116,293) 81x19
+StaticText "Senior Product Manager at Meridian Technologies" @(187,321) 222x32
+StaticText "Imani Brooks" @(122,376) 93x18
+StaticText "Senior iOS Engineer at Meridian Technologies" @(214,396) 276x16
+StaticText "Riley Shah" @(113,442) 75x19
+StaticText "Principal Backend Architect at Crestline Software" @(169,470) 186x32
+StaticText "Petra Johansson" @(136,519) 120x19
+StaticText "VP of Engineering at Luminos AI | Conference Speaker" @(178,547) 205x32
+StaticText "Mateo Fuentes" @(129,601) 106x19
+StaticText "Mobile Engineering Lead at Tidal Commerce" @(209,621) 267x17
+StaticText "Tessa Monroe" @(126,674) 100x18
+StaticText "Lead Data Scientist at Helix Analytics" @(188,694) 225x16
+StaticText "Wyatt Lin" @(110,746) 68x19
+StaticText "Staff DevOps Engineer at CloudScale Inc." @(201,766) 251x16
+StaticText "Kai Santos" @(114,818) 76x19
+StaticText "Design Lead at Meridian Technologies" @(191,838) 230x17

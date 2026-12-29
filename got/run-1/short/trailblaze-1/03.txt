@@ -1,0 +1,13 @@
+Button "Back" @(38,84) 44x44
+StaticText "Notifications" @(201,84) 102x22
+Button "Read All" @(339,84) 86x36
+Button "Ava gave you kudos, Ava Torres gave kudos to Presidio Tempo Before Work., Dec 29, 2026 at 9:10 AM" @(201,194) 364x119
+Button "Priya replied to your activity, Priya Kapoor: 'That route is a perfect threshold loop.', Dec 28, 2026 at 12:04 PM" @(201,327) 364x118
+Button "Challenge progress updated, You are 60% of the way to the March Ten Days Active Challenge., Dec 28, 2026 at 8:00 AM" @(201,459) 364x119
+Button "SF Tempo Collective posted, Saturday long run starts at 7:00 AM from Crissy Field., Dec 27, 2026 at 6:18 PM" @(201,592) 364x119
+Button "Weekly training summary, You logged 32.5 km across 3 activities this week., Dec 26, 2026 at 7:30 AM" @(201,725) 364x118
+Button "Home" @(63,822) 77x54
+Button "Maps" @(132,822) 78x54
+Button "Record" @(201,822) 78x54
+Button "Groups" @(270,822) 78x54
+Button "You" @(338,822) 77x54

@@ -1,0 +1,16 @@
+Button "Cancel" @(38,100) 36x36
+StaticText "New" @(201,100) 36x22
+Button "Done" @(364,100) 36x36
+SegmentedControl "Event, Reminder" @(201,148) 370x32
+TextField "Add" @(201,219) 330x23
+Cell "Location or Video Call" @(201,271) 362x53
+Cell "All-day" @(201,358) 362x53
+Switch "All-day" value="0" @(330,358) 63x29
+Button "Date and Time Picker" @(227,410) 277x37
+StaticText "Starts" @(59,410) 46x21
+Button "Date and Time Picker" @(223,462) 285x37
+StaticText "Ends" @(55,462) 38x21
+Cell "Travel Time" @(201,514) 362x52
+Button "None" @(337,514) 57x36
+Button "Emoji" @(42,840) 69x70
+Button "Dictate" @(359,840) 69x70

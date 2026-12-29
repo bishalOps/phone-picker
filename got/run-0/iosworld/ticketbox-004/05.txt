@@ -1,0 +1,20 @@
+StaticText "Ali Wong" @(143,100) 99x29
+Button "Back" @(56,123) 15x24
+StaticText "Sun, Jan 10 at 12:14am" @(151,139) 114x42
+Button "Share" @(282,123) 21x28
+Button "Info" @(342,123) 31x32
+StaticText "Every order backed by our Buyer Guarantee" @(139,218) 153x34
+Button "Price alerts" @(323,218) 123x40
+Button "Edit" @(42,285) 50x50
+Button "1 ticket" @(124,285) 92x48
+Button "Price, Includes Fees" @(275,285) 188x50
+Button "$168, GA, 7 rows" @(201,400) 74x75
+Button "$116, Front, 7 rows" @(201,474) 88x74
+Button "$167, Center, 7 rows" @(91,573) 88x75
+Button "$145, Side, 7 rows" @(311,573) 90x75
+Button "View from Section Front, Section Front · Row 7, Great American Music Hall · 4 listings nearby, Front table seating close to the performer., " @(201,848) 368x165
+Button "Browse" @(40,818) 37x39
+Button "Search" @(120,819) 35x38
+Button "Tickets" @(201,819) 36x37
+Button "Favorites" @(281,819) 47x37
+Button "More" @(362,823) 26x30

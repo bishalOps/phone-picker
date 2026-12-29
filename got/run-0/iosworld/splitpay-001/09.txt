@@ -1,0 +1,25 @@
+Button "Back" @(23,81) 13x22
+Button "Close" @(373,81) 21x20
+StaticText "Maya Patel" @(201,185) 100x25
+StaticText "$" @(95,244) 17x33
+StaticText "25000" @(187,244) 157x63
+Button "Close" @(298,245) 30x30
+Button "Gift" @(345,385) 82x39
+Button "Schedule" @(324,430) 123x37
+TextField "What's this for?" @(153,476) 246x23
+Button "Do Not Disturb" @(301,476) 29x29
+Button "GIF" @(350,476) 46x35
+Button "Request" @(105,540) 178x56
+Button "Pay" @(297,540) 178x56
+Button "1" @(76,610) 117x56
+Button "2" @(201,610) 118x56
+Button "3" @(325,610) 117x56
+Button "4" @(76,674) 117x56
+Button "5" @(201,674) 118x56
+Button "6" @(325,674) 117x56
+Button "7" @(76,738) 117x56
+Button "8" @(201,738) 118x56
+Button "9" @(325,738) 117x56
+Button "." @(76,802) 117x56
+Button "0" @(201,802) 118x56
+Button "Backspace" @(325,802) 117x56

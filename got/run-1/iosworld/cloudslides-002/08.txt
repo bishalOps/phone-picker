@@ -1,0 +1,10 @@
+StaticText "More actions" @(201,110) 104x22
+Button "Done" @(349,110) 66x36
+Cell "Slide actions" @(201,162) 370x41
+Button "Move slide up" @(201,208) 370x53
+Button "Move slide down" @(201,260) 370x53
+Button "Duplicate slide" @(201,312) 370x53
+Button "Delete slide" @(201,364) 370x53
+Cell "Selection" @(201,428) 370x41
+Button "Select title box" @(201,474) 370x52
+Button "Select body box" @(201,526) 370x53

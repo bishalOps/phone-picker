@@ -1,0 +1,6 @@
+StaticText "Library" @(72,84) 112x42
+Button "Sort and Filter" @(270,84) 37x36
+Button "Select" @(345,84) 74x36
+Button "Library" @(73,822) 96x54
+Button "Collections" @(160,822) 97x54
+Button "Search" @(350,822) 62x62

@@ -1,5 +1,0 @@
-StaticText "Allow “Safari” to use your location?" @(201,341) 260x43
-StaticText "Websites you visit may request your location." @(201,388) 260x39
-Button "Allow Once" @(201,452) 288x48
-Button "Allow While Using App" @(201,508) 288x48
-Button "Don’t Allow" @(201,564) 288x48

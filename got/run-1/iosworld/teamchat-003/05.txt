@@ -1,0 +1,28 @@
+Button "Back" @(38,84) 44x44
+StaticText "Blair Morgan" @(201,84) 102x22
+Button "More" @(303,84) 41x36
+Button "Call" @(360,84) 43x36
+StaticText "Blair Morgan" @(99,132) 92x19
+StaticText "Direct Message" @(94,148) 83x15
+StaticText "2 participant(s)" @(342,139) 89x15
+Button "🔥, 1" @(97,181) 43x26
+Button "React" @(161,180) 71x23
+Button "Reply in thread" @(255,180) 102x23
+StaticText "Jordan Avery" @(123,234) 95x19
+StaticText "Feb 12, 1:00 AM" @(328,234) 91x15
+StaticText "FYI I approved the PTO requests. Coverage is handled." @(203,272) 255x43
+Button "🔥, 2" @(98,314) 44x26
+Button "React" @(163,314) 71x23
+Button "Reply in thread" @(257,314) 102x24
+StaticText "Blair Morgan" @(121,367) 91x19
+StaticText "Feb 12, 2:00 AM" @(328,367) 92x15
+StaticText "The budget numbers look good. We're under by about 8% which gives us room for the new tooling." @(224,416) 297x65
+Button "B" @(30,486) 28x28
+Button "I" @(70,486) 28x28
+Button "S" @(110,486) 28x28
+Button "</>" @(150,486) 28x28
+TextField "Thanks for the update!" @(143,529) 230x22
+Button "Attachements" @(297,529) 41x42
+Button "Send" @(355,529) 61x38
+Button "Emoji" @(42,840) 69x70
+Button "Dictate" @(359,840) 69x70

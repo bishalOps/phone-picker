@@ -1,0 +1,14 @@
+Button "Diciembre" @(82,83) 132x45
+Button "Único día" @(250,84) 47x36
+Button "Buscar" @(309,84) 40x36
+Button "Agregar" @(363,84) 39x36
+Button "domingo, 27 de diciembre" @(29,155) 58x44
+Button "lunes, 28 de diciembre" @(86,155) 58x44
+Button "miércoles, 30 de diciembre" @(201,155) 58x44
+Button "jueves, 31 de diciembre" @(258,155) 58x44
+Button "viernes, 1 de enero" @(315,155) 59x44
+Button "sábado, 2 de enero" @(373,155) 58x44
+StaticText "Martes, dic 29, 2026" @(201,201) 150x19
+Button "Hoy" @(60,822) 54x38
+Button "Calendarios" @(280,822) 58x38
+Button "buzón de entrada" @(345,822) 47x38

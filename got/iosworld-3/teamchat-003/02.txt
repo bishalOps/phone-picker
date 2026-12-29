@@ -1,6 +1,0 @@
-StaticText "Messages" @(96,140) 163x42
-Cell "+1 (888) 555-1212, 1/1/01" @(201,211) 402x87
-Button "Contact photo" @(48,210) 45x45
-Cell "+1 (555) 564-8583, 1/1/01" @(201,298) 402x88
-Button "Contact photo" @(48,297) 45x46
-SearchField "Search" @(200,822) 337x38

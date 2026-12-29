@@ -1,5 +1,0 @@
-StaticText "Enable Dictation?" @(201,331) 260x21
-StaticText "Dictation sends information like your voice input, contacts, and location to Apple to process your requests." @(201,377) 260x59
-Button "Enable Dictation" @(201,451) 288x48
-Button "Not Now" @(201,507) 288x48
-Button "About Siri, Dictation & Privacy…" @(201,563) 288x48

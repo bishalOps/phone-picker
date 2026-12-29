@@ -1,0 +1,21 @@
+StaticText "TasteRank" @(108,91) 185x39
+Button "Calendar" @(294,91) 32x33
+Button "Notifications" @(332,91) 32x33
+Button "Menu" @(370,91) 32x33
+Button "Search a restaurant, member, etc." @(201,146) 370x45
+Button "Reserve now" @(85,203) 140x39
+Button "Recs Nearby" @(230,203) 136x39
+Button "Trending" @(361,203) 110x39
+StaticText "Trending" @(58,250) 84x24
+Button "Pujol, Roma Norte, Mexico City, $$$$ | Mexican, Tasting Menu, 9.9" @(126,369) 222x256
+Button "Holbox, Historic South Central, Los Angeles, $$ | Mexican, Seafood, 9.9" @(358,376) 222x241
+Button "JA, Ask your friends for recs" @(200,533) 371x49
+StaticText "Your requests" @(73,581) 114x21
+Button "Looking for, Looking for a low-key weeknight dinner spot in the Mission or Hayes Valley., Tap to see responses" @(201,654) 342x77
+Button "Looking for, Best casual lunch in Oakland or Berkeley?, Tap to see responses" @(201,760) 342x60
+Button "JA, Jordan Avery ranked La Taqueria, solo, Mission District, San Francisco, 2 visits, 9.5" @(201,856) 372x79
+Button "Feed" @(49,815) 26x41
+Button "Your Lists" @(131,819) 49x34
+Button "Add" @(201,810) 52x52
+Button "Leaderboard" @(270,815) 62x42
+Button "JA, Profile" @(353,813) 32x45

@@ -1,0 +1,5 @@
+Button "Close" @(53,100) 68x36
+StaticText "Search" @(71,156) 113x42
+TextField "launch plan" @(201,246) 243x26
+Button "Close" @(348,246) 21x20
+Button "Mobile Launch Plan, Mobile launch plan Priorities - Verify onboarding flows across every app - Align default signed-in user profiles - Tigh" @(201,354) 354x120

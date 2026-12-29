@@ -1,0 +1,12 @@
+StaticText "Configuración" @(128,140) 225x42
+Button "Cuenta de Apple, Inicia sesión para acceder a tus datos en iCloud, App Store, los servicios de Apple y más." @(201,222) 370x109
+Button "Ready for Apple Intelligence" @(201,337) 370x53
+Button "General" @(201,424) 370x53
+Button "Accesibilidad" @(201,476) 370x53
+Button "Apple Intelligence y Siri" @(201,528) 370x53
+Button "Botón de acción" @(201,580) 370x53
+Button "Buscar" @(201,632) 370x53
+Button "Cámara" @(201,684) 370x53
+Button "Pantalla de inicio y biblioteca de apps" @(201,746) 370x73
+Button "StandBy" @(201,808) 370x53
+SearchField "Buscar" @(200,822) 337x38

@@ -1,0 +1,12 @@
+Button "Folders" @(38,84) 44x44
+Button "Share" @(321,84) 29x36
+Button "More" @(367,84) 30x36
+TextField "Title" @(201,141) 370x34
+StaticText "December 29, 2026 at 1:52 AM" @(201,174) 190x16
+TextView "Text field" @(201,343) 378x301
+StaticText "Start typing..." @(68,211) 103x21
+Button "Text Formatting" @(52,822) 34x36
+Button "checklist" @(126,822) 33x36
+Button "Camera" @(201,822) 34x36
+Button "Markup" @(275,822) 29x36
+Button "Compose" @(350,822) 30x36

@@ -1,0 +1,6 @@
+Button "Nueva pestaña" @(243,387) 250x42
+Button "Nueva pestaña privada" @(243,439) 250x62
+Button "Marcadores" @(184,519) 117x77
+Button "Todas las pestañas" @(301,519) 117x77
+Button "Teclado siguiente" @(42,840) 69x70
+Button "Dictar" @(359,840) 69x70

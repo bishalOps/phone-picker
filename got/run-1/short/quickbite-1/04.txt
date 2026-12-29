@@ -1,0 +1,12 @@
+SegmentedControl "Orders" @(201,84) 122x48
+Cell "Chipotle Mexican Grill, 2 items · $28.00 · Dec 28, 2026 Chicken Bowl, Sofritas Bowl, Delivered" @(201,203) 402x104
+Cell "Sweetgreen, 1 items · $19.79 · Dec 26, 2026 Harvest Bowl, Delivered" @(201,306) 402x104
+Cell "Shake Shack, 2 items · $31.88 · Dec 24, 2026 2x ShackBurger, SmokeShack, Delivered" @(201,409) 402x105
+Cell "Starbucks, 2 items · $23.27 · Dec 23, 2026 2x Caramel Macchiato, Caffè Latte, Delivered" @(201,513) 402x104
+Cell "Whole Foods Market, 3 items · $32.31 · Dec 21, 2026 Organic Strawberries, 2x Hass Avocados +1 more, Delivered" @(201,616) 402x104
+Cell "Sugarfish, 2 items · $57.37 · Dec 19, 2026 Trust Me, Trust Me Lite, Delivered" @(201,719) 402x105
+Cell "Panera Bread, 2 items · $20.26 · Dec 17, 2026 Broccoli Cheddar Soup, Creamy Tomato Soup, Delivered" @(201,823) 402x104
+Button "home" @(74,822) 98x54
+Button "Browse" @(158,822) 99x54
+Button "Orders" @(243,822) 99x54
+Button "Account" @(328,822) 98x54

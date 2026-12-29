@@ -1,0 +1,9 @@
+Button "Más" @(308,100) 36x36
+Button "Cancelar" @(364,100) 36x36
+Cell "Guardado recientemente" @(201,154) 370x44
+SegmentedControl "Marcadores, Lecturas, Historial" @(201,227) 370x32
+Cell "Carpetas" @(201,282) 370x45
+Cell "Favoritos, 4" @(201,330) 370x53
+Cell "Favoritos de los grupos" @(201,382) 370x53
+Cell "Marcadores" @(201,448) 370x44
+Cell "Manual de uso del iPhone" @(201,496) 370x52

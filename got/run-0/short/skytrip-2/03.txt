@@ -1,0 +1,19 @@
+StaticText "Baggage" @(201,100) 72x22
+Button "Done" @(349,100) 65x36
+StaticText "Track My Bags" @(138,172) 117x21
+StaticText "SFO → JFK · DL1358" @(151,193) 142x19
+StaticText "Checked In" @(96,257) 76x18
+StaticText "SFO ticket counter — 1 bag" @(134,275) 153x15
+StaticText "5:30 AM" @(81,292) 46x14
+StaticText "Screened" @(90,315) 65x17
+StaticText "TSA screening complete" @(127,334) 139x15
+StaticText "5:50 AM" @(81,351) 46x14
+StaticText "Loaded on Aircraft" @(120,374) 125x18
+StaticText "DL1358 · Gate E13" @(110,392) 104x15
+StaticText "7:00 AM" @(80,410) 45x14
+StaticText "In Transit" @(89,433) 63x18
+StaticText "En route to JFK" @(101,451) 87x15
+StaticText "7:30 AM" @(80,468) 45x14
+StaticText "Arrived" @(83,491) 50x17
+StaticText "Carousel B3 · JFK" @(108,510) 101x15
+StaticText "12:42 PM" @(83,527) 51x14

@@ -1,4 +1,0 @@
-StaticText "Recents" @(81,140) 130x42
-Button "Recents" @(115,822) 94x54
-Button "Shared" @(201,822) 94x54
-Button "Browse" @(287,822) 94x54

@@ -1,0 +1,12 @@
+StaticText "Configuración" @(201,84) 112x22
+Button "Cámara" @(201,78) 370x53
+Button "Pantalla de inicio y biblioteca de apps" @(201,140) 370x73
+Button "StandBy" @(201,202) 370x53
+Button "Tiempo en pantalla" @(201,289) 370x53
+Button "Código" @(201,376) 370x53
+Button "Privacidad y seguridad" @(201,428) 370x53
+Button "Game Center" @(201,515) 370x53
+Button "iCloud" @(201,568) 370x52
+Button "Apps" @(201,655) 370x52
+Button "Desarrollador" @(201,742) 370x52
+SearchField "Buscar" @(200,822) 337x38

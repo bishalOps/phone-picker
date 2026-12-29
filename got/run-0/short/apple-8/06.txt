@@ -1,0 +1,15 @@
+Button "Configuración" @(38,84) 44x44
+StaticText "Apps" @(201,84) 42x22
+Button "Apps predeterminadas, Administra las apps predeterminadas en el iPhone." @(201,193) 370x85
+Cell "A" @(201,273) 370x41
+Button "Archivos" @(201,319) 370x53
+Cell "C" @(201,383) 370x41
+Button "Calendario" @(201,429) 370x53
+Button "CalTrack" @(201,481) 370x53
+Button "Cinephile" @(201,533) 370x53
+Button "CityRide" @(201,585) 370x53
+Button "Clock" @(201,637) 370x53
+Button "CloudDocs" @(201,689) 370x53
+Button "CloudDrive" @(201,741) 370x53
+Button "CloudSheets" @(201,793) 370x53
+SearchField "Buscar apps" @(200,822) 337x38

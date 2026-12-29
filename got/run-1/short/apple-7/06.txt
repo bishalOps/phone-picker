@@ -1,0 +1,4 @@
+Button "Display & Text Size" @(38,84) 44x44
+StaticText "Larger Text" @(201,84) 90x22
+Switch "Larger Accessibility Sizes" value="0" @(201,160) 330x29
+StaticText "Apps that support Dynamic Type will adjust to your preferred reading size below." @(201,228) 312x65
