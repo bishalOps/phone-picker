@@ -1,8 +1,0 @@
-StaticText "Personalize Fitness and Health" @(201,154) 326x28
-StaticText "This information ensures Fitness and Health data are as accurate as possible. These details are not shared with Apple." @(201,224) 326x112
-Cell "Date of Birth, Not Set" @(201,342) 326x52
-Cell "Sex, Not Set" @(201,394) 326x52
-Cell "Height, Not Set" @(201,446) 326x52
-Cell "Weight, Not Set" @(201,498) 326x52
-Cell "Add a Pregnancy in Health" @(201,585) 326x54
-Button "Continue" @(201,810) 326x52

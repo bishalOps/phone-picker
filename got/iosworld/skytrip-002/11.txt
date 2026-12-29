@@ -1,0 +1,33 @@
+Button "Month" @(176,491) 320x39
+Button "Friday, January 1" @(261,562) 44x39
+Button "Saturday, January 2" @(303,562) 43x39
+Button "Sunday, January 3" @(48,600) 44x39
+Button "Monday, January 4" @(90,600) 44x39
+Button "Tuesday, January 5" @(133,600) 44x39
+Button "Wednesday, January 6" @(175,600) 43x39
+Button "Thursday, January 7" @(218,600) 43x39
+Button "Friday, January 8" @(261,600) 44x39
+Button "Saturday, January 9" @(303,600) 43x39
+Button "Sunday, January 10" @(48,638) 44x38
+Button "Monday, January 11" @(90,638) 44x38
+Button "Tuesday, January 12" @(133,638) 44x38
+Button "Wednesday, January 13" @(175,638) 43x38
+Button "Thursday, January 14" @(218,638) 43x38
+Button "Friday, January 15" @(261,638) 44x38
+Button "Saturday, January 16" @(303,638) 43x38
+Button "Sunday, January 17" @(48,676) 44x38
+Button "Monday, January 18" @(90,676) 44x38
+Button "Tuesday, January 19" @(133,676) 44x38
+Button "Wednesday, January 20" @(175,676) 43x38
+Button "Thursday, January 21" @(218,676) 43x38
+Button "Friday, January 22" @(261,676) 44x38
+Button "Saturday, January 23" @(303,676) 43x38
+Button "Sunday, January 24" @(48,714) 44x38
+Button "Monday, January 25" @(90,714) 44x38
+Button "Tuesday, January 26" @(133,714) 44x38
+Button "Wednesday, January 27" @(175,714) 43x38
+Button "Thursday, January 28" @(218,714) 43x38
+Button "Friday, January 29" @(261,714) 44x38
+Button "Saturday, January 30" @(303,714) 43x38
+Button "Sunday, January 31" @(48,752) 44x38
+Button "dismiss popup" @(201,437) 402x874

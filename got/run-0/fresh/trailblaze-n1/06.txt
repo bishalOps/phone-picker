@@ -1,4 +1,0 @@
-StaticText "Daily Move Goal" @(201,153) 326x27
-StaticText "Set a goal based on how active you are, or how active you’d like to be, each day." @(201,210) 326x84
-SegmentedControl "Lightly, Moderately, Highly" @(201,287) 304x33
-Button "Set Move Goal" @(201,810) 326x52

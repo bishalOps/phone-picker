@@ -1,6 +1,0 @@
-Button "Cancel" @(59,100) 78x36
-StaticText "Add Alarm" @(201,100) 84x22
-Button "Save" @(350,100) 63x36
-TextField "Label" @(201,425) 362x45
-StaticText "Repeat" @(41,475) 44x17
-Button "Never" @(201,513) 362x45

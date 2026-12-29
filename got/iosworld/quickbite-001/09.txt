@@ -1,0 +1,38 @@
+Button "Back" @(38,84) 44x44
+StaticText "Cart" @(201,84) 36x22
+StaticText "Chipotle Mexican Grill" @(201,144) 402x56
+Button "+" @(371,205) 30x29
+StaticText "2" @(341,205) 30x29
+StaticText "Chicken Bowl" @(64,190) 96x19
+StaticText "$23.50" @(37,211) 43x16
+Button "-" @(311,205) 30x29
+StaticText "Delivery" @(201,258) 402x39
+Cell "Deliver to Home, 410 Brannan St, Unit 12B" @(201,311) 402x69
+Button "chevron" @(376,311) 11x15
+StaticText "Payment Methods" @(201,364) 402x39
+Cell "Total Checking (...6645), VISA DEBIT" @(201,417) 402x69
+Cell "Savings (...1032), MASTERCARD DEBIT" @(201,485) 402x69
+Cell "Freedom Unlimited (...2095), VISA" @(201,553) 402x69
+Button "Done" @(370,553) 20x18
+StaticText "Subtotal" @(43,604) 55x18
+StaticText "$23.50" @(228,604) 316x18
+StaticText "Delivery Fee" @(56,627) 80x18
+StaticText "$1.99" @(240,627) 291x18
+StaticText "Service Fee" @(54,650) 76x18
+StaticText "$2.99" @(238,650) 295x18
+StaticText "Tax" @(27,673) 23x18
+StaticText "$1.94" @(212,673) 348x18
+StaticText "Dasher Tip" @(51,696) 70x18
+StaticText "$3.00" @(236,696) 300x18
+StaticText "Total" @(33,726) 35x18
+StaticText "$33.42" @(218,726) 336x18
+StaticText "Dasher tip" @(54,759) 76x19
+Button "$0" @(50,794) 68x37
+Button "$2" @(125,794) 69x37
+Button "$3" @(201,794) 68x37
+Button "$4" @(276,794) 69x37
+Button "Other" @(352,794) 68x37
+Button "home" @(74,822) 98x54
+Button "Browse" @(158,822) 99x54
+Button "Orders" @(243,822) 99x54
+Button "Account" @(328,822) 98x54

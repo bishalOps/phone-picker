@@ -1,4 +1,0 @@
-StaticText "Locked Private Browsing" @(201,275) 326x27
-StaticText "Private Browsing will lock when you leave Safari, leave Private Browsing, or lock your iPhone. You can unlock Private Browsing with Face ID " @(201,405) 326x231
-Button "Turn On Locked Private Browsing" @(201,748) 326x52
-Button "Not Now" @(201,810) 326x52

@@ -1,0 +1,4 @@
+Button "Back" @(38,84) 36x36
+Button "More" @(364,84) 36x36
+StaticText "No Photos or Videos" @(201,620) 156x21
+StaticText "You can sync photos and videos onto your iPhone using Finder." @(201,652) 294x39

@@ -1,0 +1,10 @@
+Button "Close" @(38,110) 26x36
+Button "Aiden Cross" @(201,110) 92x20
+Button "More" @(319,110) 29x36
+Button "Favorite" @(365,110) 34x36
+StaticText "Aiden Cross" @(174,297) 102x22
+StaticText "• 1st" @(264,297) 29x18
+StaticText "Platform Engineer at HashiCorp" @(201,319) 192x17
+Button "Attachements" @(28,810) 24x26
+TextField "Write a message..." @(198,810) 271x22
+Button "Microphone" @(376,810) 20x24

@@ -1,6 +1,0 @@
-Button "Cancel" @(58,100) 77x36
-StaticText "Log Weight" @(105,156) 179x42
-Cell "Weight" @(201,204) 370x41
-TextField "182.2" @(201,250) 338x23
-Cell "LB" @(201,302) 370x53
-Button "Save Weight" @(201,389) 370x53

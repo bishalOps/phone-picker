@@ -1,5 +1,0 @@
-Button "Back" @(58,816) 48x48
-Button "Page Menu" @(114,816) 40x40
-TextField "Address, ‎wikipedia.org" @(201,816) 105x21
-Button "Close" @(290,816) 19x21
-Button "More" @(344,816) 48x48

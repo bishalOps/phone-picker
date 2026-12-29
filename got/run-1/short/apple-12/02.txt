@@ -1,5 +1,0 @@
-StaticText "Allow “Calendar” to use your location?" @(201,331) 260x43
-StaticText "Your location is used for time to leave alerts, to improve location searches, and to suggest event locations." @(201,388) 260x59
-Button "Allow Once" @(201,462) 288x48
-Button "Allow While Using App" @(201,518) 288x48
-Button "Don’t Allow" @(201,574) 288x48

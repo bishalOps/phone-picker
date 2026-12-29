@@ -1,7 +1,0 @@
-Button "Folders" @(38,84) 44x44
-Button "More" @(364,84) 30x36
-StaticText "Recipes" @(79,140) 128x42
-Button "Banana Bread, 12/15/26, ·, Mom's recipe" @(201,206) 370x76
-Button "Quick Garlic Pasta, 11/19/26, ·, 15-minute weeknight dinner" @(201,281) 370x76
-StaticText "2 Notes" @(201,822) 34x31
-Button "Compose" @(350,822) 30x36

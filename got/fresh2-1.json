@@ -1,0 +1,557 @@
+[
+ {
+  "name": "cinephile-m1",
+  "say": "Show the movies I've already seen in Cinephile",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 42,
+    "pick": "Cinephile (icon)",
+    "seconds": 106.8
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.cinephile",
+    "home": false,
+    "items": 10,
+    "pick": "Movies (text)",
+    "seconds": 19.9
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.cinephile",
+    "home": false,
+    "items": 27,
+    "pick": "DONE: the request is already finished",
+    "seconds": 88.3
+   }
+  ],
+  "history": [
+   "tapped Cinephile",
+   "tapped Movies"
+  ]
+ },
+ {
+  "name": "clouddocs-m1",
+  "say": "Open the Mobile Launch Plan in CloudDocs",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "CloudDocs (icon)",
+    "seconds": 46.1
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.clouddocs",
+    "home": false,
+    "items": 13,
+    "pick": "Mar 5, 2026, , Mobile launch plan, Priorities, - Verify onboarding flows across every app, - Align default signed-in user profiles, - Tighte (text)",
+    "seconds": 51.9
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.clouddocs",
+    "home": false,
+    "items": 9,
+    "pick": "DONE: the request is already finished",
+    "seconds": 29.0
+   }
+  ],
+  "history": [
+   "tapped CloudDocs",
+   "tapped Mar 5, 2026, , Mobile launch plan, Priorities, - Verify onboarding flows across every app, - Align default signed-in user profiles, - Tighte"
+  ]
+ },
+ {
+  "name": "cloudslides-m1",
+  "say": "Open my Design System slides in CloudSlides",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "CloudSlides (icon)",
+    "seconds": 31.4
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.cloudslides",
+    "home": false,
+    "items": 22,
+    "pick": "Design System Update (text)",
+    "seconds": 21.4
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.cloudslides",
+    "home": false,
+    "items": 13,
+    "pick": "DONE: the request is already finished",
+    "seconds": 20.6
+   }
+  ],
+  "history": [
+   "tapped CloudSlides",
+   "tapped Design System Update"
+  ]
+ },
+ {
+  "name": "lockedin-m1",
+  "say": "Show my messages on LockedIn",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "LockedIn (icon)",
+    "seconds": 52.2
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.lockedin",
+    "home": false,
+    "items": 44,
+    "pick": "Message (icon)",
+    "seconds": 46.5
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.lockedin",
+    "home": false,
+    "items": 37,
+    "pick": "DONE: the request is already finished",
+    "seconds": 56.2
+   }
+  ],
+  "history": [
+   "tapped LockedIn",
+   "tapped Message"
+  ]
+ },
+ {
+  "name": "mybank-m1",
+  "say": "How much do I owe on my credit card in MyBank?",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "MyBank (icon)",
+    "seconds": 59.3
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.mybank",
+    "home": false,
+    "items": 20,
+    "pick": "Freedom Unlimited (...2095), freedom, UNLIMITED, VISA, $4,588.98, Current balance, Available credit, $3,411.02, You've set up automatic paym (text)",
+    "seconds": 51.9
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.mybank",
+    "home": false,
+    "items": 20,
+    "pick": "Freedom Unlimited (...2095), freedom, UNLIMITED, VISA, $4,643.72, Current balance, Available credit, $3,356.28, You've set up automatic paym (text)",
+    "seconds": 24.5
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.mybank",
+    "home": false,
+    "items": 9,
+    "pick": "DONE: the request is already finished",
+    "seconds": 20.5
+   }
+  ],
+  "history": [
+   "tapped MyBank",
+   "tapped Freedom Unlimited (...2095), freedom, UNLIMITED, VISA, $4,643.72, Current balance, Available credit, $3,356.28, You've set up automatic paym"
+  ]
+ },
+ {
+  "name": "scorezone-m1",
+  "say": "Show NFL scores in ScoreZone",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "ScoreZone (icon)",
+    "seconds": 55.2
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.scorezone",
+    "home": false,
+    "items": 22,
+    "pick": "Scores (text)",
+    "seconds": 41.4
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.scorezone",
+    "home": false,
+    "items": 26,
+    "pick": "NFL (text)",
+    "seconds": 18.6
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.scorezone",
+    "home": false,
+    "items": 49,
+    "pick": "DONE: the request is already finished",
+    "seconds": 53.8
+   }
+  ],
+  "history": [
+   "tapped ScoreZone",
+   "tapped Scores",
+   "tapped NFL"
+  ]
+ },
+ {
+  "name": "stayfinder-m1",
+  "say": "Show my trips in StayFinder",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "StayFinder (icon)",
+    "seconds": 55.2
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.stayfinder",
+    "home": false,
+    "items": 13,
+    "pick": "Trips (text)",
+    "seconds": 27.8
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.stayfinder",
+    "home": false,
+    "items": 11,
+    "pick": "DONE: the request is already finished",
+    "seconds": 27.4
+   }
+  ],
+  "history": [
+   "tapped StayFinder",
+   "tapped Trips"
+  ]
+ },
+ {
+  "name": "ticketbox-m1",
+  "say": "Show concerts in TicketBox",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 42,
+    "pick": "TicketBox (icon)",
+    "seconds": 63.2
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.ticketbox",
+    "home": false,
+    "items": 20,
+    "pick": "Concerts (text)",
+    "seconds": 27.9
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.ticketbox",
+    "home": false,
+    "items": 20,
+    "pick": "DONE: the request is already finished",
+    "seconds": 21.0
+   }
+  ],
+  "history": [
+   "tapped TicketBox",
+   "tapped Concerts"
+  ]
+ },
+ {
+  "name": "apple-m1",
+  "say": "Turn on reduce transparency",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 42,
+    "pick": "Settings (icon)",
+    "seconds": 61.3
+   },
+   {
+    "n": 2,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 12,
+    "pick": "Accessibility (text)",
+    "seconds": 27.8
+   },
+   {
+    "n": 3,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 17,
+    "pick": "Display & Text Size (text)",
+    "seconds": 22.6
+   },
+   {
+    "n": 4,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 13,
+    "pick": "Reduce Transparency (switch, off)",
+    "seconds": 20.0
+   },
+   {
+    "n": 5,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 13,
+    "pick": "DONE: the request is already finished",
+    "seconds": 34.3
+   }
+  ],
+  "history": [
+   "tapped Settings",
+   "tapped Accessibility",
+   "tapped Display & Text Size",
+   "tapped Reduce Transparency"
+  ]
+ },
+ {
+  "name": "apple-m4",
+  "say": "Which fonts are on my iPhone?",
+  "ended": "stuck",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 42,
+    "pick": "Settings (icon)",
+    "seconds": 53.3
+   },
+   {
+    "n": 2,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 12,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 19.2
+   },
+   {
+    "n": 3,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 13,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 10.4
+   },
+   {
+    "n": 4,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 13,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 10.2
+   },
+   {
+    "n": 5,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 12,
+    "pick": "Apps (text)",
+    "seconds": 20.3
+   },
+   {
+    "n": 6,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 15,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 26.2
+   },
+   {
+    "n": 7,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 17,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 49.1
+   },
+   {
+    "n": 8,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 16,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 24.3
+   },
+   {
+    "n": 9,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 17,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 14.2
+   },
+   {
+    "n": 10,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 18,
+    "pick": "Settings (icon)",
+    "seconds": 14.7
+   },
+   {
+    "n": 11,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 13,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 29.1
+   },
+   {
+    "n": 12,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 12,
+    "pick": "Apps (text)",
+    "seconds": 17.1
+   },
+   {
+    "n": 13,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 15,
+    "pick": "Settings (icon)",
+    "seconds": 14.5
+   },
+   {
+    "n": 14,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 12,
+    "pick": "Apps (text)",
+    "seconds": 6.6
+   }
+  ],
+  "history": [
+   "tapped Settings",
+   "scroll",
+   "scroll",
+   "scroll",
+   "tapped Apps",
+   "scroll",
+   "scroll",
+   "scroll",
+   "scroll",
+   "tapped Settings",
+   "scroll",
+   "tapped Apps",
+   "tapped Settings"
+  ]
+ },
+ {
+  "name": "apple-m7",
+  "say": "Show my recently saved photos",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 42,
+    "pick": "Photos (icon)",
+    "seconds": 50.1
+   },
+   {
+    "n": 2,
+    "app": "com.apple.mobileslideshow",
+    "home": false,
+    "items": 7,
+    "pick": "Collections (text)",
+    "seconds": 31.3
+   },
+   {
+    "n": 3,
+    "app": "com.apple.mobileslideshow",
+    "home": false,
+    "items": 3,
+    "pick": "Continue (text)",
+    "seconds": 24.2
+   },
+   {
+    "n": 4,
+    "app": "com.apple.springboard",
+    "home": false,
+    "items": 4,
+    "pick": "Allow (text)",
+    "seconds": 48.4,
+    "held": "sending (the button says only “Allow”)"
+   },
+   {
+    "n": 5,
+    "app": "com.apple.mobileslideshow",
+    "home": false,
+    "items": 7,
+    "pick": "Collections (text)",
+    "seconds": 25.1
+   },
+   {
+    "n": 6,
+    "app": "com.apple.mobileslideshow",
+    "home": false,
+    "items": 24,
+    "pick": "Recently Saved (text)",
+    "seconds": 50.6
+   },
+   {
+    "n": 7,
+    "app": "com.apple.mobileslideshow",
+    "home": false,
+    "items": 4,
+    "pick": "DONE: the request is already finished",
+    "seconds": 24.2
+   }
+  ],
+  "history": [
+   "tapped Photos",
+   "tapped Continue",
+   "tapped Allow",
+   "tapped Collections",
+   "tapped Recently Saved"
+  ]
+ }
+]

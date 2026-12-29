@@ -1,2 +1,0 @@
-Button "Privacy & Security" @(38,84) 44x44
-StaticText "Speech Recognition" @(201,84) 160x22

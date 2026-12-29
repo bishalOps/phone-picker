@@ -1,0 +1,17 @@
+Button "Settings" @(38,84) 44x44
+StaticText "Apps" @(201,84) 42x22
+Button "CloudSlides" @(201,76) 370x52
+Button "Contacts" @(201,128) 370x52
+Cell "D" @(201,191) 370x41
+Button "DineSpot" @(201,237) 370x53
+Cell "F" @(201,301) 370x41
+Button "Files" @(201,347) 370x53
+Button "Fitness" @(201,399) 370x53
+Button "FreshCart" @(201,451) 370x53
+Cell "H" @(201,515) 370x41
+Button "Health" @(201,561) 370x53
+Cell "L" @(201,625) 370x41
+Button "LockedIn" @(201,671) 370x53
+Cell "M" @(201,734) 370x41
+Button "Mail" @(201,781) 370x53
+SearchField "Search Apps" @(200,822) 337x38

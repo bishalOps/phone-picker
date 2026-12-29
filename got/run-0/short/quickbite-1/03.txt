@@ -1,6 +1,0 @@
-SegmentedControl "Orders" @(201,84) 122x48
-Cell "No active orders, Place an order to see tracking" @(201,182) 402x62
-Button "home" @(74,822) 98x54
-Button "Browse" @(158,822) 99x54
-Button "Orders" @(243,822) 99x54
-Button "Account" @(328,822) 98x54

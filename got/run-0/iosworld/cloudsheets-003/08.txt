@@ -1,8 +1,0 @@
-Button "Comments" @(254,164) 251x43
-Button "Rename spreadsheet" @(254,206) 251x43
-Button "Share" @(254,248) 251x43
-Button "Move" @(254,290) 251x43
-Button "Duplicate spreadsheet" @(254,332) 251x43
-Button "Move to trash" @(254,374) 251x43
-Button "Insert row below" @(254,416) 251x43
-Button "Insert column right" @(254,458) 251x43

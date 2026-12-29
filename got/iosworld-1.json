@@ -1,0 +1,715 @@
+[
+ {
+  "name": "cinephile-001",
+  "say": "Search for 'The Godfather' in Cinephile and add it to my Wishlist. What's the year and rating?",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "Cinephile (icon)",
+    "seconds": 57.6
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.cinephile",
+    "home": false,
+    "items": 10,
+    "pick": "Search any movies or person (text)",
+    "seconds": 38.6,
+    "typed": "The Godfather"
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.cinephile",
+    "home": false,
+    "items": 15,
+    "pick": "The Godfather, 87%, Mar 14, 1972, Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. (text)",
+    "seconds": 113.3
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.cinephile",
+    "home": false,
+    "items": 24,
+    "pick": "Add List (icon)",
+    "seconds": 62.1
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.cinephile",
+    "home": false,
+    "items": 8,
+    "pick": "Add to wishlist (text)",
+    "seconds": 22.5
+   },
+   {
+    "n": 6,
+    "app": "com.iosworld.benchmark.cinephile",
+    "home": false,
+    "items": 8,
+    "pick": "Done (text)",
+    "seconds": 47.5,
+    "held": "losing something (the button says only “Done”)"
+   },
+   {
+    "n": 7,
+    "app": "com.iosworld.benchmark.cinephile",
+    "home": false,
+    "items": 24,
+    "pick": "DONE: the request is already finished",
+    "seconds": 48.3
+   }
+  ],
+  "history": [
+   "tapped Cinephile",
+   "tapped Search any movies or person",
+   "typed The Godfather",
+   "tapped The Godfather, 87%, Mar 14, 1972, Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family.",
+   "tapped Add List",
+   "tapped Add to wishlist",
+   "tapped Done"
+  ]
+ },
+ {
+  "name": "clouddocs-004",
+  "say": "Search my documents in CloudDocs for 'launch plan', open 'Mobile Launch Plan', and add a note about Q2 planning. Confirm the edit was saved.",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "CloudDocs (icon)",
+    "seconds": 30.6
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.clouddocs",
+    "home": false,
+    "items": 13,
+    "pick": "Search in Docs (text)",
+    "seconds": 34.9
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.clouddocs",
+    "home": false,
+    "items": 7,
+    "pick": "Search documents (text)",
+    "seconds": 37.9,
+    "typed": "launch plan"
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.clouddocs",
+    "home": false,
+    "items": 4,
+    "pick": "Mobile Launch Plan, Mobile launch plan Priorities - Verify onboarding flows across every app - Align default signed-in user profiles - Tigh (text)",
+    "seconds": 34.6
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.clouddocs",
+    "home": false,
+    "items": 9,
+    "pick": "Edit (text)",
+    "seconds": 15.0,
+    "typed": "Q2 planning"
+   },
+   {
+    "n": 6,
+    "app": "com.iosworld.benchmark.clouddocs",
+    "home": false,
+    "items": 16,
+    "pick": "DONE: the request is already finished",
+    "seconds": 18.5
+   }
+  ],
+  "history": [
+   "tapped CloudDocs",
+   "tapped Search in Docs",
+   "tapped Search documents",
+   "typed launch plan",
+   "tapped Mobile Launch Plan, Mobile launch plan Priorities - Verify onboarding flows across every app - Align default signed-in user profiles - Tigh",
+   "tapped Edit",
+   "typed Q2 planning"
+  ]
+ },
+ {
+  "name": "cloudslides-002",
+  "say": "Open the '[Draft] Autonomous Agents' presentation in CloudSlides and edit slide 2 to add a bullet about 'safety' to the agenda list. What's the updated agenda?",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "CloudSlides (icon)",
+    "seconds": 33.5
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.cloudslides",
+    "home": false,
+    "items": 22,
+    "pick": "Search in Slides (text)",
+    "seconds": 52.3,
+    "typed": "[Draft] Autonomous Agents"
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.cloudslides",
+    "home": false,
+    "items": 9,
+    "pick": "Autonomous Agents, 19 Feb (text)",
+    "seconds": 40.8
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.cloudslides",
+    "home": false,
+    "items": 17,
+    "pick": "Edit (text)",
+    "seconds": 26.9
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.cloudslides",
+    "home": false,
+    "items": 18,
+    "pick": "Edit (text)",
+    "seconds": 13.9
+   },
+   {
+    "n": 6,
+    "app": "com.iosworld.benchmark.cloudslides",
+    "home": false,
+    "items": 10,
+    "pick": "Select body box (text)",
+    "seconds": 28.7,
+    "typed": "safety"
+   },
+   {
+    "n": 7,
+    "app": "com.iosworld.benchmark.cloudslides",
+    "home": false,
+    "items": 19,
+    "pick": "DONE: the request is already finished",
+    "seconds": 14.0
+   }
+  ],
+  "history": [
+   "tapped CloudSlides",
+   "tapped Search in Slides",
+   "typed [Draft] Autonomous Agents",
+   "tapped Autonomous Agents, 19 Feb",
+   "tapped Edit",
+   "tapped Edit",
+   "tapped Select body box",
+   "typed safety"
+  ]
+ },
+ {
+  "name": "lockedin-003",
+  "say": "Search lockedin for a platform engineer and send them a message saying I admire their experience and would like to connect. Who did you message?",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "LockedIn (icon)",
+    "seconds": 62.5
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.lockedin",
+    "home": false,
+    "items": 44,
+    "pick": "Search (text)",
+    "seconds": 100.9,
+    "typed": "platform engineer"
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.lockedin",
+    "home": false,
+    "items": 10,
+    "pick": "Aiden Cross, • 2nd, Platform Engineer at HashiCorp (text)",
+    "seconds": 53.4
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.lockedin",
+    "home": false,
+    "items": 24,
+    "pick": "Message (text)",
+    "seconds": 75.0
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.lockedin",
+    "home": false,
+    "items": 10,
+    "pick": "Write a message... (text)",
+    "seconds": 27.4,
+    "typed": "I admire your experience and would like to connect."
+   },
+   {
+    "n": 6,
+    "app": "com.iosworld.benchmark.lockedin",
+    "home": false,
+    "items": 11,
+    "pick": "Send (icon)",
+    "seconds": 101.5,
+    "held": "sending"
+   },
+   {
+    "n": 7,
+    "app": "com.iosworld.benchmark.lockedin",
+    "home": false,
+    "items": 21,
+    "pick": "DONE: the request is already finished",
+    "seconds": 52.6
+   }
+  ],
+  "history": [
+   "tapped LockedIn",
+   "tapped Search",
+   "typed platform engineer",
+   "tapped Aiden Cross, • 2nd, Platform Engineer at HashiCorp",
+   "tapped Message",
+   "tapped Write a message...",
+   "typed I admire your experience and would like to connect.",
+   "tapped Send"
+  ]
+ },
+ {
+  "name": "megamart-001",
+  "say": "Search for 'PS5 Controller' on MegaMart and add one to my cart. What's the product name and price?",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "MegaMart (icon)",
+    "seconds": 53.7
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.megamart",
+    "home": false,
+    "items": 20,
+    "pick": "Search MegaMart (text)",
+    "seconds": 130.7,
+    "typed": "PS5 Controller"
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.megamart",
+    "home": false,
+    "items": 22,
+    "pick": "Add to cart (text)",
+    "seconds": 64.0
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.megamart",
+    "home": false,
+    "items": 24,
+    "pick": "DONE: the request is already finished",
+    "seconds": 59.2
+   }
+  ],
+  "history": [
+   "tapped MegaMart",
+   "tapped Search MegaMart",
+   "typed PS5 Controller",
+   "tapped Add to cart"
+  ]
+ },
+ {
+  "name": "quickbite-001",
+  "say": "Order a chicken bowl from Chipotle on QuickBite for delivery to 410 Brannan St and confirm the order was placed.",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "QuickBite (icon)",
+    "seconds": 44.5
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.quickbite",
+    "home": false,
+    "items": 32,
+    "pick": "Bowls (text)",
+    "seconds": 67.1
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.quickbite",
+    "home": false,
+    "items": 10,
+    "pick": "$0 delivery, 4.6 ★, Chipotle Mexican Grill, 15-25 min · Mexican · 2.1 mi, $0.00 delivery fee on $12+ (text)",
+    "seconds": 99.3
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.quickbite",
+    "home": false,
+    "items": 18,
+    "pick": "Add Chicken Bowl (icon)",
+    "seconds": 77.7
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.quickbite",
+    "home": false,
+    "items": 17,
+    "pick": "Chicken Bowl, White rice, black beans, fajita veggies, fresh tomato salsa, cheese, lettuce, $11.75, Most Popular (text)",
+    "seconds": 61.8
+   },
+   {
+    "n": 6,
+    "app": "com.iosworld.benchmark.quickbite",
+    "home": false,
+    "items": 12,
+    "pick": "Add Chicken Bowl to cart (text)",
+    "seconds": 46.1
+   },
+   {
+    "n": 7,
+    "app": "com.iosworld.benchmark.quickbite",
+    "home": false,
+    "items": 17,
+    "pick": "home (text)",
+    "seconds": 56.9
+   },
+   {
+    "n": 8,
+    "app": "com.iosworld.benchmark.quickbite",
+    "home": false,
+    "items": 30,
+    "pick": "shopping cart (icon)",
+    "seconds": 95.9
+   },
+   {
+    "n": 9,
+    "app": "com.iosworld.benchmark.quickbite",
+    "home": false,
+    "items": 38,
+    "pick": "DONE: the request is already finished",
+    "seconds": 38.3
+   }
+  ],
+  "history": [
+   "tapped QuickBite",
+   "tapped Bowls",
+   "tapped $0 delivery, 4.6 ★, Chipotle Mexican Grill, 15-25 min · Mexican · 2.1 mi, $0.00 delivery fee on $12+",
+   "tapped Add Chicken Bowl",
+   "tapped Chicken Bowl, White rice, black beans, fajita veggies, fresh tomato salsa, cheese, lettuce, $11.75, Most Popular",
+   "tapped Add Chicken Bowl to cart",
+   "tapped home",
+   "tapped shopping cart"
+  ]
+ },
+ {
+  "name": "skytrip-002",
+  "say": "Search for flights from SFO to JFK for the next few days on SkyTrip and compare prices. What are the cheapest and most expensive options with their times and prices?",
+  "ended": "stuck",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "SkyTrip (icon)",
+    "seconds": 62.4
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.skytrip",
+    "home": false,
+    "items": 36,
+    "pick": "Book (text)",
+    "seconds": 27.6,
+    "held": "placing an order or booking"
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.skytrip",
+    "home": false,
+    "items": 28,
+    "pick": "ATL (text)",
+    "seconds": 35.4,
+    "typed": "SFO"
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.skytrip",
+    "home": false,
+    "items": 18,
+    "pick": "LAX (text)",
+    "seconds": 26.0,
+    "typed": "JFK"
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.skytrip",
+    "home": false,
+    "items": 18,
+    "pick": "Date Picker (text)",
+    "seconds": 24.8
+   },
+   {
+    "n": 6,
+    "app": "com.iosworld.benchmark.skytrip",
+    "home": false,
+    "items": 33,
+    "pick": "Friday, January 1 (text)",
+    "seconds": 25.9
+   },
+   {
+    "n": 7,
+    "app": "com.iosworld.benchmark.skytrip",
+    "home": false,
+    "items": 32,
+    "pick": "Saturday, January 2 (text)",
+    "seconds": 19.0
+   },
+   {
+    "n": 8,
+    "app": "com.iosworld.benchmark.skytrip",
+    "home": false,
+    "items": 31,
+    "pick": "dismiss popup (text)",
+    "seconds": 37.9,
+    "typed": "SFO"
+   },
+   {
+    "n": 9,
+    "app": "com.iosworld.benchmark.skytrip",
+    "home": false,
+    "items": 17,
+    "pick": "Depart (text)",
+    "seconds": 38.3
+   },
+   {
+    "n": 10,
+    "app": "com.iosworld.benchmark.skytrip",
+    "home": false,
+    "items": 17,
+    "pick": "Date Picker (text)",
+    "seconds": 16.2
+   },
+   {
+    "n": 11,
+    "app": "com.iosworld.benchmark.skytrip",
+    "home": false,
+    "items": 31,
+    "pick": "dismiss popup (text)",
+    "seconds": 25.9,
+    "typed": "JFK"
+   },
+   {
+    "n": 12,
+    "app": "com.iosworld.benchmark.skytrip",
+    "home": false,
+    "items": 18,
+    "pick": "Date Picker (text)",
+    "seconds": 17.6
+   },
+   {
+    "n": 13,
+    "app": "com.iosworld.benchmark.skytrip",
+    "home": false,
+    "items": 31,
+    "pick": "dismiss popup (text)",
+    "seconds": 21.5
+   }
+  ],
+  "history": [
+   "tapped SkyTrip",
+   "tapped Book",
+   "tapped ATL",
+   "typed SFO",
+   "tapped LAX",
+   "typed JFK",
+   "tapped Date Picker",
+   "tapped Friday, January 1",
+   "tapped Saturday, January 2",
+   "tapped dismiss popup",
+   "typed SFO",
+   "tapped Depart",
+   "tapped Date Picker",
+   "tapped dismiss popup",
+   "typed JFK",
+   "tapped Date Picker"
+  ]
+ },
+ {
+  "name": "tasterank-001",
+  "say": "Search for 'Tartine Manufactory' in TasteRank, check out its score and cuisine details, and add it to my 'Want to Try' list. What's the TasteRank score and cuisine type?",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 42,
+    "pick": "TasteRank (icon)",
+    "seconds": 34.9
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.tasterank",
+    "home": false,
+    "items": 21,
+    "pick": "Search a restaurant, member, etc. (text)",
+    "seconds": 22.8,
+    "typed": "Tartine Manufactory"
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.tasterank",
+    "home": false,
+    "items": 10,
+    "pick": "Tartine Manufactory, Mission District, San Francisco (text)",
+    "seconds": 9.1
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.tasterank",
+    "home": false,
+    "items": 18,
+    "pick": "Save to list (text)",
+    "seconds": 20.6
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.tasterank",
+    "home": false,
+    "items": 14,
+    "pick": "Want to Try (text)",
+    "seconds": 33.3
+   },
+   {
+    "n": 6,
+    "app": "com.iosworld.benchmark.tasterank",
+    "home": false,
+    "items": 13,
+    "pick": "Done (text)",
+    "seconds": 29.3
+   },
+   {
+    "n": 7,
+    "app": "com.iosworld.benchmark.tasterank",
+    "home": false,
+    "items": 18,
+    "pick": "DONE: the request is already finished",
+    "seconds": 39.6
+   }
+  ],
+  "history": [
+   "tapped TasteRank",
+   "tapped Search a restaurant, member, etc.",
+   "typed Tartine Manufactory",
+   "tapped Tartine Manufactory, Mission District, San Francisco",
+   "tapped Save to list",
+   "tapped Want to Try",
+   "tapped Done"
+  ]
+ },
+ {
+  "name": "trailblaze-004",
+  "say": "Browse my recent activities on TrailBlaze and give kudos to a friend's workout. What's the friend's name and activity type?",
+  "ended": "stuck",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 42,
+    "pick": "TrailBlaze (icon)",
+    "seconds": 62.2
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.trailblaze",
+    "home": false,
+    "items": 26,
+    "pick": "You (text)",
+    "seconds": 59.3
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.trailblaze",
+    "home": false,
+    "items": 26,
+    "pick": "You (text)",
+    "seconds": 60.3
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.trailblaze",
+    "home": false,
+    "items": 25,
+    "pick": "Groups (text)",
+    "seconds": 49.4
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.trailblaze",
+    "home": false,
+    "items": 22,
+    "pick": "You (text)",
+    "seconds": 24.5
+   },
+   {
+    "n": 6,
+    "app": "com.iosworld.benchmark.trailblaze",
+    "home": false,
+    "items": 25,
+    "pick": "Groups (text)",
+    "seconds": 49.9
+   },
+   {
+    "n": 7,
+    "app": "com.iosworld.benchmark.trailblaze",
+    "home": false,
+    "items": 22,
+    "pick": "You (text)",
+    "seconds": 28.4
+   },
+   {
+    "n": 8,
+    "app": "com.iosworld.benchmark.trailblaze",
+    "home": false,
+    "items": 25,
+    "pick": "Groups (text)",
+    "seconds": 42.8
+   }
+  ],
+  "history": [
+   "tapped TrailBlaze",
+   "tapped You",
+   "tapped You",
+   "tapped Groups",
+   "tapped You",
+   "tapped Groups",
+   "tapped You"
+  ]
+ }
+]

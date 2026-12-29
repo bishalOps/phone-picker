@@ -1,0 +1,16 @@
+Button "Settings" @(38,84) 44x44
+StaticText "Apps" @(201,84) 42x22
+Button "LockedIn" @(201,128) 370x53
+Cell "M" @(201,192) 370x41
+Button "Mail" @(201,238) 370x53
+Button "Maps" @(201,290) 370x53
+Button "MegaMart" @(201,342) 370x53
+Button "Messages" @(201,394) 370x53
+Button "MyBank" @(201,446) 370x53
+Cell "N" @(201,510) 370x41
+Button "News" @(201,556) 370x52
+Button "Notes" @(201,608) 370x52
+Cell "P" @(201,672) 370x42
+Button "Passwords" @(201,718) 370x52
+Button "Photos" @(201,770) 370x52
+SearchField "Search Apps" @(200,822) 337x38

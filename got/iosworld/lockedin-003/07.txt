@@ -1,0 +1,21 @@
+Button "Close" @(38,110) 26x36
+Button "Aiden Cross" @(201,110) 92x20
+Button "More" @(319,110) 29x36
+Button "Favorite" @(365,110) 34x36
+StaticText "Aiden Cross" @(174,145) 102x22
+StaticText "• 1st" @(264,145) 29x18
+StaticText "Platform Engineer at HashiCorp" @(201,167) 192x17
+StaticText "DEC 29" @(201,226) 44x15
+StaticText "4:05 PM" @(363,256) 45x14
+StaticText "I admire your experience and would like to connect." @(243,293) 258x35
+StaticText "Aiden Cross" @(88,355) 72x15
+StaticText "4:05 PM" @(160,356) 45x14
+StaticText "Absolutely, always great to expand the network! Looking forward to staying in touch." @(179,402) 227x52
+Button "Thanks, Aiden!" @(76,485) 121x32
+Button "Sounds great!" @(202,485) 116x32
+Button "Let's connect" @(323,485) 113x32
+Button "Attachements" @(28,538) 24x26
+TextField "Write a message..." @(198,537) 271x19
+Button "Microphone" @(376,538) 20x24
+Button "Emoji" @(42,840) 69x70
+Button "Dictate" @(359,840) 69x70

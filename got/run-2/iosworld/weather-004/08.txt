@@ -1,4 +1,0 @@
-Cell "Dallas, TX" @(201,144) 362x62
-Button "Done" @(350,144) 20x18
-SearchField "Search cities, Dallas" @(171,822) 276x38
-Button "close" @(350,822) 38x38

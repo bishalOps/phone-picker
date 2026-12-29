@@ -1,4 +1,0 @@
-Button "About" @(38,84) 44x44
-StaticText "iOS Version" @(201,84) 92x22
-Cell "This update includes improvements and bug fixes for your iPhone." @(201,216) 362x91
-Button "iOS 26.5 (23F77)" @(201,196) 330x21
