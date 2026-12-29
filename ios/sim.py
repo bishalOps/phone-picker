@@ -232,7 +232,15 @@ class Sim:
         return (self.call("GET", "/wda/activeAppInfo") or {}).get("bundleId", "")
 
     def look(self) -> list[Element]:
-        tree = self.call("GET", f"/session/{self.session}/source?format=json")
+        for left in (2, 1, 0):          # a busy Mac sometimes needs a second go
+            try:
+                tree = self.call("GET", f"/session/{self.session}/source?format=json")
+                break
+            except (OSError, RuntimeError):
+                if not left:
+                    raise
+                time.sleep(5)
+                self.open_session()
         self.tree = json.loads(tree) if isinstance(tree, str) else tree
         out, self.icons, self.keyboard = items(self.tree, self.width, self.height)
         return out
@@ -246,18 +254,19 @@ class Sim:
                   {"fromX": self.width / 2, "fromY": self.height * 0.72, "toX": self.width / 2, "toY": self.height * 0.28, "duration": 0.1})
         time.sleep(1)
 
-    def page(self) -> None:
-        """The next page of the Home Screen."""
+    def page(self, back: bool = False) -> None:
+        """The next page of the Home Screen, or the one before."""
+        a, b = (0.15, 0.85) if back else (0.85, 0.15)
         self.call("POST", f"/session/{self.session}/wda/dragfromtoforduration", {
-            "fromX": self.width * 0.85, "fromY": self.height * 0.45, "toX": self.width * 0.15, "toY": self.height * 0.45, "duration": 0.1})
+            "fromX": self.width * a, "fromY": self.height * 0.45, "toX": self.width * b, "toY": self.height * 0.45, "duration": 0.1})
         time.sleep(1.2)
 
     def open_icon(self, name: str) -> None:
-        for _ in range(4):
+        for back in (True, True, False, False, False):
             hit = next((e for e in self.look() if e.kind == "Icon" and e.label == name and e.w < 120), None)
             if hit:
                 return self.tap(hit.x, hit.y)
-            self.page()
+            self.page(back)
         raise RuntimeError(f"{name} isn't on any page")
 
     def type(self, text: str) -> None:

@@ -14,7 +14,7 @@ import time
 import traceback
 from pathlib import Path
 
-from sim import BOARD, Sim, boot, bundle_of, elsewhere, sh, write
+from sim import BOARD, FIELDS, Sim, boot, bundle_of, elsewhere, sh, write
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from picker.about import notes_for                              # noqa: E402
@@ -48,16 +48,18 @@ def one(sim: Sim, model: LocalModel, task: dict, out: Path, most: int) -> dict:
     out.mkdir(parents=True, exist_ok=True)
     history: list[str] = []
     steps: list[dict] = []
-    ended, same, last = "too many steps", 0, None
+    ended, same, last, after, wrote = "too many steps", 0, None, None, ""
     sim.home()
     for n in range(1, most + 1):
-        elements = sim.look()
-        app = sim.app()
+        elements = after or sim.look()
+        app, after = sim.app(), None
         home = app == BOARD and any(e.kind == "Icon" for e in elements)
         if home:                    # every installed app, whichever page it's on, and each once
             elements = list({e.label: e for e in elements + elsewhere(sim.tree, elements) if e.kind == "Icon"}.values())
             sim.icons = [e.label for e in elements]
         (out / f"{n:02}.txt").write_text(write(elements))
+        # A box that already holds what was typed isn't offered again. It reads just like the result below it.
+        elements = [e for e in elements if not (wrote and e.kind in FIELDS and wrote in e.label)]
         sim.picture(out / f"{n:02}.png")
         seen = see(elements, "fixed", sim.icons)
         options, notes = choices(seen), background(elements)
@@ -95,12 +97,13 @@ def one(sim: Sim, model: LocalModel, task: dict, out: Path, most: int) -> dict:
             time.sleep(2)
             continue
         after = sim.look()
-        if sim.keyboard and original is not None:
+        if sim.keyboard and original is not None and (original.kind in FIELDS or not wrote):
             field = original.label or "Text field"
             text = to_type(model, task["say"], history, field, background(after))
             if text:
                 find = original.kind == "SearchField" or "search" in field.lower()
                 sim.type(text + ("\n" if find else ""))
+                wrote, after = " ".join(text.split())[:60], None
                 history.append(f"typed {text[:60]}")
                 step["typed"] = text
                 print(f"     typed: {text[:150]}", flush=True)

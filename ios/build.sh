@@ -15,10 +15,11 @@ while IFS='|' read -r name path; do
   schemes=$(xcodebuild -list $kind "$what" 2>/dev/null | awk '/Schemes:/{s=1;next} s&&NF{gsub(/^ +/,"");print}')
   scheme=$(echo "$schemes" | grep -ix "$name" || echo "$schemes" | grep -viE "test|widget|extension" | head -1)
   app=""
-  for try in 1 2; do          # a second go helps when the Mac was only too busy
+  for how in "" "SWIFT_COMPILATION_MODE=wholemodule"; do      # the second way is easier on the compiler
+  rm -rf "$RUNNER_TEMP/dd/$name"
   xcodebuild $kind "$what" -scheme "$scheme" -configuration Debug -sdk iphonesimulator \
        -destination "generic/platform=iOS Simulator" -derivedDataPath "$RUNNER_TEMP/dd/$name" \
-       ARCHS="$(uname -m)" ONLY_ACTIVE_ARCH=NO COMPILER_INDEX_STORE_ENABLE=NO build > "$LOGS/$name.log" 2>&1 \
+       ARCHS="$(uname -m)" ONLY_ACTIVE_ARCH=NO COMPILER_INDEX_STORE_ENABLE=NO $how build > "$LOGS/$name.log" 2>&1 \
     && app=$(find "$RUNNER_TEMP/dd/$name/Build/Products/Debug-iphonesimulator" -maxdepth 1 -name "*.app" | head -1)
   [[ -n "$app" ]] && break
   done
