@@ -1,0 +1,16 @@
+TextField "Search on TicketBox" @(200,116) 244x24
+Button "Filter" @(350,116) 26x25
+StaticText "Recent searches" @(135,226) 234x37
+Button "Clear" @(362,226) 44x23
+Button "Golden State Warriors" @(200,302) 365x57
+Button "Hamilton" @(200,390) 365x57
+Button "Oracle Park" @(200,478) 365x57
+Button "BE, Billie Eilish" @(200,566) 365x57
+Button "Chase Center" @(200,654) 365x57
+Button "Taylor Swift | The Eras Tour" @(200,742) 365x57
+StaticText "Suggestions" @(106,832) 177x37
+Button "Browse" @(40,818) 37x39
+Button "Search" @(120,819) 35x38
+Button "Tickets" @(201,819) 36x37
+Button "Favorites" @(281,819) 47x37
+Button "More" @(362,823) 26x30

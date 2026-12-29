@@ -1,0 +1,3 @@
+StaticText "What’s New in Photos" @(201,154) 326x28
+Button "Learn More" @(228,537) 264x18
+Button "Continue" @(201,810) 326x52

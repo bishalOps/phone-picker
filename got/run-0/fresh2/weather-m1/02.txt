@@ -1,0 +1,45 @@
+StaticText "San Francisco" @(201,135) 132x27
+StaticText "50°" @(201,211) 122x103
+StaticText "Light Rain" @(201,280) 82x22
+StaticText "59° / 59°" @(201,304) 68x20
+StaticText "Rain before 4pm, then showers and thunderstorms. Cloudy. High near 59, with temperatures falling to around 56 in the afternoon. South wind 1" @(201,391) 322x94
+StaticText "50°" @(85,488) 25x18
+StaticText "—" @(201,488) 14x18
+StaticText "96%" @(316,488) 33x18
+StaticText "Feels Like" @(86,506) 54x14
+StaticText "Wind" @(201,506) 28x14
+StaticText "Humidity" @(316,506) 49x14
+StaticText "86%" @(85,531) 33x18
+StaticText "—" @(201,531) 14x18
+StaticText "—" @(316,531) 13x18
+StaticText "Precip" @(85,549) 35x15
+StaticText "Visibility" @(201,549) 46x15
+StaticText "Pressure" @(316,549) 49x15
+StaticText "7pm" @(67,639) 26x15
+StaticText "8pm" @(141,639) 27x15
+StaticText "9pm" @(215,639) 27x15
+StaticText "10pm" @(289,639) 32x15
+StaticText "11pm" @(363,639) 30x15
+StaticText "54°" @(67,687) 26x18
+StaticText "55°" @(141,687) 26x18
+StaticText "55°" @(215,687) 26x18
+StaticText "56°" @(289,687) 26x18
+StaticText "58°" @(363,687) 26x18
+StaticText "Precipitation" @(201,764) 322x17
+StaticText "86%" @(56,794) 26x18
+StaticText "94%" @(97,793) 26x16
+StaticText "100%" @(138,792) 31x14
+StaticText "21%" @(263,804) 24x39
+StaticText "68%" @(305,792) 26x14
+StaticText "98%" @(346,792) 26x14
+StaticText "1pm" @(304,840) 23x24
+StaticText "7pm" @(56,845) 24x14
+StaticText "10pm" @(97,845) 30x14
+StaticText "1am" @(139,845) 22x14
+StaticText "4am" @(180,844) 24x15
+StaticText "7am" @(221,845) 23x14
+StaticText "10am" @(263,845) 30x14
+StaticText "4pm" @(346,844) 25x15
+Button "Add city" @(371,87) 26x26
+StaticText "Updated 7:30 PM" @(201,793) 102x15
+Button "Manage cities" @(370,818) 27x20

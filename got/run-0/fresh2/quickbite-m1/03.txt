@@ -1,0 +1,25 @@
+StaticText "Account" @(200,84) 67x22
+StaticText "JA" @(50,166) 26x24
+StaticText "Jordan A." @(143,155) 99x27
+StaticText "jordan.avery@email.com" @(173,181) 158x18
+Button "Edit" @(367,166) 30x30
+StaticText "DashPass Member" @(118,224) 128x18
+StaticText "$0 delivery fees on eligible orders" @(149,241) 193x16
+Cell "Saved Stores, 3 stores" @(201,299) 362x70
+Button "chevron" @(356,299) 11x14
+Cell "Gift Cards, Balance: $25.00" @(201,369) 362x70
+Button "chevron" @(356,369) 11x14
+Cell "Promos, 3 available" @(201,439) 362x70
+Button "chevron" @(356,439) 11x14
+Cell "Payment Methods, 3 cards" @(201,544) 362x70
+Button "chevron" @(356,544) 11x14
+Cell "Manage Addresses, 4 saved" @(201,614) 362x70
+Button "chevron" @(356,614) 11x14
+Cell "Family Sharing, Not set up" @(201,684) 362x70
+Button "chevron" @(356,684) 11x14
+Cell "DashPass, Active member" @(201,789) 362x70
+Button "chevron" @(356,789) 11x14
+Button "home" @(74,822) 98x54
+Button "Browse" @(158,822) 99x54
+Button "Orders" @(243,822) 99x54
+Button "Account" @(328,822) 98x54

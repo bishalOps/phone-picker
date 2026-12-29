@@ -1,0 +1,25 @@
+Button "Left" @(27,92) 18x14
+TextField "salmon" @(231,92) 282x20
+Button "Sort" @(89,163) 147x62
+Button "Ingredient Preferences" @(301,163) 255x62
+StaticText "Results for 'salmon'" @(118,225) 204x25
+Button "Add" @(104,343) 179x179
+StaticText "$42.45" @(44,450) 57x20
+StaticText "Kirkland Signature Fresh Farmed Atlantic Salmon Fillet" @(99,492) 167x51
+StaticText "Kirkland Signature" @(69,533) 107x16
+StaticText "About 3.11 lb / package" @(81,555) 131x15
+Button "Add" @(297,343) 179x179
+StaticText "$29.09" @(237,450) 56x20
+StaticText "Kirkland Signature Salmon Milano with Basil Pesto Butter" @(297,492) 177x51
+StaticText "Kirkland Signature" @(262,533) 107x16
+StaticText "About 1.8 lb / package" @(272,555) 126x15
+Button "Add" @(104,677) 179x179
+StaticText "$34.80" @(45,792) 58x20
+Button "Buy it again" @(297,669) 179x179
+StaticText "$42.28" @(237,775) 57x20
+Button "Free delivery unlocked for 11 items, Cart" @(201,740) 370x85
+Button "Stores" @(63,822) 77x54
+Button "Search" @(132,822) 78x54
+Button "Cart" @(201,822) 78x54
+Button "Orders" @(270,822) 78x54
+Button "Account" @(338,822) 77x54

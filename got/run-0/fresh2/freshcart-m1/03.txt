@@ -1,0 +1,30 @@
+StaticText "JA" @(42,100) 26x24
+StaticText "Jordan Avery" @(147,90) 130x25
+Button "Settings" @(374,100) 26x26
+StaticText "FreshCart+" @(117,113) 71x17
+StaticText "FreshCart+" @(102,194) 89x20
+Button "View benefits" @(325,194) 87x16
+StaticText "Saved $247.83 this year" @(138,224) 160x18
+Button "Orders" @(57,300) 45x67
+Button "Lists" @(153,300) 45x67
+Button "Gift cards" @(248,300) 59x67
+Button "Help" @(344,300) 45x67
+StaticText "Addresses" @(82,378) 96x23
+StaticText "Home" @(90,412) 43x19
+StaticText "410 Brannan St" @(115,431) 93x16
+StaticText "Work" @(88,476) 38x19
+StaticText "525 Market St" @(112,495) 86x16
+StaticText "Mom's House" @(118,540) 99x19
+StaticText "2847 Diamond St" @(122,559) 106x16
+StaticText "Gym" @(86,604) 34x19
+StaticText "1234 Folsom St" @(116,623) 95x16
+StaticText "Payment methods" @(115,694) 162x22
+StaticText "Visa" @(83,727) 31x19
+StaticText "•••• 6645" @(337,727) 61x17
+StaticText "Apple Pay" @(103,774) 71x18
+StaticText "Default wallet" @(326,774) 83x16
+Button "Stores" @(63,822) 77x54
+Button "Search" @(132,822) 78x54
+Button "Cart" @(201,822) 78x54
+Button "Orders" @(270,822) 78x54
+Button "Account" @(338,822) 77x54

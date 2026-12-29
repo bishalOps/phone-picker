@@ -1,0 +1,26 @@
+Button "Search" @(32,76) 24x25
+Button "Filter" @(77,76) 23x23
+StaticText "ScoreZone" @(199,76) 130x29
+Button "Favorite" @(322,76) 25x23
+Button "Settings" @(369,76) 27x27
+StaticText "Scores" @(33,119) 39x15
+Button "Top Events" @(80,161) 132x40
+Button "NBA" @(197,161) 85x38
+Button "NFL" @(291,161) 82x38
+Button "MLB" @(384,161) 85x38
+Button "Back" @(32,217) 10x16
+StaticText "DEC 29, 2026" @(201,216) 114x21
+Button "Forward" @(370,217) 10x16
+Button "All" @(67,257) 82x42
+Button "Live First" @(177,257) 124x42
+Button "Standings" @(336,257) 82x28
+StaticText "Scoreboard" @(59,312) 91x19
+Button "Refresh" @(355,321) 66x16
+StaticText "NBA • No games scheduled" @(92,330) 157x15
+StaticText "NO GAMES FOR THIS DATE" @(137,376) 219x22
+StaticText "Try another date or refresh to check for updates." @(195,403) 334x19
+Button "Home" @(62,822) 74x54
+Button "Scores" @(127,822) 74x54
+Button "Watch" @(192,822) 74x54
+Button "ScoreZone+" @(266,822) 92x54
+Button "More" @(340,822) 74x54

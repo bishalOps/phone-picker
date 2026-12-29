@@ -1,0 +1,20 @@
+Button "Selected" @(11,96) 27x24
+Button "Undo" @(63,96) 29x26
+Button "Redo" @(115,96) 29x26
+Button "Play" @(164,96) 22x24
+Button "Add" @(236,96) 26x24
+Button "Edit" @(288,96) 30x24
+Button "Sparkle" @(340,95) 27x31
+Button "More" @(390,95) 27x9
+TextField "Autonomous Agents" @(201,272) 194x59
+TextField "safety" @(201,322) 78x23
+Button "Autonomous Agents, safety" @(46,402) 114x79
+Button "Agenda, Threat models Research gaps Why benchmarks matter" @(172,402) 110x75
+StaticText "2" @(121,454) 9x18
+Button "B" @(14,518) 75x96
+Button "Edit" @(163,518) 75x96
+Button "Align Center" @(238,518) 75x96
+Button "List" @(313,518) 75x96
+Button "Format" @(388,518) 75x96
+Button "Emoji" @(42,840) 69x70
+Button "Dictate" @(359,840) 69x70

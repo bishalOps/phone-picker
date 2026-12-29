@@ -1,0 +1,14 @@
+TextField "Ali Wong" @(180,116) 204x26
+Button "Close" @(308,116) 23x22
+Button "Filter" @(350,116) 26x25
+StaticText "Events" @(56,222) 76x29
+Button "Ali Wong, Jan 10 · Great American Music Hall, 98" @(201,292) 330x62
+Button "Ali Wong, Feb 6 · The Masonic, 99" @(201,382) 330x62
+StaticText "Performers" @(81,459) 126x29
+Button "AW, Ali Wong, 2 events" @(113,525) 155x57
+StaticText "Venues" @(59,600) 83x30
+Button "Browse" @(40,818) 37x39
+Button "Search" @(120,819) 35x38
+Button "Tickets" @(201,819) 36x37
+Button "Favorites" @(281,819) 47x37
+Button "More" @(362,823) 26x30

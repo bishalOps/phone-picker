@@ -1,0 +1,15 @@
+Button "More" @(38,84) 44x44
+StaticText "Goals" @(61,140) 92x42
+Cell "Targets shape every summary, chart, and meal recommendation in the app., Weights are shown in LB." @(201,218) 370x101
+Cell "Nutrition Targets" @(201,306) 370x41
+TextField "2450" @(201,352) 338x23
+TextField "170" @(201,404) 338x23
+TextField "250" @(201,456) 338x22
+TextField "75" @(201,508) 338x22
+Cell "Weight Goals" @(201,572) 370x42
+TextField "176" @(201,618) 338x22
+TextField "-0.7" @(201,670) 338x22
+Button "Save Goals" @(201,757) 370x52
+Button "Today" @(115,822) 94x54
+Button "Progress" @(201,822) 94x54
+Button "More" @(287,822) 94x54

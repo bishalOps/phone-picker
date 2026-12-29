@@ -1,0 +1,10 @@
+Button "Close" @(41,100) 43x36
+StaticText "Search Food" @(115,156) 198x42
+TextField "Search foods" @(201,210) 338x22
+Cell "Recent Foods" @(201,273) 370x41
+Button "Oatmeal, 1 cup cooked, P 5g C 27g F 3g, 150 cal" @(201,339) 370x91
+Button "Banana, 1 medium banana, P 1.3g C 27g F 0.4g, 105 cal" @(201,430) 370x92
+Button "Greek yogurt, 1 cup, P 17g C 6g F 3.5g, 130 cal" @(201,520) 370x91
+Button "Grilled chicken salad, 1 salad, P 30g C 10g F 14g, 290 cal" @(201,611) 370x91
+Button "Apple, 1 medium apple, P 0.5g C 25g F 0.3g, 95 cal" @(201,702) 370x92
+Button "Salmon, 5 oz fillet, P 25g C 0g F 14g, 233 cal" @(201,792) 370x91

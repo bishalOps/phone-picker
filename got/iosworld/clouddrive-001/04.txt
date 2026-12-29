@@ -1,9 +1,0 @@
-Button "Open" @(250,272) 251x43
-Button "Details" @(250,314) 251x43
-Button "Share" @(250,356) 251x43
-Button "Rename" @(250,398) 251x43
-Button "Move" @(250,440) 251x43
-Button "Duplicate" @(250,482) 251x43
-Button "Add star" @(250,524) 251x43
-Button "Make available offline" @(250,566) 251x43
-Button "Move to trash" @(250,608) 251x43

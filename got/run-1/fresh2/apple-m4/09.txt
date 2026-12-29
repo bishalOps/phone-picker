@@ -1,0 +1,17 @@
+Button "Settings" @(38,84) 44x44
+StaticText "Apps" @(201,84) 42x22
+StaticText "MyBank" @(81,72) 105x30
+Cell "N" @(201,135) 370x41
+Button "News" @(201,181) 370x53
+Button "Notes" @(201,233) 370x53
+Cell "P" @(201,297) 370x41
+Button "Passwords" @(201,343) 370x53
+Button "Photos" @(201,395) 370x53
+Button "Preview" @(201,447) 370x53
+Cell "Q" @(201,511) 370x42
+Button "QuickBite" @(201,557) 370x52
+Cell "R" @(201,621) 370x42
+Button "Reminders" @(201,667) 370x52
+Cell "S" @(201,730) 370x41
+Button "Safari" @(201,776) 370x53
+SearchField "Search Apps" @(200,822) 337x38

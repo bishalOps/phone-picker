@@ -1,0 +1,5 @@
+Button "Close" @(41,100) 43x36
+StaticText "Search Food" @(115,156) 198x42
+TextField "oatmeal" @(201,210) 338x22
+Cell "Food Database Results" @(201,273) 370x41
+Button "Oatmeal, 1 cup cooked, P 5g C 27g F 3g, 150 cal" @(201,339) 370x91

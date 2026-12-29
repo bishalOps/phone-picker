@@ -1,0 +1,27 @@
+Button "Now Playing" @(38,84) 44x44
+StaticText "Spider-Man: Brand New Day" @(201,84) 198x24
+Button "Add List" @(364,84) 32x36
+StaticText "2026" @(166,171) 37x19
+StaticText "• 145 minutes" @(239,171) 95x19
+StaticText "• Released" @(332,171) 74x19
+StaticText "United States" @(194,197) 93x19
+StaticText "7,962 ratings" @(245,243) 99x22
+StaticText "83%" @(168,242) 26x13
+StaticText "Science Fiction" @(91,327) 99x16
+StaticText "Action" @(189,327) 43x16
+StaticText "Adventure" @(272,327) 68x16
+Button "Wishlist" @(80,406) 85x21
+Button "Seenlist" @(187,406) 91x21
+Button "List" @(278,406) 51x22
+Button "20 reviews" @(201,472) 370x52
+Cell "Overview:, Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on wi" @(201,580) 370x165
+Button "Read more" @(73,637) 83x21
+StaticText "Keywords" @(62,723) 61x21
+StaticText "Mind Control" @(84,755) 84x16
+StaticText "New York City" @(198,755) 91x16
+StaticText "Hero" @(288,755) 32x16
+StaticText "Mutation" @(360,755) 58x16
+Button "Movies" @(72,822) 95x54
+Button "Discover" @(158,822) 96x54
+Button "Fan Club" @(244,822) 96x54
+Button "My Lists" @(329,822) 95x54

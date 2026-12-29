@@ -1,0 +1,11 @@
+StaticText "Trips" @(201,111) 354x51
+StaticText "Upcoming reservations" @(201,180) 354x32
+Button "Clifftop retreat on Catalina" @(201,300) 354x166
+Button "Vacation photo session" @(201,487) 354x166
+Button "Sunset Sail on the Bay" @(201,662) 354x142
+Button "Find past trips in your profile ›" @(201,814) 354x121
+Button "Explore" @(62,822) 74x54
+Button "Wishlists" @(130,822) 78x54
+Button "Trips" @(198,822) 75x54
+Button "Messages" @(269,822) 83x54
+Button "Profile" @(340,822) 74x54

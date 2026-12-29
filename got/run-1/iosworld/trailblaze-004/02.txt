@@ -1,0 +1,26 @@
+Button "Search" @(77,87) 34x34
+StaticText "Home" @(201,87) 52x22
+Button "Conversation" @(325,87) 34x34
+Button "Notifications" @(369,87) 34x34
+StaticText "Instant Workouts" @(87,132) 141x17
+Button "See all" @(363,132) 46x17
+Button "30m, Foundation Strength, Build a strong foundation with bodyweight exercises. Develop overall strength and consistency." @(201,263) 370x218
+StaticText "Keep that momentum going!" @(161,425) 291x27
+StaticText "0/4" @(375,460) 22x17
+StaticText "Start today's workout" @(186,503) 151x18
+StaticText "Load an instant workout into Record and begin from the map." @(193,527) 165x29
+Button "Start" @(343,518) 33x16
+StaticText "Join Bay Bridge Riders" @(189,584) 156x18
+StaticText "Unlock the ride leaderboard and more club activity in Groups." @(201,609) 180x30
+Button "Join" @(346,599) 28x17
+StaticText "Save a scenic route" @(178,666) 134x18
+StaticText "Add one of the SF recommendations to your saved routes list." @(196,691) 171x30
+Button "Save" @(344,681) 31x16
+StaticText "Review March progress" @(192,748) 162x18
+StaticText "Open your weekly totals, 12-week trend, and monthly summary." @(194,772) 167x29
+Button "Open" @(342,763) 35x16
+Button "Home" @(63,822) 77x54
+Button "Maps" @(132,822) 78x54
+Button "Record" @(201,822) 78x54
+Button "Groups" @(270,822) 78x54
+Button "You" @(338,822) 77x54

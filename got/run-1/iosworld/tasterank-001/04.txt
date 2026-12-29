@@ -1,0 +1,18 @@
+Button "Back" @(38,84) 44x44
+StaticText "9.1" @(340,312) 26x24
+StaticText "Tartine Manufactory" @(148,390) 264x32
+StaticText "$$$ | Bakery, American" @(99,420) 166x19
+StaticText "Mission District, San Francisco" @(127,445) 222x20
+StaticText "1.2 mi • Open • Closes 5:00 PM" @(117,469) 202x18
+Button "Log visit" @(106,516) 180x47
+Button "Save to list" @(296,517) 182x48
+StaticText "An airy industrial space where the pastry case alone is worth the walk, and the savory menu keeps getting sharper." @(200,585) 368x61
+StaticText "Recommended order" @(106,642) 181x23
+StaticText "Morning Bun" @(75,684) 90x19
+StaticText "Must try" @(347,684) 50x15
+StaticText "Country Bread" @(81,736) 102x19
+StaticText "Must try" @(347,736) 50x15
+StaticText "Smoked Trout Tartine" @(105,788) 151x19
+StaticText "Must try" @(347,788) 50x15
+StaticText "Seasonal Galette" @(89,840) 119x19
+StaticText "Must try" @(347,840) 50x15

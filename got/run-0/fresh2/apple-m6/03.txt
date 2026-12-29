@@ -1,0 +1,11 @@
+Button "Contacts" @(38,84) 44x44
+Button "Edit" @(354,84) 55x36
+Cell "John Appleseed" @(201,400) 370x67
+Button "Message" @(87,474) 64x65
+Button "Call" @(163,474) 64x65
+Button "Mail" @(315,474) 64x65
+Button "Contact Photo & Poster" @(201,558) 370x75
+Button "mobile, (888) 555-5512" @(201,642) 370x70
+Button "home, (888) 555-1212" @(201,710) 370x69
+Button "work, John-Appleseed@mac.com" @(201,778) 370x69
+Button "work, 3494 Kuhl Avenue Atlanta GA 30303 USA" @(201,868) 370x113

@@ -1,0 +1,14 @@
+StaticText "Reservations" @(119,90) 207x41
+Button "Upcoming" @(53,140) 74x33
+Button "Past" @(127,140) 74x33
+Button "Canceled" @(201,140) 74x33
+Button "Waitlist" @(275,140) 74x33
+Button "Notify" @(349,140) 74x33
+Button "Golden Gate Izakaya, Private Nook, Past, 2, Dec 21, 2026, 4.7, (4), Japanese • Mission" @(201,286) 372x331
+Button "Commonwealth Steakhouse, Chef's Counter, Past, 4, Dec 18, 2026, 4.6, (0), Steakhouse • Back Bay" @(201,579) 372x331
+Button "Lakefront Room, Tasting Menu Course, Past, 3, Dec 9, 2026, 4.5, (0), American • River North" @(201,873) 372x331
+Button "Home" @(62,822) 74x54
+Button "Search" @(125,822) 75x54
+Button "Rewards" @(190,822) 76x54
+Button "Reservations" @(265,822) 97x54
+Button "Updates" @(340,822) 74x54

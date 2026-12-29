@@ -1,0 +1,18 @@
+Button "Bowls" @(38,84) 44x44
+StaticText "Chipotle Mexican Grill" @(201,348) 370x32
+StaticText "4.6 (2850+)" @(73,382) 82x18
+StaticText "·" @(122,382) 12x18
+StaticText "Mexican · 2.1 mi" @(257,382) 257x18
+StaticText "$0.00 delivery fee on $12+" @(212,419) 324x16
+Button "Delivery" @(108,467) 185x41
+Button "Pickup" @(293,467) 185x41
+StaticText "Bowls" @(201,526) 402x32
+Cell "Chicken Bowl, White rice, black beans, fajita veggies, fresh tomato salsa, cheese, lettuce, $11.75, Most Popular" @(201,596) 402x108
+Button "Add Chicken Bowl" @(382,632) 32x32
+Cell "Steak Bowl, Brown rice, pinto beans, roasted chili-corn salsa, sour cream, cheese, $12.90" @(201,704) 402x108
+Button "Add Steak Bowl" @(382,740) 32x32
+Cell "Sofritas Bowl, White rice, black beans, fresh tomato salsa, guacamole, lettuce, $11.25, Add Sofritas Bowl" @(201,812) 402x108
+Button "home" @(74,822) 98x54
+Button "Browse" @(158,822) 99x54
+Button "Orders" @(243,822) 99x54
+Button "Account" @(328,822) 98x54

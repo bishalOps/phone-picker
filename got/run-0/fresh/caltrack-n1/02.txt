@@ -1,0 +1,26 @@
+Button "Log Weight" @(326,84) 111x36
+StaticText "Progress" @(86,140) 143x42
+StaticText "Time Range" @(81,208) 94x21
+Button "7 days" @(89,248) 111x33
+Button "30 days" @(200,248) 111x33
+Button "90 days" @(312,248) 112x33
+StaticText "Summary" @(72,325) 77x21
+StaticText "Streak" @(66,370) 37x15
+StaticText "30 days" @(80,394) 64x21
+StaticText "Avg Intake" @(248,370) 59x15
+StaticText "1361 cal" @(251,394) 65x21
+StaticText "Avg Burn" @(73,451) 51x15
+StaticText "177 cal" @(75,474) 55x21
+StaticText "Avg Water" @(248,451) 58x15
+StaticText "7 cups" @(245,474) 53x21
+StaticText "Avg Steps" @(76,532) 57x15
+StaticText "8713" @(68,555) 40x21
+StaticText "Current Weight" @(262,532) 86x15
+StaticText "182.2 lb" @(251,555) 64x21
+StaticText "Range delta: -1.6 lb" @(89,600) 110x15
+StaticText "Insight" @(61,670) 55x21
+StaticText "Your trend is moving downward" @(173,704) 277x21
+StaticText "You are down 1.6 lb over the selected range." @(185,737) 303x19
+Button "Today" @(115,822) 94x54
+Button "Progress" @(201,822) 94x54
+Button "More" @(287,822) 94x54

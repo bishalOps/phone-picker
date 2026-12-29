@@ -1,0 +1,15 @@
+StaticText "Shop by category" @(141,176) 246x36
+Button "Prime" @(74,318) 117x215
+Button "Office & Workspace" @(201,318) 116x215
+Button "Fitness & Outdoor" @(327,318) 117x215
+Button "Deals & Savings" @(74,542) 117x215
+Button "Groceries & Stores" @(201,542) 116x215
+Button "Pets" @(327,542) 117x215
+Button "Fashion & Beauty" @(74,766) 117x215
+Button "Home, Garden & Tools" @(201,766) 116x215
+Button "Devices & Electronics" @(327,766) 117x215
+Button "Search MegaMart" @(201,64) 402x129
+Button "Home" @(62,810) 30x43
+Button "You" @(154,811) 21x41
+Button "19, Cart" @(253,806) 41x52
+Button "Menu" @(339,804) 65x55

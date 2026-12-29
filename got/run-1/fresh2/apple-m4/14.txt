@@ -1,0 +1,13 @@
+StaticText "Settings" @(201,84) 68x22
+StaticText "Camera" @(80,47) 103x30
+Button "Home Screen & App Library" @(201,99) 370x52
+Button "Search" @(201,151) 370x53
+Button "StandBy" @(201,203) 370x53
+Button "Screen Time" @(201,290) 370x53
+Button "Passcode" @(201,377) 370x53
+Button "Privacy & Security" @(201,429) 370x53
+Button "Game Center" @(201,516) 370x52
+Button "iCloud" @(201,568) 370x52
+Button "Apps" @(201,655) 370x52
+Button "Developer" @(201,742) 370x52
+SearchField "Search" @(200,822) 337x38

@@ -1,0 +1,479 @@
+[
+ {
+  "name": "caltrack-n1",
+  "say": "Open the More tab in CalTrack",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "CalTrack (icon)",
+    "seconds": 18.0
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.caltrack",
+    "home": false,
+    "items": 26,
+    "pick": "More (text)",
+    "seconds": 15.4
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.caltrack",
+    "home": false,
+    "items": 15,
+    "pick": "DONE: the request is already finished",
+    "seconds": 7.0
+   }
+  ],
+  "history": [
+   "tapped CalTrack",
+   "tapped More"
+  ]
+ },
+ {
+  "name": "clock-n1",
+  "say": "Show the world clock",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "Clock (icon)",
+    "seconds": 20.6
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 11,
+    "pick": "World Clock (text)",
+    "seconds": 0.0
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 10,
+    "pick": "DONE: the request is already finished",
+    "seconds": 8.8
+   }
+  ],
+  "history": [
+   "tapped Clock",
+   "tapped World Clock"
+  ]
+ },
+ {
+  "name": "clouddrive-n1",
+  "say": "Show the files people shared with me in CloudDrive",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "CloudDrive (icon)",
+    "seconds": 27.0
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.clouddrive",
+    "home": false,
+    "items": 43,
+    "pick": "Shared (text)",
+    "seconds": 20.8
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.clouddrive",
+    "home": false,
+    "items": 44,
+    "pick": "DONE: the request is already finished",
+    "seconds": 18.0
+   }
+  ],
+  "history": [
+   "tapped CloudDrive",
+   "tapped Shared"
+  ]
+ },
+ {
+  "name": "dinespot-n1",
+  "say": "Show my past reservations in DineSpot",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "DineSpot (icon)",
+    "seconds": 18.9
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.dinespot",
+    "home": false,
+    "items": 24,
+    "pick": "Reservations (text)",
+    "seconds": 113.7
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.dinespot",
+    "home": false,
+    "items": 14,
+    "pick": "Past (text)",
+    "seconds": 33.6
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.dinespot",
+    "home": false,
+    "items": 14,
+    "pick": "DONE: the request is already finished",
+    "seconds": 43.5
+   }
+  ],
+  "history": [
+   "tapped DineSpot",
+   "tapped Reservations",
+   "tapped Past"
+  ]
+ },
+ {
+  "name": "mail-n1",
+  "say": "Open the Chase security alert in Mail",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "Mail (icon)",
+    "seconds": 38.5
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 16,
+    "pick": "Chase, 7:51 PM, Chase security alert: You signed in with a new device, You signed in with a new device and successfully validated your ident (text)",
+    "seconds": 56.2
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 11,
+    "pick": "DONE: the request is already finished",
+    "seconds": 21.7
+   }
+  ],
+  "history": [
+   "tapped Mail",
+   "tapped Chase, 7:51 PM, Chase security alert: You signed in with a new device, You signed in with a new device and successfully validated your ident"
+  ]
+ },
+ {
+  "name": "notes-n1",
+  "say": "Open my Banana Bread recipe in Notes",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "Notes (icon)",
+    "seconds": 36.6
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.notes",
+    "home": false,
+    "items": 12,
+    "pick": "Notes, 5 (text)",
+    "seconds": 17.0
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.notes",
+    "home": false,
+    "items": 12,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 12.0
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.notes",
+    "home": false,
+    "items": 13,
+    "pick": "SCROLL: look further down this screen",
+    "seconds": 9.6
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.notes",
+    "home": false,
+    "items": 12,
+    "pick": "Notes (text)",
+    "seconds": 40.8
+   },
+   {
+    "n": 6,
+    "app": "com.iosworld.benchmark.notes",
+    "home": false,
+    "items": 11,
+    "pick": "Notes (text)",
+    "seconds": 25.5
+   },
+   {
+    "n": 7,
+    "app": "com.iosworld.benchmark.notes",
+    "home": false,
+    "items": 10,
+    "pick": "5 Notes (text)",
+    "seconds": 18.0
+   },
+   {
+    "n": 8,
+    "app": "com.iosworld.benchmark.notes",
+    "home": false,
+    "items": 9,
+    "pick": "DONE: the request is already finished",
+    "seconds": 20.3
+   }
+  ],
+  "history": [
+   "tapped Notes",
+   "tapped Notes, 5",
+   "scroll",
+   "scroll",
+   "tapped Notes",
+   "tapped Notes",
+   "tapped 5 Notes"
+  ]
+ },
+ {
+  "name": "skytrip-n1",
+  "say": "Show my trip to Seattle in SkyTrip",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "SkyTrip (icon)",
+    "seconds": 46.1
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.skytrip",
+    "home": false,
+    "items": 36,
+    "pick": "My Trips (text)",
+    "seconds": 27.7
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.skytrip",
+    "home": false,
+    "items": 15,
+    "pick": "SFO, SEA, On Time, Flight, DL1352, Date, Fri, Jan 8, Seat, 8C, Cost, $348.00, J9M4TL (text)",
+    "seconds": 40.7
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.skytrip",
+    "home": false,
+    "items": 38,
+    "pick": "DONE: the request is already finished",
+    "seconds": 39.0
+   }
+  ],
+  "history": [
+   "tapped SkyTrip",
+   "tapped My Trips",
+   "tapped SFO, SEA, On Time, Flight, DL1352, Date, Fri, Jan 8, Seat, 8C, Cost, $348.00, J9M4TL"
+  ]
+ },
+ {
+  "name": "tasterank-n1",
+  "say": "Show my Want to Try list in TasteRank",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 42,
+    "pick": "TasteRank (icon)",
+    "seconds": 41.5
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.tasterank",
+    "home": false,
+    "items": 21,
+    "pick": "Your Lists (text)",
+    "seconds": 31.4
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.tasterank",
+    "home": false,
+    "items": 27,
+    "pick": "Want to Try (text)",
+    "seconds": 32.5
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.tasterank",
+    "home": false,
+    "items": 27,
+    "pick": "DONE: the request is already finished",
+    "seconds": 34.3
+   }
+  ],
+  "history": [
+   "tapped TasteRank",
+   "tapped Your Lists",
+   "tapped Want to Try"
+  ]
+ },
+ {
+  "name": "trailblaze-n1",
+  "say": "Show my activities in TrailBlaze",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 42,
+    "pick": "TrailBlaze (icon)",
+    "seconds": 51.4
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.trailblaze",
+    "home": false,
+    "items": 26,
+    "pick": "You (text)",
+    "seconds": 23.6
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.trailblaze",
+    "home": false,
+    "items": 26,
+    "pick": "DONE: the request is already finished",
+    "seconds": 16.1
+   }
+  ],
+  "history": [
+   "tapped TrailBlaze",
+   "tapped You"
+  ]
+ },
+ {
+  "name": "apple-n2",
+  "say": "Turn on button shapes",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 42,
+    "pick": "Settings (icon)",
+    "seconds": 69.9
+   },
+   {
+    "n": 2,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 12,
+    "pick": "Accessibility (text)",
+    "seconds": 32.9
+   },
+   {
+    "n": 3,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 17,
+    "pick": "Display & Text Size (text)",
+    "seconds": 34.0
+   },
+   {
+    "n": 4,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 13,
+    "pick": "Show Borders (switch, off)",
+    "seconds": 14.5
+   },
+   {
+    "n": 5,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 13,
+    "pick": "DONE: the request is already finished",
+    "seconds": 22.7
+   }
+  ],
+  "history": [
+   "tapped Settings",
+   "tapped Accessibility",
+   "tapped Display & Text Size",
+   "tapped Show Borders"
+  ]
+ },
+ {
+  "name": "apple-n5",
+  "say": "Go to wikipedia.org in Safari",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 42,
+    "pick": "Safari (icon)",
+    "seconds": 30.1
+   },
+   {
+    "n": 2,
+    "app": "com.apple.mobilesafari",
+    "home": false,
+    "items": 11,
+    "pick": "Address, Search or enter website (text)",
+    "seconds": 28.3,
+    "typed": "wikipedia.org"
+   },
+   {
+    "n": 3,
+    "app": "com.apple.mobilesafari",
+    "home": false,
+    "items": 0,
+    "pick": "DONE: the request is already finished",
+    "seconds": 20.9
+   }
+  ],
+  "history": [
+   "tapped Safari",
+   "tapped Address, Search or enter website",
+   "typed wikipedia.org"
+  ]
+ }
+]

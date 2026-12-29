@@ -1,0 +1,623 @@
+[
+ {
+  "name": "caltrack-001",
+  "say": "Log today's breakfast in CalTrack — search the food database for 'oatmeal', add a serving, and give me the calories and macros.",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "CalTrack (icon)",
+    "seconds": 40.8
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.caltrack",
+    "home": false,
+    "items": 15,
+    "pick": "Goals & Nutrition (text)",
+    "seconds": 33.9
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.caltrack",
+    "home": false,
+    "items": 15,
+    "pick": "More (icon)",
+    "seconds": 13.2
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.caltrack",
+    "home": false,
+    "items": 15,
+    "pick": "Today (text)",
+    "seconds": 21.8
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.caltrack",
+    "home": false,
+    "items": 32,
+    "pick": "Add Food (text)",
+    "seconds": 15.0
+   },
+   {
+    "n": 6,
+    "app": "com.iosworld.benchmark.caltrack",
+    "home": false,
+    "items": 10,
+    "pick": "Search foods (text)",
+    "seconds": 25.8,
+    "typed": "oatmeal"
+   },
+   {
+    "n": 7,
+    "app": "com.iosworld.benchmark.caltrack",
+    "home": false,
+    "items": 4,
+    "pick": "Oatmeal, 1 cup cooked, P 5g C 27g F 3g, 150 cal (text)",
+    "seconds": 15.8
+   },
+   {
+    "n": 8,
+    "app": "com.iosworld.benchmark.caltrack",
+    "home": false,
+    "items": 15,
+    "pick": "Add Food (text)",
+    "seconds": 17.7
+   },
+   {
+    "n": 9,
+    "app": "com.iosworld.benchmark.caltrack",
+    "home": false,
+    "items": 4,
+    "pick": "Oatmeal, 1 cup cooked, P 5g C 27g F 3g, 150 cal (text)",
+    "seconds": 32.9
+   },
+   {
+    "n": 10,
+    "app": "com.iosworld.benchmark.caltrack",
+    "home": false,
+    "items": 15,
+    "pick": "DONE: the request is already finished",
+    "seconds": 37.8
+   }
+  ],
+  "history": [
+   "tapped CalTrack",
+   "tapped Goals & Nutrition",
+   "tapped More",
+   "tapped Today",
+   "tapped Add Food",
+   "tapped Search foods",
+   "typed oatmeal",
+   "tapped Oatmeal, 1 cup cooked, P 5g C 27g F 3g, 150 cal",
+   "tapped Add Food",
+   "tapped Oatmeal, 1 cup cooked, P 5g C 27g F 3g, 150 cal"
+  ]
+ },
+ {
+  "name": "clock-001",
+  "say": "Set a new alarm for 6:45 AM labeled 'Gym' in the Clock app and confirm it's set.",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "Clock (icon)",
+    "seconds": 43.5
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 11,
+    "pick": "Alarm (text)",
+    "seconds": 30.0
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 15,
+    "pick": "Add (icon)",
+    "seconds": 21.2
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 6,
+    "pick": "Add Alarm (text)",
+    "seconds": 34.4
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 5,
+    "pick": "Label (text)",
+    "seconds": 14.7,
+    "typed": "Gym"
+   },
+   {
+    "n": 6,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 8,
+    "pick": "Save (text)",
+    "seconds": 14.7
+   },
+   {
+    "n": 7,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 17,
+    "pick": "Alarms (text)",
+    "seconds": 0.0
+   },
+   {
+    "n": 8,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 17,
+    "pick": "Alarms (text)",
+    "seconds": 0.0
+   },
+   {
+    "n": 9,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 16,
+    "pick": "DONE: the request is already finished",
+    "seconds": 40.0
+   }
+  ],
+  "history": [
+   "tapped Clock",
+   "tapped Alarm",
+   "tapped Add",
+   "tapped Add Alarm",
+   "tapped Label",
+   "typed Gym",
+   "tapped Save",
+   "tapped Alarms"
+  ]
+ },
+ {
+  "name": "cloudsheets-003",
+  "say": "Open the '2026 Open House Volunteers' spreadsheet in CloudSheets and update a volunteer's assignment status to 'Pending'. Which volunteer did you update and what's their new status?",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "CloudSheets (icon)",
+    "seconds": 34.4
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.cloudsheets",
+    "home": false,
+    "items": 17,
+    "pick": "Search in Sheets (text)",
+    "seconds": 45.2
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.cloudsheets",
+    "home": false,
+    "items": 15,
+    "pick": "Search spreadsheets (text)",
+    "seconds": 37.3,
+    "typed": "2026 Open House Volunteers"
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.cloudsheets",
+    "home": false,
+    "items": 4,
+    "pick": "2026 Open House Volunteers, Name • Ava • Sam, Mar 4, 2026 (text)",
+    "seconds": 15.7
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.cloudsheets",
+    "home": false,
+    "items": 26,
+    "pick": "More (icon)",
+    "seconds": 23.8
+   },
+   {
+    "n": 6,
+    "app": "com.iosworld.benchmark.cloudsheets",
+    "home": false,
+    "items": 8,
+    "pick": "Insert row below (text)",
+    "seconds": 15.6
+   },
+   {
+    "n": 7,
+    "app": "com.iosworld.benchmark.cloudsheets",
+    "home": false,
+    "items": 27,
+    "pick": "More (icon)",
+    "seconds": 31.3
+   },
+   {
+    "n": 8,
+    "app": "com.iosworld.benchmark.cloudsheets",
+    "home": false,
+    "items": 8,
+    "pick": "Insert row below (text)",
+    "seconds": 46.6
+   },
+   {
+    "n": 9,
+    "app": "com.iosworld.benchmark.cloudsheets",
+    "home": false,
+    "items": 28,
+    "pick": "Add (icon)",
+    "seconds": 28.3
+   },
+   {
+    "n": 10,
+    "app": "com.iosworld.benchmark.cloudsheets",
+    "home": false,
+    "items": 20,
+    "pick": "DONE: the request is already finished",
+    "seconds": 38.7
+   }
+  ],
+  "history": [
+   "tapped CloudSheets",
+   "tapped Search in Sheets",
+   "tapped Search spreadsheets",
+   "typed 2026 Open House Volunteers",
+   "tapped 2026 Open House Volunteers, Name • Ava • Sam, Mar 4, 2026",
+   "tapped More",
+   "tapped Insert row below",
+   "tapped More",
+   "tapped Insert row below",
+   "tapped Add"
+  ]
+ },
+ {
+  "name": "freshcart-001",
+  "say": "Order salmon and avocados from Natural Foods Market on FreshCart. Confirm the items were added to my cart and give me the total.",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "FreshCart (icon)",
+    "seconds": 52.1
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.freshcart",
+    "home": false,
+    "items": 30,
+    "pick": "Search (text)",
+    "seconds": 43.6,
+    "typed": "salmon"
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.freshcart",
+    "home": false,
+    "items": 24,
+    "pick": "Add (text)",
+    "seconds": 58.6
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.freshcart",
+    "home": false,
+    "items": 19,
+    "pick": "Add to cart (text)",
+    "seconds": 44.3
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.freshcart",
+    "home": false,
+    "items": 24,
+    "pick": "Add (text)",
+    "seconds": 73.9
+   },
+   {
+    "n": 6,
+    "app": "com.iosworld.benchmark.freshcart",
+    "home": false,
+    "items": 19,
+    "pick": "Add to cart (text)",
+    "seconds": 23.9
+   },
+   {
+    "n": 7,
+    "app": "com.iosworld.benchmark.freshcart",
+    "home": false,
+    "items": 24,
+    "pick": "Cart (text)",
+    "seconds": 47.1
+   },
+   {
+    "n": 8,
+    "app": "com.iosworld.benchmark.freshcart",
+    "home": false,
+    "items": 27,
+    "pick": "DONE: the request is already finished",
+    "seconds": 46.7
+   }
+  ],
+  "history": [
+   "tapped FreshCart",
+   "tapped Search",
+   "typed salmon",
+   "tapped Add",
+   "tapped Add to cart",
+   "tapped Add",
+   "tapped Add to cart",
+   "tapped Cart"
+  ]
+ },
+ {
+  "name": "mail-002",
+  "say": "Filter my Inbox in Mail to show only the Transactions category, then archive a QuickBite receipt. Confirm it was archived.",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "Mail (icon)",
+    "seconds": 35.7
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 16,
+    "pick": "Transactions (text)",
+    "seconds": 31.1
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 16,
+    "pick": "QuickBite, Yesterday, Q, Your Chipotle order receipt, Hi Jordan, here's your receipt. Chipotle Mexican Grill Burrito Bowl, Chips & Gu... (text)",
+    "seconds": 30.0
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 16,
+    "pick": "archive (icon)",
+    "seconds": 17.7
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.mail",
+    "home": false,
+    "items": 16,
+    "pick": "DONE: the request is already finished",
+    "seconds": 42.2
+   }
+  ],
+  "history": [
+   "tapped Mail",
+   "tapped Transactions",
+   "tapped QuickBite, Yesterday, Q, Your Chipotle order receipt, Hi Jordan, here's your receipt. Chipotle Mexican Grill Burrito Bowl, Chips & Gu...",
+   "tapped archive"
+  ]
+ },
+ {
+  "name": "notes-001",
+  "say": "Open the Work folder in Notes, find the 'Team Standup Notes' note, and add a new bullet point about a bug fix completed today. Confirm the note was updated.",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "Notes (icon)",
+    "seconds": 55.9
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.notes",
+    "home": false,
+    "items": 12,
+    "pick": "Work, 3 (text)",
+    "seconds": 44.1
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.notes",
+    "home": false,
+    "items": 10,
+    "pick": "Team Standup Notes, 9:35 AM, ·, December 27 Standup (text)",
+    "seconds": 54.3
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.notes",
+    "home": false,
+    "items": 11,
+    "pick": "checklist (icon)",
+    "seconds": 40.2
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.notes",
+    "home": false,
+    "items": 11,
+    "pick": "DONE: the request is already finished",
+    "seconds": 16.8
+   }
+  ],
+  "history": [
+   "tapped Notes",
+   "tapped Work, 3",
+   "tapped Team Standup Notes, 9:35 AM, ·, December 27 Standup",
+   "tapped checklist"
+  ]
+ },
+ {
+  "name": "scorezone-003",
+  "say": "Read a top headline article from the ScoreZone home feed, then check the Scores tab to see if the team mentioned in the article has a game scheduled today. What's the headline, the team name, and do they have a game today?",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "ScoreZone (icon)",
+    "seconds": 135.5
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.scorezone",
+    "home": false,
+    "items": 22,
+    "pick": "Top stories and scores for Dec 29, 2026 (text)",
+    "seconds": 44.1
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.scorezone",
+    "home": false,
+    "items": 21,
+    "pick": "Scores (text)",
+    "seconds": 38.6
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.scorezone",
+    "home": false,
+    "items": 26,
+    "pick": "DONE: the request is already finished",
+    "seconds": 23.5
+   }
+  ],
+  "history": [
+   "tapped ScoreZone",
+   "tapped Top stories and scores for Dec 29, 2026",
+   "tapped Scores"
+  ]
+ },
+ {
+  "name": "stayfinder-001",
+  "say": "Pull up my upcoming Catalina Island trip (dates shown in StayFinder) on StayFinder and check the listing details. What's the listing name, price per night, number of beds, and number of baths?",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "StayFinder (icon)",
+    "seconds": 69.5
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.stayfinder",
+    "home": false,
+    "items": 13,
+    "pick": "Trips (text)",
+    "seconds": 43.7
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.stayfinder",
+    "home": false,
+    "items": 11,
+    "pick": "Clifftop retreat on Catalina (text)",
+    "seconds": 31.3
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.stayfinder",
+    "home": false,
+    "items": 23,
+    "pick": "DONE: the request is already finished",
+    "seconds": 14.3
+   }
+  ],
+  "history": [
+   "tapped StayFinder",
+   "tapped Trips",
+   "tapped Clifftop retreat on Catalina"
+  ]
+ },
+ {
+  "name": "ticketbox-004",
+  "say": "Find the Ali Wong show at Great American Music Hall on TicketBox and check ticket prices and venue details. What's the show date, venue name, and price range?",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 42,
+    "pick": "TicketBox (icon)",
+    "seconds": 56.2
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.ticketbox",
+    "home": false,
+    "items": 20,
+    "pick": "Search (text)",
+    "seconds": 54.8
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.ticketbox",
+    "home": false,
+    "items": 16,
+    "pick": "Search on TicketBox (text)",
+    "seconds": 33.9,
+    "typed": "Ali Wong"
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.ticketbox",
+    "home": false,
+    "items": 13,
+    "pick": "Ali Wong, Jan 10 · Great American Music Hall, 98 (text)",
+    "seconds": 23.8
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.ticketbox",
+    "home": false,
+    "items": 20,
+    "pick": "DONE: the request is already finished",
+    "seconds": 41.9
+   }
+  ],
+  "history": [
+   "tapped TicketBox",
+   "tapped Search",
+   "tapped Search on TicketBox",
+   "typed Ali Wong",
+   "tapped Ali Wong, Jan 10 · Great American Music Hall, 98"
+  ]
+ }
+]

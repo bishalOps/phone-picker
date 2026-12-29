@@ -1,0 +1,5 @@
+StaticText "Search" @(201,100) 56x22
+Button "Done" @(361,100) 41x36
+TextField "2026 Open House Volunteers" @(201,181) 322x24
+Button "2026 Open House Volunteers, Name • Ava • Sam, Mar 4, 2026" @(200,288) 268x96
+Button "More" @(362,254) 28x28

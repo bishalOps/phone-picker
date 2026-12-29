@@ -1,0 +1,19 @@
+Button "Close" @(36,92) 36x36
+Button "Save" @(314,92) 36x36
+Button "Share" @(362,92) 44x44
+StaticText "Many in stock" @(300,380) 103x20
+StaticText "Kirkland Signature Fresh Farmed Atlantic Salmon Fillet" @(188,506) 340x53
+StaticText "3.7" @(140,549) 22x18
+StaticText "(12)" @(167,549) 26x18
+StaticText "$42.45" @(61,580) 87x30
+StaticText "Product information" @(116,654) 197x25
+Button "Details" @(78,707) 120x51
+StaticText "Kirkland Signature Kirkland Signature Fresh Farmed Atlantic Salmon Fillet in a about 3.11 lb / package pack. Highlights: Gluten-Free. Availa" @(200,789) 364x82
+StaticText "1" @(81,756) 10x22
+Button "Add" @(115,756) 16x16
+Button "Add to cart" @(272,756) 228x54
+Button "Stores" @(63,822) 77x54
+Button "Search" @(132,822) 78x54
+Button "Cart" @(201,822) 78x54
+Button "Orders" @(270,822) 78x54
+Button "Account" @(338,822) 77x54

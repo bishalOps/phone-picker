@@ -1,6 +1,0 @@
-Button "Edit" @(47,100) 55x36
-StaticText "My Locations" @(201,100) 106x22
-Button "Done" @(364,100) 36x36
-Cell "San Francisco, 51° Light Rain" @(201,164) 402x64
-Cell "New York, 45° Partly Sunny" @(201,228) 402x64
-Cell "Dallas, 57° Mostly Cloudy" @(201,292) 402x64

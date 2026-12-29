@@ -1,0 +1,17 @@
+Button "Menu" @(46,114) 21x12
+Button "Search in Sheets" @(142,114) 139x22
+Button "Move" @(296,114) 24x20
+StaticText "J" @(346,114) 12x24
+Button "Last opened by me" @(126,188) 204x36
+Button "Grid View" @(367,188) 18x18
+Button "Launch Tracker, Task Finalize copy QA sweep, Mar 5, 2026" @(200,277) 268x72
+Button "More" @(362,255) 28x29
+Button "Bug Triage Log, ID BUG-204 BUG-205, Mar 6, 2026" @(200,381) 268x71
+Button "More" @(362,360) 28x29
+Button "Device Testing Tasks, App TicketBox TasteRank, Mar 6, 2026" @(200,486) 268x71
+Button "More" @(362,465) 28x28
+Button "Spending Dashboard, Category Total Housing, Mar 6, 2026" @(200,591) 268x72
+Button "More" @(362,569) 28x29
+Button "QA Test Matrix, Feature Login Onboarding, Mar 5, 2026" @(200,695) 268x71
+Button "More" @(362,674) 28x29
+Button "Monthly Expense Log, Date Total, Mar 5, 2026" @(200,800) 268x71

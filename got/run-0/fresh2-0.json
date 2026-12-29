@@ -1,0 +1,403 @@
+[
+ {
+  "name": "caltrack-m1",
+  "say": "Show the last 30 days of my progress in CalTrack",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 42,
+    "pick": "CalTrack (icon)",
+    "seconds": 85.1
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.caltrack",
+    "home": false,
+    "items": 35,
+    "pick": "More (text)",
+    "seconds": 45.7
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.caltrack",
+    "home": false,
+    "items": 15,
+    "pick": "Progress (text)",
+    "seconds": 27.4
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.caltrack",
+    "home": false,
+    "items": 26,
+    "pick": "DONE: the request is already finished",
+    "seconds": 17.4
+   }
+  ],
+  "history": [
+   "tapped CalTrack",
+   "tapped More",
+   "tapped Progress"
+  ]
+ },
+ {
+  "name": "clock-m1",
+  "say": "Turn off my 7:00 alarm",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "Clock (icon)",
+    "seconds": 36.4
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 11,
+    "pick": "Alarm (text)",
+    "seconds": 29.1
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 15,
+    "pick": "7:00, Morning run, Weekdays (switch, on)",
+    "seconds": 27.8
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 15,
+    "pick": "DONE: the request is already finished",
+    "seconds": 23.0
+   }
+  ],
+  "history": [
+   "tapped Clock",
+   "tapped Alarm",
+   "tapped 7:00, Morning run, Weekdays"
+  ]
+ },
+ {
+  "name": "cloudsheets-m1",
+  "say": "Open the Launch Tracker in CloudSheets",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "CloudSheets (icon)",
+    "seconds": 31.2
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.cloudsheets",
+    "home": false,
+    "items": 19,
+    "pick": "Launch Tracker, Task Finalize copy QA sweep, Mar 5, 2026 (text)",
+    "seconds": 15.6
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.cloudsheets",
+    "home": false,
+    "items": 26,
+    "pick": "DONE: the request is already finished",
+    "seconds": 19.0
+   }
+  ],
+  "history": [
+   "tapped CloudSheets",
+   "tapped Launch Tracker, Task Finalize copy QA sweep, Mar 5, 2026"
+  ]
+ },
+ {
+  "name": "freshcart-m1",
+  "say": "Show my FreshCart account",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "FreshCart (icon)",
+    "seconds": 29.9
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.freshcart",
+    "home": false,
+    "items": 37,
+    "pick": "Account (text)",
+    "seconds": 75.0
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.freshcart",
+    "home": false,
+    "items": 30,
+    "pick": "DONE: the request is already finished",
+    "seconds": 30.7
+   }
+  ],
+  "history": [
+   "tapped FreshCart",
+   "tapped Account"
+  ]
+ },
+ {
+  "name": "megamart-m1",
+  "say": "Show my saved lists in MegaMart",
+  "ended": "broke: TimeoutError timed out",
+  "steps": []
+ },
+ {
+  "name": "quickbite-m1",
+  "say": "Open my account in QuickBite",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "QuickBite (icon)",
+    "seconds": 81.0
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.quickbite",
+    "home": false,
+    "items": 32,
+    "pick": "Account (text)",
+    "seconds": 56.9
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.quickbite",
+    "home": false,
+    "items": 25,
+    "pick": "DONE: the request is already finished",
+    "seconds": 46.6
+   }
+  ],
+  "history": [
+   "tapped QuickBite",
+   "tapped Account"
+  ]
+ },
+ {
+  "name": "splitpay-m1",
+  "say": "Show my own transactions in SplitPay",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "SplitPay (icon)",
+    "seconds": 34.3
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.splitpay",
+    "home": false,
+    "items": 19,
+    "pick": "Me (icon)",
+    "seconds": 27.5
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.splitpay",
+    "home": false,
+    "items": 20,
+    "pick": "DONE: the request is already finished",
+    "seconds": 23.1
+   }
+  ],
+  "history": [
+   "tapped SplitPay",
+   "tapped Me"
+  ]
+ },
+ {
+  "name": "teamchat-m1",
+  "say": "Show my direct messages in TeamChat",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 42,
+    "pick": "TeamChat (icon)",
+    "seconds": 32.7
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.teamchat",
+    "home": false,
+    "items": 29,
+    "pick": "8, DMs (text)",
+    "seconds": 43.8
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.teamchat",
+    "home": false,
+    "items": 22,
+    "pick": "DONE: the request is already finished",
+    "seconds": 94.9
+   }
+  ],
+  "history": [
+   "tapped TeamChat",
+   "tapped 8, DMs"
+  ]
+ },
+ {
+  "name": "weather-m1",
+  "say": "Show the weather in New York",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 42,
+    "pick": "Weather (icon)",
+    "seconds": 71.0
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.weather",
+    "home": false,
+    "items": 45,
+    "pick": "Add city (icon)",
+    "seconds": 63.4
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.weather",
+    "home": false,
+    "items": 17,
+    "pick": "New York, NY (text)",
+    "seconds": 66.0
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.weather",
+    "home": false,
+    "items": 16,
+    "pick": "Done, Add City (text)",
+    "seconds": 20.7
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.weather",
+    "home": false,
+    "items": 45,
+    "pick": "DONE: the request is already finished",
+    "seconds": 27.0
+   }
+  ],
+  "history": [
+   "tapped Weather",
+   "tapped Add city",
+   "tapped New York, NY",
+   "tapped Done, Add City"
+  ]
+ },
+ {
+  "name": "apple-m3",
+  "say": "Turn off predictive text",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 42,
+    "pick": "Settings (icon)",
+    "seconds": 42.9
+   },
+   {
+    "n": 2,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 12,
+    "pick": "General (text)",
+    "seconds": 0.0
+   },
+   {
+    "n": 3,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 18,
+    "pick": "Keyboard (text)",
+    "seconds": 0.0
+   },
+   {
+    "n": 4,
+    "app": "com.apple.Preferences",
+    "home": false,
+    "items": 17,
+    "pick": "DONE: the request is already finished",
+    "seconds": 162.8
+   }
+  ],
+  "history": [
+   "tapped Settings",
+   "tapped General",
+   "tapped Keyboard"
+  ]
+ },
+ {
+  "name": "apple-m6",
+  "say": "Open John Appleseed's contact card",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 42,
+    "pick": "Contacts (icon)",
+    "seconds": 21.3
+   },
+   {
+    "n": 2,
+    "app": "com.apple.MobileAddressBook",
+    "home": false,
+    "items": 21,
+    "pick": "John Appleseed (text)",
+    "seconds": 21.5
+   },
+   {
+    "n": 3,
+    "app": "com.apple.MobileAddressBook",
+    "home": false,
+    "items": 11,
+    "pick": "DONE: the request is already finished",
+    "seconds": 13.4
+   }
+  ],
+  "history": [
+   "tapped Contacts",
+   "tapped John Appleseed"
+  ]
+ }
+]

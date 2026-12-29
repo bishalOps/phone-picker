@@ -1,1 +1,0 @@
-StaticText "Welcome to Reminders" @(201,154) 326x28

@@ -1,0 +1,15 @@
+StaticText "Search" @(201,100) 56x22
+Button "Done" @(361,100) 41x36
+TextField "Search spreadsheets" @(201,181) 322x22
+Button "Launch Tracker, Task • Finalize copy • QA sweep, Mar 5, 2026" @(200,275) 268x71
+Button "More" @(362,254) 28x28
+Button "Bug Triage Log, ID • BUG-204 • BUG-205, Mar 6, 2026" @(200,380) 268x72
+Button "More" @(362,358) 28x29
+Button "Device Testing Tasks, App • TicketBox • TasteRank, Mar 6, 2026" @(200,484) 268x71
+Button "More" @(362,463) 28x29
+Button "Spending Dashboard, Category • Total • Housing, Mar 6, 2026" @(200,589) 268x71
+Button "More" @(362,568) 28x28
+Button "QA Test Matrix, Feature • Login • Onboarding, Mar 5, 2026" @(200,694) 268x72
+Button "More" @(362,672) 28x29
+Button "Monthly Expense Log, Date • • Total, Mar 5, 2026" @(200,798) 268x71
+Button "More" @(362,777) 28x29

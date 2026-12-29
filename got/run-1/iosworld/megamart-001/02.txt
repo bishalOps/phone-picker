@@ -1,0 +1,20 @@
+StaticText "Hello, Jordan" @(99,177) 162x34
+Button "Settings" @(299,177) 31x31
+StaticText "🇺🇸" @(337,177) 25x25
+StaticText "EN" @(371,177) 26x25
+StaticText "Jordan Avery" @(123,257) 174x34
+StaticText "jordan.avery@email.com" @(125,296) 178x20
+StaticText "Prime member" @(88,326) 105x19
+StaticText "Gaming, home upgrades, and everyday essentials." @(172,365) 272x37
+Button "Sign out" @(68,405) 65x21
+StaticText "Your account" @(98,477) 160x32
+Button "Your orders, 42 orders" @(107,585) 179x152
+Button "Your lists, 51 saved items" @(294,585) 179x152
+Button "Addresses, San Francisco, CA" @(107,747) 179x149
+Button "Payments, Visa ending in 6645" @(294,747) 179x149
+StaticText "Helpful Tips" @(91,866) 146x32
+Button "Search MegaMart" @(201,64) 402x129
+Button "Home" @(62,810) 30x43
+Button "You" @(154,804) 65x55
+Button "19, Cart" @(253,806) 41x52
+Button "Menu" @(340,814) 28x36

@@ -1,0 +1,26 @@
+Button "Deliver to Jordan - San Francisco 94107" @(201,166) 402x40
+Button "Essentials" @(63,230) 97x35
+Button "Deals" @(163,230) 67x35
+Button "Beauty" @(253,230) 76x35
+Button "Groceries" @(356,230) 95x35
+StaticText "Welcome back, Jordan" @(162,307) 253x30
+StaticText "Jordan Avery, 410 Brannan Street, Unit 12B, San Francisco, CA 94107" @(196,354) 321x34
+StaticText "3" @(54,408) 12x22
+StaticText "51" @(171,408) 22x22
+StaticText "19" @(284,408) 22x22
+StaticText "Active" @(66,427) 37x15
+StaticText "Saved" @(178,427) 36x15
+StaticText "Cart" @(286,427) 26x15
+Button "Your orders" @(116,483) 86x20
+Button "Your account" @(286,483) 98x20
+StaticText "Popular with fast delivery" @(142,553) 249x26
+StaticText "Top picks across kitchen, household, beauty, and more." @(197,578) 358x18
+Button "Apple AirPods Pro (2nd Generation) with MagSafe Charging Case (USB‑C), $189.99, FREE delivery Tomorrow" @(118,717) 176x218
+Button "Instant Pot Duo 7-in-1 Electric Pressure Cooker (6 Qt), $89.99, FREE delivery Tomorrow" @(330,717) 176x218
+Button "Add to cart" @(118,852) 176x39
+Button "Add to cart" @(330,852) 176x39
+Button "Search MegaMart" @(201,64) 402x129
+Button "Home" @(62,804) 65x55
+Button "You" @(154,811) 21x41
+Button "19, Cart" @(253,806) 41x52
+Button "Menu" @(340,814) 28x36

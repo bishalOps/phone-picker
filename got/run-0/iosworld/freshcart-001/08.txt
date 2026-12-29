@@ -1,0 +1,27 @@
+Button "Left" @(32,97) 23x20
+StaticText "Your cart" @(193,97) 85x24
+Button "Add, Your cart" @(362,97) 45x44
+StaticText "Costco" @(76,177) 76x27
+StaticText "Delivery" @(72,219) 69x23
+Button "Tomorrow • 9:00 AM - 9:50 AM" @(268,219) 191x39
+StaticText "410 Brannan St" @(93,258) 111x20
+StaticText "Items" @(46,318) 56x24
+StaticText "Eggs" @(179,376) 38x20
+StaticText "$13.58" @(336,377) 61x22
+StaticText "$0.28 each" @(194,397) 69x16
+Button "Refund item" @(213,434) 106x51
+StaticText "2" @(91,512) 10x20
+Button "Add" @(126,512) 12x13
+Button "Note" @(342,512) 50x16
+StaticText "Whole Milk" @(201,596) 83x20
+StaticText "$3.89" @(340,597) 53x22
+StaticText "$3.89 / gal" @(192,617) 65x16
+Button "Best match" @(208,654) 97x51
+StaticText "FreshCart+ member" @(131,680) 136x17
+StaticText "Saved $247.83" @(321,680) 97x17
+Button "Go to checkout, $225.17" @(201,748) 366x70
+Button "Stores" @(63,822) 77x54
+Button "Search" @(132,822) 78x54
+Button "Cart" @(201,822) 78x54
+Button "Orders" @(270,822) 78x54
+Button "Account" @(338,822) 77x54

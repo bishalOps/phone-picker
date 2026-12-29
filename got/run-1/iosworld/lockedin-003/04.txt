@@ -1,0 +1,24 @@
+Button "Close" @(38,110) 26x36
+Button "I'm looking for..." @(201,110) 180x36
+StaticText "Aiden Cross" @(78,333) 125x27
+StaticText "• 2nd" @(165,333) 38x19
+StaticText "Platform Engineer at HashiCorp" @(118,359) 204x18
+StaticText "HashiCorp" @(50,380) 69x18
+StaticText "•" @(91,379) 6x13
+StaticText "Georgia Tech" @(140,380) 86x18
+StaticText "San Francisco, CA" @(75,401) 118x18
+Button "620+ connections" @(77,426) 123x18
+StaticText "Blair Morgan, Devon Hart, and 8 other mutual connections" @(225,450) 318x17
+Button "Connect" @(94,492) 157x39
+Button "Message" @(259,492) 157x39
+Button "More" @(366,492) 40x41
+StaticText "Highlights" @(60,559) 89x22
+StaticText "Ha" @(36,602) 22x20
+StaticText "You both work in tech" @(141,593) 146x18
+StaticText "Aiden works at HashiCorp" @(146,611) 157x17
+Button "Message" @(68,648) 104x28
+StaticText "Activity" @(49,712) 66x23
+StaticText "650 followers" @(60,734) 88x18
+Button "Posts" @(51,769) 70x34
+Button "Comments" @(144,769) 103x34
+StaticText "No recent activity" @(201,860) 116x18

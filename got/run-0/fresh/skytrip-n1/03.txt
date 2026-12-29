@@ -1,0 +1,15 @@
+StaticText "My Trips" @(56,88) 81x24
+Button "Notifications" @(376,88) 18x20
+Button "My Trips" @(108,125) 185x27
+Button "Find a Trip" @(293,120) 69x17
+StaticText "UPCOMING" @(54,166) 77x15
+Button "SFO, JFK, On Time, Flight, DL1358, Date, Thu, Dec 31, Seat, 12A, Cost, $369.00, H7K2QX" @(201,243) 370x113
+Button "SFO, SEA, On Time, Flight, DL1352, Date, Fri, Jan 8, Seat, 8C, Cost, $348.00, J9M4TL" @(201,370) 370x113
+Button "SFO, ORD, On Time, Flight, DL1357, Date, Tue, Jan 19, Seat, 22D, Cost, $418.00, P4L8WN" @(201,497) 370x114
+Button "SFO, HNL, On Time, Flight, DL1350, Date, Tue, Feb 2, Seat, 15F, Cost, $698.00, C3N7BR" @(201,623) 370x113
+Button "SFO, LHR, On Time, Flight, DL1358, Date, Tue, Feb 9, Seat, 9A, Cost, $1,098.00, X6R9JV" @(201,750) 370x113
+Button "Home" @(64,822) 79x54
+Button "Book" @(132,822) 79x54
+Button "My Trips" @(201,822) 80x54
+Button "SkyMiles" @(269,822) 79x54
+Button "More" @(337,822) 79x54
