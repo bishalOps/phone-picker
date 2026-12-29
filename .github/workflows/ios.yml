@@ -6,6 +6,7 @@ name: iPhone apps
 #   [ios-run]    let our trained model do iOSWorld's one-app tasks (ios/iosworld.json) by itself
 #   [ios-short]  the same with short requests of the kind our app is for: ios/short.json, then ios/fresh.json,
 #                then ios/fresh2.json. Each was written after the fixes the one before it led to, and before anything ran on it
+#   [parts-0-2]  with one of those: only these two of the three parts, for when they didn't get a Mac the first time
 on:
   push:
     branches: [main]
@@ -76,7 +77,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2]
+        part: ${{ fromJSON(contains(github.event.head_commit.message, '[parts-0-2]') && '[0, 2]' || '[0, 1, 2]') }}
     runs-on: macos-26
     timeout-minutes: 355
     env:
@@ -144,4 +145,4 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch -q --depth 1 origin ios-data && git checkout -qB ios-data FETCH_HEAD || { git checkout -q --orphan ios-data && git rm -rqf .; }
-          git rm -rq --cached got 2>/dev/null; rm -rf got; mkdir -p got && cp -R /tmp/got/. got/ && git add -f got && git commit -q -m "Screens of the iOSWorld apps (Apache 2.0, github.com/ljang0/iosworld)" && git push -q origin ios-data
+          mkdir -p got; for d in /tmp/got/*; do rm -rf "got/$(basename "$d")"; done; cp -R /tmp/got/. got/ && git add -Af got && git commit -q -m "Screens of the iOSWorld apps (Apache 2.0, github.com/ljang0/iosworld)" && git push -q origin ios-data
