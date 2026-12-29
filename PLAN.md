@@ -160,7 +160,7 @@ More than half of the 4B's misses are on the Home Screen: choosing an app from i
 - Five times it said DONE with the right button untouched, four of them with only the app open. Now code taps that button if the request names it.
 - "Change my iPhone's language" ended in Spanish, which nobody asked for. That tap now needs a yes.
 - "Request a ride to Oracle Park" booked one to Work. The check held it, but the button only said "Request CityRideX". Now the question also says which names and amounts from the request aren't on the screen.
-- Longer tasks fail on details: an alarm at the wrong time, a half-typed note, one star tapped twice. The model can't see what is selected or already typed.
+- Longer tasks fail on details: an alarm at the wrong time, a note with two empty bullets, a list ticked and then unticked. The model can't see what is selected or already typed.
 - `ios/fresh.json` has 32 more requests, written after these fixes and before anything ran on them. Its score is the fair one, since `short` led to the fixes.
 
 **What we do about it**
