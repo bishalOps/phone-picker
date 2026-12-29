@@ -1,0 +1,5 @@
+Button "Close" @(38,100) 26x36
+TextField "Rachel Torres" @(201,100) 94x20
+Button "Close" @(267,100) 22x22
+StaticText "People" @(42,154) 52x20
+Button "Rachel Torres, • 2nd, Senior Technical Recruiter at Netflix" @(201,205) 402x61

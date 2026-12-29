@@ -1,0 +1,22 @@
+Button "Back" @(38,84) 44x44
+StaticText "Account" @(200,84) 67x22
+Cell "Profile" @(201,136) 370x41
+Cell "Jordan Avery" @(201,182) 370x53
+Cell "jordan.avery@email.com" @(201,234) 370x53
+Cell "Loyalty: Gold" @(201,286) 370x53
+Cell "Dining Preferences" @(201,350) 370x41
+Cell "Occasion" @(201,405) 370x71
+TextField "Business dinner" @(201,414) 338x23
+Cell "Noise level" @(201,475) 370x71
+TextField "Moderate" @(201,485) 338x22
+Cell "Course pacing" @(201,546) 370x71
+TextField "Relaxed" @(201,555) 338x23
+Cell "Notifications" @(201,619) 370x42
+Switch "Reservation updates" value="1" @(201,665) 370x52
+Switch "Promotions" value="0" @(201,717) 370x52
+Cell "Saved Restaurants" @(201,780) 370x41
+Button "Home" @(62,822) 74x54
+Button "Search" @(125,822) 75x54
+Button "Rewards" @(190,822) 76x54
+Button "Reservations" @(265,822) 97x54
+Button "Updates" @(340,822) 74x54

@@ -1,0 +1,12 @@
+StaticText "Your orders" @(95,91) 158x34
+StaticText "Active" @(47,157) 62x25
+Button "Trader Joe's, Today • 8:15 AM - 8:50 AM, Shopper assigned, Mandarin Orange Chicken, Cauliflower Gnocchi, Unexpected Cheddar Cheese, Hold The" @(201,265) 373x165
+Button "Costco, Today • 8:15 AM - 8:50 AM, Shopping, Green Seedless Grapes, 3 lbs, Purified Water, MadeGood Organic Granola Minis Variety Pack, Bone" @(201,443) 373x166
+Button "Natural Foods Market, Today • 8:15 AM - 8:50 AM, Out for delivery, Wild Caught Sockeye Salmon, Organic Hass Avocados, Organic Baby Spinach, " @(201,634) 373x193
+StaticText "Scheduled" @(68,761) 104x25
+Button "Chipotle, Tomorrow • 9:00 AM - 9:50 AM, Scheduled, Chicken Burrito Bowl, Chips & Guacamole, Queso Blanco, Mexican Sprite, Mexican Coca-Cola," @(201,869) 373x165
+Button "Stores" @(63,822) 77x54
+Button "Search" @(132,822) 78x54
+Button "Cart" @(201,822) 78x54
+Button "Orders" @(270,822) 78x54
+Button "Account" @(338,822) 77x54

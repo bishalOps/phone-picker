@@ -1,1 +1,0 @@
-StaticText "Te damos la bienvenida a Recordatorios" @(201,168) 326x56

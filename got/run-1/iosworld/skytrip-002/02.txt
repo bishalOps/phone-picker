@@ -1,4 +1,4 @@
-StaticText "Good Evening," @(63,80) 97x17
+StaticText "Good Morning," @(65,80) 100x17
 StaticText "Jordan" @(51,106) 73x27
 Button "Notifications" @(329,96) 18x20
 Button "Account" @(369,95) 29x29

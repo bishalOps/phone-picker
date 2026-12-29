@@ -1,14 +1,6 @@
 Button "Back" @(38,84) 44x44
-Button "More" @(308,84) 36x36
-Button "Done" @(364,84) 36x36
+Button "More" @(364,84) 36x36
 StaticText "Reminders" @(98,140) 165x41
 Button "circle" @(28,188) 45x45
-TextField "Title, buy milk" @(198,189) 291x22
-Button "Edit Details" @(372,188) 45x45
-TextField "Notes, Add Note" @(219,211) 333x18
-Button "Date & Time" @(43,534) 44x38
-Button "Location" @(147,534) 43x38
-Button "Flag" @(250,534) 41x38
-Button "Photos" @(357,534) 48x38
-Button "Emoji" @(42,840) 69x70
-Button "Dictate" @(359,840) 69x70
+TextField "Title, Buy milk" @(219,189) 332x22
+Button "New Reminder" @(350,822) 38x38

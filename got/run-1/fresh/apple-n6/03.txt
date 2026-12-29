@@ -1,0 +1,4 @@
+StaticText "Get Notified when Friends Share Their ETAs" @(201,540) 354x124
+StaticText "Notifications include shared ETAs and updates about your photos and reports." @(201,641) 354x43
+Button "Enable Notifications" @(201,760) 354x51
+Button "Not Now" @(201,809) 354x35

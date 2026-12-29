@@ -1,0 +1,3 @@
+Cell "Precipitation" @(201,437) 402x874
+Button "Add city" @(371,87) 26x26
+Button "Manage cities" @(370,818) 27x20

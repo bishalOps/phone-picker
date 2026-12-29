@@ -1,0 +1,25 @@
+Button "Back" @(38,84) 44x44
+StaticText "DL1358" @(201,84) 62x22
+StaticText "BOARDING PASS" @(87,158) 107x14
+StaticText "DL1358" @(343,158) 50x16
+StaticText "Jordan Avery" @(96,189) 125x25
+StaticText "From" @(47,219) 26x13
+StaticText "To" @(334,219) 13x13
+StaticText "SFO" @(56,240) 44x27
+StaticText "JFK" @(348,240) 40x27
+StaticText "Date" @(47,312) 31x17
+StaticText "Thu, Dec 31" @(330,312) 80x17
+StaticText "Boarding" @(61,339) 58x17
+StaticText "6:55 AM" @(341,339) 58x17
+StaticText "Gate" @(47,366) 31x17
+StaticText "E13" @(357,366) 25x17
+StaticText "Seat" @(47,393) 30x17
+StaticText "12A" @(357,393) 26x17
+StaticText "Group" @(52,420) 40x17
+StaticText "Main 1" @(348,420) 43x17
+StaticText "Scan at gate" @(201,582) 68x14
+Button "Home" @(64,822) 79x54
+Button "Book" @(132,822) 79x54
+Button "My Trips" @(201,822) 80x54
+Button "SkyMiles" @(269,822) 79x54
+Button "More" @(337,822) 79x54

@@ -1,8 +1,5 @@
-StaticText "Página principal" @(201,112) 128x21
-StaticText "Personaliza tu fondo de pantalla y las secciones que aparecen al crear nuevas pestañas." @(201,295) 330x39
-Button "Personalizar página principal" @(201,343) 330x35
-Button "cerrar" @(358,109) 23x23
-Button "Editar" @(201,435) 88x35
-Button "Atrás" @(58,816) 48x48
-Button "micrófono" @(290,816) 18x22
-Button "Más" @(344,816) 48x48
+Button "Back" @(58,816) 48x48
+Button "Page Menu" @(114,816) 40x40
+TextField "Address, ‎wikipedia.org" @(201,816) 105x21
+Button "Close" @(290,816) 19x21
+Button "More" @(344,816) 48x48

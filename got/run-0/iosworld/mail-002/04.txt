@@ -4,7 +4,7 @@ StaticText "Your Chipotle order receipt" @(201,205) 362x34
 StaticText "Q" @(58,276) 36x20
 StaticText "QuickBite" @(129,263) 74x20
 StaticText "to me" @(129,283) 74x16
-StaticText "Dec 28, 2026 at 3:54 AM" @(290,261) 152x17
+StaticText "Dec 28, 2026 at 10:16 AM" @(288,261) 155x17
 StaticText "Hi Jordan, here's your receipt. Chipotle Mexican Grill Burrito Bowl, Chips & Guac Subtotal: $19.75 Delivery Fee: $0.00 Service Fee: $2.76 Ti" @(201,413) 326x204
 StaticText "Attachment" @(80,574) 89x20
 StaticText "1 image" @(342,574) 48x17

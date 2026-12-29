@@ -11,7 +11,7 @@ Icon "CityRide" @(154,334) 69x92
 Icon "Clock" @(247,334) 69x92
 Icon "CloudDocs" @(340,334) 84x92
 Icon "CloudDrive" @(62,434) 84x91
-Icon "CloudSheets" @(154,434) 95x91
+Icon "CloudSheets" @(154,436) 86x94
 Icon "CloudSlides" @(247,434) 89x91
 Icon "DineSpot" @(340,434) 74x91
 Icon "FreshCart" @(62,534) 78x91

@@ -1,4 +1,0 @@
-StaticText "Calendario quiere enviarte notificaciones" @(201,377) 260x43
-StaticText "Las notificaciones pueden incluir alertas, sonidos y contadores en íconos, los cuales se pueden establecer en Configuración." @(201,444) 260x79
-Button "No permitir" @(127,528) 140x48
-Button "Permitir" @(275,528) 140x48

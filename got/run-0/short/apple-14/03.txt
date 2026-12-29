@@ -1,6 +1,20 @@
-Button "Nueva pestaña" @(243,387) 250x42
-Button "Nueva pestaña privada" @(243,439) 250x62
-Button "Marcadores" @(184,519) 117x77
-Button "Todas las pestañas" @(301,519) 117x77
-Button "Teclado siguiente" @(42,840) 69x70
-Button "Dictar" @(359,840) 69x70
+StaticText "The Free Encyclopedia" @(227,144) 142x18
+Link "English 7,275,000+articles" @(75,263) 94x62
+Link "日本語 1,532,000+ 記事" @(199,263) 93x62
+Link "Deutsch 3.171.000+Artikel" @(323,263) 93x62
+Link "Русский 2 134 000+статей" @(75,343) 94x62
+Link "Français 2 793 000+articles" @(199,343) 93x62
+Link "中文 1,569,000+ 条目 / 條目" @(323,343) 93x62
+Link "Español 2.155.000+artículos" @(75,423) 94x62
+Link "Italiano 1.999.000+voci" @(199,423) 93x62
+Link "فارسی ۱٬۱۲۲٬۰۰۰+ مقاله" @(323,415) 93x46
+Link "Polski 1 717 000+haseł" @(75,503) 94x62
+SearchField "Search Wikipedia" @(173,185) 326x45
+Button "Read Wikipedia in your language" @(201,570) 306x36
+StaticText "Wikipedia is hosted by the Wikimedia Foundation, a non-profit organization that also hosts a range of other projects." @(201,707) 376x37
+Link "You can support our work with a donation." @(201,736) 256x18
+Button "Previous" @(41,532) 41x38
+Button "Next" @(95,532) 41x38
+Button "Done" @(361,532) 40x38
+Button "Emoji" @(42,840) 69x70
+Button "Dictate" @(359,840) 69x70

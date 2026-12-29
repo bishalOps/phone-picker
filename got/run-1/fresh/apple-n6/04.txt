@@ -1,0 +1,3 @@
+StaticText "Maps may show local ads based on your approximate location, current search terms, or view of the map while you search. For your privacy, adv" @(201,380) 326x215
+Button "About Apple Advertising & Privacy…" @(201,764) 326x23
+Button "Continue" @(201,810) 326x52

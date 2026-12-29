@@ -1,0 +1,15 @@
+StaticText "Settings" @(201,84) 68x22
+StaticText "General" @(80,46) 103x29
+Button "Accessibility" @(201,98) 370x53
+Button "Action Button" @(201,150) 370x53
+Button "Apple Intelligence & Siri" @(201,202) 370x53
+Button "Camera" @(201,254) 370x53
+Button "Home Screen & App Library" @(201,306) 370x53
+Button "Search" @(201,358) 370x53
+Button "StandBy" @(201,410) 370x53
+Button "Screen Time" @(201,497) 370x53
+Button "Passcode" @(201,584) 370x53
+Button "Privacy & Security" @(201,636) 370x53
+Button "Game Center" @(201,723) 370x53
+Button "iCloud" @(201,775) 370x53
+SearchField "Search" @(200,822) 337x38

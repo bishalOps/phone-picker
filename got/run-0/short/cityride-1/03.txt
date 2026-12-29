@@ -1,0 +1,32 @@
+StaticText "Activity" @(77,140) 122x42
+SearchField "Search trips" @(201,191) 370x44
+StaticText "Upcoming" @(64,272) 98x24
+StaticText "Work to Train Station" @(166,318) 167x21
+StaticText "Dec 29, 2026 at 10:03 AM" @(157,340) 148x15
+Button "Cancel, Dec 29, 2026 at 10:03 AM" @(319,328) 61x27
+Button "Forward, Dec 29, 2026 at 10:03 AM" @(369,328) 9x16
+StaticText "Home to Airport" @(147,396) 129x21
+StaticText "Dec 30, 2026 at 10:03 AM" @(157,418) 148x15
+Button "Cancel, Home to Airport" @(319,406) 61x27
+Button "Forward, Home to Airport" @(369,406) 9x16
+StaticText "Home to UCSF Medical" @(139,483) 112x43
+Button "Cancel, Home to UCSF Medical" @(319,492) 61x27
+Button "Forward, Home to UCSF Medical" @(369,492) 9x15
+StaticText "Dec 31, 2026 at 10:03 AM" @(156,515) 146x15
+StaticText "Past" @(36,570) 43x25
+Button "Edit" @(366,570) 41x41
+StaticText "Airport" @(111,630) 57x21
+Button "Rate, Airport" @(290,631) 48x27
+StaticText "Dec 29, 2026 at 8:03 AM • $38.50" @(154,660) 143x31
+Button "Rebook" @(290,664) 65x27
+Button "Forward, Dec 29, 2026 at 8:03 AM • $38.50" @(354,648) 41x40
+StaticText "Home" @(107,723) 48x21
+Button "Rate, Home" @(290,724) 48x27
+StaticText "Dec 28, 2026 at 2:03 PM • $14.20" @(154,752) 143x31
+Button "Rebook" @(290,756) 65x27
+Button "Forward, Dec 28, 2026 at 2:03 PM • $14.20" @(354,740) 41x41
+Button "Home" @(63,822) 77x54
+Button "Activity" @(132,822) 78x54
+Button "Wallet" @(201,822) 78x54
+Button "Account" @(270,822) 78x54
+Button "Services" @(338,822) 77x54

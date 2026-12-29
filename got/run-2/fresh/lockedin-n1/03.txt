@@ -1,0 +1,45 @@
+Button "I'm looking for..." @(201,84) 180x36
+Button "Message" @(364,84) 34x36
+Button "Grow" @(100,138) 201x28
+Button "Catch up" @(301,138) 201x28
+Button "Invitations (6)" @(201,176) 402x48
+Button "Priya Raman" @(118,220) 84x18
+StaticText "follows you and is inviting you to connect" @(162,245) 172x30
+Button "Close" @(320,229) 36x37
+Button "Selected" @(368,229) 36x37
+StaticText "MS CS @ Stanford '27 | Previously at Meta" @(173,268) 194x15
+StaticText "12 mutual connections" @(140,285) 128x16
+StaticText "2 hours ago" @(109,301) 67x15
+StaticText "'Hi Jordan! I really enjoyed your talk at KubeCon. Would love to connect!'" @(173,327) 194x30
+Button "Arnav Srikanth" @(126,374) 100x18
+StaticText "follows you and is inviting you to connect" @(162,399) 172x30
+Button "Close" @(320,383) 36x37
+Button "Selected" @(368,383) 36x37
+StaticText "Backend Engineer at Coinbase | Ex-Amazon" @(170,422) 189x15
+StaticText "8 mutual connections" @(137,438) 123x15
+StaticText "5 hours ago" @(110,455) 68x16
+Button "Sofia Kim" @(108,495) 64x18
+StaticText "Product Designer at Airbnb" @(153,512) 154x15
+Button "Close, Product Designer at Airbnb" @(320,504) 36x37
+Button "Selected, Product Designer at Airbnb" @(368,504) 36x37
+StaticText "16 mutual connections" @(140,529) 128x15
+StaticText "1 day ago" @(103,545) 54x15
+Button "Theo Nguyen" @(121,585) 90x17
+StaticText "follows you and is inviting you to connect" @(162,610) 172x29
+Button "Close" @(320,595) 36x36
+Button "Selected" @(368,595) 36x36
+StaticText "Video Producer at YouTube | Content Creator" @(170,633) 189x15
+StaticText "21 mutual connections" @(140,650) 128x15
+StaticText "2 days ago" @(107,666) 62x15
+StaticText "'Hey! Fellow creator here. Love your platform engineering content.'" @(172,692) 192x30
+Button "Camille Hart" @(118,739) 84x18
+StaticText "Solutions Architect at AWS" @(152,756) 152x15
+Button "Close, Solutions Architect at AWS" @(320,748) 36x37
+Button "Selected, Solutions Architect at AWS" @(368,748) 36x37
+StaticText "9 mutual connections" @(137,773) 123x15
+StaticText "3 days ago" @(107,789) 62x15
+Button "Home" @(62,822) 74x54
+Button "My Network" @(130,822) 93x54
+Button "Post" @(199,822) 74x54
+Button "Notifications" @(269,822) 97x54
+Button "Jobs" @(340,822) 74x54

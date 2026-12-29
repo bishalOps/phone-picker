@@ -1,0 +1,15 @@
+Button "Done, My Locations" @(38,100) 36x36
+StaticText "My Locations" @(201,100) 106x22
+Button "Done, My Locations" @(364,100) 36x36
+Button "Remove San Francisco, 50° Light Rain Likely" @(32,163) 26x26
+StaticText "San Francisco" @(115,152) 110x21
+StaticText "50° Light Rain Likely" @(132,174) 145x19
+Button "Reorder San Francisco, 50° Light Rain Likely" @(368,164) 27x64
+Button "Remove New York, 42° Cloudy" @(32,227) 26x26
+StaticText "New York" @(97,216) 75x21
+StaticText "42° Cloudy" @(101,238) 82x19
+Button "Reorder New York, 42° Cloudy" @(368,228) 27x64
+Button "Remove Dallas, 39° Mostly Clear" @(32,291) 26x26
+StaticText "Dallas" @(84,280) 48x21
+StaticText "39° Mostly Clear" @(119,302) 119x19
+Button "Reorder Dallas, 39° Mostly Clear" @(368,292) 27x64

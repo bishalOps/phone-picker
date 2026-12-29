@@ -1,0 +1,19 @@
+TextField "Find a person or business" @(182,104) 224x22
+Button "Scan Qr Code" @(352,104) 60x60
+Button "All" @(84,177) 117x38
+Button "Friends" @(201,177) 54x18
+Button "Me" @(317,177) 23x18
+StaticText "Next time you order QuickBite, pay with SplitPay for an easy checkout" @(117,360) 163x86
+StaticText "Add Payment Method" @(299,342) 103x19
+StaticText "Credit or Debit Card" @(307,376) 49x27
+StaticText "SplitPay" @(301,411) 44x15
+Button "Link my account" @(110,436) 149x38
+StaticText "PaySphere" @(304,446) 51x27
+Button "Arnav Srikanth paid Spencer Bowman, 1h, february utilities" @(201,578) 362x125
+Button "Arnav Srikanth paid Camille Hart, 4h, matcha" @(201,710) 362x104
+Button "Home" @(55,804) 36x51
+Button "Cards" @(126,807) 36x45
+Button "V" @(201,740) 88x89
+StaticText "Pay/Request" @(201,795) 74x15
+Button "Crypto" @(276,805) 42x50
+Button "Me, Pay/Request" @(346,804) 33x51

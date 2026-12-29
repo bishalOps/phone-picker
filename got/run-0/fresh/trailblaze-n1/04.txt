@@ -1,0 +1,2 @@
+StaticText "Welcome to Fitness" @(201,154) 326x28
+Button "Continue" @(201,810) 326x52

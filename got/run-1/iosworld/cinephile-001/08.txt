@@ -1,0 +1,24 @@
+Button "Now Playing" @(38,84) 44x44
+StaticText "The Godfather" @(200,84) 99x24
+Button "Add List" @(364,84) 32x36
+StaticText "1972" @(164,171) 33x19
+StaticText "• 175 minutes" @(236,171) 94x19
+StaticText "• Released" @(327,171) 74x19
+StaticText "United States" @(194,197) 93x19
+StaticText "24,288 ratings" @(252,243) 112x22
+StaticText "86%" @(168,242) 26x13
+StaticText "Drama" @(63,327) 43x16
+StaticText "Crime" @(131,327) 39x16
+Button "In wishlist" @(87,406) 99x21
+Button "Seenlist" @(202,406) 91x21
+Button "List" @(293,406) 52x22
+Button "9 reviews" @(201,472) 370x52
+Cell "Overview:, Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family" @(201,580) 370x165
+Button "Read more" @(73,637) 83x21
+StaticText "Keywords" @(62,723) 61x21
+StaticText "Based On Novel Or Book" @(120,755) 156x16
+StaticText "Loss Of Loved One" @(286,755) 120x16
+Button "Movies" @(72,822) 95x54
+Button "Discover" @(158,822) 96x54
+Button "Fan Club" @(244,822) 96x54
+Button "My Lists" @(329,822) 95x54

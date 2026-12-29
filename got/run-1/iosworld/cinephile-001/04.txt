@@ -1,23 +1,14 @@
-Button "Now Playing" @(38,84) 44x44
-StaticText "The Godfather" @(200,84) 99x24
-Button "Add List" @(364,84) 32x36
-StaticText "1972" @(164,171) 33x19
-StaticText "• 175 minutes" @(236,171) 94x19
-StaticText "• Released" @(327,171) 74x19
-StaticText "United States" @(194,197) 93x19
-StaticText "24,286 ratings" @(252,243) 112x22
-StaticText "86%" @(168,242) 26x13
-StaticText "Drama" @(63,327) 43x16
-StaticText "Crime" @(131,327) 39x16
-Button "Wishlist" @(80,406) 85x21
-Button "Seen" @(177,406) 70x21
-Button "List" @(257,406) 52x22
-Button "9 reviews" @(201,472) 370x52
-Cell "Overview:, Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family" @(201,580) 370x165
-Button "Read more" @(73,637) 83x21
-StaticText "Keywords" @(62,723) 61x21
-StaticText "Based On Novel Or Book" @(120,755) 156x16
-StaticText "Loss Of Loved One" @(286,755) 120x16
+StaticText "Now Playing" @(201,84) 86x24
+Button "Wrench" @(361,84) 42x36
+TextField "The Godfather" @(185,152) 258x34
+Button "Cancel" @(355,152) 53x21
+SegmentedControl "Movies, People" @(201,220) 370x31
+Cell "Keywords" @(201,293) 402x41
+Button "the godfather" @(201,339) 402x53
+Button "the godfather's influence" @(201,391) 402x53
+Cell "Results for The Godfather" @(201,459) 402x41
+Button "The Godfather, 87%, Mar 14, 1972, Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family." @(201,577) 402x197
+Button "The Godfather Part II, 85%, Dec 20, 1974, In the continuing saga of the Corleone crime family, a young Vito Corleone grows up in Sicily and " @(201,773) 402x197
 Button "Movies" @(72,822) 95x54
 Button "Discover" @(158,822) 96x54
 Button "Fan Club" @(244,822) 96x54

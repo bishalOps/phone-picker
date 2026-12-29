@@ -1,0 +1,44 @@
+Button "Menu" @(50,103) 23x12
+Button "Search in Drive" @(199,103) 226x24
+StaticText "J" @(349,103) 12x26
+Button "Date shared" @(75,195) 103x24
+Button "Down" @(158,195) 49x48
+Button "JA, Jordan Avery • Mar 6" @(45,275) 50x48
+Button "Bug Triage Log" @(155,258) 127x23
+StaticText "Jordan Avery • Mar 6" @(192,286) 136x17
+Button "More" @(364,265) 36x36
+Button "JA, Jordan Avery • Mar 6" @(45,351) 50x48
+Button "Device Testing Tasks" @(180,334) 177x23
+StaticText "Jordan Avery • Mar 6" @(192,362) 136x17
+Button "More" @(364,341) 36x36
+Button "JA, Jordan Avery • Mar 5" @(45,427) 50x48
+Button "QA Test Matrix" @(154,410) 124x23
+StaticText "Jordan Avery • Mar 5" @(192,438) 136x17
+Button "More" @(364,417) 36x36
+Button "JA, Jordan Avery • Mar 5" @(45,503) 50x48
+Button "Feature Spec Draft" @(172,486) 160x23
+StaticText "Jordan Avery • Mar 5" @(192,514) 136x17
+Button "More" @(364,493) 36x36
+Button "JA, Jordan Avery • Mar 5" @(45,579) 50x48
+Button "Q2 Roadmap" @(147,562) 111x23
+StaticText "Jordan Avery • Mar 5" @(192,590) 136x17
+Button "More" @(364,569) 36x36
+Button "JA, Jordan Avery • Mar 5" @(45,655) 50x48
+Button "Mobile Launch Plan" @(174,638) 165x23
+StaticText "Jordan Avery • Mar 5" @(192,666) 136x17
+Button "More" @(364,645) 36x36
+Button "JA, Jordan Avery • Mar 5" @(45,731) 50x48
+Button "Compute Access Runbook" @(195,714) 207x23
+StaticText "Jordan Avery • Mar 5" @(192,742) 136x17
+Button "More" @(364,721) 36x36
+Button "JA, Jordan Avery • Mar 5" @(45,807) 50x48
+Button "Product Demo Deck" @(177,790) 171x23
+StaticText "Jordan Avery • Mar 5" @(192,818) 136x17
+Button "More" @(364,797) 36x36
+Button "Launch Tracker" @(157,866) 130x23
+Button "More" @(364,873) 36x36
+Button "Scan" @(350,605) 56x56
+Button "Home" @(65,792) 40x63
+Button "Starred" @(155,792) 51x63
+Button "Shared" @(246,786) 79x75
+Button "Files" @(337,793) 32x61

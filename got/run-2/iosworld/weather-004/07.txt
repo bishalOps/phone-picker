@@ -1,0 +1,17 @@
+StaticText "Add City" @(201,100) 68x22
+Button "Done, Add City" @(364,100) 36x36
+Cell "San Francisco, CA" @(201,198) 362x62
+Button "Done" @(350,198) 20x18
+Cell "New York, NY" @(201,260) 362x62
+Button "Done" @(350,260) 20x18
+Cell "Dallas, TX" @(201,322) 362x62
+Button "Done" @(350,322) 20x18
+Cell "Los Angeles, CA" @(201,384) 362x62
+Cell "Chicago, IL" @(201,446) 362x62
+Cell "Seattle, WA" @(201,508) 362x62
+Cell "Miami, FL" @(201,570) 362x62
+Cell "Denver, CO" @(201,632) 362x62
+Cell "Boston, MA" @(201,694) 362x62
+Cell "Atlanta, GA" @(201,756) 362x62
+StaticText "TX" @(46,828) 20x19
+SearchField "Search cities" @(200,822) 337x38

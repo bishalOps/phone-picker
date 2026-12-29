@@ -1,0 +1,13 @@
+Button "Accessibility" @(38,84) 44x44
+StaticText "Display & Text Size" @(201,84) 150x22
+Switch "Bold Text" value="0" @(201,160) 330x29
+Button "Larger Text, Off" @(190,213) 308x21
+Button "chevron" @(356,212) 11x15
+Switch "Show Borders" value="0" @(201,266) 330x29
+Cell "On/Off Labels" @(201,318) 362x53
+Switch "On/Off Labels" value="0" @(330,318) 63x29
+Link "What’s new in Display & Text Size…" @(201,366) 332x35
+Switch "Reduce Transparency" value="0" @(201,438) 330x28
+Switch "Increase Contrast" value="0" @(201,554) 330x29
+Switch "Differentiate Without Color" value="0" @(201,671) 330x29
+Switch "Prefer Horizontal Text" value="0" @(201,788) 330x28

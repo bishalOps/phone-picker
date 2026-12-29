@@ -1,0 +1,19 @@
+Button "Settings" @(38,84) 44x44
+StaticText "General" @(201,84) 62x22
+Cell "General, Manage your overall setup and preferences for iPhone, such as software updates, device language, CarPlay, AirDrop, and more." @(201,127) 362x224
+Button "About" @(78,300) 88x29
+Button "chevron" @(356,299) 11x15
+Button "Screen Capture" @(114,353) 161x29
+Button "chevron" @(356,352) 11x15
+Button "AutoFill & Passwords" @(134,441) 201x29
+Button "chevron" @(356,440) 11x15
+Button "Dictionary" @(94,494) 120x29
+Button "chevron" @(356,493) 11x15
+Button "Fonts" @(76,547) 85x29
+Button "chevron" @(356,546) 11x15
+Button "Keyboard" @(91,600) 115x29
+Button "chevron" @(356,599) 11x15
+Button "Language & Region" @(129,653) 191x29
+Button "chevron" @(356,652) 11x15
+Button "VPN & Device Management" @(160,741) 253x29
+Button "chevron" @(356,740) 11x15

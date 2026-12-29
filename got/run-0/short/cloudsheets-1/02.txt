@@ -16,4 +16,4 @@ Button "Monthly Expense Log, Date Total, Mar 5, 2026" @(200,681) 268x71
 Button "More" @(362,660) 28x29
 Button "Launch Tracker, Task Finalize copy QA sweep, Mar 5, 2026" @(200,786) 268x71
 StaticText "Subscription Audit" @(150,868) 168x26
-Button "More" @(362,869) 28x29
+Button "More, Subscription Audit" @(362,869) 28x29

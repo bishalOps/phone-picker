@@ -1,0 +1,15 @@
+Button "General" @(38,84) 44x44
+StaticText "About" @(200,84) 49x22
+Button "iOS Version, 26.5" @(190,141) 308x21
+Button "chevron" @(356,140) 11x15
+Button "Model Name, iPhone 17 Pro" @(201,194) 330x21
+Button "Model Number, A3256LL/A" @(201,247) 330x21
+Button "Serial Number, Z3MPJ3G4J1" @(201,300) 330x21
+Button "Songs, 0" @(201,388) 330x21
+Button "Videos, 0" @(201,441) 330x21
+Button "Photos, 6" @(201,494) 330x21
+Button "Applications, 26" @(201,547) 330x21
+Button "Capacity, 343.07 GB" @(201,600) 330x21
+Button "Available, 85.11 GB" @(201,653) 330x21
+Cell "Certificate Trust Settings" @(201,776) 362x54
+Button "chevron" @(356,775) 11x15

@@ -1,12 +1,9 @@
-StaticText "Configuración" @(201,84) 112x22
-Button "Cámara" @(201,78) 370x53
-Button "Pantalla de inicio y biblioteca de apps" @(201,140) 370x73
-Button "StandBy" @(201,202) 370x53
-Button "Tiempo en pantalla" @(201,289) 370x53
-Button "Código" @(201,376) 370x53
-Button "Privacidad y seguridad" @(201,428) 370x53
-Button "Game Center" @(201,515) 370x53
-Button "iCloud" @(201,568) 370x52
-Button "Apps" @(201,655) 370x52
-Button "Desarrollador" @(201,742) 370x52
-SearchField "Buscar" @(200,822) 337x38
+Button "Accessibility" @(38,84) 44x44
+StaticText "Subtitles & Captioning" @(201,84) 178x22
+Switch "Closed Captions + SDH" value="0" @(201,160) 330x29
+Button "Style, Transparent Background" @(190,276) 308x21
+Button "chevron" @(356,276) 11x15
+Switch "Show Audio Transcriptions" value="0" @(201,365) 330x28
+Switch "When Languages Donʼt Match" value="1" @(201,509) 330x29
+Switch "Show when Muted" value="1" @(201,642) 330x28
+Switch "Show on Skip Back" value="1" @(201,758) 330x29

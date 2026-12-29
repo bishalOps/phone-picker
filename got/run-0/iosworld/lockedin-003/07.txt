@@ -1,5 +1,0 @@
-Button "Close" @(38,110) 24x36
-StaticText "New Message" @(201,110) 112x22
-TextField "Platform Engineer" @(213,170) 321x20
-StaticText "Aiden Cross" @(119,224) 87x19
-StaticText "Platform Engineer at HashiCorp" @(171,244) 191x17

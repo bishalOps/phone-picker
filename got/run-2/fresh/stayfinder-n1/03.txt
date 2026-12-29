@@ -1,0 +1,10 @@
+StaticText "Wishlists" @(93,106) 138x39
+Button "Create wishlist" @(358,106) 40x40
+Button "Saved stays" @(108,257) 169x219
+Button "Europe 2025" @(293,257) 169x219
+Button "Weekend getaways" @(108,503) 169x219
+Button "Explore" @(62,822) 74x54
+Button "Wishlists" @(130,822) 78x54
+Button "Trips" @(198,822) 75x54
+Button "Messages" @(269,822) 83x54
+Button "Profile" @(340,822) 74x54

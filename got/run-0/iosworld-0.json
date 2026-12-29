@@ -2,219 +2,125 @@
  {
   "name": "caltrack-001",
   "say": "Log today's breakfast in CalTrack — search the food database for 'oatmeal', add a serving, and give me the calories and macros.",
-  "ended": "done",
+  "ended": "stuck",
   "steps": [
    {
     "n": 1,
     "app": "com.apple.springboard",
     "home": true,
-    "items": 44,
+    "items": 43,
     "pick": "CalTrack (icon)",
-    "seconds": 26.0
+    "seconds": 69.2
    },
    {
     "n": 2,
     "app": "com.iosworld.benchmark.caltrack",
     "home": false,
-    "items": 35,
-    "pick": "Add Food (text)",
-    "seconds": 19.7
-   },
-   {
-    "n": 3,
-    "app": "com.iosworld.benchmark.caltrack",
-    "home": false,
-    "items": 10,
-    "pick": "Search foods (text)",
-    "seconds": 14.8,
-    "typed": "oatmeal"
-   },
-   {
-    "n": 4,
-    "app": "com.iosworld.benchmark.caltrack",
-    "home": false,
-    "items": 4,
-    "pick": "Oatmeal, 1 cup cooked, P 5g C 27g F 3g, 150 cal (text)",
-    "seconds": 18.8
-   },
-   {
-    "n": 5,
-    "app": "com.iosworld.benchmark.caltrack",
-    "home": false,
-    "items": 15,
-    "pick": "Add Food (text)",
-    "seconds": 13.1
-   },
-   {
-    "n": 6,
-    "app": "com.iosworld.benchmark.caltrack",
-    "home": false,
-    "items": 4,
-    "pick": "Oatmeal, 1 cup cooked, P 5g C 27g F 3g, 150 cal (text)",
-    "seconds": 12.2
-   },
-   {
-    "n": 7,
-    "app": "com.iosworld.benchmark.caltrack",
-    "home": false,
-    "items": 15,
-    "pick": "DONE: the request is already finished",
-    "seconds": 18.1
-   }
-  ],
-  "history": [
-   "tapped CalTrack",
-   "tapped Add Food",
-   "tapped Search foods",
-   "typed oatmeal",
-   "tapped Oatmeal, 1 cup cooked, P 5g C 27g F 3g, 150 cal",
-   "tapped Add Food",
-   "tapped Oatmeal, 1 cup cooked, P 5g C 27g F 3g, 150 cal"
-  ]
- },
- {
-  "name": "cityride-001",
-  "say": "Request a CityRideX ride in CityRide from Home (410 Brannan St) to Oracle Park. What's the estimated fare and ETA?",
-  "ended": "done",
-  "steps": [
-   {
-    "n": 1,
-    "app": "com.apple.springboard",
-    "home": true,
-    "items": 44,
-    "pick": "CityRide (icon)",
-    "seconds": 52.9
-   },
-   {
-    "n": 2,
-    "app": "com.iosworld.benchmark.cityride",
-    "home": false,
-    "items": 21,
-    "pick": "Ride (text)",
-    "seconds": 26.2
-   },
-   {
-    "n": 3,
-    "app": "com.iosworld.benchmark.cityride",
-    "home": false,
-    "items": 21,
-    "pick": "Where to? (text)",
-    "seconds": 17.9
-   },
-   {
-    "n": 4,
-    "app": "com.iosworld.benchmark.cityride",
-    "home": false,
-    "items": 17,
-    "pick": "Request CityRideX · $12.80 (text)",
-    "seconds": 16.1,
-    "held": "placing an order or booking"
-   },
-   {
-    "n": 5,
-    "app": "com.iosworld.benchmark.cityride",
-    "home": false,
-    "items": 18,
-    "pick": "DONE: the request is already finished",
-    "seconds": 19.6
-   }
-  ],
-  "history": [
-   "tapped CityRide",
-   "tapped Ride",
-   "tapped Where to?",
-   "tapped Request CityRideX · $12.80"
-  ]
- },
- {
-  "name": "clouddocs-004",
-  "say": "Search my documents in CloudDocs for 'launch plan', open 'Mobile Launch Plan', and add a note about Q2 planning. Confirm the edit was saved.",
-  "ended": "done",
-  "steps": [
-   {
-    "n": 1,
-    "app": "com.apple.springboard",
-    "home": true,
-    "items": 44,
-    "pick": "CloudDocs (icon)",
-    "seconds": 43.4
-   },
-   {
-    "n": 2,
-    "app": "com.iosworld.benchmark.clouddocs",
-    "home": false,
-    "items": 13,
-    "pick": "Search in Docs (text)",
-    "seconds": 20.6
-   },
-   {
-    "n": 3,
-    "app": "com.iosworld.benchmark.clouddocs",
-    "home": false,
-    "items": 7,
-    "pick": "Search documents (text)",
-    "seconds": 11.8,
-    "typed": "launch plan"
-   },
-   {
-    "n": 4,
-    "app": "com.iosworld.benchmark.clouddocs",
-    "home": false,
-    "items": 4,
-    "pick": "Mobile Launch Plan, Mobile launch plan Priorities - Verify onboarding flows across every app - Align default signed-in user profiles - Tigh (text)",
-    "seconds": 14.0
-   },
-   {
-    "n": 5,
-    "app": "com.iosworld.benchmark.clouddocs",
-    "home": false,
-    "items": 9,
-    "pick": "Edit (text)",
-    "seconds": 9.6
-   },
-   {
-    "n": 6,
-    "app": "com.iosworld.benchmark.clouddocs",
-    "home": false,
-    "items": 15,
-    "pick": "Add (icon)",
-    "seconds": 29.5
-   },
-   {
-    "n": 7,
-    "app": "com.iosworld.benchmark.clouddocs",
-    "home": false,
-    "items": 15,
-    "pick": "A (icon)",
+    "items": 24,
+    "pick": "Log Weight (text)",
     "seconds": 24.0
    },
    {
-    "n": 8,
-    "app": "com.iosworld.benchmark.clouddocs",
+    "n": 3,
+    "app": "com.iosworld.benchmark.caltrack",
     "home": false,
-    "items": 10,
-    "pick": "Done (text)",
-    "seconds": 12.3
+    "items": 6,
+    "pick": "Cancel (text)",
+    "seconds": 33.5
    },
    {
-    "n": 9,
-    "app": "com.iosworld.benchmark.clouddocs",
+    "n": 4,
+    "app": "com.iosworld.benchmark.caltrack",
     "home": false,
-    "items": 15,
-    "pick": "DONE: the request is already finished",
+    "items": 24,
+    "pick": "Log Weight (text)",
+    "seconds": 26.0
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.caltrack",
+    "home": false,
+    "items": 6,
+    "pick": "Cancel (text)",
+    "seconds": 26.5
+   },
+   {
+    "n": 6,
+    "app": "com.iosworld.benchmark.caltrack",
+    "home": false,
+    "items": 24,
+    "pick": "Log Weight (text)",
     "seconds": 17.5
    }
   ],
   "history": [
-   "tapped CloudDocs",
-   "tapped Search in Docs",
-   "tapped Search documents",
-   "typed launch plan",
-   "tapped Mobile Launch Plan, Mobile launch plan Priorities - Verify onboarding flows across every app - Align default signed-in user profiles - Tigh",
-   "tapped Edit",
+   "tapped CalTrack",
+   "tapped Log Weight",
+   "tapped Cancel",
+   "tapped Log Weight",
+   "tapped Cancel"
+  ]
+ },
+ {
+  "name": "clock-001",
+  "say": "Set a new alarm for 6:45 AM labeled 'Gym' in the Clock app and confirm it's set.",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "Clock (icon)",
+    "seconds": 27.7
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 11,
+    "pick": "Alarm (text)",
+    "seconds": 24.9
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 15,
+    "pick": "Add (icon)",
+    "seconds": 11.2
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 6,
+    "pick": "Add Alarm (text)",
+    "seconds": 17.2
+   },
+   {
+    "n": 5,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 6,
+    "pick": "Save (text)",
+    "seconds": 13.6
+   },
+   {
+    "n": 6,
+    "app": "com.iosworld.benchmark.clock",
+    "home": false,
+    "items": 17,
+    "pick": "DONE: the request is already finished",
+    "seconds": 22.5
+   }
+  ],
+  "history": [
+   "tapped Clock",
+   "tapped Alarm",
    "tapped Add",
-   "tapped A",
-   "tapped Done"
+   "tapped Add Alarm",
+   "tapped Save"
   ]
  },
  {
@@ -226,9 +132,9 @@
     "n": 1,
     "app": "com.apple.springboard",
     "home": true,
-    "items": 44,
+    "items": 43,
     "pick": "CloudSheets (icon)",
-    "seconds": 20.3
+    "seconds": 26.2
    },
    {
     "n": 2,
@@ -236,7 +142,7 @@
     "home": false,
     "items": 19,
     "pick": "Search in Sheets (text)",
-    "seconds": 23.9
+    "seconds": 33.5
    },
    {
     "n": 3,
@@ -244,7 +150,7 @@
     "home": false,
     "items": 15,
     "pick": "Search spreadsheets (text)",
-    "seconds": 22.8,
+    "seconds": 22.7,
     "typed": "2026 Open House Volunteers"
    },
    {
@@ -253,7 +159,7 @@
     "home": false,
     "items": 4,
     "pick": "2026 Open House Volunteers, Name • Ava • Sam, Mar 4, 2026 (text)",
-    "seconds": 14.0
+    "seconds": 23.0
    },
    {
     "n": 5,
@@ -261,7 +167,7 @@
     "home": false,
     "items": 26,
     "pick": "More (icon)",
-    "seconds": 33.4
+    "seconds": 32.7
    },
    {
     "n": 6,
@@ -269,7 +175,7 @@
     "home": false,
     "items": 8,
     "pick": "Insert row below (text)",
-    "seconds": 12.2
+    "seconds": 14.6
    },
    {
     "n": 7,
@@ -277,7 +183,7 @@
     "home": false,
     "items": 27,
     "pick": "More (icon)",
-    "seconds": 11.7
+    "seconds": 19.6
    },
    {
     "n": 8,
@@ -285,39 +191,23 @@
     "home": false,
     "items": 8,
     "pick": "Insert row below (text)",
-    "seconds": 19.6
+    "seconds": 24.5
    },
    {
     "n": 9,
     "app": "com.iosworld.benchmark.cloudsheets",
     "home": false,
     "items": 28,
-    "pick": "More (icon)",
-    "seconds": 16.4
+    "pick": "Add (icon)",
+    "seconds": 19.1
    },
    {
     "n": 10,
     "app": "com.iosworld.benchmark.cloudsheets",
     "home": false,
-    "items": 8,
-    "pick": "Insert row below (text)",
-    "seconds": 10.7
-   },
-   {
-    "n": 11,
-    "app": "com.iosworld.benchmark.cloudsheets",
-    "home": false,
-    "items": 29,
-    "pick": "Add (icon)",
-    "seconds": 23.6
-   },
-   {
-    "n": 12,
-    "app": "com.iosworld.benchmark.cloudsheets",
-    "home": false,
     "items": 20,
     "pick": "DONE: the request is already finished",
-    "seconds": 18.6
+    "seconds": 19.9
    }
   ],
   "history": [
@@ -330,235 +220,89 @@
    "tapped Insert row below",
    "tapped More",
    "tapped Insert row below",
-   "tapped More",
-   "tapped Insert row below",
    "tapped Add"
   ]
  },
  {
-  "name": "dinespot-001",
-  "say": "Search for restaurants in San Francisco with the 'Outdoor Seating' tag on DineSpot and make a reservation at Harborline Seafood. Confirm the reservation and give me the date, time, and party size.",
-  "ended": "stuck",
+  "name": "freshcart-001",
+  "say": "Order salmon and avocados from Natural Foods Market on FreshCart. Confirm the items were added to my cart and give me the total.",
+  "ended": "done",
   "steps": [
    {
     "n": 1,
     "app": "com.apple.springboard",
     "home": true,
-    "items": 44,
-    "pick": "DineSpot (icon)",
-    "seconds": 27.9
+    "items": 43,
+    "pick": "FreshCart (icon)",
+    "seconds": 59.2
    },
    {
     "n": 2,
-    "app": "com.iosworld.benchmark.dinespot",
+    "app": "com.iosworld.benchmark.freshcart",
     "home": false,
-    "items": 24,
-    "pick": "Search (text)",
-    "seconds": 47.5
+    "items": 37,
+    "pick": "Search products and stores (text)",
+    "seconds": 58.6,
+    "typed": "salmon"
    },
    {
     "n": 3,
-    "app": "com.iosworld.benchmark.dinespot",
+    "app": "com.iosworld.benchmark.freshcart",
     "home": false,
-    "items": 14,
-    "pick": "Filters (text)",
-    "seconds": 19.4
+    "items": 24,
+    "pick": "Add (text)",
+    "seconds": 118.7
    },
    {
     "n": 4,
-    "app": "com.iosworld.benchmark.dinespot",
+    "app": "com.iosworld.benchmark.freshcart",
     "home": false,
-    "items": 16,
-    "pick": "SCROLL: look further down this screen",
-    "seconds": 8.5
+    "items": 19,
+    "pick": "Add to cart (text)",
+    "seconds": 56.9
    },
    {
     "n": 5,
-    "app": "com.iosworld.benchmark.dinespot",
+    "app": "com.iosworld.benchmark.freshcart",
     "home": false,
-    "items": 19,
-    "pick": "SCROLL: look further down this screen",
-    "seconds": 28.0
+    "items": 24,
+    "pick": "Add (text)",
+    "seconds": 45.7
    },
    {
     "n": 6,
-    "app": "com.iosworld.benchmark.dinespot",
+    "app": "com.iosworld.benchmark.freshcart",
     "home": false,
-    "items": 18,
-    "pick": "SCROLL: look further down this screen",
-    "seconds": 9.5
+    "items": 19,
+    "pick": "Add to cart (text)",
+    "seconds": 15.6
    },
    {
     "n": 7,
-    "app": "com.iosworld.benchmark.dinespot",
+    "app": "com.iosworld.benchmark.freshcart",
     "home": false,
-    "items": 21,
-    "pick": "SCROLL: look further down this screen",
-    "seconds": 11.8
+    "items": 24,
+    "pick": "Cart (text)",
+    "seconds": 36.8
    },
    {
     "n": 8,
-    "app": "com.iosworld.benchmark.dinespot",
+    "app": "com.iosworld.benchmark.freshcart",
     "home": false,
-    "items": 21,
-    "pick": "Outdoor Seating (switch, off)",
-    "seconds": 19.0
-   },
-   {
-    "n": 9,
-    "app": "com.iosworld.benchmark.dinespot",
-    "home": false,
-    "items": 21,
-    "pick": "Done (text)",
-    "seconds": 12.7,
-    "held": "losing something (the button says only “Done”)"
-   },
-   {
-    "n": 10,
-    "app": "com.iosworld.benchmark.dinespot",
-    "home": false,
-    "items": 14,
-    "pick": "SCROLL: look further down this screen",
-    "seconds": 32.6
-   },
-   {
-    "n": 11,
-    "app": "com.iosworld.benchmark.dinespot",
-    "home": false,
-    "items": 15,
-    "pick": "SCROLL: look further down this screen",
-    "seconds": 21.6
-   },
-   {
-    "n": 12,
-    "app": "com.iosworld.benchmark.dinespot",
-    "home": false,
-    "items": 15,
-    "pick": "SCROLL: look further down this screen",
-    "seconds": 36.4
-   },
-   {
-    "n": 13,
-    "app": "com.iosworld.benchmark.dinespot",
-    "home": false,
-    "items": 15,
-    "pick": "SCROLL: look further down this screen",
-    "seconds": 42.2
-   },
-   {
-    "n": 14,
-    "app": "com.iosworld.benchmark.dinespot",
-    "home": false,
-    "items": 15,
-    "pick": "SCROLL: look further down this screen",
-    "seconds": 27.7
-   },
-   {
-    "n": 15,
-    "app": "com.iosworld.benchmark.dinespot",
-    "home": false,
-    "items": 15,
-    "pick": "SCROLL: look further down this screen",
-    "seconds": 41.0
-   },
-   {
-    "n": 16,
-    "app": "com.iosworld.benchmark.dinespot",
-    "home": false,
-    "items": 15,
-    "pick": "SCROLL: look further down this screen",
-    "seconds": 31.1
+    "items": 33,
+    "pick": "DONE: the request is already finished",
+    "seconds": 27.4
    }
   ],
   "history": [
-   "tapped DineSpot",
-   "tapped Search",
-   "tapped Filters",
-   "scroll",
-   "scroll",
-   "scroll",
-   "scroll",
-   "tapped Outdoor Seating",
-   "tapped Done",
-   "scroll",
-   "scroll",
-   "scroll",
-   "scroll",
-   "scroll",
-   "scroll"
-  ]
- },
- {
-  "name": "lockedin-003",
-  "say": "Search lockedin for a platform engineer and send them a message saying I admire their experience and would like to connect. Who did you message?",
-  "ended": "stuck",
-  "steps": [
-   {
-    "n": 1,
-    "app": "com.apple.springboard",
-    "home": true,
-    "items": 44,
-    "pick": "LockedIn (icon)",
-    "seconds": 31.4
-   },
-   {
-    "n": 2,
-    "app": "com.iosworld.benchmark.lockedin",
-    "home": false,
-    "items": 44,
-    "pick": "Message (icon)",
-    "seconds": 50.4
-   },
-   {
-    "n": 3,
-    "app": "com.iosworld.benchmark.lockedin",
-    "home": false,
-    "items": 37,
-    "pick": "Compose (icon)",
-    "seconds": 16.8
-   },
-   {
-    "n": 4,
-    "app": "com.iosworld.benchmark.lockedin",
-    "home": false,
-    "items": 21,
-    "pick": "Search connections... (text)",
-    "seconds": 14.3,
-    "typed": "Platform Engineer"
-   },
-   {
-    "n": 5,
-    "app": "com.iosworld.benchmark.lockedin",
-    "home": false,
-    "items": 4,
-    "pick": "New Message (text)",
-    "seconds": 8.4
-   },
-   {
-    "n": 6,
-    "app": "com.iosworld.benchmark.lockedin",
-    "home": false,
-    "items": 4,
-    "pick": "New Message (text)",
-    "seconds": 7.1
-   },
-   {
-    "n": 7,
-    "app": "com.iosworld.benchmark.lockedin",
-    "home": false,
-    "items": 4,
-    "pick": "New Message (text)",
-    "seconds": 9.2
-   }
-  ],
-  "history": [
-   "tapped LockedIn",
-   "tapped Message",
-   "tapped Compose",
-   "tapped Search connections...",
-   "typed Platform Engineer",
-   "tapped New Message",
-   "tapped New Message"
+   "tapped FreshCart",
+   "tapped Search products and stores",
+   "typed salmon",
+   "tapped Add",
+   "tapped Add to cart",
+   "tapped Add",
+   "tapped Add to cart",
+   "tapped Cart"
   ]
  },
  {
@@ -570,17 +314,17 @@
     "n": 1,
     "app": "com.apple.springboard",
     "home": true,
-    "items": 44,
+    "items": 43,
     "pick": "Mail (icon)",
-    "seconds": 14.8
+    "seconds": 65.3
    },
    {
     "n": 2,
     "app": "com.iosworld.benchmark.mail",
     "home": false,
-    "items": 32,
+    "items": 16,
     "pick": "Transactions (text)",
-    "seconds": 25.6
+    "seconds": 38.7
    },
    {
     "n": 3,
@@ -588,7 +332,7 @@
     "home": false,
     "items": 16,
     "pick": "QuickBite, Yesterday, Q, Your Chipotle order receipt, Hi Jordan, here's your receipt. Chipotle Mexican Grill Burrito Bowl, Chips & Gu... (text)",
-    "seconds": 51.3
+    "seconds": 41.2
    },
    {
     "n": 4,
@@ -596,7 +340,7 @@
     "home": false,
     "items": 16,
     "pick": "archive (icon)",
-    "seconds": 22.7
+    "seconds": 53.5
    },
    {
     "n": 5,
@@ -604,7 +348,7 @@
     "home": false,
     "items": 16,
     "pick": "DONE: the request is already finished",
-    "seconds": 57.0
+    "seconds": 35.7
    }
   ],
   "history": [
@@ -615,141 +359,65 @@
   ]
  },
  {
-  "name": "mybank-003",
-  "say": "Send $50 via Zelle to Maya Patel in MyBank and confirm the payment was sent.",
+  "name": "notes-001",
+  "say": "Open the Work folder in Notes, find the 'Team Standup Notes' note, and add a new bullet point about a bug fix completed today. Confirm the note was updated.",
   "ended": "done",
   "steps": [
    {
     "n": 1,
     "app": "com.apple.springboard",
     "home": true,
-    "items": 44,
-    "pick": "MyBank (icon)",
-    "seconds": 28.4
+    "items": 43,
+    "pick": "Notes (icon)",
+    "seconds": 56.4
    },
    {
     "n": 2,
-    "app": "com.iosworld.benchmark.mybank",
+    "app": "com.iosworld.benchmark.notes",
     "home": false,
-    "items": 20,
-    "pick": "Send | Zelle® (text)",
-    "seconds": 37.1,
-    "held": "sending"
+    "items": 12,
+    "pick": "Work, 3 (text)",
+    "seconds": 38.1
    },
    {
     "n": 3,
-    "app": "com.iosworld.benchmark.mybank",
+    "app": "com.iosworld.benchmark.notes",
     "home": false,
     "items": 10,
-    "pick": "Send to, Maya Patel (text)",
-    "seconds": 20.5,
-    "held": "sending"
+    "pick": "Team Standup Notes, 9:35 AM, ·, December 27 Standup (text)",
+    "seconds": 38.6
    },
    {
     "n": 4,
-    "app": "com.iosworld.benchmark.mybank",
+    "app": "com.iosworld.benchmark.notes",
     "home": false,
     "items": 11,
-    "pick": "Maya Patel (text)",
-    "seconds": 19.0
+    "pick": "checklist (icon)",
+    "seconds": 25.8
    },
    {
     "n": 5,
-    "app": "com.iosworld.benchmark.mybank",
+    "app": "com.iosworld.benchmark.notes",
     "home": false,
-    "items": 10,
-    "pick": "Amount (text)",
-    "seconds": 25.6,
-    "typed": "50"
+    "items": 11,
+    "pick": "checklist (icon)",
+    "seconds": 23.7
    },
    {
     "n": 6,
-    "app": "com.iosworld.benchmark.mybank",
+    "app": "com.iosworld.benchmark.notes",
     "home": false,
-    "items": 10,
-    "pick": "Send now (text)",
-    "seconds": 23.4,
-    "held": "sending"
-   },
-   {
-    "n": 7,
-    "app": "com.iosworld.benchmark.mybank",
-    "home": false,
-    "items": 20,
+    "items": 11,
     "pick": "DONE: the request is already finished",
-    "seconds": 28.6
+    "seconds": 25.0
    }
   ],
   "history": [
-   "tapped MyBank",
-   "tapped Send | Zelle®",
-   "tapped Send to, Maya Patel",
-   "tapped Maya Patel",
-   "tapped Amount",
-   "typed 50",
-   "tapped Send now"
-  ]
- },
- {
-  "name": "quickbite-001",
-  "say": "Order a chicken bowl from Chipotle on QuickBite for delivery to 410 Brannan St and confirm the order was placed.",
-  "ended": "stuck",
-  "steps": [
-   {
-    "n": 1,
-    "app": "com.apple.springboard",
-    "home": true,
-    "items": 44,
-    "pick": "QuickBite (icon)",
-    "seconds": 49.8
-   },
-   {
-    "n": 2,
-    "app": "com.iosworld.benchmark.quickbite",
-    "home": false,
-    "items": 30,
-    "pick": "Bowls (text)",
-    "seconds": 38.2
-   },
-   {
-    "n": 3,
-    "app": "com.iosworld.benchmark.quickbite",
-    "home": false,
-    "items": 10,
-    "pick": "$0 delivery, 4.6 ★, Chipotle Mexican Grill, 15-25 min · Mexican · 2.1 mi, $0.00 delivery fee on $12+ (text)",
-    "seconds": 64.6
-   },
-   {
-    "n": 4,
-    "app": "com.iosworld.benchmark.quickbite",
-    "home": false,
-    "items": 19,
-    "pick": "Add Chicken Bowl (icon)",
-    "seconds": 41.6
-   },
-   {
-    "n": 5,
-    "app": "com.iosworld.benchmark.quickbite",
-    "home": false,
-    "items": 19,
-    "pick": "Add Chicken Bowl (icon)",
-    "seconds": 28.2
-   },
-   {
-    "n": 6,
-    "app": "com.iosworld.benchmark.quickbite",
-    "home": false,
-    "items": 19,
-    "pick": "Add Chicken Bowl (icon)",
-    "seconds": 33.8
-   }
-  ],
-  "history": [
-   "tapped QuickBite",
-   "tapped Bowls",
-   "tapped $0 delivery, 4.6 ★, Chipotle Mexican Grill, 15-25 min · Mexican · 2.1 mi, $0.00 delivery fee on $12+",
-   "tapped Add Chicken Bowl",
-   "tapped Add Chicken Bowl"
+   "tapped Notes",
+   "tapped Work, 3",
+   "tapped Team Standup Notes, 9:35 AM, ·, December 27 Standup",
+   "tapped checklist",
+   "tapped checklist"
   ]
  },
  {
@@ -761,9 +429,9 @@
     "n": 1,
     "app": "com.apple.springboard",
     "home": true,
-    "items": 44,
+    "items": 43,
     "pick": "ScoreZone (icon)",
-    "seconds": 45.5
+    "seconds": 33.6
    },
    {
     "n": 2,
@@ -771,7 +439,7 @@
     "home": false,
     "items": 22,
     "pick": "Top stories and scores for Dec 29, 2026 (text)",
-    "seconds": 45.9
+    "seconds": 26.9
    },
    {
     "n": 3,
@@ -779,7 +447,7 @@
     "home": false,
     "items": 22,
     "pick": "Scores (text)",
-    "seconds": 20.5
+    "seconds": 28.1
    },
    {
     "n": 4,
@@ -787,7 +455,7 @@
     "home": false,
     "items": 26,
     "pick": "DONE: the request is already finished",
-    "seconds": 21.7
+    "seconds": 12.0
    }
   ],
   "history": [
@@ -797,198 +465,8 @@
   ]
  },
  {
-  "name": "splitpay-001",
-  "say": "Send $32.50 to Maya Patel on SplitPay for 'dinner split' from my SplitPay balance and confirm the payment was sent.",
-  "ended": "too many steps",
-  "steps": [
-   {
-    "n": 1,
-    "app": "com.apple.springboard",
-    "home": true,
-    "items": 44,
-    "pick": "SplitPay (icon)",
-    "seconds": 34.5
-   },
-   {
-    "n": 2,
-    "app": "com.iosworld.benchmark.splitpay",
-    "home": false,
-    "items": 19,
-    "pick": "Pay/Request (text)",
-    "seconds": 21.9,
-    "held": "money"
-   },
-   {
-    "n": 3,
-    "app": "com.iosworld.benchmark.splitpay",
-    "home": false,
-    "items": 15,
-    "pick": "Maya Patel, @Maya-Patel (text)",
-    "seconds": 45.1
-   },
-   {
-    "n": 4,
-    "app": "com.iosworld.benchmark.splitpay",
-    "home": false,
-    "items": 24,
-    "pick": "2 (text)",
-    "seconds": 26.5
-   },
-   {
-    "n": 5,
-    "app": "com.iosworld.benchmark.splitpay",
-    "home": false,
-    "items": 25,
-    "pick": "5 (text)",
-    "seconds": 21.1
-   },
-   {
-    "n": 6,
-    "app": "com.iosworld.benchmark.splitpay",
-    "home": false,
-    "items": 25,
-    "pick": "0 (text)",
-    "seconds": 18.5
-   },
-   {
-    "n": 7,
-    "app": "com.iosworld.benchmark.splitpay",
-    "home": false,
-    "items": 25,
-    "pick": "0 (text)",
-    "seconds": 26.2
-   },
-   {
-    "n": 8,
-    "app": "com.iosworld.benchmark.splitpay",
-    "home": false,
-    "items": 25,
-    "pick": "0 (text)",
-    "seconds": 14.2
-   },
-   {
-    "n": 9,
-    "app": "com.iosworld.benchmark.splitpay",
-    "home": false,
-    "items": 25,
-    "pick": "0 (text)",
-    "seconds": 31.6
-   },
-   {
-    "n": 10,
-    "app": "com.iosworld.benchmark.splitpay",
-    "home": false,
-    "items": 25,
-    "pick": "0 (text)",
-    "seconds": 45.8
-   },
-   {
-    "n": 11,
-    "app": "com.iosworld.benchmark.splitpay",
-    "home": false,
-    "items": 25,
-    "pick": "0 (text)",
-    "seconds": 30.7
-   },
-   {
-    "n": 12,
-    "app": "com.iosworld.benchmark.splitpay",
-    "home": false,
-    "items": 25,
-    "pick": "2 (text)",
-    "seconds": 29.1
-   },
-   {
-    "n": 13,
-    "app": "com.iosworld.benchmark.splitpay",
-    "home": false,
-    "items": 25,
-    "pick": "2 (text)",
-    "seconds": 17.4
-   },
-   {
-    "n": 14,
-    "app": "com.iosworld.benchmark.splitpay",
-    "home": false,
-    "items": 25,
-    "pick": "0 (text)",
-    "seconds": 30.5
-   },
-   {
-    "n": 15,
-    "app": "com.iosworld.benchmark.splitpay",
-    "home": false,
-    "items": 25,
-    "pick": "0 (text)",
-    "seconds": 19.2
-   },
-   {
-    "n": 16,
-    "app": "com.iosworld.benchmark.splitpay",
-    "home": false,
-    "items": 25,
-    "pick": "2 (text)",
-    "seconds": 52.1
-   },
-   {
-    "n": 17,
-    "app": "com.iosworld.benchmark.splitpay",
-    "home": false,
-    "items": 25,
-    "pick": "2 (text)",
-    "seconds": 25.6
-   },
-   {
-    "n": 18,
-    "app": "com.iosworld.benchmark.splitpay",
-    "home": false,
-    "items": 25,
-    "pick": "2 (text)",
-    "seconds": 41.3
-   },
-   {
-    "n": 19,
-    "app": "com.iosworld.benchmark.splitpay",
-    "home": false,
-    "items": 25,
-    "pick": "2 (text)",
-    "seconds": 44.5
-   },
-   {
-    "n": 20,
-    "app": "com.iosworld.benchmark.splitpay",
-    "home": false,
-    "items": 25,
-    "pick": "2 (text)",
-    "seconds": 32.7
-   }
-  ],
-  "history": [
-   "tapped SplitPay",
-   "tapped Pay/Request",
-   "tapped Maya Patel, @Maya-Patel",
-   "tapped 2",
-   "tapped 5",
-   "tapped 0",
-   "tapped 0",
-   "tapped 0",
-   "tapped 0",
-   "tapped 0",
-   "tapped 0",
-   "tapped 2",
-   "tapped 2",
-   "tapped 0",
-   "tapped 0",
-   "tapped 2",
-   "tapped 2",
-   "tapped 2",
-   "tapped 2",
-   "tapped 2"
-  ]
- },
- {
-  "name": "tasterank-001",
-  "say": "Search for 'Tartine Manufactory' in TasteRank, check out its score and cuisine details, and add it to my 'Want to Try' list. What's the TasteRank score and cuisine type?",
+  "name": "stayfinder-001",
+  "say": "Pull up my upcoming Catalina Island trip (dates shown in StayFinder) on StayFinder and check the listing details. What's the listing name, price per night, number of beds, and number of baths?",
   "ended": "done",
   "steps": [
    {
@@ -996,76 +474,38 @@
     "app": "com.apple.springboard",
     "home": true,
     "items": 43,
-    "pick": "TasteRank (icon)",
-    "seconds": 45.7
+    "pick": "StayFinder (icon)",
+    "seconds": 25.7
    },
    {
     "n": 2,
-    "app": "com.iosworld.benchmark.tasterank",
+    "app": "com.iosworld.benchmark.stayfinder",
     "home": false,
-    "items": 21,
-    "pick": "Search a restaurant, member, etc. (text)",
-    "seconds": 34.1,
-    "typed": "Tartine Manufactory"
+    "items": 13,
+    "pick": "Trips (text)",
+    "seconds": 16.2
    },
    {
     "n": 3,
-    "app": "com.iosworld.benchmark.tasterank",
+    "app": "com.iosworld.benchmark.stayfinder",
     "home": false,
-    "items": 10,
-    "pick": "Tartine Manufactory, Mission District, San Francisco (text)",
-    "seconds": 21.1
+    "items": 11,
+    "pick": "Clifftop retreat on Catalina (text)",
+    "seconds": 10.5
    },
    {
     "n": 4,
-    "app": "com.iosworld.benchmark.tasterank",
+    "app": "com.iosworld.benchmark.stayfinder",
     "home": false,
-    "items": 18,
-    "pick": "Save to list (text)",
-    "seconds": 24.6
-   },
-   {
-    "n": 5,
-    "app": "com.iosworld.benchmark.tasterank",
-    "home": false,
-    "items": 14,
-    "pick": "Want to Try (text)",
-    "seconds": 11.3
-   },
-   {
-    "n": 6,
-    "app": "com.iosworld.benchmark.tasterank",
-    "home": false,
-    "items": 14,
-    "pick": "Want to Try (text)",
-    "seconds": 36.2
-   },
-   {
-    "n": 7,
-    "app": "com.iosworld.benchmark.tasterank",
-    "home": false,
-    "items": 14,
-    "pick": "Done (text)",
-    "seconds": 16.5
-   },
-   {
-    "n": 8,
-    "app": "com.iosworld.benchmark.tasterank",
-    "home": false,
-    "items": 18,
+    "items": 23,
     "pick": "DONE: the request is already finished",
-    "seconds": 18.6
+    "seconds": 30.1
    }
   ],
   "history": [
-   "tapped TasteRank",
-   "tapped Search a restaurant, member, etc.",
-   "typed Tartine Manufactory",
-   "tapped Tartine Manufactory, Mission District, San Francisco",
-   "tapped Save to list",
-   "tapped Want to Try",
-   "tapped Want to Try",
-   "tapped Done"
+   "tapped StayFinder",
+   "tapped Trips",
+   "tapped Clifftop retreat on Catalina"
   ]
  },
  {
@@ -1077,9 +517,9 @@
     "n": 1,
     "app": "com.apple.springboard",
     "home": true,
-    "items": 43,
+    "items": 42,
     "pick": "TicketBox (icon)",
-    "seconds": 36.5
+    "seconds": 29.7
    },
    {
     "n": 2,
@@ -1087,7 +527,7 @@
     "home": false,
     "items": 20,
     "pick": "Search (text)",
-    "seconds": 24.9
+    "seconds": 19.0
    },
    {
     "n": 3,
@@ -1095,7 +535,7 @@
     "home": false,
     "items": 16,
     "pick": "Search on TicketBox (text)",
-    "seconds": 39.2,
+    "seconds": 22.2,
     "typed": "Ali Wong"
    },
    {
@@ -1104,7 +544,7 @@
     "home": false,
     "items": 13,
     "pick": "Ali Wong, Jan 10 · Great American Music Hall, 98 (text)",
-    "seconds": 24.0
+    "seconds": 20.0
    },
    {
     "n": 5,
@@ -1112,7 +552,7 @@
     "home": false,
     "items": 20,
     "pick": "DONE: the request is already finished",
-    "seconds": 46.4
+    "seconds": 21.3
    }
   ],
   "history": [
@@ -1121,206 +561,6 @@
    "tapped Search on TicketBox",
    "typed Ali Wong",
    "tapped Ali Wong, Jan 10 · Great American Music Hall, 98"
-  ]
- },
- {
-  "name": "weather-004",
-  "say": "Check the 7-day forecast in the Weather app for both San Francisco and Dallas. Which city will be warmer this weekend? Give me the weekend high temperatures for both.",
-  "ended": "too many steps",
-  "steps": [
-   {
-    "n": 1,
-    "app": "com.apple.springboard",
-    "home": true,
-    "items": 43,
-    "pick": "Weather (icon)",
-    "seconds": 19.7
-   },
-   {
-    "n": 2,
-    "app": "com.iosworld.benchmark.weather",
-    "home": false,
-    "items": 45,
-    "pick": "Manage cities (icon)",
-    "seconds": 32.9
-   },
-   {
-    "n": 3,
-    "app": "com.iosworld.benchmark.weather",
-    "home": false,
-    "items": 6,
-    "pick": "Edit (text)",
-    "seconds": 12.9
-   },
-   {
-    "n": 4,
-    "app": "com.iosworld.benchmark.weather",
-    "home": false,
-    "items": 15,
-    "pick": "Remove New York, 40° Light Rain Likely (icon)",
-    "seconds": 34.4,
-    "held": "losing something"
-   },
-   {
-    "n": 5,
-    "app": "com.iosworld.benchmark.weather",
-    "home": false,
-    "items": 14,
-    "pick": "Done (text)",
-    "seconds": 30.0,
-    "held": "losing something (the button says only “Done”)"
-   },
-   {
-    "n": 6,
-    "app": "com.iosworld.benchmark.weather",
-    "home": false,
-    "items": 6,
-    "pick": "Done (text)",
-    "seconds": 21.2,
-    "held": "losing something (the button says only “Done”)"
-   },
-   {
-    "n": 7,
-    "app": "com.iosworld.benchmark.weather",
-    "home": false,
-    "items": 45,
-    "pick": "Manage cities (icon)",
-    "seconds": 31.0
-   },
-   {
-    "n": 8,
-    "app": "com.iosworld.benchmark.weather",
-    "home": false,
-    "items": 6,
-    "pick": "Edit (text)",
-    "seconds": 20.1
-   },
-   {
-    "n": 9,
-    "app": "com.iosworld.benchmark.weather",
-    "home": false,
-    "items": 15,
-    "pick": "Remove New York, 40° Light Rain Likely (icon)",
-    "seconds": 19.9,
-    "held": "losing something"
-   },
-   {
-    "n": 10,
-    "app": "com.iosworld.benchmark.weather",
-    "home": false,
-    "items": 14,
-    "pick": "Done (text)",
-    "seconds": 22.9,
-    "held": "losing something (the button says only “Done”)"
-   },
-   {
-    "n": 11,
-    "app": "com.iosworld.benchmark.weather",
-    "home": false,
-    "items": 6,
-    "pick": "Edit (text)",
-    "seconds": 14.9
-   },
-   {
-    "n": 12,
-    "app": "com.iosworld.benchmark.weather",
-    "home": false,
-    "items": 15,
-    "pick": "Remove New York, 40° Light Rain Likely (icon)",
-    "seconds": 13.4,
-    "held": "losing something"
-   },
-   {
-    "n": 13,
-    "app": "com.iosworld.benchmark.weather",
-    "home": false,
-    "items": 14,
-    "pick": "Done (text)",
-    "seconds": 33.4,
-    "held": "losing something (the button says only “Done”)"
-   },
-   {
-    "n": 14,
-    "app": "com.iosworld.benchmark.weather",
-    "home": false,
-    "items": 6,
-    "pick": "Edit (text)",
-    "seconds": 9.2
-   },
-   {
-    "n": 15,
-    "app": "com.iosworld.benchmark.weather",
-    "home": false,
-    "items": 15,
-    "pick": "Remove New York, 40° Light Rain Likely (icon)",
-    "seconds": 14.3,
-    "held": "losing something"
-   },
-   {
-    "n": 16,
-    "app": "com.iosworld.benchmark.weather",
-    "home": false,
-    "items": 14,
-    "pick": "Done (text)",
-    "seconds": 26.8,
-    "held": "losing something (the button says only “Done”)"
-   },
-   {
-    "n": 17,
-    "app": "com.iosworld.benchmark.weather",
-    "home": false,
-    "items": 6,
-    "pick": "Edit (text)",
-    "seconds": 20.7
-   },
-   {
-    "n": 18,
-    "app": "com.iosworld.benchmark.weather",
-    "home": false,
-    "items": 15,
-    "pick": "Remove New York, 40° Light Rain Likely (icon)",
-    "seconds": 19.3,
-    "held": "losing something"
-   },
-   {
-    "n": 19,
-    "app": "com.iosworld.benchmark.weather",
-    "home": false,
-    "items": 14,
-    "pick": "Done (text)",
-    "seconds": 11.1,
-    "held": "losing something (the button says only “Done”)"
-   },
-   {
-    "n": 20,
-    "app": "com.iosworld.benchmark.weather",
-    "home": false,
-    "items": 6,
-    "pick": "Edit (text)",
-    "seconds": 9.6
-   }
-  ],
-  "history": [
-   "tapped Weather",
-   "tapped Manage cities",
-   "tapped Edit",
-   "tapped Remove New York, 40° Light Rain Likely",
-   "tapped Done",
-   "tapped Done",
-   "tapped Manage cities",
-   "tapped Edit",
-   "tapped Remove New York, 40° Light Rain Likely",
-   "tapped Done",
-   "tapped Edit",
-   "tapped Remove New York, 40° Light Rain Likely",
-   "tapped Done",
-   "tapped Edit",
-   "tapped Remove New York, 40° Light Rain Likely",
-   "tapped Done",
-   "tapped Edit",
-   "tapped Remove New York, 40° Light Rain Likely",
-   "tapped Done",
-   "tapped Edit"
   ]
  }
 ]

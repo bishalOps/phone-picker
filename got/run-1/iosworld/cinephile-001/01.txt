@@ -40,5 +40,5 @@ Icon "TeamChat" @(-1,-1) 0x0
 Icon "TicketBox" @(-1,-1) 0x0
 Icon "TrailBlaze" @(-1,-1) 0x0
 Icon "Weather" @(-1,-1) 0x0
-Icon "Shortcuts" @(-1,-1) 0x0
 Icon "Passwords" @(-1,-1) 0x0
+Icon "Shortcuts" @(-1,-1) 0x0

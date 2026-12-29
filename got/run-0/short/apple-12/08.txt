@@ -1,5 +1,0 @@
-Button "Único día" @(268,93) 251x42
-Button "Varios días" @(268,135) 251x42
-Button "Lista" @(268,177) 251x42
-Button "Teclado siguiente" @(42,840) 69x70
-Button "Dictar" @(359,840) 69x70

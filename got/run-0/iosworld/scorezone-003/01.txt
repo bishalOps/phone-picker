@@ -1,9 +1,9 @@
 Icon "Fitness" @(62,133) 69x91
 Icon "Watch" @(154,133) 69x91
-Icon "Contactos" @(247,133) 81x91
-Icon "Archivos" @(340,133) 72x91
-Icon "Vista Previa" @(62,234) 89x92
-Icon "carpeta Utilidades" @(154,234) 79x92
+Icon "Contacts" @(247,133) 73x91
+Icon "Files" @(340,133) 68x91
+Icon "Preview" @(62,234) 69x92
+Icon "Utilities folder" @(154,234) 69x92
 Icon "WebDriverAgentRunner-Runner" @(248,235) 106x95
 Icon "CalTrack" @(339,234) 71x92
 Icon "Cinephile" @(62,334) 74x92
@@ -23,15 +23,15 @@ Icon "Notes" @(154,635) 69x92
 Icon "QuickBite" @(247,635) 77x92
 Icon "ScoreZone" @(339,635) 83x92
 Icon "Safari" @(157,805) 68x69
-Icon "Mensajes" @(245,805) 68x69
-Icon "Mapas" @(-1,-1) 0x0
-Icon "Calendario" @(-1,-1) 0x0
-Icon "Fotos" @(-1,-1) 0x0
-Icon "Recordatorios" @(-1,-1) 0x0
+Icon "Messages" @(245,805) 68x69
+Icon "Maps" @(-1,-1) 0x0
+Icon "Calendar" @(-1,-1) 0x0
+Icon "Photos" @(-1,-1) 0x0
+Icon "Reminders" @(-1,-1) 0x0
 Icon "News" @(-1,-1) 0x0
-Icon "Salud" @(-1,-1) 0x0
+Icon "Health" @(-1,-1) 0x0
 Icon "Wallet" @(-1,-1) 0x0
-Icon "Configuración" @(-1,-1) 0x0
+Icon "Settings" @(-1,-1) 0x0
 Icon "SkyTrip" @(-1,-1) 0x0
 Icon "SplitPay" @(-1,-1) 0x0
 Icon "StayFinder" @(-1,-1) 0x0
@@ -40,5 +40,5 @@ Icon "TeamChat" @(-1,-1) 0x0
 Icon "TicketBox" @(-1,-1) 0x0
 Icon "TrailBlaze" @(-1,-1) 0x0
 Icon "Weather" @(-1,-1) 0x0
+Icon "Passwords" @(-1,-1) 0x0
 Icon "Shortcuts" @(-1,-1) 0x0
-Icon "Contraseñas" @(-1,-1) 0x0

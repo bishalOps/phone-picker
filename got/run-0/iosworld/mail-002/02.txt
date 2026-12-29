@@ -6,27 +6,11 @@ StaticText "15 unread • Updated just now" @(201,178) 362x17
 Button "Primary" @(65,215) 98x33
 Button "Transactions" @(188,215) 131x33
 Button "Updates" @(312,215) 98x37
-StaticText "Creative selects for homepage refresh" @(157,258) 314x17
-StaticText "12:40 AM" @(27,257) 54x15
-StaticText "Sora Design Review" @(115,259) 230x18
-StaticText "SD" @(18,260) 36x20
-StaticText "Sharing the latest hero treatment. The first image is strongest for launch, but ..." @(157,266) 314x32
-StaticText "Updated listing packet" @(157,258) 314x17
-StaticText "Yesterday" @(28,257) 56x15
-StaticText "Zillow Premier Agent" @(114,259) 228x18
-StaticText "Attaching the latest listing image and the refreshed copy block for the open hou..." @(157,266) 314x32
-StaticText "Workshop notes from today's planning session" @(157,258) 314x17
-StaticText "Product Ops" @(114,259) 228x18
-StaticText "Captured the whiteboard before everyone cleared the room. This should help when ..." @(157,266) 314x32
-StaticText "Chef's menu proof" @(157,258) 314x17
-StaticText "Raku Omakase" @(114,259) 228x18
-StaticText "RO" @(18,260) 36x20
-StaticText "Here's the final menu proof before tonight's print run. Let me know if you want ..." @(157,266) 314x32
-StaticText "Invitation: Sprint retrospective" @(157,258) 314x17
-StaticText "Jordan Park" @(125,259) 250x18
-StaticText "Scheduling the sprint retro for Friday at 3 PM. We'll cover what went well, what..." @(157,266) 314x32
-StaticText "Your Chipotle order receipt" @(157,258) 314x17
-StaticText "QuickBite" @(114,259) 228x18
-StaticText "Hi Jordan, here's your receipt. Chipotle Mexican Grill Burrito Bowl, Chips & Gu..." @(157,266) 314x32
+Cell "Robinhood, 10:15 AM, Discover what Wall Street analysts are buying, With the analyst ratings screener, find stocks with analyst buy ratings " @(201,298) 402x96
+Cell "iCloud, 10:14 AM, Critical security alert for jordan.avery@icloud.com, A sign-in attempt on macOS Ventura was blocked until you verified you" @(201,394) 402x96
+Cell "Omar Reyes, 9:55 AM, OR, Transaction receipt, Hi Jordan, I just submitted this for approval. I attached the signed receipt an..." @(201,490) 402x96
+Cell "OpenAI, 9:48 AM, Introducing GPT-5.4, Designed for complex, long-running professional work, GPT-5.4 improves instructi..." @(201,586) 402x96
+Cell "Chase, 9:45 AM, Chase security alert: You signed in with a new device, You signed in with a new device and successfully validated your ident" @(201,682) 402x96
+Cell "Seattle Mariners, 9:25 AM, Watch our guys in the World Baseball Classic, Cal, Julio, and more are hitting the global stage on Friday night. " @(201,778) 402x96
 Button "Compose" @(356,742) 56x56
 SearchField "Search Mail" @(200,822) 337x38

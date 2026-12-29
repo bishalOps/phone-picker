@@ -1,0 +1,38 @@
+Button "Back" @(38,84) 44x44
+StaticText "Trip Detail" @(201,84) 82x22
+StaticText "SFO" @(40,146) 48x29
+StaticText "SEA" @(123,146) 47x29
+StaticText "Confirmation: J9M4TL" @(90,177) 149x18
+StaticText "STATUS" @(57,224) 55x15
+StaticText "On Time" @(339,224) 47x14
+StaticText "Seat" @(42,251) 24x12
+StaticText "Group" @(86,251) 33x12
+StaticText "Bags" @(163,251) 27x12
+StaticText "Cost" @(272,251) 26x12
+StaticText "8C" @(40,267) 20x17
+StaticText "Comfort+" @(102,267) 65x17
+StaticText "Carry-on only" @(197,267) 94x17
+StaticText "$348.00" @(288,267) 59x17
+StaticText "FLIGHT SEGMENTS" @(95,325) 131x15
+StaticText "DL1352" @(68,364) 52x17
+StaticText "SFO → SEA" @(152,364) 76x17
+StaticText "DEPART" @(62,386) 41x12
+StaticText "ARRIVE" @(194,386) 39x12
+StaticText "Jan 8, 2027 7:00 AM" @(101,399) 118x15
+StaticText "Jan 8, 2027 9:25 AM" @(234,399) 119x15
+StaticText "Terminal 2, Gate E13" @(100,420) 116x15
+StaticText "DL1434" @(68,472) 53x18
+StaticText "SEA → SFO" @(153,472) 76x18
+StaticText "DEPART" @(62,493) 41x12
+StaticText "ARRIVE" @(194,493) 39x12
+StaticText "Jan 9, 2027 6:30 PM" @(101,506) 118x15
+StaticText "Jan 9, 2027 8:48 PM" @(234,506) 119x15
+StaticText "Terminal A, Gate N13" @(101,527) 119x15
+Button "Change Seat" @(201,598) 372x50
+Button "Flight Status" @(201,655) 372x50
+Button "Cancel Trip" @(201,701) 76x17
+Button "Home" @(64,822) 79x54
+Button "Book" @(132,822) 79x54
+Button "My Trips" @(201,822) 80x54
+Button "SkyMiles" @(269,822) 79x54
+Button "More" @(337,822) 79x54

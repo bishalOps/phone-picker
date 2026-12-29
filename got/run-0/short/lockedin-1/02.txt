@@ -15,7 +15,7 @@ Button "Comment" @(173,339) 52x32
 Button "Repost" @(261,339) 38x31
 Button "Send" @(350,339) 28x33
 StaticText "Wyatt Lin and 4 others liked this" @(129,389) 183x15
-Button "Close" @(379,389) 13x11
+Button "Close, Wyatt Lin and 4 others liked this" @(379,389) 13x11
 Button "Rohan Mehta" @(118,412) 89x18
 StaticText "• 1st" @(180,412) 28x16
 StaticText "Co-Founder & CTO at Kindling Ventures" @(187,428) 226x15
@@ -30,13 +30,13 @@ Button "Comment" @(173,614) 52x33
 Button "Repost" @(261,614) 38x31
 Button "Send" @(350,614) 28x33
 StaticText "Tessa Monroe likes this" @(104,664) 132x15
-Button "Close" @(379,664) 13x12
+Button "Close, Tessa Monroe likes this" @(379,664) 13x12
 Button "Devi Anand" @(112,687) 77x18
 StaticText "• 1st" @(168,686) 28x17
 StaticText "Senior ML Engineer at DeepMind" @(167,703) 186x15
 StaticText "4h" @(81,718) 15x15
 StaticText "Hot take: RAG is becoming an anti-pattern for most production LLM applications." @(183,752) 335x37
-Button "...more" @(361,762) 49x17
+Button "...more, Hot take: RAG is becoming an anti-pattern for most production LLM applications." @(361,762) 49x17
 Button "Home" @(62,822) 74x54
 Button "My Network" @(130,822) 93x54
 Button "Post" @(199,822) 74x54

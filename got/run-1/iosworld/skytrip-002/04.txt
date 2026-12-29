@@ -3,17 +3,17 @@ Button "Notifications" @(376,88) 18x20
 Button "Round Trip" @(116,164) 73x17
 Button "One-Way" @(285,169) 169x27
 StaticText "From" @(94,214) 28x14
-TextField "ATLSFO" @(209,233) 258x23
+TextField "SFO" @(209,233) 258x23
 Button "Sort" @(342,254) 32x33
 StaticText "To" @(86,271) 13x14
 TextField "LAX" @(209,291) 258x22
-StaticText "Depart" @(87,357) 37x14
-DatePicker "Date Picker" @(126,382) 114x35
-Stepper "1 Passenger" @(212,451) 291x33
-StaticText "Cabin" @(50,500) 37x15
-Button "Basic Economy" @(93,530) 122x32
-Button "Main Cabin" @(212,530) 100x32
-Button "Comfort+" @(313,530) 88x32
-Switch "Nonstop Only" value="0" @(201,573) 338x29
+Button "SFO · San Francisco, San Francisco International Airport" @(201,350) 338x49
+StaticText "Depart" @(87,405) 37x14
+DatePicker "Date Picker" @(126,430) 114x35
+Stepper "1 Passenger" @(212,500) 291x32
+StaticText "Cabin" @(50,549) 37x15
+Button "Basic Economy" @(93,578) 122x32
+Button "Main Cabin" @(212,578) 100x32
+Button "Comfort+" @(313,578) 88x32
 Button "Emoji" @(42,840) 69x70
 Button "Dictate" @(359,840) 69x70

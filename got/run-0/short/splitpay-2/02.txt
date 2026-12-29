@@ -16,4 +16,4 @@ Button "Cards" @(126,807) 36x45
 Button "V" @(201,740) 88x89
 StaticText "Pay/Request" @(201,795) 74x15
 Button "Crypto" @(276,805) 42x50
-Button "Me" @(346,804) 33x51
+Button "Me, Pay/Request" @(346,804) 33x51

@@ -1,0 +1,6 @@
+Button "Cancel" @(38,100) 36x36
+StaticText "New List" @(201,100) 70x22
+Button "Done" @(364,100) 36x36
+TextField "List Name, Trip" @(201,305) 330x57
+Button "Emoji" @(42,840) 69x70
+Button "Dictate" @(359,840) 69x70

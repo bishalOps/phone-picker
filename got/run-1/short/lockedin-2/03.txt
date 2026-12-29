@@ -1,0 +1,37 @@
+Button "I'm looking for..." @(167,84) 179x36
+Button "Settings" @(315,84) 33x36
+Button "Message" @(365,84) 34x36
+Button "All" @(41,142) 50x33
+Button "Jobs" @(105,142) 64x33
+Button "My posts" @(190,142) 92x33
+Button "Mentions" @(289,142) 93x33
+StaticText "Petra Johansson and 4 others reacted to your comment: 'This is exactly right. Process should always...'" @(210,204) 253x47
+StaticText "25m" @(377,188) 26x15
+Button "More, Petra Johansson and 4 others reacted to your comment: 'This is exactly right. Process should always...'" @(382,204) 16x6
+StaticText "Riley Shah accepted your connection request. Say congrats on their work anniversary!" @(199,275) 231x47
+Button "Say congrats" @(139,321) 111x28
+StaticText "1h" @(383,259) 13x15
+Button "More, Riley Shah accepted your connection request. Say congrats on their work anniversary!" @(382,275) 16x6
+StaticText "A" @(52,381) 14x22
+StaticText "Infrastructure Engineer, AI Platform at Apple and 9 other jobs match your preferences." @(200,382) 232x48
+Button "View jobs" @(128,427) 89x29
+StaticText "2h" @(382,366) 15x16
+StaticText "Wyatt Lin commented on Blair Morgan's post: 'Great roles! Happy to refer anyone from my network.'" @(210,489) 253x48
+StaticText "3h" @(382,472) 15x15
+Button "More, Wyatt Lin commented on Blair Morgan's post: 'Great roles! Happy to refer anyone from my network.'" @(382,488) 16x6
+StaticText "3 people viewed your profile. See who's checking you out with Premium." @(207,552) 247x32
+Button "Try Premium for $0" @(159,590) 150x28
+StaticText "5h" @(382,543) 15x15
+StaticText "Tessa Monroe reacted to your post: 'Just finished setting up our new monitoring dashboard...'" @(211,651) 255x48
+StaticText "6h" @(382,635) 15x16
+StaticText "Devon Hart reposted Devi Anand's post about RAG becoming an anti-pattern." @(207,714) 246x33
+StaticText "8h" @(383,706) 16x16
+StaticText "in" @(52,789) 16x22
+StaticText "automation engineer: new opportunities in San Francisco, CA." @(212,783) 259x32
+StaticText "10h" @(380,774) 22x15
+Button "More, in" @(382,790) 17x6
+Button "Home" @(62,822) 74x54
+Button "My Network" @(130,822) 93x54
+Button "Post" @(199,822) 74x54
+Button "Notifications" @(269,822) 97x54
+Button "Jobs" @(340,822) 74x54

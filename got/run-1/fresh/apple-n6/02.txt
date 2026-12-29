@@ -1,0 +1,5 @@
+StaticText "Allow “Maps” to use your location?" @(201,311) 260x43
+StaticText "Your location is used to show your position on the map, get directions, estimate travel times, improve search results, and display relevant " @(201,388) 260x99
+Button "Allow Once" @(201,482) 288x48
+Button "Allow While Using App" @(201,538) 288x48
+Button "Don’t Allow" @(201,594) 288x48

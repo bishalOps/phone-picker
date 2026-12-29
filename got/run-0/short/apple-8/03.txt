@@ -1,12 +1,17 @@
-StaticText "Configuración" @(128,140) 225x42
-Button "Cuenta de Apple, Inicia sesión para acceder a tus datos en iCloud, App Store, los servicios de Apple y más." @(201,222) 370x109
-Button "Ready for Apple Intelligence" @(201,337) 370x53
-Button "General" @(201,424) 370x53
-Button "Accesibilidad" @(201,476) 370x53
-Button "Apple Intelligence y Siri" @(201,528) 370x53
-Button "Botón de acción" @(201,580) 370x53
-Button "Buscar" @(201,632) 370x53
-Button "Cámara" @(201,684) 370x53
-Button "Pantalla de inicio y biblioteca de apps" @(201,746) 370x73
-Button "StandBy" @(201,808) 370x53
-SearchField "Buscar" @(200,822) 337x38
+Button "Settings" @(38,84) 44x44
+StaticText "Accessibility" @(200,84) 101x22
+Cell "Accessibility, Personalize iPhone in ways that work best for you with accessibility features for vision, mobility, hearing, speech, and cogn" @(201,245) 362x224
+Link "Learn more…" @(165,330) 100x21
+Button "Hover Text, Off" @(189,438) 310x29
+Button "chevron" @(356,438) 11x15
+Button "Display & Text Size" @(127,491) 186x29
+Button "chevron" @(356,491) 11x15
+Button "Motion" @(81,544) 95x29
+Button "chevron" @(356,544) 11x15
+Button "Spoken Content" @(116,597) 165x29
+Button "chevron" @(356,597) 11x15
+Button "Face ID & Attention" @(128,705) 189x29
+Button "chevron" @(356,705) 11x15
+Button "Control Nearby Devices" @(145,758) 222x29
+Button "chevron" @(356,758) 11x15
+Cell "Subtitles & Captioning" @(201,867) 362x54

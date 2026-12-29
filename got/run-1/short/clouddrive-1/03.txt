@@ -1,0 +1,39 @@
+Button "Menu" @(50,103) 23x12
+Button "Search in Drive" @(199,103) 226x24
+StaticText "J" @(349,103) 12x26
+Button "Name" @(49,195) 50x24
+Button "Up" @(106,195) 48x48
+Button "Table" @(42,269) 44x44
+Button "2026 Open House Volunteers" @(187,259) 219x24
+StaticText "Modified 3/4/26" @(193,288) 104x18
+Button "More" @(364,265) 36x36
+Button "Plain Text Document" @(42,347) 44x45
+Button "Agent Systems Review" @(178,337) 200x25
+StaticText "Modified 3/4/26" @(193,367) 104x18
+Button "More" @(364,343) 36x37
+Button "All Hands Storyline" @(160,416) 165x25
+StaticText "Modified 3/5/26" @(193,446) 104x18
+Button "More" @(364,422) 36x37
+Button "Board Prep" @(127,495) 98x24
+StaticText "Modified 3/1/26" @(158,524) 102x18
+Button "More" @(364,501) 36x36
+Button "Plain Text Document" @(42,583) 44x45
+Button "Compute Access Runbook" @(191,573) 226x25
+StaticText "Modified 3/5/26" @(193,603) 104x18
+Button "More" @(364,579) 36x37
+Button "Conference Practice Deck" @(189,652) 223x25
+StaticText "Modified 3/5/26" @(193,682) 104x18
+Button "More" @(364,658) 36x37
+Button "Plain Text Document" @(42,741) 44x44
+Button "Mobile Launch Plan" @(163,730) 171x25
+StaticText "Modified 3/5/26" @(193,760) 104x18
+Button "More" @(364,737) 36x36
+Button "Plain Text Document" @(42,819) 44x45
+Button "Q3 Planning Brief" @(154,809) 153x25
+StaticText "Modified 3/4/26" @(193,839) 104x18
+Button "More" @(364,815) 36x37
+Button "Scan" @(350,605) 56x56
+Button "Home" @(65,792) 40x63
+Button "Starred" @(155,786) 79x75
+Button "Shared" @(246,793) 48x62
+Button "Files" @(337,793) 32x61

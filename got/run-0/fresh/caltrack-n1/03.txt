@@ -1,0 +1,14 @@
+StaticText "More" @(56,140) 82x42
+Button "JA, Jordan Avery, 182.2 lb • Goal: 176 lb" @(201,218) 370x100
+Button "My Profile" @(201,329) 370x52
+Button "Goals & Nutrition" @(201,381) 370x52
+Cell "Notifications" @(201,444) 370x41
+Switch "Push Notifications" value="1" @(201,491) 370x52
+Switch "Meal Reminders" value="1" @(201,543) 370x52
+Cell "Diary Settings" @(201,606) 370x41
+SegmentedControl "Imperial, Metric" @(201,657) 338x32
+Cell "Premium" @(201,725) 370x41
+Button "Upgrade to Premium, Learn More" @(201,771) 370x53
+Button "Today" @(115,822) 94x54
+Button "Progress" @(201,822) 94x54
+Button "More" @(287,822) 94x54

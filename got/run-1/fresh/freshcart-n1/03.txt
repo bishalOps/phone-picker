@@ -1,0 +1,16 @@
+Button "Left" @(27,92) 18x14
+TextField "bananas" @(231,92) 282x20
+Button "Sort" @(77,156) 123x48
+Button "Ingredient Preferences" @(265,156) 231x48
+StaticText "Results for 'bananas'" @(124,211) 216x25
+StaticText "No search results" @(201,332) 140x21
+StaticText "Try a shorter query, another category, or switch stores below." @(201,373) 280x39
+StaticText "Found in other stores" @(116,450) 200x25
+Button "Giant Eagle, 2 matches, Bananas" @(114,525) 198x101
+Button "Walgreens, 1 matches, Bananas" @(324,525) 198x101
+Button "Free delivery unlocked for 11 items, Cart" @(201,740) 370x85
+Button "Stores" @(63,822) 77x54
+Button "Search" @(132,822) 78x54
+Button "Cart" @(201,822) 78x54
+Button "Orders" @(270,822) 78x54
+Button "Account" @(338,822) 77x54

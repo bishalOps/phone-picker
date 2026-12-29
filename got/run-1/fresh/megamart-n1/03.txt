@@ -1,0 +1,12 @@
+Button "Back" @(38,84) 44x44
+StaticText "Orders" @(201,84) 56x22
+Button "Active" @(46,147) 63x32
+Button "Past Orders" @(134,147) 96x32
+Button "Canceled" @(230,147) 81x32
+Button "AMZ100251, Feb 28, 2026, Preparing for shipment, Ninja AF101 4-Quart Air Fryer, Rubbermaid Brilliance 22-Piece Food Storage Container Set, $" @(201,253) 370x147
+Button "AMZ100253, Feb 26, 2026, Out for delivery, Vitamix E310 Explorian Blender, Professional-Grade, $313.87, Arrives Tomorrow" @(201,418) 370x147
+Button "AMZ100252, Feb 27, 2026, Shipped, Sony WH-1000XM5 Wireless Noise Cancelling Headphones, $227.31, Arrives Tomorrow" @(201,583) 370x148
+Button "Home" @(62,810) 30x43
+Button "You" @(154,804) 65x55
+Button "19, Cart" @(253,806) 41x52
+Button "Menu" @(340,814) 28x36

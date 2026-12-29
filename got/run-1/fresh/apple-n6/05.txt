@@ -1,0 +1,11 @@
+Button "Map Modes" @(362,406) 48x49
+Button "Tracking" @(362,454) 48x49
+Button "Card controller" @(201,495) 94x25
+SearchField "Apple Maps" @(176,524) 306x43
+Button "profile" @(357,524) 43x43
+Button "Places" @(65,582) 76x24
+Button "Home, Add" @(65,664) 84x122
+Button "Work, Add" @(156,664) 84x122
+Button "Add" @(246,656) 85x107
+Button "Your Guides" @(89,765) 124x24
+Button "More" @(172,811) 28x28

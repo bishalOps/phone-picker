@@ -1,2 +1,4 @@
-StaticText "Welcome to Reminders" @(201,154) 326x28
-Button "Continue" @(201,810) 326x52
+StaticText "Enable iCloud Syncing?" @(201,377) 260x21
+StaticText "To enjoy the latest features in Reminders, enable Reminders syncing for your Apple Account in Settings." @(201,433) 260x79
+Button "Not Now" @(127,517) 140x48
+Button "Go to Settings" @(275,517) 140x48

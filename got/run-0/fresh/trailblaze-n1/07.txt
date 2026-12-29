@@ -1,0 +1,3 @@
+StaticText "Stay Motivated with Fitness Notifications" @(201,509) 354x83
+StaticText "Notifications can help you close your rings, cheer on your friends, and see what’s new with Fitness+." @(201,601) 354x65
+Button "Continue" @(201,759) 354x52

@@ -1,0 +1,4 @@
+StaticText "“Fitness” Would Like to Send You Notifications" @(201,387) 260x43
+StaticText "Notifications may include alerts, sounds, and icon badges. These can be configured in Settings." @(201,444) 260x59
+Button "Don’t Allow" @(127,518) 140x48
+Button "Allow" @(275,518) 140x48

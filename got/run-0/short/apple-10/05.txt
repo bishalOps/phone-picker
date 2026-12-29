@@ -1,5 +1,0 @@
-Button "Atrás" @(38,84) 44x44
-Button "Más" @(364,84) 36x36
-StaticText "Recordatorios" @(124,140) 218x41
-StaticText "Sin recordatorios" @(201,437) 148x24
-Button "Recordatorio" @(350,822) 38x38

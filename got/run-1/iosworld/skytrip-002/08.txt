@@ -1,2 +1,2 @@
-DatePicker "Month, Show year picker, Previous Month, Next Month, January 2027, Friday, January 1, Saturday, January 2, 1, 2, Sunday, January 3, Monday, " @(176,574) 320x333
+DatePicker "Month, Show year picker, Previous Month, Next Month, January 2027, Friday, January 1, Saturday, January 2, 1, 2, Sunday, January 3, Monday, " @(176,622) 320x333
 Button "dismiss popup" @(201,437) 402x874

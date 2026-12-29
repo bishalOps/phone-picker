@@ -1,9 +1,0 @@
-Button "Dec 29" @(70,84) 108x44
-Button "Edit" @(355,84) 56x36
-Cell "Add" @(201,159) 362x85
-Cell "event-details-preview-cell" @(201,302) 362x158
-Cell "Calendar" @(201,427) 362x52
-Button "Calendar" @(312,427) 108x35
-Cell "Alert" @(201,500) 362x52
-Button "None" @(337,500) 57x36
-Button "Delete Event" @(201,822) 121x38

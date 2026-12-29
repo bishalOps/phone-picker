@@ -7,8 +7,8 @@ Button "Edit" @(288,96) 30x24
 Button "Sparkle" @(340,95) 27x31
 Button "More" @(390,95) 27x9
 TextField "Autonomous Agents" @(201,272) 194x59
-TextField "19 Feb" @(201,322) 78x23
-Button "Autonomous Agents, 19 Feb" @(46,402) 114x79
+TextField "safety" @(201,322) 78x23
+Button "Autonomous Agents, safety" @(46,402) 114x79
 Button "Agenda, Threat models Research gaps Why benchmarks matter" @(172,402) 110x75
 StaticText "2" @(121,454) 9x18
 Button "B" @(14,518) 75x96

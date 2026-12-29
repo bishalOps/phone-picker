@@ -1,0 +1,21 @@
+Button "Left" @(27,92) 18x14
+TextField "Search products and stores" @(231,92) 282x20
+StaticText "Recent searches" @(87,143) 143x22
+Button "bananas" @(78,187) 125x44
+Button "salmon" @(210,187) 116x44
+Button "paper towels" @(358,187) 158x44
+StaticText "Trending" @(54,240) 77x22
+Button "bananas" @(78,284) 125x44
+Button "eggs" @(201,284) 98x44
+Button "milk" @(307,284) 93x44
+StaticText "Browse Costco" @(80,337) 129x22
+Button "Produce" @(75,382) 121x44
+Button "Dairy & Eggs" @(222,382) 156x47
+Button "Meat & Seafood" @(398,382) 181x47
+StaticText "Popular at Costco" @(102,437) 173x24
+Button "Kirkland Signature Farmed Atlantic Salmon, 6 oz - 8 oz" @(74,531) 116x136
+Button "Paper Towels" @(201,526) 116x127
+Button "Toilet Paper" @(328,526) 116x127
+Button "Free delivery unlocked for 11 items, Cart" @(201,515) 370x85
+Button "Emoji" @(42,840) 69x70
+Button "Dictate" @(359,840) 69x70

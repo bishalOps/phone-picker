@@ -22,8 +22,8 @@ Icon "Contacts" @(-1,-1) 0x0
 Icon "Files" @(-1,-1) 0x0
 Icon "Preview" @(-1,-1) 0x0
 Icon "Utilities folder" @(-1,-1) 0x0
-Icon "Shortcuts" @(-1,-1) 0x0
 Icon "Passwords" @(-1,-1) 0x0
+Icon "Shortcuts" @(-1,-1) 0x0
 Icon "CalTrack" @(-1,-1) 0x0
 Icon "Cinephile" @(-1,-1) 0x0
 Icon "CityRide" @(-1,-1) 0x0

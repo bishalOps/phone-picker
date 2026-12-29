@@ -1,0 +1,11 @@
+Button "All Inboxes" @(38,84) 44x44
+StaticText "Chase" @(66,140) 101x42
+StaticText "Chase security alert: You signed in with a new device" @(201,221) 362x67
+StaticText "Chase" @(116,297) 48x20
+StaticText "to me" @(116,316) 48x16
+StaticText "Dec 29, 2026 at 6:45 AM" @(290,295) 152x16
+StaticText "You signed in with a new device and successfully validated your identity. If this was not you, reset your password immediately and review ac" @(201,386) 326x82
+Button "reply" @(40,816) 38x38
+Button "forward" @(147,816) 39x38
+Button "archive" @(254,816) 39x38
+Button "Delete" @(362,816) 38x38

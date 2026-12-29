@@ -1,0 +1,20 @@
+StaticText "San Francisco, CA" @(143,98) 251x36
+StaticText "All dates" @(50,128) 65x20
+Button "Menu" @(362,102) 44x44
+Button "Sports" @(57,168) 81x41
+Button "Concerts" @(154,168) 99x41
+Button "Broadway" @(264,168) 104x41
+Button "Comedy" @(370,168) 93x39
+Button "FEATURED, TicketBox Pick, 99, $55, Nate Bargatze, Feb 28 · Punch Line San Francisco" @(201,323) 402x241
+StaticText "Trending events for you" @(149,482) 262x30
+Button "View all" @(346,481) 73x19
+Button "1, Nate Bargatze, $55+ · Sun 2/28 · Punch Line San Francisco" @(201,536) 402x73
+Button "2, Hasan Minhaj, $63+ · Sun 1/24 · Punch Line San Francisco" @(201,608) 402x73
+Button "3, Nate Bargatze, $64+ · Sat 1/30 · The Masonic" @(201,681) 402x72
+Button "4, John Mulaney, $72+ · Sun 1/31 · Punch Line San Francisco" @(201,753) 402x73
+Button "5, Trevor Noah, $78+ · Sun 2/14 · The Masonic" @(201,825) 402x73
+Button "Browse" @(40,818) 37x39
+Button "Search" @(120,819) 35x38
+Button "Tickets" @(201,819) 36x37
+Button "Favorites" @(281,819) 47x37
+Button "More" @(362,823) 26x30

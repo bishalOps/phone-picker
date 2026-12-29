@@ -1,0 +1,17 @@
+Button "Settings" @(38,84) 44x44
+StaticText "Accessibility" @(200,84) 101x22
+Cell "Accessibility, Personalize iPhone in ways that work best for you with accessibility features for vision, mobility, hearing, speech, and cogn" @(201,245) 362x224
+Link "Learn more…" @(165,330) 100x21
+Button "Hover Text, Off" @(189,438) 310x29
+Button "chevron" @(356,438) 11x15
+Button "Display & Text Size" @(127,491) 186x29
+Button "chevron" @(356,491) 11x15
+Button "Motion" @(81,544) 95x29
+Button "chevron" @(356,544) 11x15
+Button "Spoken Content" @(116,597) 165x29
+Button "chevron" @(356,597) 11x15
+Button "Face ID & Attention" @(128,705) 189x29
+Button "chevron" @(356,705) 11x15
+Button "Control Nearby Devices" @(145,758) 222x29
+Button "chevron" @(356,758) 11x15
+Cell "Subtitles & Captioning" @(201,867) 362x54
