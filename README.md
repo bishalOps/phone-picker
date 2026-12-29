@@ -41,7 +41,7 @@ All of it uses the `fixed` view: what the Manina app reads today, plus icon name
 
 `ios/` lets the trained 4B model use an iPhone simulator by itself on GitHub's Macs: look, pick, tap, until it says it's done. The apps come from [iOSWorld](https://github.com/ljang0/iosworld) (Apache 2.0) and Apple. They are only for testing, never for training.
 
-On 29 December 2026 it got 24 of 32 new short requests right (75%), like "Show my wallet in CityRide". On iOSWorld's longer tasks it got 6 of 24 (25%). Both were judged by hand from the last screens. The simulator doesn't have everything a real iPhone has, and the board isn't part of this test.
+On 29 December 2026 it got 27 of 32 new short requests right (84%), like "Turn off my 7:00 alarm". On iOSWorld's longer tasks it got 11 of 26 (42%). Both were judged by hand from the last screens. The simulator doesn't have everything a real iPhone has, and the board isn't part of this test.
 
 A push with `[ios-short]` or `[ios-run]` in its message starts it.
 

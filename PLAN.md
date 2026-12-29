@@ -180,6 +180,23 @@ More than half of the 4B's misses are on the Home Screen: choosing an app from i
 - Fixed since, not yet measured: switches are tapped on the knob, tabs are separate items, a tap that did nothing is tried once in a better spot and then not offered again on that screen, nothing is typed twice, and the map is back on inside Apple's own apps. The map skips Settings pages that the simulator doesn't have.
 - `ios/fresh2.json` has 33 more requests, written after most of these fixes and before anything ran on them. That's the next fair number. `fresh` led to fixes too now.
 
+**The same evening, with those fixes** (`fresh2`, `fresh` and `iosworld`, test code c8c7ddc). Same model, judged the same way.
+
+| Test | Before | After |
+|---|---|---|
+| New short requests, never run before (`ios/fresh2.json`) | | 27 of 32 (84%) |
+| The morning's requests (`ios/fresh.json`) | 24 of 32 | 30 of 32 (94%) |
+| iOSWorld's one-app tasks (`ios/iosworld.json`) | 6 of 24 | 11 of 26 (42%) |
+
+- `fresh2` is the fair number. `fresh` led to the fixes, and iOSWorld's tasks were seen before too.
+- Left out because the test itself broke: one short request (MegaMart's screen took more than 3 minutes to read) and QuickChat, which doesn't build.
+- "Turn off predictive text" counts as right, but it was off already. The model went there, saw that and left it alone.
+- Right for the first time on iOSWorld: a table at Harborline Seafood with outdoor seating, logging breakfast, a LinkedIn message (sent once), the PS5 controller, archiving a receipt.
+- The five `fresh2` misses: 7 days instead of 30, Updates instead of the waitlist, a movie instead of the list of seen ones, New York added but not opened, and the fonts page not found in Settings. The first two and "my activities" in `fresh` stopped one tap early or one tab off, and the model said DONE.
+- iOSWorld misses are mostly details: the alarm got the right name and the wrong time, only the salmon went in the cart, the ride went to Work instead of Oracle Park. The approval question did warn about the ride: "Not on this screen: 410 Brannan St, Oracle Park".
+- One task still sent three replies. This time the model picked the message box again itself. Each one was held for a yes.
+- My second tap did harm twice: it unticked "Want to Try" and put a second bowl in the cart. The item list doesn't show either change. Fixed after this test (523cb99): it compares the picture too, and only tries again if nothing changed there. Not measured yet.
+
 **What we do about it**
 
 1. **Teach once** (built, `runner.py` and `routes.py`). The owner approves each step the first time, and the same request replays without the model after that.
