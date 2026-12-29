@@ -16,7 +16,7 @@ import traceback
 from pathlib import Path
 from types import SimpleNamespace
 
-from sim import BOARD, FIELDS, Sim, boot, bundle_of, elsewhere, sh, write
+from sim import BOARD, FIELDS, Sim, boot, bundle_of, elsewhere, same_picture, sh, write
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from picker.about import notes_for                              # noqa: E402
@@ -142,7 +142,7 @@ def one(sim: Sim, model: LocalModel, task: dict, out: Path, most: int) -> dict:
                 print("     the screen changed meanwhile: looking again", flush=True)
                 after = fresh
                 continue
-            was_up = sim.keyboard
+            was_up, before = sim.keyboard, sim.thumb()
             hit = min(hits, key=lambda e: abs(e.x - real.x) + abs(e.y - real.y)) if hits else pick.element
             sim.tap(hit.x, hit.y)
         history.append(f"tapped {pick.element.label or pick.element.real}")
@@ -160,12 +160,19 @@ def one(sim: Sim, model: LocalModel, task: dict, out: Path, most: int) -> dict:
             continue
         was = {(e.kind, e.label) for e in elements}
         after = sim.settled(now)
-        if write(after) == now and not sim.keyboard:
+        # The list can stay the same while a tick appears or the cart fills. Tapping again would undo that,
+        # so there's a second try only when the picture didn't change either.
+        if write(after) == now and not sim.keyboard and not same_picture(before, sim.thumb()):
+            print("     something changed that the list doesn't show", flush=True)
+            dead.add((now, hit.kind, hit.label))
+        elif write(after) == now and not sim.keyboard:
             # A name under a picture is often only a name. The picture above it opens the thing.
             card = next((e for e in after if e.kind in ("Button", "Cell") and e.h >= 2 * hit.h and abs(e.x - hit.x) <= e.w / 2
                          and -10 <= hit.y - (e.y + e.h / 2) <= 100), None)
             x, y, how = 0, 0, ""
-            if card and hit.kind not in FIELDS and not held and not needs_approval(card, seen):
+            if sim.in_bar(hit.x, hit.y):
+                pass
+            elif card and hit.kind not in FIELDS and not held and not needs_approval(card, seen):
                 x, y, how = card.x, card.y, "the picture above it"
             elif hit.kind in ("Button", "Cell") and hit.w > 200 and not held:       # the middle of a row can be dead space
                 x, y, how = int(hit.x - hit.w / 2 + 45), hit.y, "its words"
@@ -173,7 +180,7 @@ def one(sim: Sim, model: LocalModel, task: dict, out: Path, most: int) -> dict:
                 print(f"     nothing happened: tapping {how}", flush=True)
                 sim.tap(x, y)
                 after = sim.settled(now)
-            if write(after) == now and hit.y > 740 and hit.kind != "Tab":       # it can lie under the bar at the bottom
+            if write(after) == now and hit.y > 740 and not held and not sim.in_bar(hit.x, hit.y):       # it can lie under the bar at the bottom
                 print("     nothing happened: moving it up", flush=True)
                 history.pop()
                 sim.scroll()

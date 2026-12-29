@@ -11,6 +11,7 @@ import json
 import re
 import subprocess
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.request
@@ -57,6 +58,25 @@ DRAWN = {"drag": "Menu", "gearshape": "Settings", "gear": "Settings", "ellipsis"
 def drawn(name: str) -> str:
     low = name.strip().lower()
     return DRAWN.get(low) or DRAWN.get(low.removesuffix(".fill")) or pretty(name)
+
+
+def pixels(bmp: bytes) -> bytes:
+    """The colours of a bitmap, top row first, without the top 7% where the clock is."""
+    start, width, height, depth = (int.from_bytes(bmp[a:b], "little", signed=True) for a, b in ((10, 14), (18, 22), (22, 26), (28, 30)))
+    size = depth // 8
+    line = (width * size + 3) // 4 * 4
+    rows = [bmp[start + n * line:start + n * line + width * size] for n in range(abs(height))]
+    if height > 0:              # stored from the bottom up
+        rows.reverse()
+    rows = rows[len(rows) * 7 // 100:]
+    return b"".join(row[i:i + 3] for row in rows for i in range(0, width * size, size))
+
+
+def same_picture(a: bytes, b: bytes) -> bool:
+    """Whether two small pictures show the same. A tick of 7 by 7 dots counts as a change."""
+    if not a or len(a) != len(b):
+        return False
+    return sum(1 for i in range(1, len(a), 3) if abs(a[i] - b[i]) > 40) < 12
 
 
 def items(tree: dict, width: int, height: int) -> tuple[list[Element], list[str], bool]:
@@ -289,6 +309,21 @@ class Sim:
                 break
             old = text
         return now
+
+    def thumb(self) -> bytes:
+        """The screen as a small picture without the clock, or nothing if that failed."""
+        try:
+            with tempfile.TemporaryDirectory() as d:
+                self.picture(Path(d) / "a.png")
+                sh("sips", "-s", "format", "bmp", "-z", "436", "200", f"{d}/a.png", "--out", f"{d}/a.bmp")
+                return pixels((Path(d) / "a.bmp").read_bytes())
+        except Exception:       # noqa: BLE001  not knowing is fine: then nothing is tapped twice
+            return b""
+
+    def in_bar(self, x: int, y: int) -> bool:
+        """Whether this spot is on the row of tabs."""
+        return any(r["x"] <= x <= r["x"] + r["width"] and r["y"] <= y <= r["y"] + r["height"]
+                   for r in (n["rect"] for n in walk_all(self.tree) if n.get("type") == "TabBar" and n.get("rect")))
 
     def page(self, back: bool = False) -> None:
         """The next page of the Home Screen, or the one before."""
