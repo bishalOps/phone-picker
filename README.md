@@ -24,16 +24,26 @@ The first version asked for a line number instead. Small models did badly at tha
 2. Open the **Actions** tab, choose **Picking test**, and tap **Run workflow**. A push only runs the quick checks, unless its message has `[models]` in it.
 3. Open the finished run. The table shows how each model did.
 
-There are four sets of commands, each written after the code before it was finished:
+The main sets of commands, each written after the code before it was finished:
 
 - `sample`: the prompt was tuned on this one.
 - `fresh`: the first version of the map and rules was tested on this one, and the current rules came from its mistakes.
 - `third`: half of it is in apps the map knows nothing about. The approval check and the app names were adjusted after it.
-- `fourth`: 43 commands, written after the practice examples for training were finished. Most of its apps are of a kind the training never saw, so this is the fair one.
+- `fourth`: 43 commands, written after the practice examples for training were finished. Most of its apps are of a kind the training never saw.
+
+Later sets and all results are in [PLAN.md](PLAN.md).
 
 **Map and rules** is help from code. The map (`where.py`) knows that storage lives under General, and when the next stop is on the screen, code taps it without asking the model. The rules (`rules.py`) leave a switch alone when it's already right, and scroll instead of giving up while a stop is missing.
 
 All of it uses the `fixed` view: what the Manina app reads today, plus icon names, switch states and spotting titles, which we still have to build. `--eyes` shows the other views.
+
+## Real iPhone apps
+
+`ios/` lets the trained 4B model use an iPhone simulator by itself on GitHub's Macs: look, pick, tap, until it says it's done. The apps come from [iOSWorld](https://github.com/ljang0/iosworld) (Apache 2.0) and Apple. They are only for testing, never for training.
+
+On 29 December 2026 it got 24 of 32 new short requests right (75%), like "Show my wallet in CityRide". On iOSWorld's longer tasks it got 6 of 24 (25%). Both were judged by hand from the last screens. The simulator doesn't have everything a real iPhone has, and the board isn't part of this test.
+
+A push with `[ios-short]` or `[ios-run]` in its message starts it.
 
 ## Or run it on a computer
 

@@ -163,6 +163,23 @@ More than half of the 4B's misses are on the Home Screen: choosing an app from i
 - Longer tasks fail on details: an alarm at the wrong time, a note with two empty bullets, a list ticked and then unticked. The model can't see what is selected or already typed.
 - `ios/fresh.json` has 32 more requests, written after these fixes and before anything ran on them. Its score is the fair one, since `short` led to the fixes.
 
+**Real iPhone apps again, 29 December 2026.** Same model, with those fixes. Judged the same way, from the last screens.
+
+| Test | 28 Dec | 29 Dec |
+|---|---|---|
+| New short requests, never run before (`ios/fresh.json`) | | 24 of 32 (75%) |
+| The short requests that led to the fixes (`ios/short.json`) | 31 of 51 | 40 of 54 (74%) |
+| iOSWorld's one-app tasks (`ios/iosworld.json`) | 8 of 26 | 6 of 24 (25%) |
+
+- Left out because the test itself broke: two short requests and three iOSWorld tasks. Three were timeouts while reading the screen, two need QuickChat, which doesn't build.
+- One iOSWorld task (archiving an email) isn't counted because the last screen doesn't show whether it worked.
+- The model said DONE on most of the misses. It can't tell that its tap did nothing.
+- Taps that did nothing: the words of a switch row, a name under a picture, the empty middle of a chat row, a row under the bottom bar. A row of tabs was offered as one item, so "past reservations" opened the canceled ones.
+- A bug I added on 28 December: after Send, the empty message box looked like a new one, so it typed and sent again, about five times in two tasks. Each one was held for a yes, but the test always says yes.
+- In Settings it got lost without the map ("Turn off the keyboard sound", "Use 24-hour time").
+- Fixed since, not yet measured: switches are tapped on the knob, tabs are separate items, a tap that did nothing is tried once in a better spot and then not offered again on that screen, nothing is typed twice, and the map is back on inside Apple's own apps. The map skips Settings pages that the simulator doesn't have.
+- `ios/fresh2.json` has 33 more requests, written after most of these fixes and before anything ran on them. That's the next fair number. `fresh` led to fixes too now.
+
 **What we do about it**
 
 1. **Teach once** (built, `runner.py` and `routes.py`). The owner approves each step the first time, and the same request replays without the model after that.

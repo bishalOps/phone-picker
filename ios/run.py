@@ -14,6 +14,7 @@ import sys
 import time
 import traceback
 from pathlib import Path
+from types import SimpleNamespace
 
 from sim import BOARD, FIELDS, Sim, boot, bundle_of, elsewhere, sh, write
 
@@ -22,8 +23,13 @@ from picker.about import notes_for                              # noqa: E402
 from picker.brain import LocalModel                             # noqa: E402
 from picker.eyes import see                                     # noqa: E402
 from picker.guard import needs_approval, not_seen                         # noqa: E402
-from picker.rules import unfinished                             # noqa: E402
+from picker.rules import follow, settle, stops_left, unfinished  # noqa: E402
 from picker.screen import background, choices                   # noqa: E402
+from picker.where import where                                  # noqa: E402
+
+# Pages of iOS Settings that a real iPhone has and the simulator leaves out.
+MISSING = {"Display & Brightness", "Sounds & Haptics", "Wi-Fi", "Bluetooth", "Cellular", "Battery", "Notifications", "Focus", "Wallpaper",
+           "Airplane Mode", "Personal Hotspot", "Control Center", "Face ID & Passcode", "Emergency SOS"}
 
 APPLE = [f"com.apple.{x}" for x in ("Preferences", "reminders", "mobilecal", "mobileslideshow", "mobilesafari", "MobileSMS", "Maps", "news",
                                     "DocumentsApp", "Health", "Passbook", "MobileAddressBook", "shortcuts", "Fitness")]
@@ -52,6 +58,10 @@ def one(sim: Sim, model: LocalModel, task: dict, out: Path, most: int) -> dict:
     steps: list[dict] = []
     ended, after, wrote, bottom = "too many steps", None, "", ""
     been: collections.Counter = collections.Counter()
+    dead: set = set()               # tapped on this very screen, and nothing happened
+    opened_app = ""
+    path = where(task["say"])
+    path = () if set(path) & MISSING else path
     sim.home()
     for n in range(1, most + 1):
         elements = after or sim.look()
@@ -64,6 +74,7 @@ def one(sim: Sim, model: LocalModel, task: dict, out: Path, most: int) -> dict:
         (out / f"{n:02}.txt").write_text(raw)
         # A box that already holds what was typed isn't offered again. It reads just like the result below it.
         elements = [e for e in elements if not (wrote and e.kind in FIELDS and wrote in e.label)]
+        elements = [e for e in elements if (raw, e.kind, e.label) not in dead]
         pad = {e.label: e for e in elements if len(e.label) == 1 and e.label in "0123456789."}
         if len(pad) >= 10 and wrote and wrote.replace(".", "").isdigit():      # the amount is in, so the number keys are done
             elements = [e for e in elements if e.label not in pad]
@@ -73,8 +84,15 @@ def one(sim: Sim, model: LocalModel, task: dict, out: Path, most: int) -> dict:
         if home or bottom and bottom == raw:        # the last scroll moved nothing: this is the end
             options = [c for c in options if c.action != "scroll"]
         extra = {"about": notes_for([c.element.label for c in options if c.element])} if home else {}
-        answer = model.pick(task["say"], options, notes, history[-8:], (), **extra)
-        pick = next((c for c in options if c.number == answer.number), None)
+        # As in the real app: inside an Apple app the map knows, its next stop needs no model.
+        stops = () if home else stops_left(path, opened_app, [h for h in history if h.startswith("tapped ")][1:])
+        pick = follow(stops, options) if stops else None
+        answer = SimpleNamespace(seconds=0.0, raw="the map")
+        if pick is None:
+            answer = model.pick(task["say"], options, notes, history[-8:], path if stops else (), **extra)
+            pick = next((c for c in options if c.number == answer.number), None)
+            if pick and (pick.action != "ask" or any(c.action == "scroll" for c in options)):
+                pick = settle(task["say"], options, pick, stops, None if home else opened_app, history)
         if pick and pick.action == "done" and (left := unfinished(task["say"], options, history)):
             print(f"     said done, but \"{left.text}\" is still there: tapping it", flush=True)
             pick = left
@@ -103,8 +121,9 @@ def one(sim: Sim, model: LocalModel, task: dict, out: Path, most: int) -> dict:
                 ended = "asked first"
                 break
         if home:
+            opened_app = pick.element.label or pick.element.real
             sim.home()              # back to the first page
-            sim.open_icon(pick.element.label or pick.element.real)
+            sim.open_icon(opened_app)
         elif pick.element.label in pad and len(pad) >= 10 and (      # a number pad: the whole number at once
                 number := "".join(ch for ch in to_type(model, task["say"], history, "the amount, on a number pad", notes) if ch in pad)):
             print(f"     on the number pad: {number}", flush=True)
@@ -123,21 +142,51 @@ def one(sim: Sim, model: LocalModel, task: dict, out: Path, most: int) -> dict:
                 print("     the screen changed meanwhile: looking again", flush=True)
                 after = fresh
                 continue
+            was_up = sim.keyboard
             hit = min(hits, key=lambda e: abs(e.x - real.x) + abs(e.y - real.y)) if hits else pick.element
             sim.tap(hit.x, hit.y)
         history.append(f"tapped {pick.element.label or pick.element.real}")
         original = next((e for e in elements if (e.x, e.y) == (pick.element.x, pick.element.y)), None)
         if home:
-            end = time.time() + 25
-            while sim.app() == BOARD and time.time() < end:
+            began = time.time()
+            again = False
+            while sim.app() == BOARD and time.time() < began + 60:      # a busy Mac can take long to open an app
                 time.sleep(1)
+                if not again and time.time() > began + 30:
+                    again = True
+                    sim.home()
+                    sim.open_icon(opened_app)
             after = sim.settled("")
             continue
         was = {(e.kind, e.label) for e in elements}
         after = sim.settled(now)
+        if write(after) == now and not sim.keyboard:
+            # A name under a picture is often only a name. The picture above it opens the thing.
+            card = next((e for e in after if e.kind in ("Button", "Cell") and e.h >= 2 * hit.h and abs(e.x - hit.x) <= e.w / 2
+                         and -10 <= hit.y - (e.y + e.h / 2) <= 100), None)
+            x, y, how = 0, 0, ""
+            if card and hit.kind not in FIELDS and not held and not needs_approval(card, seen):
+                x, y, how = card.x, card.y, "the picture above it"
+            elif hit.kind in ("Button", "Cell") and hit.w > 200 and not held:       # the middle of a row can be dead space
+                x, y, how = int(hit.x - hit.w / 2 + 45), hit.y, "its words"
+            if how:
+                print(f"     nothing happened: tapping {how}", flush=True)
+                sim.tap(x, y)
+                after = sim.settled(now)
+            if write(after) == now and hit.y > 740 and hit.kind != "Tab":       # it can lie under the bar at the bottom
+                print("     nothing happened: moving it up", flush=True)
+                history.pop()
+                sim.scroll()
+                after = sim.settled(now)
+                if write(after) != now:
+                    continue
+                history.append(f"tapped {pick.element.label or pick.element.real}")
+            if write(after) == now:
+                print("     nothing happened", flush=True)
+                dead.add((now, hit.kind, hit.label))
         # Type into the box that was tapped, or into one that opened by itself with the keyboard up.
         opened = next((e for e in after if e.kind in FIELDS and (e.kind, e.label) not in was), None)
-        box = original if original is not None and original.kind in FIELDS else opened
+        box = original if original is not None and original.kind in FIELDS else None if was_up else opened
         if sim.keyboard and box is not None:
             field = box.label or "Text field"
             old = next((n for (x, y), n in sim.filled.items() if abs(x - box.x) < 40 and abs(y - box.y) < 20), 0)

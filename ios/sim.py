@@ -106,6 +106,9 @@ def items(tree: dict, width: int, height: int) -> tuple[list[Element], list[str]
         inner = [k for k in walk_all(n) if k.get("type") in TAPS and k is not n and seen(k)] if kind == "Cell" else []
         if ok and inner and row(n, inner):
             return
+        # A row of tabs is several things to tap, not one.
+        if kind in ("SegmentedControl", "DatePicker") and any(k.get("type") in TAPS and k is not n and seen(k) for k in walk_all(n)):
+            ok = False
         if ok and kind in TAPS and not (kind == "Cell" and inner):
             parts = words(n)
             if kind in FIELDS:
@@ -124,6 +127,12 @@ def items(tree: dict, width: int, height: int) -> tuple[list[Element], list[str]
                 if inside:              # iOS nests the switch in a switch of the same name
                     return
                 add(n, "Switch", label or "Switch", value if value in ("0", "1") else "")
+                # Tapping the words of such a row does nothing. The knob is at its right end.
+                knob = next((k for k in walk_all(n) if k is not n and k.get("type") in ("Switch", "Toggle") and k.get("rect")), None)
+                r = (knob or n)["rect"]
+                if knob or r["width"] > 90:
+                    e = out[-1]
+                    out[-1] = replace(e, x=int(r["x"] + r["width"] / 2) if knob and r["width"] <= 90 else int(r["x"] + r["width"] - 32), y=int(r["y"] + r["height"] / 2))
                 return
             if not label:
                 label = drawn(n.get("rawIdentifier") or n.get("name") or "")
@@ -195,7 +204,7 @@ class Sim:
         self.tree: dict = {}
         self.filled: dict[tuple[int, int], int] = {}
 
-    def call(self, method: str, path: str, body: dict | None = None, timeout: float = 90):
+    def call(self, method: str, path: str, body: dict | None = None, timeout: float = 180):
         data = json.dumps(body or {}).encode() if method == "POST" else None
         req = urllib.request.Request(self.url + path, data, {"Content-Type": "application/json"}, method=method)
         try:

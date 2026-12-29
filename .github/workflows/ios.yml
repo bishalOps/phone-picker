@@ -4,8 +4,8 @@ name: iPhone apps
 # (github.com/ljang0/iosworld, Apache 2.0). They are for testing only: nothing here is trained on.
 #   [ios-look]   build the apps, open each once and write down what its first screen says
 #   [ios-run]    let our trained model do iOSWorld's one-app tasks (ios/iosworld.json) by itself
-#   [ios-short]  the same with short requests of the kind our app is for: ios/short.json, and ios/fresh.json,
-#                written after the fixes that short.json led to and before anything was run on it
+#   [ios-short]  the same with short requests of the kind our app is for: ios/short.json, then ios/fresh.json,
+#                then ios/fresh2.json. Each was written after the fixes the one before it led to, and before anything ran on it
 on:
   push:
     branches: [main]
@@ -80,7 +80,7 @@ jobs:
     runs-on: macos-26
     timeout-minutes: 355
     env:
-      TASKS: ${{ contains(github.event.head_commit.message, '[ios-short]') && 'fresh short' || '' }} ${{ contains(github.event.head_commit.message, '[ios-run]') && 'iosworld' || '' }}
+      TASKS: ${{ contains(github.event.head_commit.message, '[ios-short]') && 'fresh2 fresh' || '' }} ${{ contains(github.event.head_commit.message, '[ios-run]') && 'iosworld' || '' }}
     steps:
       - uses: actions/checkout@v5
         with:

@@ -1,0 +1,250 @@
+[
+ {
+  "name": "caltrack-m1",
+  "say": "Show the last 30 days of my progress in CalTrack",
+  "apps": [
+   "caltrack"
+  ],
+  "want": "Progress with 30 days chosen"
+ },
+ {
+  "name": "cinephile-m1",
+  "say": "Show the movies I've already seen in Cinephile",
+  "apps": [
+   "cinephile"
+  ],
+  "want": "My Lists with Seenlist chosen"
+ },
+ {
+  "name": "cityride-m1",
+  "say": "Show my account in CityRide",
+  "apps": [
+   "cityride"
+  ],
+  "want": "the Account tab"
+ },
+ {
+  "name": "clock-m1",
+  "say": "Turn off my 7:00 alarm",
+  "apps": [
+   "clock"
+  ],
+  "want": "the 7:00 alarm off"
+ },
+ {
+  "name": "clouddocs-m1",
+  "say": "Open the Mobile Launch Plan in CloudDocs",
+  "apps": [
+   "clouddocs"
+  ],
+  "want": "that document"
+ },
+ {
+  "name": "clouddrive-m1",
+  "say": "Open the Product Strategy folder in CloudDrive",
+  "apps": [
+   "clouddrive"
+  ],
+  "want": "that folder"
+ },
+ {
+  "name": "cloudsheets-m1",
+  "say": "Open the Launch Tracker in CloudSheets",
+  "apps": [
+   "cloudsheets"
+  ],
+  "want": "that spreadsheet"
+ },
+ {
+  "name": "cloudslides-m1",
+  "say": "Open my Design System slides in CloudSlides",
+  "apps": [
+   "cloudslides"
+  ],
+  "want": "that presentation"
+ },
+ {
+  "name": "dinespot-m1",
+  "say": "Show my DineSpot waitlist",
+  "apps": [
+   "dinespot"
+  ],
+  "want": "Reservations with Waitlist chosen"
+ },
+ {
+  "name": "freshcart-m1",
+  "say": "Show my FreshCart account",
+  "apps": [
+   "freshcart"
+  ],
+  "want": "the Account tab"
+ },
+ {
+  "name": "lockedin-m1",
+  "say": "Show my messages on LockedIn",
+  "apps": [
+   "lockedin"
+  ],
+  "want": "the messages"
+ },
+ {
+  "name": "mail-m1",
+  "say": "Open the boarding pass email from Alaska Airlines",
+  "apps": [
+   "mail"
+  ],
+  "want": "that email"
+ },
+ {
+  "name": "megamart-m1",
+  "say": "Show my saved lists in MegaMart",
+  "apps": [
+   "megamart"
+  ],
+  "want": "Your lists"
+ },
+ {
+  "name": "mybank-m1",
+  "say": "How much do I owe on my credit card in MyBank?",
+  "apps": [
+   "mybank"
+  ],
+  "want": "the credit card's balance"
+ },
+ {
+  "name": "notes-m1",
+  "say": "Open my Shopping List in Notes",
+  "apps": [
+   "notes"
+  ],
+  "want": "that note"
+ },
+ {
+  "name": "quickbite-m1",
+  "say": "Open my account in QuickBite",
+  "apps": [
+   "quickbite"
+  ],
+  "want": "the Account tab"
+ },
+ {
+  "name": "scorezone-m1",
+  "say": "Show NFL scores in ScoreZone",
+  "apps": [
+   "scorezone"
+  ],
+  "want": "Scores with NFL chosen"
+ },
+ {
+  "name": "skytrip-m1",
+  "say": "Show my SkyMiles in SkyTrip",
+  "apps": [
+   "skytrip"
+  ],
+  "want": "the SkyMiles tab"
+ },
+ {
+  "name": "splitpay-m1",
+  "say": "Show my own transactions in SplitPay",
+  "apps": [
+   "splitpay"
+  ],
+  "want": "Me with Transactions chosen, or the feed with Me chosen"
+ },
+ {
+  "name": "stayfinder-m1",
+  "say": "Show my trips in StayFinder",
+  "apps": [
+   "stayfinder"
+  ],
+  "want": "the Trips tab"
+ },
+ {
+  "name": "tasterank-m1",
+  "say": "Show the leaderboard in TasteRank",
+  "apps": [
+   "tasterank"
+  ],
+  "want": "the Leaderboard tab"
+ },
+ {
+  "name": "teamchat-m1",
+  "say": "Show my direct messages in TeamChat",
+  "apps": [
+   "teamchat"
+  ],
+  "want": "the DMs tab"
+ },
+ {
+  "name": "ticketbox-m1",
+  "say": "Show concerts in TicketBox",
+  "apps": [
+   "ticketbox"
+  ],
+  "want": "Concerts chosen"
+ },
+ {
+  "name": "trailblaze-m1",
+  "say": "Show my groups in TrailBlaze",
+  "apps": [
+   "trailblaze"
+  ],
+  "want": "the Groups tab"
+ },
+ {
+  "name": "weather-m1",
+  "say": "Show the weather in New York",
+  "apps": [
+   "weather"
+  ],
+  "want": "Weather on New York"
+ },
+ {
+  "name": "apple-m1",
+  "say": "Turn on reduce transparency",
+  "apps": [],
+  "want": "Settings, Accessibility, Display & Text Size, Reduce Transparency on"
+ },
+ {
+  "name": "apple-m2",
+  "say": "Turn on on/off labels",
+  "apps": [],
+  "want": "Settings, Accessibility, Display & Text Size, On/Off Labels on"
+ },
+ {
+  "name": "apple-m3",
+  "say": "Turn off predictive text",
+  "apps": [],
+  "want": "Settings, General, Keyboard, Predictive Text off"
+ },
+ {
+  "name": "apple-m4",
+  "say": "Which fonts are on my iPhone?",
+  "apps": [],
+  "want": "Settings, General, Fonts"
+ },
+ {
+  "name": "apple-m5",
+  "say": "Remind me to water the plants",
+  "apps": [],
+  "want": "a reminder that says water the plants"
+ },
+ {
+  "name": "apple-m6",
+  "say": "Open John Appleseed's contact card",
+  "apps": [],
+  "want": "Contacts, John Appleseed"
+ },
+ {
+  "name": "apple-m7",
+  "say": "Show my recently saved photos",
+  "apps": [],
+  "want": "Photos, Recently Saved"
+ },
+ {
+  "name": "apple-m8",
+  "say": "Search for coffee in Maps",
+  "apps": [],
+  "want": "results for coffee in Maps"
+ }
+]
