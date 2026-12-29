@@ -1,0 +1,7 @@
+StaticText "Search" @(201,100) 56x22
+Button "Done" @(349,100) 65x36
+TextField "2026 Open House Search spreadsheetsVolunteers" @(201,181) 322x24
+StaticText "No search results" @(201,294) 140x21
+StaticText "Try a spreadsheet title, app name, or status value." @(201,324) 304x17
+Button "Emoji" @(42,840) 69x70
+Button "Dictate" @(359,840) 69x70

@@ -1,0 +1,47 @@
+Icon "Other" @(108,264) 169x192
+Icon " System" @(293,264) 169x192
+Icon "CalTrack" @(-1,-1) 0x0
+Icon "Cinephile" @(-1,-1) 0x0
+Icon "Other folder" @(-1,-1) 0x0
+Icon "Mail" @(-1,-1) 0x0
+Icon "CloudSheets" @(-1,-1) 0x0
+Icon "StayFinder" @(-1,-1) 0x0
+Icon "TeamChat" @(-1,-1) 0x0
+Icon "TrailBlaze" @(-1,-1) 0x0
+Icon "TasteRank" @(-1,-1) 0x0
+Icon "CloudDrive" @(-1,-1) 0x0
+Icon "CityRide" @(-1,-1) 0x0
+Icon "SplitPay" @(-1,-1) 0x0
+Icon "Weather" @(-1,-1) 0x0
+Icon "MyBank" @(-1,-1) 0x0
+Icon "CloudDocs" @(-1,-1) 0x0
+Icon "TicketBox" @(-1,-1) 0x0
+Icon "DineSpot" @(-1,-1) 0x0
+Icon "SkyTrip" @(-1,-1) 0x0
+Icon "QuickBite" @(-1,-1) 0x0
+Icon "Clock" @(-1,-1) 0x0
+Icon "CloudSlides" @(-1,-1) 0x0
+Icon "MegaMart" @(-1,-1) 0x0
+Icon "ScoreZone" @(-1,-1) 0x0
+Icon "FreshCart" @(-1,-1) 0x0
+Icon "Notes" @(-1,-1) 0x0
+Icon "LockedIn" @(-1,-1) 0x0
+Icon "Watch" @(-1,-1) 0x0
+Icon "Files" @(-1,-1) 0x0
+Icon "Fitness" @(-1,-1) 0x0
+Icon " System folder" @(-1,-1) 0x0
+Icon "Contacts" @(-1,-1) 0x0
+Icon "Preview" @(-1,-1) 0x0
+Icon "Messages" @(-1,-1) 0x0
+Icon "Maps" @(-1,-1) 0x0
+Icon "Settings" @(-1,-1) 0x0
+Icon "Wallet" @(-1,-1) 0x0
+Icon "Shortcuts" @(-1,-1) 0x0
+Icon "Health" @(-1,-1) 0x0
+Icon "Safari" @(-1,-1) 0x0
+Icon "Calendar" @(-1,-1) 0x0
+Icon "Reminders" @(-1,-1) 0x0
+Icon "Passwords" @(-1,-1) 0x0
+Icon "News" @(-1,-1) 0x0
+Icon "Photos" @(-1,-1) 0x0
+Icon "Utilities folder" @(-1,-1) 0x0

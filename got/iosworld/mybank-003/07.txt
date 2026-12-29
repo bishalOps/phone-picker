@@ -1,0 +1,20 @@
+Button "Profile" @(371,87) 26x26
+Button "Search transactions, payees, and more" @(201,142) 372x54
+Button "Add" @(38,202) 46x42
+Button "Send | Zelle®" @(129,202) 121x40
+Button "Deposit checks" @(265,202) 137x40
+Button "Pay bills" @(385,202) 89x40
+StaticText "Accounts" @(65,255) 98x27
+Button "More" @(373,255) 26x26
+StaticText "Bank accounts (2)" @(97,301) 130x19
+StaticText "$20,440.21" @(329,301) 82x19
+Button "TOTAL CHECKING (...6645), $15,519.71, Available balance" @(201,386) 338x97
+Button "SAVINGS (...1032), $4,920.50, Available balance" @(201,490) 338x80
+StaticText "Credit cards (1)" @(87,579) 111x18
+StaticText "$4,643.72" @(333,579) 74x18
+Button "Freedom Unlimited (...2095), freedom, UNLIMITED, VISA, $4,643.72, Current balance, Available credit, $3,356.28, You've set up automatic paym" @(201,706) 338x181
+Button "Home" @(48,788) 73x66
+Button "Pay & transfer" @(124,787) 73x81
+Button "Plan & track" @(201,788) 74x62
+Button "Rewards" @(277,788) 73x66
+Button "More" @(353,788) 73x54

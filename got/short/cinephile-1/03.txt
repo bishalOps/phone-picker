@@ -1,0 +1,12 @@
+Button "Filter" @(364,84) 30x36
+StaticText "My Lists" @(79,141) 126x51
+Cell "Custom Lists" @(201,192) 402x41
+Button "Create custom list" @(201,238) 402x53
+SegmentedControl "Wishlist, Seenlist" @(201,330) 370x32
+Cell "2 movies in wishlist (by release date)" @(201,398) 402x41
+Button "Dune, 78%, Sep 15, 2021, Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to " @(201,516) 402x197
+Button "Parasite, 85%, May 30, 2019, All unemployed, Ki-taek's family takes peculiar interest in the wealthy and glamorous Parks." @(201,712) 402x197
+Button "Movies" @(72,822) 95x54
+Button "Discover" @(158,822) 96x54
+Button "Fan Club" @(244,822) 96x54
+Button "My Lists" @(329,822) 95x54

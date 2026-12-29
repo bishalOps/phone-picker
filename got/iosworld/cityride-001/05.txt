@@ -1,0 +1,28 @@
+Button "Close" @(53,84) 68x36
+StaticText "Trip Status" @(201,84) 88x22
+StaticText "Driver arriving" @(101,391) 146x27
+StaticText "ETA 7 min" @(329,393) 92x32
+StaticText "Home to Work" @(77,417) 98x19
+StaticText "Requesting" @(59,465) 87x27
+StaticText "Driver assigned" @(166,465) 113x27
+StaticText "Driver arriving" @(282,465) 105x27
+StaticText "Driver at pickup" @(400,465) 114x27
+StaticText "Trip" @(43,514) 31x21
+StaticText "Ride" @(43,542) 31x18
+StaticText "CityRideX" @(340,542) 68x18
+StaticText "Price" @(45,568) 35x18
+StaticText "$12.80" @(350,568) 47x18
+StaticText "Route" @(48,594) 40x18
+StaticText "US-101 N" @(341,594) 65x18
+StaticText "Driver" @(52,659) 49x22
+Button "Call" @(308,659) 38x38
+Button "Message" @(356,659) 38x38
+StaticText "Name" @(48,694) 41x18
+StaticText "Lucas Chen" @(333,694) 81x18
+StaticText "Vehicle" @(53,720) 50x18
+StaticText "Blue Honda Accord" @(307,720) 133x18
+StaticText "Plate" @(45,746) 35x18
+StaticText "6PSM188" @(340,746) 67x18
+StaticText "Rating" @(50,772) 44x18
+StaticText "4.82" @(358,772) 31x18
+Button "Share trip status" @(201,829) 372x46
