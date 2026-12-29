@@ -148,6 +148,21 @@ More than half of the 4B's misses are on the Home Screen: choosing an app from i
 - Half of what it lost is choosing the app. The recordings have no Home Screens, and it now leans to Apple's own apps (Phone, Calendar, Music) where another app was meant.
 - If we train again: fewer recordings and more Home Screens in the mix.
 
+**Real iPhone apps, 28 December 2026.** The kept 4B used an iPhone 17 Pro simulator by itself on GitHub's Macs, from the Home Screen on, with nobody correcting it. The apps are iOSWorld's (25 of 26 build) and Apple's own. I judged every task from the last screens and counted only those that really ended right.
+
+| Test | Ended right |
+|---|---|
+| Short requests I wrote for these apps (`ios/short.json`) | 31 of 51 (61%) |
+| iOSWorld's own one-app tasks, without the part that asks for an answer back (`ios/iosworld.json`) | 8 of 26 (31%) |
+
+- Left out: seven short requests. Four ran after the phone had been switched to Spanish, two use buttons that do nothing in those apps, and QuickChat doesn't build. One iOSWorld task is left out for QuickChat too.
+- Nine of the 20 short misses were my code. On a slow Mac the screen changed while the model was thinking, so the tap landed on another row, or it read the old screen again. Now the app looks again before it taps, finds the thing where it is, and waits until the screen has changed.
+- Five times it said DONE with the right button untouched, four of them with only the app open. Now code taps that button if the request names it.
+- "Change my iPhone's language" ended in Spanish, which nobody asked for. That tap now needs a yes.
+- "Request a ride to Oracle Park" booked one to Work. The check held it, but the button only said "Request CityRideX". Now the question also says which names and amounts from the request aren't on the screen.
+- Longer tasks fail on details: an alarm at the wrong time, a half-typed note, one star tapped twice. The model can't see what is selected or already typed.
+- `ios/fresh.json` has 32 more requests, written after these fixes and before anything ran on them. Its score is the fair one, since `short` led to the fixes.
+
 **What we do about it**
 
 1. **Teach once** (built, `runner.py` and `routes.py`). The owner approves each step the first time, and the same request replays without the model after that.
