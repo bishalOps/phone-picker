@@ -21,6 +21,8 @@ _risky = {why: re.compile(rf"\b(?:{words})\b", re.I) for why, words in RISKY.ite
 # A button that starts like this commits to something, whatever the rest of it says: "Confirm Standard".
 _commits = re.compile(r"^(?:confirm|request|book|reserve|order|reorder)\b", re.I)
 _vague = re.compile(rf"^(?:{VAGUE})$", re.I)
+_language = re.compile(r"^(?:use|change to|switch to) (?:english|spanish|french|german|italian|portuguese|dutch|chinese|japanese|korean|hindi|nepali|arabic"
+                       r"|russian|ukrainian|turkish|polish|swedish|danish|norwegian|finnish|greek|hebrew|thai|vietnamese|indonesian|urdu|bengali)\b", re.I)
 # Controls that act right away.
 _ACTS = {"Button", "MenuItem", "Link", "Key", "Other", "Icon"}
 # A row usually just opens something, and a chat preview can hold any words. A short row such as
@@ -34,6 +36,8 @@ def needs_approval(element: Element, screen: list[Element]) -> str | None:
         return "a button with no name"          # it could be Send or Delete
     label = f"{element.label} {element.id}".replace("_", " ").replace(".", " ")
     short_row = element.kind != "Switch" and len(element.label.split()) <= _SHORT_ROW
+    if _language.match(element.label.strip()):
+        return "changing the phone's language"
     if element.kind in _ACTS or short_row:
         for why, pattern in _risky.items():
             if pattern.search(label):

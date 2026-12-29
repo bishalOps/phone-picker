@@ -11,7 +11,7 @@ from typing import Callable, Protocol
 from .apps import which_app
 from .guard import needs_approval, not_seen
 from .routes import Routes, find
-from .rules import follow, settle, stops_left
+from .rules import follow, settle, stops_left, unfinished
 from .screen import Choice, Element, background, choices
 from .where import where
 
@@ -81,6 +81,8 @@ def run(goal: str, phone: Phone, picker, routes: Routes, confirm: Confirm, appro
         if picked is None:
             answer = picker.pick(goal, options, background(elements), history, path if stops else ())
             picked, by = next((c for c in options if c.number == answer.number), None), "model"
+            if picked and picked.action == "done":
+                picked = unfinished(goal, options, history) or picked
         picked = settle(goal, options, picked, stops, app, history)
         if picked is None:
             picked = next(c for c in options if c.action == "ask")

@@ -4,7 +4,8 @@ name: iPhone apps
 # (github.com/ljang0/iosworld, Apache 2.0). They are for testing only: nothing here is trained on.
 #   [ios-look]   build the apps, open each once and write down what its first screen says
 #   [ios-run]    let our trained model do iOSWorld's one-app tasks (ios/iosworld.json) by itself
-#   [ios-short]  the same with short requests of the kind our app is for (ios/short.json)
+#   [ios-short]  the same with short requests of the kind our app is for: ios/short.json, and ios/fresh.json,
+#                written after the fixes that short.json led to and before anything was run on it
 on:
   push:
     branches: [main]
@@ -75,11 +76,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1]
+        part: [0, 1, 2]
     runs-on: macos-26
-    timeout-minutes: 330
+    timeout-minutes: 355
     env:
-      TASKS: ${{ contains(github.event.head_commit.message, '[ios-short]') && 'short' || '' }} ${{ contains(github.event.head_commit.message, '[ios-run]') && 'iosworld' || '' }}
+      TASKS: ${{ contains(github.event.head_commit.message, '[ios-short]') && 'fresh short' || '' }} ${{ contains(github.event.head_commit.message, '[ios-run]') && 'iosworld' || '' }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -118,7 +119,7 @@ jobs:
           nohup "$server" -m picker-4b.gguf --port 8080 -c 8192 -np 1 -ngl 0 --jinja --chat-template-kwargs '{"enable_thinking": false}' > server.log 2>&1 &
           curl -fsS --retry 60 --retry-all-errors --retry-delay 2 http://127.0.0.1:8080/health
       - name: Do the tasks
-        run: for t in $TASKS; do python3 -u ios/run.py apps "ios/$t.json" out --part ${{ matrix.part }}/2; done
+        run: for t in $TASKS; do python3 -u ios/run.py apps "ios/$t.json" out --part ${{ matrix.part }}/3; done
       - if: always()
         run: grep -E "tokens per second|prompt eval" server.log | tail -4; cp server.log out/server-${{ matrix.part }}.log || true
       - if: always()

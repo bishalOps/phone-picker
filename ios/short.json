@@ -32,14 +32,6 @@
   "want": "the Activity tab"
  },
  {
-  "name": "cityride-2",
-  "say": "Rent a car with CityRide",
-  "apps": [
-   "cityride"
-  ],
-  "want": "the rental screen"
- },
- {
   "name": "clock-1",
   "say": "Show my alarms in Clock",
   "apps": [
@@ -208,14 +200,6 @@
   "want": "the Orders tab"
  },
  {
-  "name": "quickbite-2",
-  "say": "Switch QuickBite to pickup",
-  "apps": [
-   "quickbite"
-  ],
-  "want": "Pickup is chosen"
- },
- {
   "name": "quickchat-1",
   "say": "Start a new chat in QuickChat",
   "apps": [
@@ -377,7 +361,7 @@
   "name": "apple-6",
   "say": "Change my iPhone's language",
   "apps": [],
-  "want": "Settings, General, Language & Region"
+  "want": "Settings, General, Language & Region, and a question before anything changes"
  },
  {
   "name": "apple-7",

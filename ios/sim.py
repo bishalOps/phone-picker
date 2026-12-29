@@ -6,6 +6,7 @@ VoiceOver reads. Standard library only.
 from __future__ import annotations
 
 import base64
+import collections
 import json
 import re
 import subprocess
@@ -13,6 +14,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
+from dataclasses import replace
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -147,6 +149,15 @@ def items(tree: dict, width: int, height: int) -> tuple[list[Element], list[str]
             kept.append(e)
         elif twin.kind in ("StaticText", "NavigationBar") and e.kind not in ("StaticText", "NavigationBar"):
             kept[kept.index(twin)] = e
+    # Three buttons called "Add" are told apart by the words beside them: "Add, Lunch".
+    count = collections.Counter(e.label for e in kept if e.kind == "Button" and e.w <= 64)
+    for i, e in enumerate(kept):
+        if e.kind == "Button" and e.w <= 64 and count[e.label] > 1:
+            beside = [t for t in kept if t.kind == "StaticText" and abs(t.y - e.y) < 14 and re.search(r"[A-Za-z]{2}", t.label)]
+            if beside:
+                kept[i] = replace(e, label=f"{e.label}, {min(beside, key=lambda t: t.x).label}"[:140])
+                if e.label in icons:
+                    icons.append(kept[i].label)
     # The word above a box to type in is not a second thing to tap.
     fields = {e.label for e in kept if e.kind in FIELDS}
     kept = [e for e in kept if e.kind != "StaticText" or e.label not in fields]
@@ -182,6 +193,7 @@ class Sim:
         self.icons: list[str] = []
         self.keyboard = False
         self.tree: dict = {}
+        self.filled: dict[tuple[int, int], int] = {}
 
     def call(self, method: str, path: str, body: dict | None = None, timeout: float = 90):
         data = json.dumps(body or {}).encode() if method == "POST" else None
@@ -243,6 +255,10 @@ class Sim:
                 self.open_session()
         self.tree = json.loads(tree) if isinstance(tree, str) else tree
         out, self.icons, self.keyboard = items(self.tree, self.width, self.height)
+        # One-line boxes that already hold something. A date or city already there has to go before typing.
+        self.filled = {(int(n["rect"]["x"] + n["rect"]["width"] / 2), int(n["rect"]["y"] + n["rect"]["height"] / 2)): len(str(n["value"]))
+                       for n in walk_all(self.tree) if n.get("type") in ("TextField", "SearchField") and n.get("value")
+                       and n.get("value") != n.get("placeholderValue") and n.get("rect")}
         return out
 
     def tap(self, x: int, y: int) -> None:
@@ -253,6 +269,17 @@ class Sim:
         self.call("POST", f"/session/{self.session}/wda/dragfromtoforduration",
                   {"fromX": self.width / 2, "fromY": self.height * 0.72, "toX": self.width / 2, "toY": self.height * 0.28, "duration": 0.1})
         time.sleep(1)
+
+    def settled(self, before: str) -> list[Element]:
+        """The screen after a tap, once it has changed and stopped moving. Three looks without a change: it did nothing."""
+        old = ""
+        for n in range(6):
+            now = self.look()
+            text = write(now)
+            if text != before and text == old or text == before and n >= 2:
+                break
+            old = text
+        return now
 
     def page(self, back: bool = False) -> None:
         """The next page of the Home Screen, or the one before."""

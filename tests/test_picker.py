@@ -17,7 +17,7 @@ from picker import cli, phone  # noqa: E402
 from picker.brain import EXAMPLES, WordMatch, names, read_name, read_number  # noqa: E402
 from picker.eyes import EYES, icon_only, see  # noqa: E402
 from picker.guard import needs_approval, not_seen  # noqa: E402
-from picker.rules import follow, settle, stops_left, wanted  # noqa: E402
+from picker.rules import follow, settle, stops_left, unfinished, wanted  # noqa: E402
 from picker.score import load, score  # noqa: E402
 from picker.screen import Element, background, choices, parse  # noqa: E402
 from picker.where import where  # noqa: E402
@@ -365,6 +365,23 @@ class WithServer(unittest.TestCase):
             self.assertEqual([s.ok for s in result.steps], [True, True, False])
 
 
+class StoppingTooEarly(unittest.TestCase):
+    def left(self, goal, labels, history):
+        got = unfinished(goal, choices([Element("Button", x, y=i * 50) for i, x in enumerate(labels)]), history)
+        return got and got.element.label
+
+    def test_the_button_asked_for_is_still_there(self):
+        self.assertEqual(self.left("Check my LockedIn notifications", ["Home", "Notifications, 4", "Jobs"], ["tapped LockedIn"]), "Notifications, 4")
+        self.assertEqual(self.left("Open my progress in CalTrack", ["Today", "Progress"], ["tapped CalTrack"]), "Progress")
+
+    def test_done_is_done(self):
+        self.assertIsNone(self.left("Show my starred files in CloudDrive", ["Starred", "Files"], ["tapped CloudDrive", "tapped Starred"]))
+        self.assertIsNone(self.left("Open Mail", ["Compose", "Select"], ["tapped Mail"]))
+        self.assertIsNone(self.left("Delete my last note", ["Delete"], ["tapped Notes"]), "a risky tap is never forced")
+        wifi = choices([Element("Switch", "Wi-Fi", value="1")])
+        self.assertIsNone(unfinished("Turn on Wi-Fi", wifi, ["tapped Settings"]))
+
+
 class NotSeen(unittest.TestCase):
     """Before a risky tap: is what was asked for on the screen at all?"""
 
@@ -384,6 +401,10 @@ class NotSeen(unittest.TestCase):
             ("Buy tickets for Friday", ["Place order", "Fri, Dec 4"], []),
         ):
             self.assertEqual(self.missing(goal, labels, history), [], goal)
+
+    def test_a_language_nobody_named(self):
+        self.assertEqual(needs_approval(Element("Button", "Use Spanish (US)"), []), "changing the phone's language")
+        self.assertIsNone(needs_approval(Element("Button", "Use Face ID"), []))
 
     def test_wrong_amount_or_person(self):
         self.assertEqual(self.missing("Pay Maya $50", ["Pay Maya $500"]), ["$50"])

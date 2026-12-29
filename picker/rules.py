@@ -1,12 +1,14 @@
 """Sure things that code can settle, so the model doesn't have to get them right.
 
 follow   The map's next stop is on the screen: tap it, without asking the model.
+unfinished   It said "done" with only the app open, and the button that was asked for is right there.
 settle   Corrects the model where the screen or the map proves it wrong.
 """
 from __future__ import annotations
 
 import re
 
+from .guard import needs_approval
 from .screen import Choice
 
 _ON = re.compile(r"\b(?:turn|switch|put)\b.*\bon\b|\b(?:enable|activate)\b|\bis on\b", re.I)
@@ -81,3 +83,33 @@ def settle(goal: str, options: list[Choice], picked: Choice | None,
         if len(named) == 1 and named[0].element.value != want and f"tapped {named[0].element.label}" not in history:
             return named[0]
     return picked
+
+
+_small = set("a an the my me i to in on of for with and or is it at from by all any show open check go see get find".split())
+
+
+def _stem(word: str) -> str:
+    return word.lower().removesuffix("'s").rstrip("s")
+
+
+def unfinished(goal: str, options: list[Choice], history: list[str]) -> Choice | None:
+    """The picker says it's done, but only the app was opened: a button named in the request is still there.
+
+    The model likes to stop as soon as the app is open. "Check my LockedIn notifications" isn't done
+    while a Notifications tab sits there untouched. Switches are left out: one that is already the way
+    it was asked for needs no tap.
+    """
+    if sum(h.startswith("tapped ") for h in history) > 1:
+        return None
+    asked = {_stem(w) for w in re.findall(r"[\w']+", goal)}
+    tapped = {re.sub(r"^\d+, |,.*$", "", h.removeprefix("tapped ")).strip().lower() for h in history if h.startswith("tapped ")}
+    switches = {c.element.label for c in options if c.element and c.element.kind in ("Switch", "Toggle")}
+    for c in options:
+        if not c.element or c.element.label in switches or needs_approval(c.element, []):
+            continue
+        name = re.sub(r"^\d+, |,.*$", "", c.element.label).strip()
+        words = [w for w in re.findall(r"[\w']+", name)]
+        if 1 <= len(words) <= 3 and name.lower() not in tapped and any(w.lower() not in _small for w in words) \
+                and all(_stem(w) in asked for w in words):
+            return c
+    return None

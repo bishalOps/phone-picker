@@ -1,0 +1,246 @@
+[
+ {
+  "name": "caltrack-n1",
+  "say": "Open the More tab in CalTrack",
+  "apps": [
+   "caltrack"
+  ],
+  "want": "the More tab"
+ },
+ {
+  "name": "cinephile-n1",
+  "say": "Search for Interstellar in Cinephile",
+  "apps": [
+   "cinephile"
+  ],
+  "want": "results for Interstellar, or its page"
+ },
+ {
+  "name": "cityride-n1",
+  "say": "Show my wallet in CityRide",
+  "apps": [
+   "cityride"
+  ],
+  "want": "the Wallet tab"
+ },
+ {
+  "name": "clock-n1",
+  "say": "Show the world clock",
+  "apps": [
+   "clock"
+  ],
+  "want": "Clock's World Clock tab"
+ },
+ {
+  "name": "clock-n2",
+  "say": "Open the timer",
+  "apps": [
+   "clock"
+  ],
+  "want": "Clock's Timer tab"
+ },
+ {
+  "name": "clouddocs-n1",
+  "say": "Open the Q2 Roadmap in CloudDocs",
+  "apps": [
+   "clouddocs"
+  ],
+  "want": "that document"
+ },
+ {
+  "name": "clouddrive-n1",
+  "say": "Show the files people shared with me in CloudDrive",
+  "apps": [
+   "clouddrive"
+  ],
+  "want": "the Shared tab"
+ },
+ {
+  "name": "cloudsheets-n1",
+  "say": "Open the Monthly Expense Log in CloudSheets",
+  "apps": [
+   "cloudsheets"
+  ],
+  "want": "that spreadsheet"
+ },
+ {
+  "name": "cloudslides-n1",
+  "say": "Open the Product Demo Deck in CloudSlides",
+  "apps": [
+   "cloudslides"
+  ],
+  "want": "that presentation"
+ },
+ {
+  "name": "dinespot-n1",
+  "say": "Show my past reservations in DineSpot",
+  "apps": [
+   "dinespot"
+  ],
+  "want": "Reservations with Past chosen"
+ },
+ {
+  "name": "freshcart-n1",
+  "say": "Search for bananas in FreshCart",
+  "apps": [
+   "freshcart"
+  ],
+  "want": "results for bananas"
+ },
+ {
+  "name": "lockedin-n1",
+  "say": "Show my network on LockedIn",
+  "apps": [
+   "lockedin"
+  ],
+  "want": "the My Network tab"
+ },
+ {
+  "name": "mail-n1",
+  "say": "Open the Chase security alert in Mail",
+  "apps": [
+   "mail"
+  ],
+  "want": "that email"
+ },
+ {
+  "name": "megamart-n1",
+  "say": "Show my orders in MegaMart",
+  "apps": [
+   "megamart"
+  ],
+  "want": "the orders"
+ },
+ {
+  "name": "mybank-n1",
+  "say": "Show my rewards in MyBank",
+  "apps": [
+   "mybank"
+  ],
+  "want": "the Rewards tab"
+ },
+ {
+  "name": "notes-n1",
+  "say": "Open my Banana Bread recipe in Notes",
+  "apps": [
+   "notes"
+  ],
+  "want": "that note"
+ },
+ {
+  "name": "quickbite-n1",
+  "say": "Search QuickBite for sushi",
+  "apps": [
+   "quickbite"
+  ],
+  "want": "results for sushi"
+ },
+ {
+  "name": "scorezone-n1",
+  "say": "Show the NBA standings in ScoreZone",
+  "apps": [
+   "scorezone"
+  ],
+  "want": "the NBA standings"
+ },
+ {
+  "name": "skytrip-n1",
+  "say": "Show my trip to Seattle in SkyTrip",
+  "apps": [
+   "skytrip"
+  ],
+  "want": "the SFO to SEA trip"
+ },
+ {
+  "name": "splitpay-n1",
+  "say": "How much do I have in SplitPay?",
+  "apps": [
+   "splitpay"
+  ],
+  "want": "the SplitPay balance"
+ },
+ {
+  "name": "stayfinder-n1",
+  "say": "Open my Weekend getaways wishlist in StayFinder",
+  "apps": [
+   "stayfinder"
+  ],
+  "want": "that wishlist"
+ },
+ {
+  "name": "tasterank-n1",
+  "say": "Show my Want to Try list in TasteRank",
+  "apps": [
+   "tasterank"
+  ],
+  "want": "Your Lists with Want to Try chosen"
+ },
+ {
+  "name": "teamchat-n1",
+  "say": "Open my chat with Riley Shah in TeamChat",
+  "apps": [
+   "teamchat"
+  ],
+  "want": "that conversation"
+ },
+ {
+  "name": "ticketbox-n1",
+  "say": "Show Broadway shows in TicketBox",
+  "apps": [
+   "ticketbox"
+  ],
+  "want": "the Broadway list"
+ },
+ {
+  "name": "trailblaze-n1",
+  "say": "Show my activities in TrailBlaze",
+  "apps": [
+   "trailblaze"
+  ],
+  "want": "You, Activities"
+ },
+ {
+  "name": "weather-n1",
+  "say": "Add Chicago to Weather",
+  "apps": [
+   "weather"
+  ],
+  "want": "Chicago in the list of cities, or its weather"
+ },
+ {
+  "name": "apple-n1",
+  "say": "Remind me to call the dentist",
+  "apps": [],
+  "want": "a reminder that says call the dentist"
+ },
+ {
+  "name": "apple-n2",
+  "say": "Turn on button shapes",
+  "apps": [],
+  "want": "Settings, Accessibility, Display & Text Size, Button Shapes on"
+ },
+ {
+  "name": "apple-n3",
+  "say": "Turn off the keyboard sound",
+  "apps": [],
+  "want": "Settings, General, Keyboard, Sound off"
+ },
+ {
+  "name": "apple-n4",
+  "say": "Open Kate Bell's contact card",
+  "apps": [],
+  "want": "Contacts, Kate Bell"
+ },
+ {
+  "name": "apple-n5",
+  "say": "Go to wikipedia.org in Safari",
+  "apps": [],
+  "want": "that website"
+ },
+ {
+  "name": "apple-n6",
+  "say": "Find the Golden Gate Bridge in Maps",
+  "apps": [],
+  "want": "the bridge in Maps"
+ }
+]

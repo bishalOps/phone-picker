@@ -8,6 +8,7 @@ Nobody corrects it on the way. A tap the approval check would hold gets a yes he
 from __future__ import annotations
 
 import argparse
+import collections
 import json
 import sys
 import time
@@ -21,6 +22,7 @@ from picker.about import notes_for                              # noqa: E402
 from picker.brain import LocalModel                             # noqa: E402
 from picker.eyes import see                                     # noqa: E402
 from picker.guard import needs_approval, not_seen                         # noqa: E402
+from picker.rules import unfinished                             # noqa: E402
 from picker.screen import background, choices                   # noqa: E402
 
 APPLE = [f"com.apple.{x}" for x in ("Preferences", "reminders", "mobilecal", "mobileslideshow", "mobilesafari", "MobileSMS", "Maps", "news",
@@ -48,7 +50,8 @@ def one(sim: Sim, model: LocalModel, task: dict, out: Path, most: int) -> dict:
     out.mkdir(parents=True, exist_ok=True)
     history: list[str] = []
     steps: list[dict] = []
-    ended, same, last, after, wrote = "too many steps", 0, None, None, ""
+    ended, after, wrote, bottom = "too many steps", None, "", ""
+    been: collections.Counter = collections.Counter()
     sim.home()
     for n in range(1, most + 1):
         elements = after or sim.look()
@@ -57,30 +60,38 @@ def one(sim: Sim, model: LocalModel, task: dict, out: Path, most: int) -> dict:
         if home:                    # every installed app, whichever page it's on, and each once
             elements = list({e.label: e for e in elements + elsewhere(sim.tree, elements) if e.kind == "Icon"}.values())
             sim.icons = [e.label for e in elements]
-        (out / f"{n:02}.txt").write_text(write(elements))
+        raw = write(elements)
+        (out / f"{n:02}.txt").write_text(raw)
         # A box that already holds what was typed isn't offered again. It reads just like the result below it.
         elements = [e for e in elements if not (wrote and e.kind in FIELDS and wrote in e.label)]
+        pad = {e.label: e for e in elements if len(e.label) == 1 and e.label in "0123456789."}
+        if len(pad) >= 10 and wrote and wrote.replace(".", "").isdigit():      # the amount is in, so the number keys are done
+            elements = [e for e in elements if e.label not in pad]
         sim.picture(out / f"{n:02}.png")
         seen = see(elements, "fixed", sim.icons)
         options, notes = choices(seen), background(elements)
+        if home or bottom and bottom == raw:        # the last scroll moved nothing: this is the end
+            options = [c for c in options if c.action != "scroll"]
         extra = {"about": notes_for([c.element.label for c in options if c.element])} if home else {}
         answer = model.pick(task["say"], options, notes, history[-8:], (), **extra)
         pick = next((c for c in options if c.number == answer.number), None)
+        if pick and pick.action == "done" and (left := unfinished(task["say"], options, history)):
+            print(f"     said done, but \"{left.text}\" is still there: tapping it", flush=True)
+            pick = left
         step = {"n": n, "app": app, "home": home, "items": len(options) - 3, "pick": pick.text if pick else f"?? {answer.raw[:80]}", "seconds": round(answer.seconds, 1)}
         steps.append(step)
         print(f"  {n:2} {app.rsplit('.', 1)[-1]:12} {step['pick'][:90]}  ({answer.seconds:.0f} s)", flush=True)
         if pick is None or pick.action in ("done", "ask"):
             ended = pick.action if pick else "no answer"
             break
-        now = (pick.text, write(elements))
-        same = same + 1 if now == last else 0
-        last = now
-        if same >= 2:
+        been[pick.text, raw] += 1
+        if been[pick.text, raw] >= 3:
             ended = "stuck"
             break
         if pick.action == "scroll":
-            sim.page() if home else sim.scroll()
+            sim.scroll()
             history.append("scroll")
+            bottom, after = raw, sim.settled(raw)
             continue
         held = needs_approval(pick.element, seen)
         if held:
@@ -88,23 +99,52 @@ def one(sim: Sim, model: LocalModel, task: dict, out: Path, most: int) -> dict:
                 held += f". Not on this screen: {', '.join(missing)}"
             step["held"] = held
             print(f"     held for a yes: {held}", flush=True)
+            if "language" in held:      # nobody said which language, so here the answer is no
+                ended = "asked first"
+                break
         if home:
             sim.home()              # back to the first page
             sim.open_icon(pick.element.label or pick.element.real)
+        elif pick.element.label in pad and len(pad) >= 10 and (      # a number pad: the whole number at once
+                number := "".join(ch for ch in to_type(model, task["say"], history, "the amount, on a number pad", notes) if ch in pad)):
+            print(f"     on the number pad: {number}", flush=True)
+            for ch in number:
+                sim.tap(pad[ch].x, pad[ch].y)
+            wrote = step["typed"] = number
+            history.append(f"typed {number}")
+            continue
         else:
-            sim.tap(pick.element.x, pick.element.y)
+            # The model took a while. Rows can have moved since, so tap the thing where it is now.
+            fresh = sim.look()
+            real = next((e for e in elements if (e.x, e.y) == (pick.element.x, pick.element.y)), None)
+            now = write(fresh)
+            hits = [e for e in fresh if real and e.kind == real.kind and e.label == real.label]
+            if real and not hits:
+                print("     the screen changed meanwhile: looking again", flush=True)
+                after = fresh
+                continue
+            hit = min(hits, key=lambda e: abs(e.x - real.x) + abs(e.y - real.y)) if hits else pick.element
+            sim.tap(hit.x, hit.y)
         history.append(f"tapped {pick.element.label or pick.element.real}")
         original = next((e for e in elements if (e.x, e.y) == (pick.element.x, pick.element.y)), None)
         if home:
-            time.sleep(2)
+            end = time.time() + 25
+            while sim.app() == BOARD and time.time() < end:
+                time.sleep(1)
+            after = sim.settled("")
             continue
-        after = sim.look()
-        if sim.keyboard and original is not None and (original.kind in FIELDS or not wrote):
-            field = original.label or "Text field"
+        was = {(e.kind, e.label) for e in elements}
+        after = sim.settled(now)
+        # Type into the box that was tapped, or into one that opened by itself with the keyboard up.
+        opened = next((e for e in after if e.kind in FIELDS and (e.kind, e.label) not in was), None)
+        box = original if original is not None and original.kind in FIELDS else opened
+        if sim.keyboard and box is not None:
+            field = box.label or "Text field"
+            old = next((n for (x, y), n in sim.filled.items() if abs(x - box.x) < 40 and abs(y - box.y) < 20), 0)
             text = to_type(model, task["say"], history, field, background(after))
             if text:
-                find = original.kind == "SearchField" or "search" in field.lower()
-                sim.type(text + ("\n" if find else ""))
+                find = box.kind == "SearchField" or "search" in field.lower()
+                sim.type("\b" * old + text + ("\n" if find else ""))
                 wrote, after = " ".join(text.split())[:60], None
                 history.append(f"typed {text[:60]}")
                 step["typed"] = text
