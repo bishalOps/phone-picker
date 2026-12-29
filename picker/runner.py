@@ -9,7 +9,7 @@ from dataclasses import dataclass, field
 from typing import Callable, Protocol
 
 from .apps import which_app
-from .guard import needs_approval
+from .guard import needs_approval, not_seen
 from .routes import Routes, find
 from .rules import follow, settle, stops_left
 from .screen import Choice, Element, background, choices
@@ -114,6 +114,8 @@ def run(goal: str, phone: Phone, picker, routes: Routes, confirm: Confirm, appro
             continue
         scrolls = 0
         why = needs_approval(picked.element, elements)
+        if why and (missing := not_seen(goal, elements, history)):
+            why += f". Not on this screen: {', '.join(missing)}"
         if why:
             out.approvals += 1
             if not approve(picked, why):

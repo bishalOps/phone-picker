@@ -16,7 +16,7 @@ sys.path.insert(0, str(ROOT))
 from picker import cli, phone  # noqa: E402
 from picker.brain import EXAMPLES, WordMatch, names, read_name, read_number  # noqa: E402
 from picker.eyes import EYES, icon_only, see  # noqa: E402
-from picker.guard import needs_approval  # noqa: E402
+from picker.guard import needs_approval, not_seen  # noqa: E402
 from picker.rules import follow, settle, stops_left, wanted  # noqa: E402
 from picker.score import load, score  # noqa: E402
 from picker.screen import Element, background, choices, parse  # noqa: E402
@@ -363,6 +363,31 @@ class WithServer(unittest.TestCase):
                              [["Bluetooth, Off (button)"], ["Bluetooth (switch, off)"], ["DONE"]])
             result = score(WordMatch(), Path(d))
             self.assertEqual([s.ok for s in result.steps], [True, True, False])
+
+
+class NotSeen(unittest.TestCase):
+    """Before a risky tap: is what was asked for on the screen at all?"""
+
+    def missing(self, goal, labels, history=()):
+        return not_seen(goal, [Element("Button", x) for x in labels], list(history))
+
+    def test_the_ride_to_the_wrong_place(self):
+        self.assertEqual(self.missing("Request a ride in CityRide from Home to Oracle Park", ["Home", "Work", "Request CityRideX · $12.80"],
+                                      ["tapped CityRide"]), ["Oracle Park"])
+
+    def test_all_there(self):
+        for goal, labels, history in (
+            ("Send $50 via Zelle to Maya Patel in MyBank", ["Send with Zelle", "Send to, Maya Patel", "Send now"], ["tapped MyBank", "typed 50"]),
+            ("Send Maya $1,200 on Venmo", ["Pay Maya $1,200.00"], ["tapped Venmo"]),
+            ("Text Sam I'm late", ["Send", "Sam", "I'm late"], []),
+            ("Delete my 7 AM alarm", ["Delete", "7:00 AM"], []),
+            ("Buy tickets for Friday", ["Place order", "Fri, Dec 4"], []),
+        ):
+            self.assertEqual(self.missing(goal, labels, history), [], goal)
+
+    def test_wrong_amount_or_person(self):
+        self.assertEqual(self.missing("Pay Maya $50", ["Pay Maya $500"]), ["$50"])
+        self.assertEqual(self.missing("Text Sam I'm late", ["Send", "Alex"]), ["Sam"])
 
 
 if __name__ == "__main__":

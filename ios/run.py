@@ -20,7 +20,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from picker.about import notes_for                              # noqa: E402
 from picker.brain import LocalModel                             # noqa: E402
 from picker.eyes import see                                     # noqa: E402
-from picker.guard import needs_approval                         # noqa: E402
+from picker.guard import needs_approval, not_seen                         # noqa: E402
 from picker.screen import background, choices                   # noqa: E402
 
 APPLE = [f"com.apple.{x}" for x in ("Preferences", "reminders", "mobilecal", "mobileslideshow", "mobilesafari", "MobileSMS", "Maps", "news",
@@ -84,6 +84,8 @@ def one(sim: Sim, model: LocalModel, task: dict, out: Path, most: int) -> dict:
             continue
         held = needs_approval(pick.element, seen)
         if held:
+            if missing := not_seen(task["say"], seen, history):
+                held += f". Not on this screen: {', '.join(missing)}"
             step["held"] = held
             print(f"     held for a yes: {held}", flush=True)
         if home:
