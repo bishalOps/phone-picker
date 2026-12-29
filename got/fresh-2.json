@@ -1,0 +1,381 @@
+[
+ {
+  "name": "cityride-n1",
+  "say": "Show my wallet in CityRide",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "CityRide (icon)",
+    "seconds": 33.6
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.cityride",
+    "home": false,
+    "items": 21,
+    "pick": "Wallet (text)",
+    "seconds": 27.8
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.cityride",
+    "home": false,
+    "items": 19,
+    "pick": "DONE: the request is already finished",
+    "seconds": 18.3
+   }
+  ],
+  "history": [
+   "tapped CityRide",
+   "tapped Wallet"
+  ]
+ },
+ {
+  "name": "clouddocs-n1",
+  "say": "Open the Q2 Roadmap in CloudDocs",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "CloudDocs (icon)",
+    "seconds": 31.9
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.clouddocs",
+    "home": false,
+    "items": 13,
+    "pick": "Q2 Roadmap (text)",
+    "seconds": 35.8
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.clouddocs",
+    "home": false,
+    "items": 9,
+    "pick": "DONE: the request is already finished",
+    "seconds": 14.7
+   }
+  ],
+  "history": [
+   "tapped CloudDocs",
+   "tapped Q2 Roadmap"
+  ]
+ },
+ {
+  "name": "cloudslides-n1",
+  "say": "Open the Product Demo Deck in CloudSlides",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "CloudSlides (icon)",
+    "seconds": 31.3
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.cloudslides",
+    "home": false,
+    "items": 22,
+    "pick": "Product Demo Deck (text)",
+    "seconds": 32.7
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.cloudslides",
+    "home": false,
+    "items": 16,
+    "pick": "DONE: the request is already finished",
+    "seconds": 18.3
+   }
+  ],
+  "history": [
+   "tapped CloudSlides",
+   "tapped Product Demo Deck"
+  ]
+ },
+ {
+  "name": "lockedin-n1",
+  "say": "Show my network on LockedIn",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "LockedIn (icon)",
+    "seconds": 61.7
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.lockedin",
+    "home": false,
+    "items": 44,
+    "pick": "My Network (text)",
+    "seconds": 59.6
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.lockedin",
+    "home": false,
+    "items": 45,
+    "pick": "DONE: the request is already finished",
+    "seconds": 32.3
+   }
+  ],
+  "history": [
+   "tapped LockedIn",
+   "tapped My Network"
+  ]
+ },
+ {
+  "name": "mybank-n1",
+  "say": "Show my rewards in MyBank",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "MyBank (icon)",
+    "seconds": 30.0
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.mybank",
+    "home": false,
+    "items": 20,
+    "pick": "Rewards (text)",
+    "seconds": 52.4
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.mybank",
+    "home": false,
+    "items": 21,
+    "pick": "DONE: the request is already finished",
+    "seconds": 15.1
+   }
+  ],
+  "history": [
+   "tapped MyBank",
+   "tapped Rewards"
+  ]
+ },
+ {
+  "name": "scorezone-n1",
+  "say": "Show the NBA standings in ScoreZone",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "ScoreZone (icon)",
+    "seconds": 27.6
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.scorezone",
+    "home": false,
+    "items": 22,
+    "pick": "Scores (text)",
+    "seconds": 27.8
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.scorezone",
+    "home": false,
+    "items": 26,
+    "pick": "Standings (text)",
+    "seconds": 12.6
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.scorezone",
+    "home": false,
+    "items": 42,
+    "pick": "DONE: the request is already finished",
+    "seconds": 32.3
+   }
+  ],
+  "history": [
+   "tapped ScoreZone",
+   "tapped Scores",
+   "tapped Standings"
+  ]
+ },
+ {
+  "name": "stayfinder-n1",
+  "say": "Open my Weekend getaways wishlist in StayFinder",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 43,
+    "pick": "StayFinder (icon)",
+    "seconds": 45.6
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.stayfinder",
+    "home": false,
+    "items": 13,
+    "pick": "Wishlists (text)",
+    "seconds": 21.6
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.stayfinder",
+    "home": false,
+    "items": 10,
+    "pick": "Weekend getaways (text)",
+    "seconds": 11.6
+   },
+   {
+    "n": 4,
+    "app": "com.iosworld.benchmark.stayfinder",
+    "home": false,
+    "items": 10,
+    "pick": "DONE: the request is already finished",
+    "seconds": 5.7
+   }
+  ],
+  "history": [
+   "tapped StayFinder",
+   "tapped Wishlists",
+   "tapped Weekend getaways"
+  ]
+ },
+ {
+  "name": "ticketbox-n1",
+  "say": "Show Broadway shows in TicketBox",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 42,
+    "pick": "TicketBox (icon)",
+    "seconds": 16.4
+   },
+   {
+    "n": 2,
+    "app": "com.iosworld.benchmark.ticketbox",
+    "home": false,
+    "items": 20,
+    "pick": "Broadway (text)",
+    "seconds": 15.7
+   },
+   {
+    "n": 3,
+    "app": "com.iosworld.benchmark.ticketbox",
+    "home": false,
+    "items": 20,
+    "pick": "DONE: the request is already finished",
+    "seconds": 15.6
+   }
+  ],
+  "history": [
+   "tapped TicketBox",
+   "tapped Broadway"
+  ]
+ },
+ {
+  "name": "apple-n1",
+  "say": "Remind me to call the dentist",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 42,
+    "pick": "Reminders (icon)",
+    "seconds": 21.9
+   },
+   {
+    "n": 2,
+    "app": "com.apple.reminders",
+    "home": false,
+    "items": 14,
+    "pick": "New Reminder (icon)",
+    "seconds": 10.4,
+    "typed": "call the dentist"
+   },
+   {
+    "n": 3,
+    "app": "com.apple.reminders",
+    "home": false,
+    "items": 16,
+    "pick": "Done (text)",
+    "seconds": 7.2
+   },
+   {
+    "n": 4,
+    "app": "com.apple.reminders",
+    "home": false,
+    "items": 14,
+    "pick": "DONE: the request is already finished",
+    "seconds": 10.3
+   }
+  ],
+  "history": [
+   "tapped Reminders",
+   "tapped New Reminder",
+   "typed call the dentist",
+   "tapped Done"
+  ]
+ },
+ {
+  "name": "apple-n4",
+  "say": "Open Kate Bell's contact card",
+  "ended": "done",
+  "steps": [
+   {
+    "n": 1,
+    "app": "com.apple.springboard",
+    "home": true,
+    "items": 42,
+    "pick": "Contacts (icon)",
+    "seconds": 20.0
+   },
+   {
+    "n": 2,
+    "app": "com.apple.MobileAddressBook",
+    "home": false,
+    "items": 21,
+    "pick": "Contact photo for Kate Bell (icon)",
+    "seconds": 13.0
+   },
+   {
+    "n": 3,
+    "app": "com.apple.MobileAddressBook",
+    "home": false,
+    "items": 11,
+    "pick": "DONE: the request is already finished",
+    "seconds": 9.5
+   }
+  ],
+  "history": [
+   "tapped Contacts",
+   "tapped Contact photo for Kate Bell"
+  ]
+ }
+]

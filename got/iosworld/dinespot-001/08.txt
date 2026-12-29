@@ -1,0 +1,21 @@
+Button "Reset" @(54,100) 68x36
+StaticText "Filters" @(201,100) 50x22
+Button "Done" @(349,100) 65x36
+Button "North Beach" @(201,38) 370x53
+Button "SoMa" @(201,90) 370x53
+Cell "Price Tier" @(201,154) 370x42
+Button "$" @(71,205) 79x33
+Button "$$" @(157,205) 79x33
+Button "$$$" @(244,205) 79x33
+Button "$$$$" @(330,205) 79x33
+Cell "Time of Day" @(201,274) 370x41
+Button "Breakfast" @(201,320) 370x53
+Button "Lunch" @(201,372) 370x53
+Button "Dinner" @(201,424) 370x53
+Button "Late Night" @(201,476) 370x53
+Cell "Other" @(201,540) 370x42
+Switch "Available Now" value="0" @(340,586) 370x52
+Switch "Outdoor Seating" value="0" @(340,638) 370x52
+Switch "Bar Seating" value="0" @(340,690) 370x52
+Switch "Bookable Online" value="0" @(340,742) 370x52
+Switch "Party Size Support" value="0" @(340,794) 370x52

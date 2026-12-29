@@ -1,8 +1,0 @@
-Button "Done" @(52,100) 65x36
-StaticText "The Godfather" @(200,100) 99x24
-Button "Create List" @(328,100) 107x36
-Cell "Quick Lists" @(201,152) 402x41
-Button "Remove from wishlist" @(201,198) 402x53
-Button "Add to seenlist" @(201,250) 402x53
-Cell "Custom Lists" @(201,314) 402x41
-Cell "No custom lists yet" @(201,360) 402x53

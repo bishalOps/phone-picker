@@ -1,0 +1,9 @@
+Button "Back" @(27,149) 15x26
+Button "Message" @(264,149) 32x26
+Button "Sparkle" @(319,146) 28x33
+Button "More" @(369,149) 30x10
+StaticText "Q2 2026 Roadmap Objectives: - Ship v3 API migration to production - Launch mobile redesign (Android + iOS) - Reduce p95 latency to under 200" @(201,782) 282x1111
+Button "Edit" @(346,638) 56x56
+Button "Message" @(151,756) 30x26
+Button "Sparkle" @(251,756) 25x30
+Button "Text Formatting" @(351,756) 31x20

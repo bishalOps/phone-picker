@@ -1,0 +1,20 @@
+Button "Reset" @(54,100) 68x36
+StaticText "Filters" @(201,100) 50x22
+Button "Done" @(349,100) 65x36
+Button "Japantown" @(201,112) 370x53
+Button "Marina" @(201,164) 370x53
+Button "Mission" @(201,216) 370x53
+Button "NoPa" @(201,268) 370x53
+Button "Nob Hill" @(201,320) 370x53
+Button "North Beach" @(201,372) 370x53
+Button "SoMa" @(201,424) 370x53
+Cell "Price Tier" @(201,488) 370x41
+Button "$" @(71,539) 79x33
+Button "$$" @(157,539) 79x33
+Button "$$$" @(244,539) 79x33
+Button "$$$$" @(330,539) 79x33
+Cell "Time of Day" @(201,608) 370x41
+Button "Breakfast" @(201,654) 370x53
+Button "Lunch" @(201,706) 370x53
+Button "Dinner" @(201,758) 370x53
+Button "Late Night" @(201,810) 370x53

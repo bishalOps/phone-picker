@@ -1,0 +1,23 @@
+StaticText "Leaderboard" @(128,131) 224x43
+Button "Been" @(62,193) 86x39
+Button "Influence" @(154,193) 63x17
+Button "Notes" @(247,193) 41x17
+Button "Photos" @(340,193) 48x17
+StaticText "Number of places on your been list" @(142,244) 253x20
+Button "All Members" @(82,290) 134x40
+Button "Global" @(203,290) 94x40
+Button "1, AR, @supperatlas, 741" @(201,348) 370x47
+Button "2, NI, @broththeory, 698" @(201,406) 370x47
+Button "3, DE, @docktable, 645" @(201,464) 370x47
+Button "4, ZO, @crumbdistrict, 612" @(201,522) 370x47
+Button "5, MA, @countertheory, 566" @(201,580) 370x47
+Button "6, LE, @smallplatesclub, 521" @(201,638) 370x47
+Button "7, LE, @afterservice, 487" @(201,696) 370x47
+Button "8, IV, @menuindex, 468" @(201,754) 370x47
+Button "9, CA, @lastcourse, 445" @(201,812) 370x47
+Button "10, PR, @spicemappr, 412" @(201,870) 370x47
+Button "Feed" @(49,815) 25x41
+Button "Your Lists" @(131,819) 49x34
+Button "Add" @(201,810) 52x52
+Button "Leaderboard" @(270,815) 65x42
+Button "JA, Profile" @(353,813) 32x45

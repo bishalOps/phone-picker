@@ -1,0 +1,20 @@
+StaticText "San Francisco, CA" @(143,98) 251x36
+StaticText "All dates" @(50,128) 65x20
+Button "Menu" @(362,102) 44x44
+Button "Sports" @(57,168) 81x41
+Button "Concerts" @(154,168) 99x41
+Button "Broadway" @(264,168) 103x39
+Button "Comedy" @(371,168) 93x41
+Button "FEATURED, TicketBox Pick, 99, $72, Chicago (Musical), Mar 29 · Orpheum Theatre" @(201,323) 402x241
+StaticText "Trending events for you" @(149,482) 262x30
+Button "View all" @(346,481) 73x19
+Button "1, Chicago (Musical), $72+ · Mon 3/29 · Orpheum Theatre" @(201,536) 402x73
+Button "2, Beetlejuice, $73+ · Sat 3/6 · Orpheum Theatre" @(201,608) 402x73
+Button "3, Dear Evan Hansen, $82+ · Mon 1/25 · Orpheum Theatre" @(201,681) 402x72
+Button "4, Wicked, $89+ · Sat 3/13 · Orpheum Theatre" @(201,753) 402x73
+Button "5, The Lion King, $91+ · Tue 2/2 · Orpheum Theatre" @(201,825) 402x73
+Button "Browse" @(40,818) 37x39
+Button "Search" @(120,819) 35x38
+Button "Tickets" @(201,819) 36x37
+Button "Favorites" @(281,819) 47x37
+Button "More" @(362,823) 26x30

@@ -1,3 +1,0 @@
-Button "Map Modes" @(362,406) 48x49
-Button "Tracking" @(362,454) 48x49
-Button "Card controller" @(201,495) 94x25

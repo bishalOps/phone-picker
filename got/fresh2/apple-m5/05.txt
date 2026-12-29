@@ -1,0 +1,5 @@
+Button "Back" @(38,84) 44x44
+Button "More" @(364,84) 36x36
+StaticText "Reminders" @(98,140) 165x41
+StaticText "No Reminders" @(201,437) 124x24
+Button "New Reminder" @(350,822) 38x38

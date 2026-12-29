@@ -1,0 +1,21 @@
+StaticText "Travel ready" @(81,135) 122x27
+StaticText "Rewards and card benefits" @(111,161) 183x19
+StaticText "freedom" @(178,314) 80x25
+StaticText "UNLIMITED" @(170,335) 65x14
+StaticText "VISA" @(234,353) 59x29
+StaticText "Freedom Unlimited (...2095)" @(201,406) 262x24
+StaticText "Ultimate Rewards" @(130,490) 188x29
+StaticText "2,403,439" @(118,546) 165x42
+StaticText "0" @(231,545) 24x47
+StaticText "Available points" @(89,581) 107x19
+StaticText "Pending points" @(270,583) 103x19
+Button "Redeem rewards" @(201,631) 332x45
+Button "Book travel" @(62,737) 57x94
+Button "Cash back" @(154,737) 57x94
+Button "Gift cards" @(247,737) 57x94
+Button "Ways to shop" @(339,737) 57x94
+Button "Home" @(48,788) 73x66
+Button "Pay & transfer" @(124,787) 73x81
+Button "Plan & track" @(201,788) 74x62
+Button "Rewards" @(277,788) 73x66
+Button "More" @(353,788) 73x54

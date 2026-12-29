@@ -1,9 +1,0 @@
-Button "Sheet Grabber" @(201,422) 74x25
-Button "Done" @(58,451) 62x35
-StaticText "Account detail" @(133,505) 221x40
-StaticText "Freedom Unlimited (...2095)" @(164,602) 244x65
-StaticText "Card activity, payments and utilization" @(181,658) 278x20
-StaticText "$4,643.72" @(137,704) 190x47
-StaticText "Available credit" @(98,750) 112x21
-StaticText "$3,356.28" @(319,750) 81x21
-Button "Pay card" @(201,794) 318x42

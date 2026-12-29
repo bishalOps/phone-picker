@@ -1,0 +1,13 @@
+Button "Close" @(53,100) 68x36
+StaticText "Review Booking" @(141,156) 251x42
+Cell "Reservation Details" @(201,204) 370x41
+Cell "Restaurant, Harborline Seafood" @(201,257) 370x66
+Cell "Date, Tue, Dec 29" @(201,322) 370x66
+Cell "Time, 7:30 PM" @(201,388) 370x66
+Cell "Party, 2 guests" @(201,453) 370x66
+Cell "Policy, Cancel up to 24 hours before reservation." @(201,518) 370x66
+Cell "Dining Preference" @(201,588) 370x41
+Cell "Preference" @(201,634) 370x53
+Button "Preference, No preference" @(201,634) 338x35
+TextField "Notes (optional)" @(201,686) 338x23
+Button "Confirm Reservation" @(201,779) 370x65

@@ -1,0 +1,5 @@
+StaticText "Reservation Confirmed" @(201,409) 322x37
+StaticText "Harborline Seafood" @(201,456) 200x27
+StaticText "Tue, Dec 29 • 7:30 PM" @(201,495) 172x21
+StaticText "Code: RSV2007" @(201,532) 138x21
+Button "Done" @(201,575) 65x35

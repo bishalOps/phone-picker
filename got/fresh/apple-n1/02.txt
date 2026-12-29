@@ -1,0 +1,14 @@
+Button "Search" @(231,84) 41x36
+Button "Add List" @(287,84) 41x36
+Button "Edit" @(354,84) 55x36
+Button "Today, 0 reminders, December 29" @(106,162) 181x81
+Button "Scheduled, 0 reminders" @(295,162) 181x81
+Button "All, 1 reminder" @(106,250) 181x81
+Button "Completed" @(295,250) 181x81
+StaticText "Sync Reminders with iCloud" @(199,336) 222x21
+StaticText "To access your reminders on all of your devices, sign into iCloud and enable Reminders." @(224,379) 272x59
+Button "Go to Settings" @(201,455) 338x51
+Button "Close" @(358,335) 27x27
+Cell "My Lists" @(201,537) 370x47
+Cell "Reminders, 1 reminder" @(201,591) 370x63
+Button "New Reminder" @(350,822) 38x38

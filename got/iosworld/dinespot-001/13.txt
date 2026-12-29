@@ -1,0 +1,35 @@
+Button "See all 11 photos" @(201,121) 148x35
+StaticText "Window Table" @(84,84) 113x21
+StaticText "Natural light and skyline backdrop" @(127,103) 198x15
+StaticText "Harborline Seafood" @(201,191) 342x47
+StaticText "★★★★☆" @(74,234) 88x21
+StaticText "1,105 reviews" @(177,234) 105x21
+StaticText "$50+" @(65,264) 67x20
+StaticText "Seafood" @(138,264) 64x20
+StaticText "20 Marina Blvd, San Francisco, CA" @(192,294) 268x22
+StaticText "2 • 7:00 PM Tonight" @(118,346) 97x42
+StaticText "Booked 27 times today" @(272,346) 164x18
+StaticText "Popular Dishes" @(93,407) 155x27
+StaticText "Dungeness crab" @(86,447) 116x19
+StaticText "223" @(163,447) 26x17
+StaticText "Cioppino" @(241,447) 65x19
+StaticText "189" @(291,447) 25x17
+StaticText "Shellfish tower" @(390,447) 107x19
+Button "Reservations" @(64,496) 96x28
+Button "Experiences" @(176,491) 91x19
+Button "Reviews" @(271,491) 61x19
+Button "Concierge" @(359,491) 75x19
+Button "Tue, Dec 29" @(82,537) 134x34
+Button "7:00 PM" @(207,537) 104x35
+Button "2 guests" @(322,537) 114x33
+Button "7:30 PM" @(73,590) 115x43
+Button "8:30 PM" @(199,590) 118x43
+Button "9:30 PM" @(325,590) 117x43
+Button "View full availability" @(201,652) 372x53
+StaticText "Walk-in" @(55,706) 79x27
+StaticText "Search within the next 90 minutes to join the waitlist." @(185,749) 339x44
+Button "Home" @(62,822) 74x54
+Button "Search" @(125,822) 75x54
+Button "Rewards" @(190,822) 76x54
+Button "Reservations" @(265,822) 97x54
+Button "Updates" @(340,822) 74x54

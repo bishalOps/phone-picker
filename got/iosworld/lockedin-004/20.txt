@@ -1,0 +1,24 @@
+Button "Close" @(38,110) 26x36
+Button "Rachel Torres, Active now" @(201,110) 104x34
+Button "More" @(319,110) 29x36
+Button "Favorite" @(365,110) 34x36
+StaticText "Hi Rachel, thanks for reaching out! I'm always open to hearing about interesting opportunities. Could you share more about the team size, te" @(239,100) 266x134
+StaticText "Rachel Torres" @(92,211) 81x15
+StaticText "7:49 PM" @(170,212) 44x14
+StaticText "Of course, happy to help anytime!" @(175,241) 218x17
+StaticText "7:55 PM" @(364,294) 45x15
+StaticText "I'm very interested in this role. Could you share more about the team size, the specific tech stack you're using, and the scope of responsib" @(238,349) 268x68
+StaticText "Rachel Torres" @(92,427) 81x15
+StaticText "7:55 PM" @(170,427) 44x15
+StaticText "That sounds like a great opportunity! I'd love to hear more details when you have a chance." @(185,473) 238x51
+StaticText "8:02 PM" @(363,543) 45x15
+StaticText "the tech stack you'll be using, and the specific responsibilities of the role. Thanks again for reaching out!" @(247,589) 249x51
+StaticText "Rachel Torres" @(92,659) 81x15
+StaticText "8:02 PM" @(170,660) 45x14
+StaticText "Of course, happy to help anytime!" @(175,689) 218x18
+Button "Thanks, Rachel!" @(79,756) 127x32
+Button "Sounds great!" @(208,756) 116x32
+Button "Let's connect" @(329,756) 113x32
+Button "Attachements" @(28,810) 24x26
+TextField "Write a message..." @(198,810) 271x22
+Button "Microphone" @(376,810) 20x24

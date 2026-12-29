@@ -1,8 +1,0 @@
-StaticText "Timer" @(61,140) 92x42
-StaticText "00:00:00" @(201,221) 354x58
-Button "Reset" @(104,505) 161x73
-Button "Start" @(297,505) 161x73
-Button "World Clock" @(75,822) 100x54
-Button "Alarm" @(159,822) 100x54
-Button "Stopwatch" @(243,822) 100x54
-Button "Timer" @(327,822) 100x54

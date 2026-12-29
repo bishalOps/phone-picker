@@ -1,0 +1,19 @@
+StaticText "Wallet" @(65,140) 99x42
+StaticText "Payment methods" @(101,196) 171x24
+Button "Chase Debit **** 6645, Card" @(201,250) 372x66
+Button "Freedom Unlimited **** 2095, Card" @(201,324) 372x66
+Button "SplitPay - Jordan-Avery, Card" @(201,398) 372x66
+Button "Cash, Cash" @(201,472) 372x66
+Button "Apple Pay, Apple Pay" @(201,546) 372x66
+StaticText "Promotions" @(70,606) 109x24
+StaticText "Weekday commute" @(104,650) 152x21
+StaticText "5% off rides to Work before 9 AM." @(145,673) 234x19
+StaticText "5% off" @(52,695) 49x19
+StaticText "Airport saver" @(80,748) 104x21
+StaticText "Flat-rate promo placeholder for airport rides." @(181,771) 307x19
+StaticText "$4 off" @(50,793) 44x19
+Button "Home" @(63,822) 77x54
+Button "Activity" @(132,822) 78x54
+Button "Wallet" @(201,822) 78x54
+Button "Account" @(270,822) 78x54
+Button "Services" @(338,822) 77x54

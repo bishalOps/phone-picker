@@ -1,0 +1,18 @@
+Button "Close" @(38,110) 26x36
+Button "Rachel Torres, Active now" @(201,110) 104x34
+Button "More" @(319,110) 29x36
+Button "Favorite" @(365,110) 34x36
+StaticText "The team is building Netflix's next-gen developer platform. You'd be leading a team of 8 engineers focused on CI/CD, developer experience, a" @(185,78) 238x134
+StaticText "7:49 PM" @(364,189) 45x15
+StaticText "Hi Rachel, thanks for reaching out! I'm always open to hearing about interesting opportunities. Could you share more about the team size, te" @(239,277) 266x134
+StaticText "Rachel Torres" @(92,389) 81x16
+StaticText "7:49 PM" @(170,389) 44x14
+StaticText "Of course, happy to help anytime!" @(175,419) 218x18
+Button "Thanks, Rachel!" @(79,485) 127x32
+Button "Sounds great!" @(208,485) 116x32
+Button "Let's connect" @(329,485) 113x32
+Button "Attachements" @(28,538) 24x26
+TextField "Write a message..." @(198,537) 271x19
+Button "Microphone" @(376,538) 20x24
+Button "Emoji" @(42,840) 69x70
+Button "Dictate" @(359,840) 69x70

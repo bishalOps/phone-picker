@@ -1,7 +1,0 @@
-Button "Close" @(53,100) 68x36
-StaticText "Search" @(71,156) 113x42
-TextField "Search documents" @(220,246) 280x24
-Button "Feature Spec Draft, Feature Spec — Personalized Discover Summary: A personalized discover surface that uses recent activity to surface rele" @(201,354) 354x120
-Button "Q2 Roadmap, Q2 2026 Roadmap Objectives: - Ship v3 API migration to production - Launch mobile redesign (Android + iOS) - Reduce p95" @(201,490) 354x120
-Button "Mobile Launch Plan, Mobile launch plan Priorities - Verify onboarding flows across every app - Align default signed-in user profiles - Tigh" @(201,626) 354x120
-Button "Compute Access Runbook, Shared compute access runbook Before requesting access, confirm the owner for the workload and list the tools that n" @(201,762) 354x120

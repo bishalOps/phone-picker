@@ -1,0 +1,14 @@
+Button "Card controller" @(201,79) 96x25
+SearchField "Apple Maps" @(173,110) 315x44
+Button "Close" @(364,110) 44x44
+Cell "Search The Way You Talk, Use natural language for searches like 'Find cafes with free Wi-Fi.'" @(201,214) 402x132
+Button "Close" @(355,192) 30x30
+Cell "Find Nearby" @(201,311) 362x65
+Button "Fast Food" @(201,377) 370x69
+Button "Dinner" @(201,445) 370x69
+Button "Gas Stations" @(201,513) 370x69
+Button "Grocery Stores" @(201,581) 370x69
+Button "Hotels" @(201,649) 370x69
+Button "Coffee Shops" @(201,717) 370x69
+Button "Convenience Stores" @(201,785) 370x69
+Button "Restaurants" @(201,853) 370x69

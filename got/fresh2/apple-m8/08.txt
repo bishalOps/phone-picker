@@ -1,0 +1,14 @@
+Button "Map Modes" @(362,364) 48x49
+Button "Tracking" @(362,412) 48x49
+Button "Card controller" @(201,453) 94x25
+SearchField "Apple Maps, Coffee Shops" @(176,483) 306x44
+Button "Close" @(357,483) 43x44
+Button "Filter" @(44,540) 43x43
+Button "Open Now" @(121,540) 97x43
+Button "Top Rated" @(223,540) 95x43
+Button "Sort by Best Match" @(366,540) 176x43
+Button "Nur House Cafe, Coffee Shop · Minneapolis, Open till 8 PM · 97%" @(201,687) 334x197
+StaticText "Sabah Coffee, Coffee Shop · Bloomington, Open till 10 PM · 83%" @(127,831) 178x61
+StaticText "Sabah Coffee" @(90,811) 104x21
+StaticText "Coffee Shop · Bloomington" @(127,833) 178x18
+StaticText "Open till 10 PM · 83%" @(117,853) 158x18

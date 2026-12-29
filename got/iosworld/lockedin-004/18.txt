@@ -1,0 +1,27 @@
+Button "More" @(376,86) 20x6
+StaticText "N" @(34,123) 12x18
+StaticText "Netflix" @(81,123) 42x18
+StaticText "Platform Engineering Lead" @(151,160) 271x27
+StaticText "Los Gatos, CA" @(59,213) 86x17
+StaticText "Posted 1 day ago" @(165,213) 104x17
+StaticText "Over 100 people clicked apply" @(107,235) 183x16
+StaticText "Responses managed off LockedIn" @(118,256) 205x17
+StaticText "Full-time" @(74,288) 54x17
+Button "Apply" @(106,339) 181x43
+Button "Saved" @(295,339) 181x43
+StaticText "Your profile is a strong match" @(143,402) 222x20
+StaticText "N" @(362,408) 12x18
+Button "Show match details" @(113,429) 163x29
+StaticText "BETA" @(45,459) 27x13
+StaticText "Is this information helpful?" @(145,459) 150x15
+Button "Like" @(341,460) 18x18
+Button "Dislike" @(361,460) 17x18
+StaticText "People you can reach out to" @(123,510) 214x20
+StaticText "Rachel Torres" @(134,559) 93x17
+StaticText "• 2nd" @(201,559) 34x17
+StaticText "Senior Technical Recruiter at Netflix" @(189,577) 203x15
+Button "Send" @(356,567) 36x37
+StaticText "About the job" @(74,654) 116x23
+StaticText "We are looking for a Platform Engineering Lead to join our team at Netflix. This role is based in Los Gatos, CA (On-site). As a Platform Eng" @(193,754) 354x155
+Button "Apply" @(106,809) 181x42
+Button "Saved" @(295,809) 181x42
