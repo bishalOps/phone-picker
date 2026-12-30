@@ -222,6 +222,12 @@ Fork the Manina app and add the winning model from phase 1.
 2. Measure seconds per tap, memory and crashes over ten minutes behind other apps.
 3. If the CPU is too slow, move to the Neural Engine. That needs the entitlement `com.apple.developer.background-tasks.continued-processing.inference`, so plan on the $99 account.
 
+**Started early, 29 December 2026.** This part needs no board, so it goes first. `phone/` is a small app that runs the 4B on the phone, times it on 20 saved screens, and keeps it going for ten minutes while other apps are open. It's up as a [download](https://github.com/bishalOps/phone-picker/releases/tag/model-1), with steps in `phone/README.md`.
+
+- In the simulator it gave the same answer as the server on 8 of 8 questions and kept working behind Settings. The simulator doesn't enforce iOS's limits, so only the phone can answer the real question.
+- The ready-made llama.cpp build for iPhones leaves out the fast instructions of chips since the iPhone 13. Ours turns them on.
+- It keeps itself awake by playing silence. The finished app would be kept awake by the board.
+
 **Gate:** ten minutes without being closed, and under two seconds of thinking per tap.
 This is the biggest unknown. No published example of a language model running this way turned up.
 
