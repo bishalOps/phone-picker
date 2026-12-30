@@ -9,7 +9,7 @@ struct Home: View {
     @StateObject private var tests = Tests()
     @StateObject private var download = Download()
     @State private var file = Files.model()
-    @State private var way = Way.cpu
+    @State private var way = Way.cpuBig
 
     var body: some View {
         NavigationStack {
@@ -75,10 +75,10 @@ struct Home: View {
 
     private func behind(_ file: String) -> some View {
         Section("3. Does it keep running?") {
-            Text("Tap Start and wait until it says it's running. Then go to the Home Screen and use other apps for 10 minutes. Come back to see how it went.").font(.subheadline)
+            Text("Tap Start and wait until it says it's running. Then go to the Home Screen and use other apps for 10 minutes. Come back to see how it went. If iOS closed it, try again with less memory.").font(.subheadline)
             Picker("Memory", selection: $way) {
-                Text("Little").tag(Way.cpu)
                 Text("More, faster").tag(Way.cpuBig)
+                Text("Little").tag(Way.cpu)
             }
             Button("Start the 10-minute test") { tests.stayAlive(file, way: way, minutes: 10) }.disabled(!tests.busy.isEmpty)
             if let b = tests.behind {
@@ -95,7 +95,7 @@ struct Home: View {
         VStack(alignment: .leading, spacing: 6) {
             HStack {
                 Image(systemName: "hourglass")       // nothing that moves: it would slow the model down
-                Text(tests.busy).font(.subheadline.bold())
+                Text(tests.busy).font(.subheadline.bold()).fixedSize(horizontal: false, vertical: true)
                 Spacer()
                 Button("Stop") { tests.cancel() }
             }

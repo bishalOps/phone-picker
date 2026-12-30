@@ -151,6 +151,7 @@ final class Tests: ObservableObject {
             engine.use(threads: n)
             let s = try engine.pick(questions, say: q.say, rest: q.rest, allowed: q.allowed).seconds
             if s < best.seconds { best = (n, s) }
+            if s > 20 { break }             // slow enough: don't make the user wait for more of these
         }
         engine.use(threads: best.threads)
         return best.threads
@@ -177,7 +178,9 @@ final class Tests: ObservableObject {
                         // The screens of real size sit among the others, so take them evenly.
                         let some = way == .gpu ? questions.cases : Array(questions.cases.prefix(few))
                         var times: [Double] = [], right = 0
+                        let began = Date()
                         for (n, q) in some.enumerated() where !stop.isOn {
+                            if times.count > 1, Date().timeIntervalSince(began) > 90 { break }
                             self.tell("\(way.title): question \(n + 1) of \(some.count)")
                             let p = try engine.pick(questions, say: q.say, rest: q.rest, allowed: q.allowed)
                             times.append(p.seconds)
