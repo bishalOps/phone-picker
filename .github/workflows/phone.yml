@@ -140,3 +140,32 @@ jobs:
           "$tool" --split --split-max-size 1900M model/picker-4b.gguf picker-4b > /dev/null; ls -la picker-4b-*.gguf app
           gh release view model-1 > /dev/null 2>&1 || gh release create model-1 --title "Test app for iPhone, and its model" --notes-file phone/RELEASE.md
           gh release upload model-1 --clobber app/PhonePicker.ipa picker-4b-*.gguf
+
+  # Puts up an app that was built and tested before, without waiting for a Mac.
+  release-tested:
+    if: contains(github.event.head_commit.message, '[tested-app]')
+    needs: model
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v5
+        with:
+          name: model
+          path: model
+      - uses: actions/download-artifact@v5
+        with:
+          name: app
+          path: app
+          run-id: 52663424929
+          github-token: ${{ github.token }}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir llama && curl -fsSL "https://github.com/ggml-org/llama.cpp/releases/download/$LLAMA/llama-$LLAMA-bin-ubuntu-x64.tar.gz" | tar xz -C llama
+          tool=$(find llama -name llama-gguf-split | head -1); export LD_LIBRARY_PATH=$(dirname "$tool")
+          "$tool" --split --split-max-size 1900M model/picker-4b.gguf picker-4b > /dev/null; ls -la picker-4b-*.gguf app
+          gh release view model-1 > /dev/null 2>&1 || gh release create model-1 --title "Test app for iPhone, and its model" --notes-file phone/RELEASE.md
+          gh release upload model-1 --clobber app/PhonePicker.ipa picker-4b-*.gguf
