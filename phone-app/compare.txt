@@ -1,0 +1,22 @@
+The app's prompt is the server's: True
+same | stop sending my pictures to the cloud | server: iCloud (text) | app: ['iCloud (text)', 'iCloud (text)']
+same | Only my followers should see my Instagram | server: Instagram (icon) | app: ['Instagram (icon)', 'Instagram (icon)']
+same | When do they take the garbage? | server: Tidewise (icon) | app: ['Tidewise (icon)', 'Tidewise (icon)']
+same | I can't find my debit card, block it until I do | server: Profile (icon) | app: ['Profile (icon)', 'Profile (icon)']
+same | Show the leaderboard in TasteRank | server: Leaderboard (text) | app: ['Leaderboard (text)', 'Leaderboard (text)']
+same | Turn on on/off labels | server: On/Off Labels (switch, off) | app: ['On/Off Labels (switch, off)', 'On/Off Labels (switch, off)']
+same | She folds too fast, slow the video down | server: Playback speed, Normal (text) | app: ['Playback speed, Normal (text)', 'Playback speed, Normal (text)']
+same | Turn off my 7:00 alarm | server: 7:00, Morning run, Weekdays (switch, on) | app: ['7:00, Morning run, Weekdays (switch, on)', '7:00, Morning run, Weekdays (switch, on)']
+not asked |  I'm going to bed, turn the music off in half an hour | server: Pause (icon)
+not asked |  Take that text back before she reads it | server: Undo Send (text)
+not asked |  Show my FreshCart account | server: Account (text)
+not asked |  Same haircut as last time, on Friday | server: Confirm Appointment (text)
+not asked |  Show my SkyMiles in SkyTrip | server: SkyMiles (text)
+not asked |  I need a haircut from the usual guy | server: Fade Factory, Barbershop, Book again (text)
+not asked |  Open the boarding pass email from Alaska Airlines | server: Alaska Airlines, 4:32 PM, Your boarding pass is ready, Thanks for checking in. I attached the boarding pass for tomorrow morning's flig... (text)
+not asked |  Take out that Sent from my iPhone line in my emails | server: Face ID & Passcode (text)
+not asked |  I need a big empty page to draw our new kitchen on | server: Freeform (icon)
+not asked |  Show my account in CityRide | server: Account (text)
+not asked |  Show my direct messages in TeamChat | server: Direct Messages (text)
+not asked |  Is my hay fever going to be bad today? | server: Today (text)
+8 of 8 the same. The server has 6 of them right.
