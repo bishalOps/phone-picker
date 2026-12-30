@@ -11,9 +11,13 @@ You need a free Apple ID. A separate one, only for this, keeps your main one out
 1. Install iTunes and iCloud from Apple's website, not from the Microsoft Store.
 2. Install [Sideloadly](https://sideloadly.io).
 3. Plug in the iPhone and tap Trust.
-4. Drag `PhonePicker.ipa` onto Sideloadly, enter the Apple ID and click Start.
+4. Download [PhonePicker.ipa](https://github.com/bishalOps/phone-picker/releases/download/model-1/PhonePicker.ipa), drag it onto Sideloadly, enter the Apple ID and click Start.
 5. On the iPhone, turn on Settings > Privacy & Security > Developer Mode. It restarts.
 6. Trust the Apple ID under Settings > General > VPN & Device Management.
+
+7. Open the app and tap Download. The model is 2.7 GB, so use Wi-Fi.
+
+It needs an iPhone 13 or newer.
 
 A free Apple ID's apps stop after 7 days. Installing the same file again brings them back.
 

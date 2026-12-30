@@ -1,0 +1,3 @@
+The app for the first test on a real iPhone, and the model it runs. How to install it: [phone/README.md](https://github.com/bishalOps/phone-picker/blob/main/phone/README.md). It needs an iPhone 13 or newer. The app downloads the model by itself.
+
+The model is [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) (Apache 2.0), trained further for one job: picking the next thing to tap. It learned from made-up examples and from Google's public [AndroidControl](https://github.com/google-research/google-research/tree/master/android_control) recordings (Apache 2.0). It makes mistakes. Don't let it tap anything important without checking.

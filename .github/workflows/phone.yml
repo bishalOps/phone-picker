@@ -2,6 +2,7 @@ name: Phone app
 
 # The test app for a real iPhone (phone/): our model on the phone itself, no board needed.
 #   [phone]          build the app for iPhone, unsigned
+#   [phone-release]  the same, then put the app and the model up as public downloads. Only after Bishal said yes to that
 #   [phone-try]      the same, then run it in the simulator with our real model and compare its answers with the server's
 on:
   push:
@@ -54,6 +55,7 @@ jobs:
       - name: Build the app
         working-directory: phone
         run: |
+          for f in build/llama.xcframework/*/llama.framework/llama; do echo "$f: $(otool -tv "$f" | grep -cE 'sdot|smmla' || true) fast number instructions"; done
           xcodebuild -version; find build/llama.xcframework -maxdepth 1; which xcodegen || brew install -q xcodegen; xcodegen
           for to in iphoneos iphonesimulator; do
             xcodebuild -project PhonePicker.xcodeproj -target PhonePicker -configuration Release -sdk $to ARCHS=arm64 ONLY_ACTIVE_ARCH=NO \
@@ -71,7 +73,7 @@ jobs:
 
   # The model comes from our own Kaggle account. The job that has the key runs nothing else.
   model:
-    if: contains(github.event.head_commit.message, '[phone-try]')
+    if: contains(github.event.head_commit.message, '[phone-try]') || contains(github.event.head_commit.message, '[phone-release]')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -87,6 +89,7 @@ jobs:
           compression-level: 0
 
   try:
+    if: contains(github.event.head_commit.message, '[phone-try]')
     needs: [app, model]
     runs-on: macos-26
     timeout-minutes: 120
@@ -119,3 +122,21 @@ jobs:
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch -q --depth 1 origin ios-data && git checkout -qB ios-data FETCH_HEAD
           rm -rf phone-app && cp -R /tmp/tried phone-app && git add -Af phone-app && git commit -q -m "The test app in the simulator" && git push -q origin ios-data
+
+  release:
+    if: contains(github.event.head_commit.message, '[phone-release]')
+    needs: [app, model]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v5
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir llama && curl -fsSL "https://github.com/ggml-org/llama.cpp/releases/download/$LLAMA/llama-$LLAMA-bin-ubuntu-x64.tar.gz" | tar xz -C llama
+          tool=$(find llama -name llama-gguf-split | head -1); export LD_LIBRARY_PATH=$(dirname "$tool")
+          "$tool" --split --split-max-size 1900M model/picker-4b.gguf picker-4b > /dev/null; ls -la picker-4b-*.gguf app
+          gh release view model-1 > /dev/null 2>&1 || gh release create model-1 --title "Test app for iPhone, and its model" --notes-file phone/RELEASE.md
+          gh release upload model-1 --clobber app/PhonePicker.ipa picker-4b-*.gguf
