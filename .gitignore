@@ -5,3 +5,8 @@ my-phone.json
 results*.json
 train/data/
 out/
+phone/build/
+phone/out/
+phone/give/
+phone/*.xcodeproj/
+phone/App/Info.plist

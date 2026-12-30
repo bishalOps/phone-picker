@@ -1,0 +1,104 @@
+name: Phone app
+
+# The test app for a real iPhone (phone/): our model on the phone itself, no board needed.
+#   [phone]          build the app for iPhone, unsigned
+#   [phone-try]      the same, then run it in the simulator with our real model and compare its answers with the server's
+on:
+  push:
+    branches: [main]
+    paths: ["phone/**", ".github/workflows/phone.yml"]
+
+permissions:
+  contents: read
+
+env:
+  LLAMA: b13368
+
+jobs:
+  app:
+    if: contains(github.event.head_commit.message, '[phone')
+    runs-on: macos-26
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - id: cache
+        uses: actions/cache@v4
+        with:
+          path: phone/build/llama.xcframework
+          key: llama-ios-${{ env.LLAMA }}-1
+      - name: Build the model engine for iPhone and simulator
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          git clone -q --depth 1 --branch "$LLAMA" https://github.com/ggml-org/llama.cpp /tmp/llama
+          cd /tmp/llama && ./build-xcframework.sh ios-device ios-sim > /tmp/llama.log 2>&1 || { tail -60 /tmp/llama.log; exit 1; }
+          mkdir -p "$GITHUB_WORKSPACE/phone/build" && cp -R build-apple/llama.xcframework "$GITHUB_WORKSPACE/phone/build/"
+      - name: Build the app
+        working-directory: phone
+        run: |
+          xcodebuild -version; find build/llama.xcframework -maxdepth 1; which xcodegen || brew install -q xcodegen; xcodegen
+          for to in iphoneos iphonesimulator; do
+            xcodebuild -project PhonePicker.xcodeproj -target PhonePicker -configuration Release -sdk $to ARCHS=arm64 ONLY_ACTIVE_ARCH=NO \
+              CODE_SIGNING_ALLOWED=NO SYMROOT="$PWD/out" build > /tmp/$to.log 2>&1 || { grep -E "error:|warning: unre" /tmp/$to.log | sort -u | head -40; tail -5 /tmp/$to.log; exit 1; }
+          done
+          grep -h "warning:" /tmp/iphoneos.log | grep "/App/" | sort -u | head -20 || true
+          mkdir -p give/Payload && cp -R out/Release-iphoneos/PhonePicker.app give/Payload/ && (cd give && zip -qry PhonePicker.ipa Payload && rm -r Payload)
+          tar czf give/sim.tgz -C out/Release-iphonesimulator PhonePicker.app; ls -la give; ls -R out/Release-iphoneos/PhonePicker.app | head -30
+      - uses: actions/upload-artifact@v5
+        with:
+          name: app
+          path: phone/give
+          retention-days: 14
+          compression-level: 0
+
+  # The model comes from our own Kaggle account. The job that has the key runs nothing else.
+  model:
+    if: contains(github.event.head_commit.message, '[phone-try]')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install -q kaggle==2.2.6
+      - env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: python3 train/launch.py --name phone-picker-real --commit x --collect --out got --keep '.*picker-4b\.gguf$' > /dev/null; ls -la got
+      - uses: actions/upload-artifact@v5
+        with:
+          name: model
+          path: got/picker-4b.gguf
+          retention-days: 1
+          compression-level: 0
+
+  try:
+    needs: [app, model]
+    runs-on: macos-26
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v5
+      - run: bash phone/try.sh
+      - if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: tried
+          path: tried
+
+  # Only this job may write to the repository.
+  keep:
+    if: always() && contains(github.event.head_commit.message, '[phone-try]')
+    needs: try
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v5
+        with:
+          name: tried
+          path: /tmp/tried
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q --depth 1 origin ios-data && git checkout -qB ios-data FETCH_HEAD
+          rm -rf phone-app && cp -R /tmp/tried phone-app && git add -Af phone-app && git commit -q -m "The test app in the simulator" && git push -q origin ios-data

@@ -1,0 +1,77 @@
+[
+ {
+  "app": "Clock",
+  "say": "Turn off my 7:00 alarm",
+  "screen": "clock-m1",
+  "history": [
+   "tapped Clock",
+   "tapped Alarm"
+  ],
+  "starts": "7:00, Morning run, Weekdays (switch, on)"
+ },
+ {
+  "app": "FreshCart",
+  "say": "Show my FreshCart account",
+  "screen": "freshcart-m1",
+  "history": [
+   "tapped FreshCart"
+  ],
+  "starts": "Account (text)"
+ },
+ {
+  "app": "Mail",
+  "say": "Open the boarding pass email from Alaska Airlines",
+  "screen": "mail-m1",
+  "history": [
+   "tapped Mail"
+  ],
+  "starts": "Alaska Airlines, 4:32 PM, Your boarding "
+ },
+ {
+  "app": "TasteRank",
+  "say": "Show the leaderboard in TasteRank",
+  "screen": "tasterank-m1",
+  "history": [
+   "tapped TasteRank"
+  ],
+  "starts": "Leaderboard (text)"
+ },
+ {
+  "app": "Settings",
+  "say": "Turn on on/off labels",
+  "screen": "apple-m2",
+  "history": [
+   "tapped Settings",
+   "tapped Accessibility",
+   "tapped Display & Text Size"
+  ],
+  "starts": "On/Off Labels (switch, off)"
+ },
+ {
+  "app": "CityRide",
+  "say": "Show my account in CityRide",
+  "screen": "cityride-m1",
+  "history": [
+   "tapped CityRide"
+  ],
+  "starts": "Account (text)"
+ },
+ {
+  "app": "TeamChat",
+  "say": "Show my direct messages in TeamChat",
+  "screen": "teamchat-m1",
+  "history": [
+   "tapped TeamChat"
+  ],
+  "starts": "8, DMs (text)"
+ },
+ {
+  "app": "SkyTrip",
+  "say": "Show my SkyMiles in SkyTrip",
+  "screen": "skytrip-m1",
+  "history": [
+   "tapped SkyTrip"
+  ],
+  "starts": "SkyMiles (text)"
+ }
+]
