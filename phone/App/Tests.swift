@@ -268,7 +268,7 @@ final class Tests: ObservableObject {
 
     /// Everything in a few lines, to send on.
     var report: String {
-        var lines = ["Phone Picker test, \(Device.model), iOS \(UIDevice.current.systemVersion), \(ProcessInfo.processInfo.physicalMemory / 1_000_000_000) GB memory"]
+        var lines = ["Phone Picker test, \(Device.model), iOS \(UIDevice.current.systemVersion), \(ProcessInfo.processInfo.physicalMemory / 1_000_000_000) GB memory, graphics chip behind other apps: \(Device.graphicsBehind)"]
         for s in speeds {
             lines.append("\(s.way): \(s.average.short) s per pick, slowest \(s.slowest.short) s, \(s.right) of \(s.picks) right, \(s.memory.short) GB, \(s.threads) cores")
         }

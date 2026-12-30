@@ -1,3 +1,4 @@
+import BackgroundTasks
 import Foundation
 
 /// Small facts about the phone that decide whether the model may keep running.
@@ -26,6 +27,12 @@ enum Device {
         case .critical: return "very hot"
         @unknown default: return "unknown"
         }
+    }
+
+    /// Whether this iPhone could let an app use the graphics chip behind other apps, which would be much faster.
+    static var graphicsBehind: String {
+        if #available(iOS 26.0, *) { return BGTaskScheduler.supportedResources.contains(.gpu) ? "yes" : "no" }
+        return "no"
     }
 
     static func number(_ name: String) -> Int? {
