@@ -25,6 +25,7 @@ struct Pick {
     let seconds: Double
     let read: Int           // tokens of the question
     let reading: Double     // seconds spent reading it, the rest went into the answer
+    let wrote: Int          // tokens of the answer
 }
 
 enum Way: String, CaseIterable {
@@ -122,14 +123,14 @@ final class Engine {
         guard let rules = llama_sampler_init_grammar(vocab, Engine.grammar(allowed), "root") else { throw EngineError("The answer list couldn't be used.") }
         defer { llama_sampler_free(rules) }
         var bytes: [UInt8] = []
-        for _ in 0..<160 {
+        for n in 1...160 {
             let next = try choose(rules)
             if llama_vocab_is_eog(vocab, next) { break }
             llama_sampler_accept(rules, next)
             bytes += piece(next)
             if bytes.last == UInt8(ascii: "}"), let said = Engine.choice(bytes) {
                 let end = DispatchTime.now().uptimeNanoseconds
-                return Pick(answer: said, seconds: Double(end - began) / 1e9, read: question.count, reading: Double(readDone - began) / 1e9)
+                return Pick(answer: said, seconds: Double(end - began) / 1e9, read: question.count, reading: Double(readDone - began) / 1e9, wrote: n)
             }
             try read([next])
         }

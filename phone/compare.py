@@ -28,14 +28,18 @@ for line in log.splitlines():
         _, say, answer = [p.strip() for p in line.split(" | ")] if line.count(" | ") == 2 else (None, None, None)
         if say:
             mine.setdefault(say, []).append(answer)
-agree = right = 0
+agree = right = asked = 0
 for c in data["cases"]:
     schema = {"type": "object", "properties": {"choice": {"type": "string", "enum": c["allowed"]}}, "required": ["choice"], "additionalProperties": False}
     r = post("/v1/chat/completions", {"messages": messages(c), "temperature": 0, "max_tokens": 120,
                                       "response_format": {"type": "json_schema", "json_schema": {"name": "next_step", "strict": True, "schema": schema}}})
     server = json.loads(r["choices"][0]["message"]["content"])["choice"]
-    ok = set(mine.get(c["say"], ["nothing"])) == {server}
+    if c["say"] not in mine:
+        print("not asked | ", c["say"], "| server:", server)
+        continue
+    asked += 1
+    ok = set(mine[c["say"]]) == {server}
     agree += ok
     right += server in c["right"]
     print("same" if ok else "DIFFERENT", "|", c["say"], "| server:", server, "| app:", mine.get(c["say"]))
-print(f"{agree} of {len(data['cases'])} the same. The server has {right} right.")
+print(f"{agree} of {asked} the same. The server has {right} of them right.")

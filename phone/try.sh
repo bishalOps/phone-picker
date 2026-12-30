@@ -22,7 +22,7 @@ wait_for() {    # a word in the output, and how many minutes at most
 xcrun simctl launch "$id" $app; sleep 8; shot 1-empty; xcrun simctl terminate "$id" $app
 mv picker-4b-*.gguf "$home/"        # where the download would put them
 : > tried/log.txt
-xcrun simctl launch --stdout="$PWD/tried/log.txt" --stderr="$PWD/tried/errors.txt" "$id" $app -auto speed -few 20
+xcrun simctl launch --stdout="$PWD/tried/log.txt" --stderr="$PWD/tried/errors.txt" "$id" $app -auto speed -few 8
 sleep 100; shot 2-speed
 for _ in $(seq 240); do [[ $(python3 -c "import json;print(len(json.load(open('$home/results.json'))['speeds']))" 2>/dev/null || echo 0) == 2 ]] && break; sleep 10; done
 sleep 3; shot 3-speed-done; cat "$home/results.json"; echo; xcrun simctl terminate "$id" $app

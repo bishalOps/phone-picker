@@ -27,12 +27,29 @@ jobs:
         uses: actions/cache@v4
         with:
           path: phone/build/llama.xcframework
-          key: llama-ios-${{ env.LLAMA }}-1
+          key: llama-ios-${{ env.LLAMA }}-2
       - name: Build the model engine for iPhone and simulator
         if: steps.cache.outputs.cache-hit != 'true'
         run: |
           git clone -q --depth 1 --branch "$LLAMA" https://github.com/ggml-org/llama.cpp /tmp/llama
-          cd /tmp/llama && ./build-xcframework.sh ios-device ios-sim > /tmp/llama.log 2>&1 || { tail -60 /tmp/llama.log; exit 1; }
+          cd /tmp/llama
+          # As it comes, it's built for the oldest iPhones, without the instructions that make small numbers fast.
+          # Ours needs an iPhone 13 or newer. GitHub's Macs lack the newest of them, so the simulator gets fewer.
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("build-xcframework.sh"); t = p.read_text()
+          for target, arch in (("iphoneos", "armv8.6-a+fp16"), ("iphonesimulator", "armv8.4-a+dotprod+fp16")):
+              line = f"        -DCMAKE_OSX_SYSROOT={target} \\\n"
+              assert t.count(line) == 1, target
+              t = t.replace(line, line + f"        -DGGML_CPU_ARM_ARCH={arch} \\\n        -DGGML_BLAS=OFF \\\n")
+          sim = t.index("build_ios_sim() {"); end = t.index("}", t.index("cmake --build build-ios-sim"))
+          t = t[:sim] + t[sim:end].replace('"arm64;x86_64"', '"arm64"') + t[end:]
+          t = t.replace('archs="arm64 x86_64"', 'archs="arm64"')
+          t = "\n".join(l for l in t.split("\n") if "libggml-blas.a" not in l)
+          p.write_text(t)
+          PY
+          ./build-xcframework.sh ios-device ios-sim > /tmp/llama.log 2>&1 || { tail -60 /tmp/llama.log; exit 1; }
+          grep -i "march\|ARM feature\|Adding CPU" /tmp/llama.log | sort -u | head
           mkdir -p "$GITHUB_WORKSPACE/phone/build" && cp -R build-apple/llama.xcframework "$GITHUB_WORKSPACE/phone/build/"
       - name: Build the app
         working-directory: phone

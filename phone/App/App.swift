@@ -94,7 +94,7 @@ struct Home: View {
     private var progress: some View {
         VStack(alignment: .leading, spacing: 6) {
             HStack {
-                ProgressView()
+                Image(systemName: "hourglass")       // nothing that moves: it would slow the model down
                 Text(tests.busy).font(.subheadline.bold())
                 Spacer()
                 Button("Stop") { tests.cancel() }

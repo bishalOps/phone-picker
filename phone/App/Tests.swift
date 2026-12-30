@@ -142,7 +142,12 @@ final class Tests: ObservableObject {
     private nonisolated static func best(_ engine: Engine, _ questions: Questions) throws -> Int {
         let q = questions.cases.max { $0.rest.count < $1.rest.count }!
         var best = (threads: 1, seconds: Double.infinity)
-        for n in Set([Device.fastCores, min(4, Device.cores), max(1, Device.cores)]).sorted() {
+        #if targetEnvironment(simulator)
+        let tries: Set = [1, 2]             // the simulator itself needs the rest of the Mac
+        #else
+        let tries: Set = [Device.fastCores, min(4, Device.cores), max(1, Device.cores)]
+        #endif
+        for n in tries.sorted() {
             engine.use(threads: n)
             let s = try engine.pick(questions, say: q.say, rest: q.rest, allowed: q.allowed).seconds
             if s < best.seconds { best = (n, s) }
@@ -262,7 +267,7 @@ final class Tests: ObservableObject {
 
     private nonisolated func show(_ q: Question, _ p: Pick, _ ok: Bool) {
         let line = "\(ok ? "✓" : "✗") \(q.say) → \(p.answer) (\(p.seconds.short) s)"
-        print("PICK", ok ? 1 : 0, p.seconds.short, p.read, p.reading.short, Front.shared.isAway ? "behind" : "front", "|", q.say, "|", p.answer)
+        print("PICK", ok ? 1 : 0, p.seconds.short, p.read, p.reading.short, p.wrote, Front.shared.isAway ? "behind" : "front", "|", q.say, "|", p.answer)
         DispatchQueue.main.async { self.last = line }
     }
 
